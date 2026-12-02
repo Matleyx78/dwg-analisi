@@ -12,6 +12,10 @@
 //         The same from a DXF read with DxfReader: the control that tells
 //         the differences of the DWG reader from those of DxfWriter.
 //
+//     DwgBench write <in.dwg|in.dxf> <out.dwg> <report.json>
+//         Read a DWG or a DXF and write it as DWG with DwgWriter, in the
+//         version of the document read.
+//
 // The report lists every object of the document with its handle, its C#
 // class, its DXF name and whether ACadSharp kept it as an unknown object.
 
@@ -49,7 +53,12 @@ internal static class Program
             return Read(args[1], args[2], args[3], args[0] == "dxf");
         }
 
-        Console.Error.WriteLine("usage: DwgBench read|dxf <in> <out.dxf> <report.json>");
+        if (args.Length == 4 && args[0] == "write")
+        {
+            return Write(args[1], args[2], args[3]);
+        }
+
+        Console.Error.WriteLine("usage: DwgBench read|dxf|write <in> <out> <report.json>");
         return 2;
     }
 
@@ -121,6 +130,68 @@ internal static class Program
                 status = 1;
             }
             report["dxf_ms"] = watch.ElapsedMilliseconds;
+        }
+
+        report["notifications"] = notes;
+        WriteReport(reportPath, report);
+        return status;
+    }
+
+    private static CadDocument ReadAny(string input, List<Note> notes)
+    {
+        if (string.Equals(Path.GetExtension(input), ".dxf", StringComparison.OrdinalIgnoreCase))
+        {
+            var configuration = new DxfReaderConfiguration
+            {
+                Failsafe = true,
+                KeepUnknownEntities = true,
+                KeepUnknownNonGraphicalObjects = true,
+            };
+            return DxfReader.Read(input, configuration, Collect(notes, "read"));
+        }
+
+        var dwgConfiguration = new DwgReaderConfiguration
+        {
+            Failsafe = true,
+            KeepUnknownEntities = true,
+            KeepUnknownNonGraphicalObjects = true,
+        };
+        return DwgReader.Read(input, dwgConfiguration, Collect(notes, "read"));
+    }
+
+    private static int Write(string input, string outDwg, string reportPath)
+    {
+        var notes = new List<Note>();
+        var report = new Dictionary<string, object>();
+        int status = 0;
+        CadDocument doc = null;
+
+        var watch = Stopwatch.StartNew();
+        try
+        {
+            doc = ReadAny(input, notes);
+        }
+        catch (Exception ex)
+        {
+            report["read_exception"] = ex.GetType().Name + ": " + ex.Message;
+            status = 1;
+        }
+        report["read_ms"] = watch.ElapsedMilliseconds;
+
+        if (doc != null)
+        {
+            report["version"] = doc.Header.Version.ToString();
+            watch.Restart();
+            try
+            {
+                DwgWriter.Write(outDwg, doc, new DwgWriterConfiguration(), Collect(notes, "write"));
+            }
+            catch (Exception ex)
+            {
+                report["write_exception"] = ex.GetType().Name + ": " + ex.Message;
+                status = 1;
+            }
+            report["write_ms"] = watch.ElapsedMilliseconds;
         }
 
         report["notifications"] = notes;
