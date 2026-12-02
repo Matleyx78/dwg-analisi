@@ -6,7 +6,9 @@
 # job commits them to the branch (risultati/). It runs a part of the bench
 # again only when its signature (bench/signature.sh) differs from the one
 # committed with the results: the core (steps 2 and 3, risultati/firma.txt)
-# or the analysis (step 5, risultati/firma-analisi.txt). After a commit of
+# or the analysis (step 5, risultati/firma-analisi.txt); the experiments and
+# the additions (test files added later, risultati/aggiunte/) have their own
+# signatures too. After a commit of
 # results it starts itself again on the new commit, which then only checks
 # that the results are there.
 name: bench
@@ -50,16 +52,22 @@ jobs:
           if [[ ! -f risultati/firma-esperimenti.txt || $(cat risultati/firma-esperimenti.txt) != "$experiments" ]]; then
             stages="${stages:+$stages }experiments"
           fi
-          if [[ -z $stages ]]; then
-            echo "Results are up to date (core $core, analysis $analysis, experiments $experiments)."
+          additions=$(bench/signature.sh additions)
+          run_additions=false
+          if [[ ! -f risultati/aggiunte/firma.txt || $(cat risultati/aggiunte/firma.txt) != "$additions" ]]; then
+            run_additions=true
+          fi
+          if [[ -z $stages && $run_additions == false ]]; then
+            echo "Results are up to date (core $core, analysis $analysis, experiments $experiments, additions $additions)."
             echo "run=false" >> "$GITHUB_OUTPUT"
           elif [[ $GITHUB_REF == refs/heads/main ]]; then
-            echo "::error::risultati/ does not match the bench (stages: $stages): run it on a branch."
+            echo "::error::risultati/ does not match the bench (stages: $stages, additions: $run_additions): run it on a branch."
             exit 1
           else
-            echo "Running the stages: $stages."
+            echo "Running the stages: ${stages:-none}; additions: $run_additions."
             echo "run=true" >> "$GITHUB_OUTPUT"
             echo "stages=$stages" >> "$GITHUB_OUTPUT"
+            echo "additions=$run_additions" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Committed results
@@ -69,13 +77,15 @@ jobs:
                    risultati/lettura/per-tipo.md risultati/lettura/coerenza.md \
                    risultati/scrittura/riepilogo.md risultati/scrittura/elenco.json \
                    risultati/per-tipo/tabella.md risultati/codice/righe.md \
-                   risultati/esperimenti/elenco.json; do
+                   risultati/esperimenti/elenco.json \
+                   risultati/aggiunte/lettura/riepilogo.md \
+                   risultati/aggiunte/scrittura/riepilogo.md; do
             test -s "$f" || { echo "::error::$f is missing"; exit 1; }
           done
 
       - name: Pinned versions
         if: steps.sig.outputs.run == 'true'
-        run: grep -E '^[A-Z_]+=' bench/versions.env >> "$GITHUB_ENV"
+        run: grep -h -E '^[A-Z_]+=' bench/versions.env bench/additions/versions.env >> "$GITHUB_ENV"
 
       - name: Test files
         if: steps.sig.outputs.run == 'true'
@@ -84,6 +94,15 @@ jobs:
           repository: ${{ env.DXF_TEST_FILE_REPO }}
           ref: ${{ env.DXF_TEST_FILE_COMMIT }}
           path: data/dxf-test-file
+          persist-credentials: false
+
+      - name: Added test files
+        if: steps.sig.outputs.additions == 'true'
+        uses: actions/checkout@v5
+        with:
+          repository: ${{ env.DXF_TEST_FILE_REPO }}
+          ref: ${{ env.DXF_TEST_FILE_ADDITIONS_COMMIT }}
+          path: data/dxf-test-file-additions
           persist-credentials: false
 
       - name: .NET
@@ -113,18 +132,29 @@ jobs:
 
       - name: Bench
         id: bench
-        if: steps.sig.outputs.run == 'true'
+        if: steps.sig.outputs.run == 'true' && steps.sig.outputs.stages != ''
         continue-on-error: true
         env:
           STAGES: ${{ steps.sig.outputs.stages }}
         run: bench/ci.sh "$TOOLS" data/dxf-test-file/dwg $STAGES
 
+      - name: Additions
+        id: additions
+        if: steps.sig.outputs.additions == 'true'
+        continue-on-error: true
+        run: bench/additions/ci.sh "$TOOLS" data/dxf-test-file-additions/dwg
+
       - name: Commit the results
         if: steps.sig.outputs.run == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
-          OUTCOME: ${{ steps.bench.outcome }}
+          BENCH: ${{ steps.bench.outcome }}
+          ADDITIONS: ${{ steps.additions.outcome }}
         run: |
+          OUTCOME=success
+          for o in "$BENCH" "$ADDITIONS"; do
+            [[ $o == failure || $o == cancelled ]] && OUTCOME=failure
+          done
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           mkdir -p risultati
@@ -138,7 +168,7 @@ jobs:
               msg="chore(results): logs of an incomplete bench run"
             fi
             git commit -q -m "$msg" \
-              -m "Signatures: core $(bench/signature.sh core), analysis $(bench/signature.sh analysis), experiments $(bench/signature.sh experiments)"
+              -m "Signatures: core $(bench/signature.sh core), analysis $(bench/signature.sh analysis), experiments $(bench/signature.sh experiments), additions $(bench/signature.sh additions)"
             git push origin "HEAD:refs/heads/${GITHUB_REF_NAME}"
             if [[ $OUTCOME == success ]]; then
               gh workflow run bench.yml --ref "$GITHUB_REF_NAME"

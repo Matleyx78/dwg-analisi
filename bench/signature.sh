@@ -10,6 +10,8 @@
 #                                   risultati/ (risultati/firma-analisi.txt)
 #     bench/signature.sh experiments  DWG variants for the second session
 #                                   with AutoCAD (risultati/firma-esperimenti.txt)
+#     bench/signature.sh additions  steps 2 and 3 on the test files added
+#                                   later (risultati/aggiunte/firma.txt)
 #
 # The CI writes each signature with the results of its part; when it is
 # unchanged those results are up to date. The two parts are separate because
@@ -26,8 +28,11 @@ case ${1:-core} in
         files=(bench/analysis bench/dxfcmp.py bench/versions.env) ;;
     experiments)
         files=(bench/experiments bench/versions.env) ;;
+    additions)
+        files=(bench/additions bench/run.py bench/dxfcmp.py bench/report.py
+               bench/build.sh bench/versions.env bench/acadsharp) ;;
     *)
-        echo "usage: $0 core|analysis|experiments" >&2
+        echo "usage: $0 core|analysis|experiments|additions" >&2
         exit 2 ;;
 esac
 git ls-files -z "${files[@]}" | sort -z | xargs -0 sha256sum | sha256sum | cut -d ' ' -f 1
