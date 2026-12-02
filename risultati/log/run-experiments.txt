@@ -1,0 +1,45 @@
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:00.29
+classi-zero                          dwg-vuoto-2010: exit 0, 18698 bytes
+dxf-classi-originali                 dwg-vuoto-2010: exit 0, 16447 bytes
+classi-zero                          dwg-vuoto-2013: exit 0, 12974 bytes
+dxf-classi-originali                 dwg-vuoto-2013: exit 0, 12267 bytes
+classi-zero                          dwg-vuoto-2018: exit 0, 12171 bytes
+dxf-classi-originali                 dwg-vuoto-2018: exit 0, 11501 bytes
+classi-zero                          dwg-entita-base-2010: exit 0, 22664 bytes
+dxf-classi-originali                 dwg-entita-base-2010: exit 0, 17988 bytes
+classi-zero                          dwg-entita-base-2013: exit 0, 14222 bytes
+dxf-classi-originali                 dwg-entita-base-2013: exit 0, 13549 bytes
+classi-zero                          dwg-entita-base-2018: exit 0, 13454 bytes
+dxf-classi-originali                 dwg-entita-base-2018: exit 0, 12813 bytes
+classi-zero                          dwg-testi-2010: exit 0, 26633 bytes
+dxf-classi-originali                 dwg-testi-2010: exit 0, 21282 bytes
+classi-zero                          dwg-testi-2013: exit 0, 17134 bytes
+dxf-classi-originali                 dwg-testi-2013: exit 0, 16397 bytes
+classi-zero                          dwg-testi-2018: exit 0, 15566 bytes
+dxf-classi-originali                 dwg-testi-2018: exit 0, 14893 bytes
+classi-zero                          dwg-quote-2010: exit 0, 39063 bytes
+dxf-classi-originali                 dwg-quote-2010: exit 0, 32649 bytes
+classi-zero                          dwg-quote-2013: exit 0, 28923 bytes
+dxf-classi-originali                 dwg-quote-2013: exit 0, 28347 bytes
+classi-zero                          dwg-quote-2018: exit 0, 28824 bytes
+dxf-classi-originali                 dwg-quote-2018: exit 0, 28088 bytes
+blocchi-nessuna                      dwg-blocchi-2010: exit 0, 27373 bytes
+blocchi-senza-minsert                dwg-blocchi-2010: exit 0, 27409 bytes
+blocchi-senza-attributi-multiriga    dwg-blocchi-2010: exit 0, 27373 bytes
+blocchi-senza-attributi              dwg-blocchi-2010: exit 0, 26829 bytes
+blocchi-senza-annidati               dwg-blocchi-2010: exit 0, 27308 bytes
+blocchi-nessuna                      dwg-blocchi-2013: exit 0, 17389 bytes
+blocchi-senza-minsert                dwg-blocchi-2013: exit 0, 17325 bytes
+blocchi-senza-attributi-multiriga    dwg-blocchi-2013: exit 0, 17389 bytes
+blocchi-senza-attributi              dwg-blocchi-2013: exit 0, 16271 bytes
+blocchi-senza-annidati               dwg-blocchi-2013: exit 0, 17261 bytes
+blocchi-nessuna                      dwg-blocchi-2018: exit 0, 16079 bytes
+blocchi-senza-minsert                dwg-blocchi-2018: exit 0, 16015 bytes
+blocchi-senza-attributi-multiriga    dwg-blocchi-2018: exit 0, 15472 bytes
+blocchi-senza-attributi              dwg-blocchi-2018: exit 0, 15152 bytes
+blocchi-senza-annidati               dwg-blocchi-2018: exit 0, 15951 bytes

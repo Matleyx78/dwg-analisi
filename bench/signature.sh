@@ -2,10 +2,32 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Copyright (C) 2026 The Tecnigrafo authors
 #
-# Print the signature of the bench: a hash of every tracked file of bench/
-# and .github/workflows/. The CI writes it to risultati/firma.txt with the
-# results; when it is unchanged the results are up to date.
+# Print a signature of the bench: a hash of the tracked files of one part.
+#
+#     bench/signature.sh core       readers, writers and comparison of steps 2
+#                                   and 3 (risultati/firma.txt)
+#     bench/signature.sh analysis   step 5, on the results already in
+#                                   risultati/ (risultati/firma-analisi.txt)
+#     bench/signature.sh experiments  DWG variants for the second session
+#                                   with AutoCAD (risultati/firma-esperimenti.txt)
+#
+# The CI writes each signature with the results of its part; when it is
+# unchanged those results are up to date. The two parts are separate because
+# running the core again rewrites the DWG files of risultati/scrittura/dwg/,
+# and ACadSharp writes different bytes at every run: the outcomes of AutoCAD
+# (risultati/autocad/) would no longer belong to the files.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-git ls-files -z bench .github/workflows | sort -z \
-    | xargs -0 sha256sum | sha256sum | cut -d ' ' -f 1
+case ${1:-core} in
+    core)
+        files=(bench/run.py bench/dxfcmp.py bench/report.py bench/build.sh
+               bench/versions.env bench/acadsharp) ;;
+    analysis)
+        files=(bench/analysis bench/dxfcmp.py bench/versions.env) ;;
+    experiments)
+        files=(bench/experiments bench/versions.env) ;;
+    *)
+        echo "usage: $0 core|analysis|experiments" >&2
+        exit 2 ;;
+esac
+git ls-files -z "${files[@]}" | sort -z | xargs -0 sha256sum | sha256sum | cut -d ' ' -f 1

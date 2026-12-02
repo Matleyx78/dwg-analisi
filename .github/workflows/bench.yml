@@ -3,10 +3,12 @@
 #
 # The bench of tecnigrafo#1082 on Linux. Sessions without package installs
 # and without access to CI logs read the results from the repository, so the
-# job commits them to the branch (risultati/). It runs the bench again only
-# when the signature of the bench (bench/signature.sh) differs from
-# risultati/firma.txt; after a commit of results it starts itself again on
-# the new commit, which then only checks that the results are there.
+# job commits them to the branch (risultati/). It runs a part of the bench
+# again only when its signature (bench/signature.sh) differs from the one
+# committed with the results: the core (steps 2 and 3, risultati/firma.txt)
+# or the analysis (step 5, risultati/firma-analisi.txt). After a commit of
+# results it starts itself again on the new commit, which then only checks
+# that the results are there.
 name: bench
 
 on:
@@ -36,16 +38,28 @@ jobs:
       - name: Signature
         id: sig
         run: |
-          sig=$(bench/signature.sh)
-          if [[ -f risultati/firma.txt && $(cat risultati/firma.txt) == "$sig" ]]; then
-            echo "Results are up to date (signature $sig)."
+          core=$(bench/signature.sh core)
+          analysis=$(bench/signature.sh analysis)
+          stages=""
+          if [[ ! -f risultati/firma.txt || $(cat risultati/firma.txt) != "$core" ]]; then
+            stages="read write analysis"
+          elif [[ ! -f risultati/firma-analisi.txt || $(cat risultati/firma-analisi.txt) != "$analysis" ]]; then
+            stages="analysis"
+          fi
+          experiments=$(bench/signature.sh experiments)
+          if [[ ! -f risultati/firma-esperimenti.txt || $(cat risultati/firma-esperimenti.txt) != "$experiments" ]]; then
+            stages="${stages:+$stages }experiments"
+          fi
+          if [[ -z $stages ]]; then
+            echo "Results are up to date (core $core, analysis $analysis, experiments $experiments)."
             echo "run=false" >> "$GITHUB_OUTPUT"
           elif [[ $GITHUB_REF == refs/heads/main ]]; then
-            echo "::error::risultati/ does not match the bench (signature $sig): run it on a branch."
+            echo "::error::risultati/ does not match the bench (stages: $stages): run it on a branch."
             exit 1
           else
-            echo "Signature $sig differs from risultati/firma.txt: running the bench."
+            echo "Running the stages: $stages."
             echo "run=true" >> "$GITHUB_OUTPUT"
+            echo "stages=$stages" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Committed results
@@ -53,7 +67,9 @@ jobs:
         run: |
           for f in risultati/ambiente.md risultati/lettura/riepilogo.md \
                    risultati/lettura/per-tipo.md risultati/lettura/coerenza.md \
-                   risultati/scrittura/riepilogo.md risultati/scrittura/elenco.json; do
+                   risultati/scrittura/riepilogo.md risultati/scrittura/elenco.json \
+                   risultati/per-tipo/tabella.md risultati/codice/righe.md \
+                   risultati/esperimenti/elenco.json; do
             test -s "$f" || { echo "::error::$f is missing"; exit 1; }
           done
 
@@ -99,7 +115,9 @@ jobs:
         id: bench
         if: steps.sig.outputs.run == 'true'
         continue-on-error: true
-        run: bench/ci.sh "$TOOLS" data/dxf-test-file/dwg read write
+        env:
+          STAGES: ${{ steps.sig.outputs.stages }}
+        run: bench/ci.sh "$TOOLS" data/dxf-test-file/dwg $STAGES
 
       - name: Commit the results
         if: steps.sig.outputs.run == 'true'
@@ -119,7 +137,8 @@ jobs:
             else
               msg="chore(results): logs of an incomplete bench run"
             fi
-            git commit -q -m "$msg" -m "Signature: $(bench/signature.sh)"
+            git commit -q -m "$msg" \
+              -m "Signatures: core $(bench/signature.sh core), analysis $(bench/signature.sh analysis), experiments $(bench/signature.sh experiments)"
             git push origin "HEAD:refs/heads/${GITHUB_REF_NAME}"
             if [[ $OUTCOME == success ]]; then
               gh workflow run bench.yml --ref "$GITHUB_REF_NAME"
