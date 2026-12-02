@@ -750,8 +750,8 @@ modificati (bozza dell'ADR, punti 4 e 7). Due regole dai dati:
 - **DXF → DWG, tipo senza codificatore** (#1075, «Oggetti non gestiti»):
   l'omissione deve togliere anche le voci che lo puntano, per lo stesso
   motivo.
-- **File di prova:** mancano `POLYLINE` e `VERTEX` (2D e 3D), che sono nella
-  lista D4 B; servono con `dwg-ellissi` e `dwg-spline`.
+- **File di prova:** mancavano `POLYLINE` e `VERTEX` (2D e 3D), che sono nella
+  lista D4 B: ora c'è `dwg-polilinee`, senza le reti (§ 7).
 
 ### 6.8 Pacchetti dimensionati
 
@@ -835,10 +835,73 @@ la descrizione unica li dà con il lettore.
 
 - Tutti gli esiti di AutoCAD sono di **AutoCAD LT 2026**; AutoCAD 2021 non è
   stato provato.
-- Mancano nei file di prova `ELLIPSE`, `SPLINE`, `POLYLINE`, `VERTEX`,
-  immagini, OLE e proxy.
+- Mancano nei file di prova `ELLIPSE`, `SPLINE`, le reti polifaccia e
+  poligonali, immagini, OLE e proxy. `POLYLINE` e `VERTEX` sono arrivati dopo
+  (§ 7).
 - La ricodifica bit per bit e la copia dei bit degli oggetti non modificati
   sono proposte: il banco non le ha provate. La prova più vicina è LibreDWG da
   DWG, che AutoCAD accetta quasi alla lettera.
 - Le righe dei pacchetti sono stime dalle righe delle librerie, non misure.
 - ODA File Converter non è stato provato.
+
+## 7. Aggiunte: `dwg-polilinee`
+
+Il gruppo `dwg-polilinee` è arrivato dopo il passo 6, perché nei file di prova
+mancavano `POLYLINE` e `VERTEX`, che la D4 mette fra i tipi da decodificare.
+Il banco lo prova con le **aggiunte**: i passi 2 e 3 con `bench/run.py` così
+com'è, ma con un loro commit di dxf-test-file
+([`bench/additions/versions.env`](../bench/additions/versions.env)) e una loro
+firma. Il nucleo e i DWG controllati da AutoCAD nel passo 4 restano come sono.
+Risultati in [`risultati/aggiunte/`](../risultati/aggiunte/): lettura
+([riepilogo](../risultati/aggiunte/lettura/riepilogo.md),
+[per tipo](../risultati/aggiunte/lettura/per-tipo.md)) e scrittura
+([riepilogo](../risultati/aggiunte/scrittura/riepilogo.md),
+[per tipo](../risultati/aggiunte/scrittura/per-tipo.md)); i DWG riscritti sono
+in `risultati/aggiunte/scrittura/dwg/`.
+
+### 7.1 Il gruppo
+
+Dieci `POLYLINE` con 146 `VERTEX` per versione, fatte con AutoCAD LT 2026: 2D
+aperta con larghezze e archi, chiusa con elevazione e spessore, con
+estrusione −1, a curva adattata, a spline quadratica e cubica, con la
+generazione continua del tipo di linea; 3D aperta, chiusa e a spline cubica.
+Mancano le reti polifaccia e poligonali (`PFACE` e `3DMESH`), che LT non ha:
+il responsabile ha deciso di farne a meno. Manca anche la 3D a spline
+quadratica, che già nel file di AutoCAD LT non passa `AUDIT`.
+
+### 7.2 Lettura
+
+- **ACadSharp** legge giuste tutte le 30 `POLYLINE` e i 438 `VERTEX` delle tre
+  versioni. Le sole differenze sono codici in più (le larghezze 40 e 41 a 0,
+  che AutoCAD non scrive).
+- **LibreDWG** li decodifica tutti, ma sbaglia la 3D a spline (`11F`) nelle tre
+  versioni: 70 = 8 invece di 12 e 75 = 2 invece di 6, cioè perde il flag della
+  spline e il suo tipo. Dal DXF lo stesso oggetto lo scrive giusto: l'errore
+  è nella lettura del DWG.
+
+### 7.3 Scrittura
+
+| Scrittore, fonte | `POLYLINE` | `VERTEX` | Che cosa cambia |
+|---|---|---|---|
+| LibreDWG, da DWG | 30/30 uguali | 438/438 uguali | niente (`SEQEND`: il materiale 347 nel 2010) |
+| ACadSharp, da DWG | 30/30 per ACadSharp; 27 per LibreDWG | 423/438 | la 2D chiusa (`9F`): i 5 vertici perdono la Z (30, l'elevazione 7,35 diventa 0); LibreDWG rilegge anche il colore 32 come 0 |
+| ACadSharp, da DXF | come da DWG | 132/438 | in più, le larghezze 40 e 41 di 102 vertici |
+| LibreDWG, da DXF | 27/30 per LibreDWG | 132/438 | le larghezze 40 e 41 di 102 vertici |
+
+Le larghezze dei vertici si perdono dal DXF con tutte e due le librerie, che
+le leggono dal DWG: è un difetto dei loro lettori DXF, che a Tecnigrafo non
+interessa. Il guasto della Z della 2D chiusa è invece un altro caso di lettore
+e scrittore di ACadSharp che divergono: il lettore la legge, lo scrittore la
+perde.
+
+### 7.4 Che cosa vuol dire per la 0.8.3
+
+- `POLYLINE` e `VERTEX` hanno una fonte giusta: il lettore di ACadSharp. Da
+  LibreDWG non va preso il flag della spline delle polilinee 3D.
+- Il caso della 2D chiusa con elevazione va nei test della ricodifica bit per
+  bit (§ 6.2): è il tipo di errore che quel controllo deve trovare.
+- Le reti polifaccia e poligonali restano senza file di prova; il loro
+  codice va comunque nella descrizione di `POLYLINE` e `VERTEX`, con la sola
+  fonte delle due librerie, finché un file fatto con AutoCAD 2021 non le
+  controlla.
+- I DWG riscritti di questo gruppo non sono stati aperti con AutoCAD.
