@@ -1,6 +1,6 @@
 # Lettura: coerenza fra le versioni
 
-Scritto dalla CI. Per ogni disegno e libreria, gli handle presenti nei gemelli 2010, 2013, 2018: quanti hanno lo stesso esito nelle tre versioni e, per quelli che no, i primi esempi (handle ed esito in ogni versione). L'esito è quello della colonna «Dal DWG» di [riepilogo.md](riepilogo.md): `ok`, `dwg` (differenze dalla lettura del DWG) o `missing` (perso solo dalla via DWG).
+Scritto dalla CI. Per ogni disegno e libreria, gli handle presenti nei gemelli 2010, 2013, 2018: quanti hanno lo stesso esito nelle tre versioni e, per quelli che no, i primi esempi (handle ed esito in ogni versione). L'esito è quello della colonna «Dal DWG» di [riepilogo.md](riepilogo.md): `ok`, `extra` (dal DWG solo codici in più), `dwg` (altre differenze dalla lettura del DWG), `missing` (perso solo dalla via DWG) o `not_in_dwg`.
 
 ## ACadSharp
 
@@ -28,20 +28,20 @@ Scritto dalla CI. Per ogni disegno e libreria, gli handle presenti nei gemelli 2
 
 | Disegno | Handle comuni | Esiti diversi | Esempi |
 |---|---|---|---|
-| dwg-acis | 167 | 15 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
-| dwg-blocchi | 206 | 70 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
-| dwg-entita-base | 148 | 21 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
-| dwg-grande | 100130 | 100010 | 100: dwg/ok/ok; 1000: dwg/ok/ok; 10000: dwg/ok/ok; 10001: dwg/ok/ok; 10002: dwg/ok/ok |
-| dwg-layout | 174 | 24 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
-| dwg-non-gestiti | 195 | 35 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
-| dwg-quote | 534 | 343 | 100: dwg/ok/ok; 108: dwg/ok/ok; 109: ok/ok/dwg; 10A: dwg/ok/ok; 10B: dwg/ok/ok |
-| dwg-quote-z | 144 | 22 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
-| dwg-retini | 163 | 36 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
-| dwg-simbolo | 165 | 39 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
-| dwg-simbolo-contatto | 143 | 20 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
-| dwg-solid | 143 | 21 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
-| dwg-specchiati | 150 | 27 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
-| dwg-testi | 163 | 32 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
-| dwg-vuoto | 130 | 10 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
-| dwg-xref | 150 | 19 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
-| dwg-xref-parte | 143 | 19 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
+| dwg-acis | 167 | 15 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: extra/ok/ok; 6E: extra/ok/ok |
+| dwg-blocchi | 206 | 70 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: extra/ok/ok; 6E: extra/ok/ok |
+| dwg-entita-base | 148 | 21 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: extra/ok/ok; 6E: extra/ok/ok |
+| dwg-grande | 100130 | 100010 | 100: extra/ok/ok; 1000: extra/ok/ok; 10000: extra/ok/ok; 10001: extra/ok/ok; 10002: extra/ok/ok |
+| dwg-layout | 174 | 24 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: extra/ok/ok; 6E: extra/ok/ok |
+| dwg-non-gestiti | 195 | 35 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: extra/ok/ok; 6E: extra/ok/ok |
+| dwg-quote | 534 | 343 | 100: extra/ok/ok; 108: extra/ok/ok; 109: ok/ok/dwg; 10A: extra/ok/ok; 10B: extra/ok/ok |
+| dwg-quote-z | 144 | 22 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: extra/ok/ok; 6E: extra/ok/ok |
+| dwg-retini | 163 | 36 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: extra/ok/ok; 6E: extra/ok/ok |
+| dwg-simbolo | 165 | 39 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: extra/ok/ok; 6E: extra/ok/ok |
+| dwg-simbolo-contatto | 143 | 20 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: extra/ok/ok; 6E: extra/ok/ok |
+| dwg-solid | 143 | 21 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: extra/ok/ok; 6E: extra/ok/ok |
+| dwg-specchiati | 150 | 27 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: extra/ok/ok; 6E: extra/ok/ok |
+| dwg-testi | 163 | 32 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: extra/ok/ok; 6E: extra/ok/ok |
+| dwg-vuoto | 130 | 10 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: extra/ok/ok; 6E: extra/ok/ok |
+| dwg-xref | 150 | 19 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: extra/ok/ok; 6E: extra/ok/ok |
+| dwg-xref-parte | 143 | 19 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: extra/ok/ok; 6E: extra/ok/ok |
