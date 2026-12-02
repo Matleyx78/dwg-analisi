@@ -1,47 +1,47 @@
 # Lettura: coerenza fra le versioni
 
-Scritto dalla CI. Per ogni disegno e libreria, gli handle presenti nei gemelli 2010, 2013, 2018: quanti hanno lo stesso esito del confronto nelle tre versioni e, per quelli che no, i primi esempi (handle ed esito in ogni versione).
+Scritto dalla CI. Per ogni disegno e libreria, gli handle presenti nei gemelli 2010, 2013, 2018: quanti hanno lo stesso esito nelle tre versioni e, per quelli che no, i primi esempi (handle ed esito in ogni versione). L'esito è quello della colonna «Dal DWG» di [riepilogo.md](riepilogo.md): `ok`, `dwg` (differenze dalla lettura del DWG) o `missing` (perso solo dalla via DWG).
 
 ## ACadSharp
 
 | Disegno | Handle comuni | Esiti diversi | Esempi |
 |---|---|---|---|
-| dwg-acis | 167 | 4 | 8: equal/different/different; 8F: different/superset/superset; 91: different/superset/superset; 93: different/superset/superset |
-| dwg-blocchi | 206 | 1 | 8: equal/different/different |
-| dwg-entita-base | 148 | 1 | 8: equal/different/different |
-| dwg-grande | 100130 | 1 | 8: equal/different/different |
-| dwg-layout | 174 | 1 | 8: equal/different/different |
-| dwg-non-gestiti | 195 | 1 | 8: equal/different/different |
-| dwg-quote | 534 | 1 | 8: equal/different/different |
-| dwg-quote-z | 144 | 1 | 8: equal/different/different |
-| dwg-retini | 163 | 1 | 8: equal/different/different |
-| dwg-simbolo | 165 | 1 | 8: equal/different/different |
-| dwg-simbolo-contatto | 143 | 1 | 8: equal/different/different |
-| dwg-solid | 143 | 1 | 8: equal/different/different |
-| dwg-specchiati | 150 | 1 | 8: equal/different/different |
-| dwg-testi | 163 | 2 | 8: equal/different/different; B2: different/different/superset |
-| dwg-vuoto | 130 | 1 | 8: equal/different/different |
-| dwg-xref | 150 | 1 | 8: equal/different/different |
-| dwg-xref-parte | 143 | 1 | 8: equal/different/different |
+| dwg-acis | 167 | 12 | 67: dwg/ok/ok; 8F: dwg/ok/ok; 91: dwg/ok/ok; 93: dwg/ok/ok; 98: dwg/ok/ok |
+| dwg-blocchi | 206 | 4 | 67: dwg/ok/ok; C9: dwg/dwg/ok; E1: dwg/dwg/ok; E9: dwg/dwg/ok |
+| dwg-entita-base | 148 | 1 | 67: dwg/ok/ok |
+| dwg-grande | 100130 | 1 | 67: dwg/ok/ok |
+| dwg-layout | 174 | 1 | 67: dwg/ok/ok |
+| dwg-non-gestiti | 195 | 2 | 67: dwg/ok/ok; 95: dwg/ok/ok |
+| dwg-quote | 534 | 1 | 67: dwg/ok/ok |
+| dwg-quote-z | 144 | 1 | 67: dwg/ok/ok |
+| dwg-retini | 163 | 1 | 67: dwg/ok/ok |
+| dwg-simbolo | 165 | 1 | 67: dwg/ok/ok |
+| dwg-simbolo-contatto | 143 | 1 | 67: dwg/ok/ok |
+| dwg-solid | 143 | 1 | 67: dwg/ok/ok |
+| dwg-specchiati | 150 | 1 | 67: dwg/ok/ok |
+| dwg-testi | 163 | 3 | 67: dwg/ok/ok; B2: dwg/dwg/ok; B7: dwg/dwg/ok |
+| dwg-vuoto | 130 | 1 | 67: dwg/ok/ok |
+| dwg-xref | 150 | 1 | 67: dwg/ok/ok |
+| dwg-xref-parte | 143 | 1 | 67: dwg/ok/ok |
 
 ## LibreDWG
 
 | Disegno | Handle comuni | Esiti diversi | Esempi |
 |---|---|---|---|
-| dwg-acis | 167 | 9 | 60: equal/equal/different; 67: different/superset/superset; 69: different/different/equal; 6B: different/different/equal; 6D: superset/equal/equal |
-| dwg-blocchi | 206 | 52 | 60: equal/equal/different; 67: different/superset/superset; 69: different/different/equal; 6B: different/different/equal; 6D: superset/equal/equal |
-| dwg-entita-base | 148 | 17 | 60: equal/equal/different; 67: different/superset/superset; 69: different/different/equal; 6B: different/different/equal; 6D: superset/equal/equal |
-| dwg-grande | 100130 | 100009 | 100: superset/equal/equal; 1000: superset/equal/equal; 10000: superset/equal/equal; 10001: superset/equal/equal; 10002: superset/equal/equal |
-| dwg-layout | 174 | 19 | 60: equal/equal/different; 67: different/superset/superset; 69: different/different/equal; 6B: different/different/equal; 6D: superset/equal/equal |
-| dwg-non-gestiti | 195 | 31 | 60: equal/equal/different; 67: different/superset/superset; 69: different/different/equal; 6B: different/different/equal; 6D: superset/equal/equal |
-| dwg-quote | 534 | 195 | 100: superset/equal/equal; 108: superset/equal/equal; 109: superset/superset/different; 10A: superset/equal/equal; 111: superset/equal/equal |
-| dwg-quote-z | 144 | 18 | 60: equal/equal/different; 67: different/superset/superset; 69: different/different/equal; 6B: different/different/equal; 6D: superset/equal/equal |
-| dwg-retini | 163 | 33 | 60: equal/equal/different; 67: different/superset/superset; 69: different/different/equal; 6B: different/different/equal; 6D: superset/equal/equal |
-| dwg-simbolo | 165 | 33 | 60: equal/equal/different; 67: different/superset/superset; 69: different/different/equal; 6B: different/different/equal; 6D: superset/equal/equal |
-| dwg-simbolo-contatto | 143 | 18 | 60: equal/equal/different; 67: different/superset/superset; 69: different/different/equal; 6B: different/different/equal; 6D: superset/equal/equal |
-| dwg-solid | 143 | 9 | 60: equal/equal/different; 67: different/superset/superset; 69: different/different/equal; 6B: different/different/equal; 6D: superset/equal/equal |
-| dwg-specchiati | 150 | 16 | 60: equal/equal/different; 67: different/superset/superset; 69: different/different/equal; 6B: different/different/equal; 6D: superset/equal/equal |
-| dwg-testi | 163 | 26 | 60: equal/equal/different; 67: different/superset/superset; 69: different/different/equal; 6B: different/different/equal; 6D: superset/equal/equal |
-| dwg-vuoto | 130 | 9 | 60: equal/equal/different; 67: different/superset/superset; 69: different/different/equal; 6B: different/different/equal; 6D: superset/equal/equal |
-| dwg-xref | 150 | 15 | 60: equal/equal/different; 67: different/superset/superset; 69: different/different/equal; 6B: different/different/equal; 6D: superset/equal/equal |
-| dwg-xref-parte | 143 | 17 | 60: equal/equal/different; 67: different/superset/superset; 69: different/different/equal; 6B: different/different/equal; 6D: superset/equal/equal |
+| dwg-acis | 167 | 15 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
+| dwg-blocchi | 206 | 70 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
+| dwg-entita-base | 148 | 21 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
+| dwg-grande | 100130 | 100010 | 100: dwg/ok/ok; 1000: dwg/ok/ok; 10000: dwg/ok/ok; 10001: dwg/ok/ok; 10002: dwg/ok/ok |
+| dwg-layout | 174 | 24 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
+| dwg-non-gestiti | 195 | 35 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
+| dwg-quote | 534 | 343 | 100: dwg/ok/ok; 108: dwg/ok/ok; 109: ok/ok/dwg; 10A: dwg/ok/ok; 10B: dwg/ok/ok |
+| dwg-quote-z | 144 | 22 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
+| dwg-retini | 163 | 36 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
+| dwg-simbolo | 165 | 39 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
+| dwg-simbolo-contatto | 143 | 20 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
+| dwg-solid | 143 | 21 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
+| dwg-specchiati | 150 | 27 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
+| dwg-testi | 163 | 32 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
+| dwg-vuoto | 130 | 10 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
+| dwg-xref | 150 | 19 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |
+| dwg-xref-parte | 143 | 19 | 67: dwg/ok/ok; 69: dwg/dwg/ok; 6B: dwg/dwg/ok; 6D: dwg/ok/ok; 6E: dwg/ok/ok |

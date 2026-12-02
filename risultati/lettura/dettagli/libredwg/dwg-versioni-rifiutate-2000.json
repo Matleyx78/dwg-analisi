@@ -4,7 +4,7 @@
  "version": "2000",
  "run": {
   "exit": 0,
-  "ms": 19,
+  "ms": 23,
   "messages": {},
   "dwgread_exit": 0
  },
@@ -1984,5 +1984,1051 @@
   "ok": true,
   "errors": 0,
   "fixes": 0
+ },
+ "control_run": {
+  "exit": 0,
+  "ms": 12,
+  "messages": {
+   "Warning: Object handle not found #/# in # objects of max # handles": 2,
+   "SUCCESS": 1
+  }
+ },
+ "control": {
+  "totals": {
+   "autocad": 239,
+   "equal": 162,
+   "close": 0,
+   "superset": 10,
+   "different": 67,
+   "missing": 0,
+   "type": 0,
+   "extra": 0
+  }
+ },
+ "dwg": {
+  "control": true,
+  "totals": {
+   "autocad": 239,
+   "ok": 104,
+   "dwg": 56,
+   "missing": 79
+  },
+  "by_type": {
+   "ACDBDETAILVIEWSTYLE": {
+    "autocad": 1,
+    "ok": 0,
+    "dwg": 1,
+    "missing": 0,
+    "examples": [
+     {
+      "handle": "6B",
+      "issues": [
+       [
+        360,
+        "different",
+        "101",
+        "152"
+       ]
+      ]
+     }
+    ],
+    "codes": {
+     "360:different": 1
+    }
+   },
+   "ACDBDICTIONARYWDFLT": {
+    "autocad": 1,
+    "ok": 1,
+    "dwg": 0,
+    "missing": 0,
+    "examples": [],
+    "codes": {}
+   },
+   "ACDBPLACEHOLDER": {
+    "autocad": 1,
+    "ok": 1,
+    "dwg": 0,
+    "missing": 0,
+    "examples": [],
+    "codes": {}
+   },
+   "ACDBSECTIONVIEWSTYLE": {
+    "autocad": 1,
+    "ok": 0,
+    "dwg": 1,
+    "missing": 0,
+    "examples": [
+     {
+      "handle": "69",
+      "issues": [
+       [
+        360,
+        "different",
+        "FF",
+        "150"
+       ]
+      ]
+     }
+    ],
+    "codes": {
+     "360:different": 1
+    }
+   },
+   "APPID": {
+    "autocad": 6,
+    "ok": 4,
+    "dwg": 0,
+    "missing": 2,
+    "examples": [],
+    "codes": {}
+   },
+   "ARC": {
+    "autocad": 2,
+    "ok": 0,
+    "dwg": 2,
+    "missing": 0,
+    "examples": [
+     {
+      "handle": "98",
+      "issues": [
+       [
+        1000,
+        "extra",
+        null,
+        "RTMaterial"
+       ],
+       [
+        1001,
+        "extra",
+        null,
+        "ACAD"
+       ],
+       [
+        1005,
+        "extra",
+        null,
+        "0"
+       ]
+      ]
+     },
+     {
+      "handle": "99",
+      "issues": [
+       [
+        1000,
+        "extra",
+        null,
+        "RTMaterial"
+       ],
+       [
+        1001,
+        "extra",
+        null,
+        "ACAD"
+       ],
+       [
+        1005,
+        "extra",
+        null,
+        "0"
+       ]
+      ]
+     }
+    ],
+    "codes": {
+     "1005:extra": 2,
+     "1000:extra": 2,
+     "1001:extra": 2
+    }
+   },
+   "BLOCK": {
+    "autocad": 3,
+    "ok": 0,
+    "dwg": 3,
+    "missing": 0,
+    "examples": [
+     {
+      "handle": "71",
+      "issues": [
+       [
+        1000,
+        "extra",
+        null,
+        "RTMaterial"
+       ],
+       [
+        1001,
+        "extra",
+        null,
+        "ACAD"
+       ],
+       [
+        1005,
+        "extra",
+        null,
+        "0"
+       ]
+      ]
+     },
+     {
+      "handle": "6D",
+      "issues": [
+       [
+        1000,
+        "extra",
+        null,
+        "RTMaterial"
+       ],
+       [
+        1001,
+        "extra",
+        null,
+        "ACAD"
+       ],
+       [
+        1005,
+        "extra",
+        null,
+        "0"
+       ]
+      ]
+     },
+     {
+      "handle": "75",
+      "issues": [
+       [
+        1000,
+        "extra",
+        null,
+        "RTMaterial"
+       ],
+       [
+        1001,
+        "extra",
+        null,
+        "ACAD"
+       ],
+       [
+        1005,
+        "extra",
+        null,
+        "0"
+       ]
+      ]
+     }
+    ],
+    "codes": {
+     "1005:extra": 3,
+     "1000:extra": 3,
+     "1001:extra": 3
+    }
+   },
+   "BLOCK_RECORD": {
+    "autocad": 3,
+    "ok": 3,
+    "dwg": 0,
+    "missing": 0,
+    "examples": [],
+    "codes": {}
+   },
+   "CELLSTYLEMAP": {
+    "autocad": 1,
+    "ok": 0,
+    "dwg": 0,
+    "missing": 1,
+    "examples": [],
+    "codes": {}
+   },
+   "CIRCLE": {
+    "autocad": 2,
+    "ok": 0,
+    "dwg": 2,
+    "missing": 0,
+    "examples": [
+     {
+      "handle": "96",
+      "issues": [
+       [
+        1000,
+        "extra",
+        null,
+        "RTMaterial"
+       ],
+       [
+        1001,
+        "extra",
+        null,
+        "ACAD"
+       ],
+       [
+        1005,
+        "extra",
+        null,
+        "0"
+       ]
+      ]
+     },
+     {
+      "handle": "97",
+      "issues": [
+       [
+        1000,
+        "extra",
+        null,
+        "RTMaterial"
+       ],
+       [
+        1001,
+        "extra",
+        null,
+        "ACAD"
+       ],
+       [
+        1005,
+        "extra",
+        null,
+        "0"
+       ]
+      ]
+     }
+    ],
+    "codes": {
+     "1005:extra": 2,
+     "1000:extra": 2,
+     "1001:extra": 2
+    }
+   },
+   "DICTIONARY": {
+    "autocad": 54,
+    "ok": 15,
+    "dwg": 5,
+    "missing": 34,
+    "examples": [
+     {
+      "handle": "C",
+      "issues": [
+       [
+        350,
+        "different",
+        "BD",
+        "10C"
+       ]
+      ]
+     },
+     {
+      "handle": "1A",
+      "issues": [
+       [
+        360,
+        "different",
+        "C8",
+        "119"
+       ]
+      ]
+     },
+     {
+      "handle": "12",
+      "issues": [
+       [
+        360,
+        "different",
+        "C7",
+        "118"
+       ]
+      ]
+     },
+     {
+      "handle": "22",
+      "issues": [
+       [
+        360,
+        "different",
+        "C9",
+        "11A"
+       ]
+      ]
+     },
+     {
+      "handle": "A7",
+      "issues": [
+       [
+        360,
+        "different",
+        "BA",
+        "109"
+       ]
+      ]
+     }
+    ],
+    "codes": {
+     "360:different": 4,
+     "350:different": 1
+    }
+   },
+   "DICTIONARYVAR": {
+    "autocad": 19,
+    "ok": 19,
+    "dwg": 0,
+    "missing": 0,
+    "examples": [],
+    "codes": {}
+   },
+   "DIMSTYLE": {
+    "autocad": 2,
+    "ok": 0,
+    "dwg": 2,
+    "missing": 0,
+    "examples": [
+     {
+      "handle": "58",
+      "issues": [
+       [
+        289,
+        "extra",
+        null,
+        "     3"
+       ]
+      ]
+     },
+     {
+      "handle": "59",
+      "issues": [
+       [
+        41,
+        "extra",
+        null,
+        "0.18"
+       ],
+       [
+        42,
+        "extra",
+        null,
+        "0.0625"
+       ],
+       [
+        43,
+        "extra",
+        null,
+        "0.38"
+       ],
+       [
+        44,
+        "extra",
+        null,
+        "0.18"
+       ],
+       [
+        140,
+        "extra",
+        null,
+        "0.18"
+       ],
+       [
+        141,
+        "extra",
+        null,
+        "0.09"
+       ],
+       [
+        143,
+        "extra",
+        null,
+        "25.4"
+       ],
+       [
+        147,
+        "extra",
+        null,
+        "0.09"
+       ],
+       [
+        171,
+        "extra",
+        null,
+        "     2"
+       ],
+       [
+        271,
+        "extra",
+        null,
+        "     4"
+       ],
+       [
+        272,
+        "extra",
+        null,
+        "     4"
+       ],
+       [
+        274,
+        "extra",
+        null,
+        "     2"
+       ]
+      ]
+     }
+    ],
+    "codes": {
+     "289:extra": 2,
+     "141:extra": 1,
+     "147:extra": 1,
+     "278:extra": 1,
+     "143:extra": 1,
+     "41:extra": 1,
+     "43:extra": 1,
+     "272:extra": 1
+    }
+   },
+   "ENDBLK": {
+    "autocad": 3,
+    "ok": 0,
+    "dwg": 3,
+    "missing": 0,
+    "examples": [
+     {
+      "handle": "72",
+      "issues": [
+       [
+        1000,
+        "extra",
+        null,
+        "RTMaterial"
+       ],
+       [
+        1001,
+        "extra",
+        null,
+        "ACAD"
+       ],
+       [
+        1005,
+        "extra",
+        null,
+        "0"
+       ]
+      ]
+     },
+     {
+      "handle": "6E",
+      "issues": [
+       [
+        1000,
+        "extra",
+        null,
+        "RTMaterial"
+       ],
+       [
+        1001,
+        "extra",
+        null,
+        "ACAD"
+       ],
+       [
+        1005,
+        "extra",
+        null,
+        "0"
+       ]
+      ]
+     },
+     {
+      "handle": "76",
+      "issues": [
+       [
+        1000,
+        "extra",
+        null,
+        "RTMaterial"
+       ],
+       [
+        1001,
+        "extra",
+        null,
+        "ACAD"
+       ],
+       [
+        1005,
+        "extra",
+        null,
+        "0"
+       ]
+      ]
+     }
+    ],
+    "codes": {
+     "1005:extra": 3,
+     "1000:extra": 3,
+     "1001:extra": 3
+    }
+   },
+   "LAYER": {
+    "autocad": 4,
+    "ok": 3,
+    "dwg": 1,
+    "missing": 0,
+    "examples": [
+     {
+      "handle": "8F",
+      "issues": [
+       [
+        102,
+        "extra",
+        null,
+        "{ACAD_XDICTIONARY"
+       ],
+       [
+        360,
+        "extra",
+        null,
+        "15B"
+       ]
+      ]
+     }
+    ],
+    "codes": {
+     "102:extra": 1,
+     "360:extra": 1
+    }
+   },
+   "LAYOUT": {
+    "autocad": 3,
+    "ok": 0,
+    "dwg": 3,
+    "missing": 0,
+    "examples": [
+     {
+      "handle": "6F",
+      "issues": [
+       [
+        360,
+        "different",
+        "103",
+        "154"
+       ]
+      ]
+     },
+     {
+      "handle": "77",
+      "issues": [
+       [
+        360,
+        "different",
+        "107",
+        "159"
+       ]
+      ]
+     },
+     {
+      "handle": "73",
+      "issues": [
+       [
+        360,
+        "different",
+        "105",
+        "156"
+       ]
+      ]
+     }
+    ],
+    "codes": {
+     "360:different": 3
+    }
+   },
+   "LINE": {
+    "autocad": 3,
+    "ok": 0,
+    "dwg": 3,
+    "missing": 0,
+    "examples": [
+     {
+      "handle": "93",
+      "issues": [
+       [
+        1000,
+        "extra",
+        null,
+        "RTMaterial"
+       ],
+       [
+        1001,
+        "extra",
+        null,
+        "ACAD"
+       ],
+       [
+        1005,
+        "extra",
+        null,
+        "0"
+       ]
+      ]
+     },
+     {
+      "handle": "94",
+      "issues": [
+       [
+        1000,
+        "extra",
+        null,
+        "RTTcAl"
+       ],
+       [
+        1001,
+        "extra",
+        null,
+        "ACAD"
+       ],
+       [
+        1005,
+        "extra",
+        null,
+        "0"
+       ],
+       [
+        1070,
+        "extra",
+        null,
+        "-24434"
+       ],
+       [
+        1071,
+        "extra",
+        null,
+        "-1038642743"
+       ]
+      ]
+     },
+     {
+      "handle": "95",
+      "issues": [
+       [
+        1000,
+        "extra",
+        null,
+        "RTMaterial"
+       ],
+       [
+        1001,
+        "extra",
+        null,
+        "ACAD"
+       ],
+       [
+        1005,
+        "extra",
+        null,
+        "0"
+       ]
+      ]
+     }
+    ],
+    "codes": {
+     "1005:extra": 3,
+     "1000:extra": 3,
+     "1001:extra": 3,
+     "1070:extra": 1,
+     "1071:extra": 1
+    }
+   },
+   "LTYPE": {
+    "autocad": 6,
+    "ok": 6,
+    "dwg": 0,
+    "missing": 0,
+    "examples": [],
+    "codes": {}
+   },
+   "LWPOLYLINE": {
+    "autocad": 2,
+    "ok": 0,
+    "dwg": 2,
+    "missing": 0,
+    "examples": [
+     {
+      "handle": "9A",
+      "issues": [
+       [
+        1000,
+        "extra",
+        null,
+        "RTMaterial"
+       ],
+       [
+        1001,
+        "extra",
+        null,
+        "ACAD"
+       ],
+       [
+        1005,
+        "extra",
+        null,
+        "0"
+       ]
+      ]
+     },
+     {
+      "handle": "9B",
+      "issues": [
+       [
+        1000,
+        "extra",
+        null,
+        "RTMaterial"
+       ],
+       [
+        1001,
+        "extra",
+        null,
+        "ACAD"
+       ],
+       [
+        1005,
+        "extra",
+        null,
+        "0"
+       ]
+      ]
+     }
+    ],
+    "codes": {
+     "1005:extra": 2,
+     "1000:extra": 2,
+     "1001:extra": 2
+    }
+   },
+   "MATERIAL": {
+    "autocad": 3,
+    "ok": 3,
+    "dwg": 0,
+    "missing": 0,
+    "examples": [],
+    "codes": {}
+   },
+   "MLEADERSTYLE": {
+    "autocad": 1,
+    "ok": 0,
+    "dwg": 1,
+    "missing": 0,
+    "examples": [
+     {
+      "handle": "67",
+      "issues": [
+       [
+        360,
+        "different",
+        "FD",
+        "14E"
+       ]
+      ]
+     }
+    ],
+    "codes": {
+     "360:different": 1
+    }
+   },
+   "MLINESTYLE": {
+    "autocad": 1,
+    "ok": 1,
+    "dwg": 0,
+    "missing": 0,
+    "examples": [],
+    "codes": {}
+   },
+   "MTEXT": {
+    "autocad": 1,
+    "ok": 1,
+    "dwg": 0,
+    "missing": 0,
+    "examples": [],
+    "codes": {}
+   },
+   "SCALE": {
+    "autocad": 17,
+    "ok": 17,
+    "dwg": 0,
+    "missing": 0,
+    "examples": [],
+    "codes": {}
+   },
+   "STYLE": {
+    "autocad": 2,
+    "ok": 2,
+    "dwg": 0,
+    "missing": 0,
+    "examples": [],
+    "codes": {}
+   },
+   "TABLE": {
+    "autocad": 9,
+    "ok": 8,
+    "dwg": 1,
+    "missing": 0,
+    "examples": [
+     {
+      "handle": "8",
+      "issues": [
+       [
+        102,
+        "extra",
+        null,
+        "{ACAD_XDICTIONARY"
+       ],
+       [
+        360,
+        "extra",
+        null,
+        "116"
+       ]
+      ]
+     }
+    ],
+    "codes": {
+     "102:extra": 1,
+     "360:extra": 1
+    }
+   },
+   "TABLESTYLE": {
+    "autocad": 1,
+    "ok": 0,
+    "dwg": 1,
+    "missing": 0,
+    "examples": [
+     {
+      "handle": "65",
+      "issues": [
+       [
+        63,
+        "different",
+        "     7",
+        "     0"
+       ]
+      ]
+     }
+    ],
+    "codes": {
+     "63:different": 1
+    }
+   },
+   "TEXT": {
+    "autocad": 1,
+    "ok": 0,
+    "dwg": 1,
+    "missing": 0,
+    "examples": [
+     {
+      "handle": "9C",
+      "issues": [
+       [
+        1000,
+        "extra",
+        null,
+        "RTMaterial"
+       ],
+       [
+        1001,
+        "extra",
+        null,
+        "ACAD"
+       ],
+       [
+        1005,
+        "extra",
+        null,
+        "0"
+       ]
+      ]
+     }
+    ],
+    "codes": {
+     "1005:extra": 1,
+     "1000:extra": 1,
+     "1001:extra": 1
+    }
+   },
+   "VISUALSTYLE": {
+    "autocad": 24,
+    "ok": 0,
+    "dwg": 24,
+    "missing": 0,
+    "examples": [
+     {
+      "handle": "2F",
+      "issues": [
+       [
+        360,
+        "different",
+        "D4",
+        "125"
+       ]
+      ]
+     },
+     {
+      "handle": "2E",
+      "issues": [
+       [
+        360,
+        "different",
+        "D2",
+        "123"
+       ]
+      ]
+     },
+     {
+      "handle": "35",
+      "issues": [
+       [
+        360,
+        "different",
+        "E0",
+        "131"
+       ]
+      ]
+     },
+     {
+      "handle": "39",
+      "issues": [
+       [
+        360,
+        "different",
+        "E8",
+        "139"
+       ]
+      ]
+     },
+     {
+      "handle": "32",
+      "issues": [
+       [
+        360,
+        "different",
+        "DA",
+        "12B"
+       ]
+      ]
+     }
+    ],
+    "codes": {
+     "360:different": 24,
+     "72:different": 1
+    }
+   },
+   "VPORT": {
+    "autocad": 1,
+    "ok": 1,
+    "dwg": 0,
+    "missing": 0,
+    "examples": [],
+    "codes": {}
+   },
+   "XRECORD": {
+    "autocad": 61,
+    "ok": 19,
+    "dwg": 0,
+    "missing": 42,
+    "examples": [],
+    "codes": {}
+   }
+  }
  }
 }
