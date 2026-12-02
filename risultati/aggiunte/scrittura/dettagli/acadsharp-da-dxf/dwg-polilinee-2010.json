@@ -3,8 +3,8 @@
  "source": "dxf",
  "case": "dwg-polilinee",
  "version": "2010",
- "read_ms": 592,
- "write_ms": 185,
+ "read_ms": 250,
+ "write_ms": 92,
  "doc_version": "AC1024",
  "messages": {
   "read None: [AcDbCellStyleMap] Unhandled dxf code # with value #": 205,
@@ -49,9 +49,9 @@
   "read None: [AcDbCellStyleMap] Unhandled dxf code # with value _HEADER": 1
  },
  "exit": 0,
- "ms": 898,
+ "ms": 429,
  "bytes": 22661,
- "sha256": "914dae88dd6301af203be752f2a81546b5c47d8428db0bdbfbad278d068b0f8f",
+ "sha256": "f7df328c0f0dedbfe427280d17602bc398d903799f4189a7559585f575cd0489",
  "magic": "AC1024",
  "path": "scrittura/dwg/acadsharp/da-dxf/dwg-polilinee-2010.dwg",
  "reread": {
@@ -59,10 +59,10 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 672,
+    "ms": 454,
     "version": "AC1024",
-    "read_ms": 376,
-    "dxf_ms": 131
+    "read_ms": 310,
+    "dxf_ms": 74
    },
    "messages": {
     "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24
@@ -737,7 +737,7 @@
    "reader": "libredwg",
    "run": {
     "exit": 0,
-    "ms": 14,
+    "ms": 13,
     "dwgread_exit": 0
    },
    "messages": {

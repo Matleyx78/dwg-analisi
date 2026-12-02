@@ -52,7 +52,7 @@ Scritto dalla CI. Somme su tutti i DWG di prova nelle versioni 2010, 2013, 2018;
 | DIMSTYLE | 6 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 | 3 in più ×6, 4 in più ×6, 40 in più ×6, 45 in più ×6 | 6 | 0 | 0 |  |
 | ENDBLK | 9 | 9 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 6 | 0 | 67 manca ×6 | 9 | 0 | 0 |  |
 | LAYER | 33 | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 33 | 0 | 290 in più ×33, 347 manca ×33, 390 diverso ×33, 348 manca ×22 | 33 | 0 | 0 |  |
-| LAYOUT | 9 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 9 | 0 | 6 manca ×9, 70 numero ×9, 331 manca ×3, 102 diverso ×1 | 0 | 0 | 9 | 6 manca ×9, 102 diverso ×1, 360 in più ×1, 102 numero ×1 |
+| LAYOUT | 9 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 9 | 0 | 6 manca ×9, 70 numero ×9, 331 manca ×3, 102 diverso ×1 | 0 | 0 | 9 | 6 manca ×9, 360 in più ×1, 102 numero ×1, 102 diverso ×1 |
 | LTYPE | 12 | 12 | 0 | 0 | 0 | 0 | 12 | 0 | 0 | 0 | 0 |  | 12 | 0 | 0 |  |
 | MATERIAL | 9 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 9 |  | 9 | 0 | 0 |  |
 | MLEADERSTYLE | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 298 diverso ×2, 298 in più ×1, 360 diverso ×1 | 2 | 0 | 1 | 360 diverso ×1 |
@@ -82,22 +82,22 @@ Variabili HEADER che più spesso non tornano (numero di file): `$ACADMAINTVER (m
 | BLOCK | 9 | 9 | 0 | 0 | 0 | 0 | 4 | 0 | 2 | 3 | 0 | 347 in più ×3, 67 manca ×3 | 6 | 3 | 0 | 347 in più ×3 |
 | BLOCK_RECORD | 9 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 9 | 0 | 0 | 310 in più ×9 | 9 | 0 | 0 |  |
 | CELLSTYLEMAP | 3 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 3 |  | 0 | 0 | 0 |  |
-| DICTIONARY | 95 | 60 | 0 | 0 | 0 | 35 | 54 | 0 | 0 | 6 | 35 | 3 diverso ×3, 3 numero ×3, 350 diverso ×3, 350 numero ×3 | 54 | 0 | 6 | 3 diverso ×3, 350 numero ×3, 3 numero ×3, 350 diverso ×3 |
+| DICTIONARY | 95 | 60 | 0 | 0 | 0 | 35 | 54 | 0 | 0 | 6 | 35 | 3 diverso ×3, 3 numero ×3, 350 diverso ×3, 350 numero ×3 | 54 | 0 | 6 | 350 numero ×3, 3 numero ×3, 3 diverso ×3, 350 diverso ×3 |
 | DICTIONARYVAR | 21 | 21 | 0 | 0 | 0 | 0 | 21 | 0 | 0 | 0 | 0 |  | 21 | 0 | 0 |  |
-| DIMSTYLE | 6 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 | 49 in più ×6, 70 numero ×6, 144 in più ×6, 146 in più ×6 | 0 | 0 | 6 | 49 in più ×6, 289 in più ×6, 70 numero ×6, 44 in più ×3 |
+| DIMSTYLE | 6 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 | 49 in più ×6, 70 numero ×6, 144 in più ×6, 146 in più ×6 | 0 | 0 | 6 | 289 in più ×6, 49 in più ×6, 70 numero ×6, 272 in più ×3 |
 | ENDBLK | 9 | 9 | 0 | 0 | 0 | 0 | 4 | 0 | 2 | 3 | 0 | 347 in più ×3, 67 manca ×3 | 6 | 3 | 0 | 347 in più ×3 |
 | LAYER | 33 | 33 | 0 | 0 | 0 | 0 | 33 | 0 | 0 | 0 | 0 |  | 33 | 0 | 0 |  |
-| LAYOUT | 9 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 1 | 0 | 333 in più ×9, 102 diverso ×1, 102 numero ×1, 360 in più ×1 | 8 | 0 | 1 | 360 in più ×1, 102 diverso ×1, 102 numero ×1 |
+| LAYOUT | 9 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 1 | 0 | 333 in più ×9, 102 diverso ×1, 102 numero ×1, 360 in più ×1 | 8 | 0 | 1 | 360 in più ×1, 102 numero ×1, 102 diverso ×1 |
 | LTYPE | 12 | 12 | 0 | 0 | 0 | 0 | 12 | 0 | 0 | 0 | 0 |  | 12 | 0 | 0 |  |
 | MATERIAL | 9 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 9 | 0 | 0 | 2 in più ×9, 40 in più ×9, 41 in più ×9, 42 in più ×9 | 9 | 0 | 0 |  |
 | MLEADERSTYLE | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 1 | 0 | 341 in più ×3, 343 in più ×3, 360 diverso ×1 | 2 | 0 | 1 | 360 diverso ×1 |
 | MLINESTYLE | 3 | 3 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 1 | 0 | 6 diverso ×1 | 3 | 0 | 0 |  |
-| POLYLINE | 30 | 30 | 0 | 0 | 0 | 0 | 27 | 0 | 0 | 3 | 0 | 70 diverso ×3, 75 diverso ×3 | 27 | 0 | 3 | 75 diverso ×3, 70 diverso ×3 |
+| POLYLINE | 30 | 30 | 0 | 0 | 0 | 0 | 27 | 0 | 0 | 3 | 0 | 70 diverso ×3, 75 diverso ×3 | 27 | 0 | 3 | 70 diverso ×3, 75 diverso ×3 |
 | SCALE | 51 | 51 | 0 | 0 | 0 | 0 | 51 | 0 | 0 | 0 | 0 |  | 51 | 0 | 0 |  |
 | SEQEND | 30 | 30 | 0 | 0 | 0 | 0 | 20 | 0 | 10 | 0 | 0 | 347 in più ×10 | 20 | 10 | 0 | 347 in più ×10 |
 | STYLE | 6 | 6 | 0 | 0 | 0 | 0 | 6 | 0 | 0 | 0 | 0 |  | 6 | 0 | 0 |  |
 | TABLE | 27 | 27 | 0 | 0 | 0 | 0 | 24 | 0 | 0 | 3 | 0 | 70 diverso ×3 | 27 | 0 | 0 |  |
-| TABLESTYLE | 3 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 1 diverso ×3, 1 numero ×3, 7 manca ×3, 40 diverso ×3 | 0 | 0 | 3 | 340 in più ×3, 140 numero ×3, 94 in più ×3, 40 numero ×3 |
+| TABLESTYLE | 3 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 1 diverso ×3, 1 numero ×3, 7 manca ×3, 40 diverso ×3 | 0 | 0 | 3 | 62 diverso ×3, 300 in più ×3, 92 in più ×3, 144 in più ×3 |
 | VERTEX | 438 | 438 | 0 | 0 | 0 | 0 | 132 | 0 | 306 | 0 | 0 | 41 in più ×306, 40 in più ×303, 50 in più ×234 | 132 | 306 | 0 | 41 in più ×306, 40 in più ×303 |
 | VISUALSTYLE | 72 | 72 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 72 | 0 | 176 numero ×48, 177 diverso ×48, 176 diverso ×42, 360 diverso ×24 | 0 | 0 | 72 | 177 diverso ×48, 360 diverso ×24, 67 diverso ×1 |
 | VPORT | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 63 diverso ×3 | 0 | 0 | 3 | 63 diverso ×3 |

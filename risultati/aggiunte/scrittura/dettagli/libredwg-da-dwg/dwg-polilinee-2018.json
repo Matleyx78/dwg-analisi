@@ -10,7 +10,7 @@
   "Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-polilinee-#.dwg": 1
  },
  "exit": 0,
- "ms": 13,
+ "ms": 10,
  "bytes": 23857,
  "sha256": "74af718edd7525d7a7897115664dcd70211fcfb58dd39c3af3d07a6d4496eda3",
  "magic": "AC1032",
@@ -20,10 +20,10 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 723,
+    "ms": 381,
     "version": "AC1032",
-    "read_ms": 436,
-    "dxf_ms": 128
+    "read_ms": 217,
+    "dxf_ms": 74
    },
    "messages": {
     "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
@@ -315,7 +315,7 @@
    "reader": "libredwg",
    "run": {
     "exit": 0,
-    "ms": 10,
+    "ms": 6,
     "dwgread_exit": 0
    },
    "messages": {

@@ -11,9 +11,9 @@ Scritto dalla CI (`bench/run.py read`). Per ogni DWG di prova e per ogni libreri
 
 | File | Versione | Oggetti AutoCAD | Libreria | Esito | ms | Letti / sconosciuti / persi / non nel DWG | DXF: uguali / quasi / codici in più / diversi / assenti / oggetti in più | Controllo DXF→DXF | Dal DWG: ok / solo in più / con differenze / sconosciuti / persi | HEADER | ezdxf |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| dwg-polilinee | 2010 | 371 | ACadSharp | ok | 2442 | 305 / 2 / 0 / 64 | 48 / 0 / 146 / 58 / 119 / 11 | 55 / 0 / 147 / 58 / 111 | 194 / 106 / 5 / 2 / 0 | 220 / 13 / 19 | 0 err., 0 corr. |
-| dwg-polilinee | 2010 | 371 | LibreDWG | ok | 10 | 306 (+1 parz.) / 0 / 0 / 64 | 145 / 0 / 124 / 38 / 64 / 64 | 231 / 0 / 92 / 48 / 0 | 154 / 118 / 35 / 0 / 0 | 241 / 9 / 2 | 0 err., 0 corr. |
-| dwg-polilinee | 2013 | 321 | ACadSharp | ok | 2439 | 305 / 2 / 0 / 14 | 47 / 0 / 146 / 59 / 69 / 7 | 52 / 0 / 146 / 60 / 63 | 195 / 106 / 4 / 2 / 0 | 220 / 13 / 20 | 0 err., 0 corr. |
-| dwg-polilinee | 2013 | 321 | LibreDWG | ok | 6 | 306 (+1 parz.) / 0 / 0 / 14 | 159 / 0 / 112 / 36 / 14 / 12 | 183 / 0 / 92 / 46 / 0 | 172 / 102 / 33 / 0 / 0 | 242 / 9 / 2 | 0 err., 0 corr. |
-| dwg-polilinee | 2018 | 309 | ACadSharp | ok | 2255 | 305 / 2 / 0 / 2 | 47 / 0 / 146 / 59 / 57 / 0 | 47 / 0 / 145 / 59 / 58 | 195 / 106 / 4 / 2 / 0 | 218 / 15 / 20 | 0 err., 0 corr. |
-| dwg-polilinee | 2018 | 309 | LibreDWG | ok | 5 | 306 (+1 parz.) / 0 / 0 / 2 | 160 / 0 / 112 / 35 / 2 / 0 | 176 / 0 / 91 / 42 / 0 | 174 / 102 / 31 / 0 / 0 | 239 / 12 / 2 | 0 err., 0 corr. |
+| dwg-polilinee | 2010 | 371 | ACadSharp | ok | 1622 | 305 / 2 / 0 / 64 | 48 / 0 / 146 / 58 / 119 / 11 | 55 / 0 / 147 / 58 / 111 | 194 / 106 / 5 / 2 / 0 | 220 / 13 / 19 | 0 err., 0 corr. |
+| dwg-polilinee | 2010 | 371 | LibreDWG | ok | 8 | 306 (+1 parz.) / 0 / 0 / 64 | 145 / 0 / 124 / 38 / 64 / 64 | 231 / 0 / 92 / 48 / 0 | 154 / 118 / 35 / 0 / 0 | 241 / 9 / 2 | 0 err., 0 corr. |
+| dwg-polilinee | 2013 | 321 | ACadSharp | ok | 1623 | 305 / 2 / 0 / 14 | 47 / 0 / 146 / 59 / 69 / 7 | 52 / 0 / 146 / 60 / 63 | 195 / 106 / 4 / 2 / 0 | 220 / 13 / 20 | 0 err., 0 corr. |
+| dwg-polilinee | 2013 | 321 | LibreDWG | ok | 5 | 306 (+1 parz.) / 0 / 0 / 14 | 159 / 0 / 112 / 36 / 14 / 12 | 183 / 0 / 92 / 46 / 0 | 172 / 102 / 33 / 0 / 0 | 242 / 9 / 2 | 0 err., 0 corr. |
+| dwg-polilinee | 2018 | 309 | ACadSharp | ok | 1495 | 305 / 2 / 0 / 2 | 47 / 0 / 146 / 59 / 57 / 0 | 47 / 0 / 145 / 59 / 58 | 195 / 106 / 4 / 2 / 0 | 218 / 15 / 20 | 0 err., 0 corr. |
+| dwg-polilinee | 2018 | 309 | LibreDWG | ok | 3 | 306 (+1 parz.) / 0 / 0 / 2 | 160 / 0 / 112 / 35 / 2 / 0 | 176 / 0 / 91 / 42 / 0 | 174 / 102 / 31 / 0 / 0 | 239 / 12 / 2 | 0 err., 0 corr. |

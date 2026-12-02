@@ -3,17 +3,17 @@
  "source": "dwg",
  "case": "dwg-polilinee",
  "version": "2018",
- "read_ms": 295,
- "write_ms": 88,
+ "read_ms": 199,
+ "write_ms": 50,
  "doc_version": "AC1032",
  "messages": {
   "read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1,
   "read Warning: Unlisted object with DXF name ACDBSECTIONVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1
  },
  "exit": 0,
- "ms": 511,
+ "ms": 308,
  "bytes": 17679,
- "sha256": "c6bac04d5e6335b29e397a41967ebb06b2c18d55f6b758888f4a8f373f4edc5c",
+ "sha256": "8cfa1f4901c1ff298f6b4d3771205443457096571c46c68f58a7a9932be2c850",
  "magic": "AC1032",
  "path": "scrittura/dwg/acadsharp/da-dwg/dwg-polilinee-2018.dwg",
  "reread": {
@@ -21,10 +21,10 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 608,
+    "ms": 353,
     "version": "AC1032",
-    "read_ms": 389,
-    "dxf_ms": 100
+    "read_ms": 210,
+    "dxf_ms": 66
    },
    "messages": {
     "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24
@@ -465,7 +465,7 @@
    "reader": "libredwg",
    "run": {
     "exit": 0,
-    "ms": 13,
+    "ms": 10,
     "dwgread_exit": 0
    },
    "messages": {

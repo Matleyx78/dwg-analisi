@@ -1,6 +1,6 @@
 libredwg  dwg-polilinee-2013: {'autocad': 321, 'equal': 159, 'close': 0, 'superset': 112, 'different': 36, 'missing': 14, 'type': 0, 'extra': 12}
 libredwg  dwg-polilinee-2010: {'autocad': 371, 'equal': 145, 'close': 0, 'superset': 124, 'different': 38, 'missing': 64, 'type': 0, 'extra': 64}
 libredwg  dwg-polilinee-2018: {'autocad': 309, 'equal': 160, 'close': 0, 'superset': 112, 'different': 35, 'missing': 2, 'type': 0, 'extra': 0}
-acadsharp dwg-polilinee-2010: {'autocad': 371, 'equal': 48, 'close': 0, 'superset': 146, 'different': 58, 'missing': 119, 'type': 0, 'extra': 11}
 acadsharp dwg-polilinee-2013: {'autocad': 321, 'equal': 47, 'close': 0, 'superset': 146, 'different': 59, 'missing': 69, 'type': 0, 'extra': 7}
+acadsharp dwg-polilinee-2010: {'autocad': 371, 'equal': 48, 'close': 0, 'superset': 146, 'different': 58, 'missing': 119, 'type': 0, 'extra': 11}
 acadsharp dwg-polilinee-2018: {'autocad': 309, 'equal': 47, 'close': 0, 'superset': 146, 'different': 59, 'missing': 57, 'type': 0, 'extra': 0}
