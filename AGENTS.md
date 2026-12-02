@@ -44,7 +44,10 @@ contraddice, fermati e segnalalo.
   **nucleo** (passi 2 e 3: `bench/run.py`, `dxfcmp.py`, `report.py`,
   `build.sh`, `versions.env`, `acadsharp/`) ha la firma in
   `risultati/firma.txt`; l'**analisi** (passo 5: `bench/analysis/`) in
-  `risultati/firma-analisi.txt`. La CI rifà solo la parte la cui firma è
+  `risultati/firma-analisi.txt`; gli **esperimenti** (varianti di DWG per il
+  secondo giro con AutoCAD: `bench/experiments/`) in
+  `risultati/firma-esperimenti.txt`, e come il nucleo non si rifanno dopo che
+  AutoCAD li ha aperti. La CI rifà solo la parte la cui firma è
   cambiata (il nucleo rifà anche l'analisi). Con le firme uguali controlla
   soltanto che i risultati ci siano, ed è verde. Su `main` non scrive mai.
 - **Toccare il nucleo rifà i DWG riscritti**, e ACadSharp scrive byte diversi

@@ -46,8 +46,12 @@ jobs:
           elif [[ ! -f risultati/firma-analisi.txt || $(cat risultati/firma-analisi.txt) != "$analysis" ]]; then
             stages="analysis"
           fi
+          experiments=$(bench/signature.sh experiments)
+          if [[ ! -f risultati/firma-esperimenti.txt || $(cat risultati/firma-esperimenti.txt) != "$experiments" ]]; then
+            stages="${stages:+$stages }experiments"
+          fi
           if [[ -z $stages ]]; then
-            echo "Results are up to date (core $core, analysis $analysis)."
+            echo "Results are up to date (core $core, analysis $analysis, experiments $experiments)."
             echo "run=false" >> "$GITHUB_OUTPUT"
           elif [[ $GITHUB_REF == refs/heads/main ]]; then
             echo "::error::risultati/ does not match the bench (stages: $stages): run it on a branch."
@@ -64,7 +68,8 @@ jobs:
           for f in risultati/ambiente.md risultati/lettura/riepilogo.md \
                    risultati/lettura/per-tipo.md risultati/lettura/coerenza.md \
                    risultati/scrittura/riepilogo.md risultati/scrittura/elenco.json \
-                   risultati/per-tipo/tabella.md risultati/codice/righe.md; do
+                   risultati/per-tipo/tabella.md risultati/codice/righe.md \
+                   risultati/esperimenti/elenco.json; do
             test -s "$f" || { echo "::error::$f is missing"; exit 1; }
           done
 
@@ -133,7 +138,7 @@ jobs:
               msg="chore(results): logs of an incomplete bench run"
             fi
             git commit -q -m "$msg" \
-              -m "Signatures: core $(bench/signature.sh core), analysis $(bench/signature.sh analysis)"
+              -m "Signatures: core $(bench/signature.sh core), analysis $(bench/signature.sh analysis), experiments $(bench/signature.sh experiments)"
             git push origin "HEAD:refs/heads/${GITHUB_REF_NAME}"
             if [[ $OUTCOME == success ]]; then
               gh workflow run bench.yml --ref "$GITHUB_REF_NAME"
