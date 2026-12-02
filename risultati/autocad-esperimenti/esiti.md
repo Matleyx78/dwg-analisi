@@ -120,7 +120,7 @@ La console non tenta mai il recupero (passo 4). Qui AutoCAD LT 2026 con l'interf
 | `scrittura/dwg/acadsharp/da-dwg/dwg-blocchi-2018.dwg` | sì | sì | 5 / 5 | 0 | [dxf](recupero/dxf/acadsharp/da-dwg/dwg-blocchi-2018.dxf) | 14 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
 | `scrittura/dwg/libredwg/da-dxf/dwg-vuoto-2010.dwg` | sì | sì | 7 / 7 | 0 | [dxf](recupero/dxf/libredwg/da-dxf/dwg-vuoto-2010.dxf) | 15.9 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
 | `scrittura/dwg/libredwg/da-dxf/dwg-blocchi-2018.dwg` | sì | sì | 11 / 11 | 0 | [dxf](recupero/dxf/libredwg/da-dxf/dwg-blocchi-2018.dxf) | 15.2 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
-| `scrittura/dwg/libredwg/da-dwg/dwg-grande-2018.dwg` | sì | sì | 1 / 1 | 0 | [dxf](recupero/dxf/libredwg/da-dwg/dwg-grande-2018.dxf) | 24.3 | cronologia troncata da COPYHIST (solo le ultime righe, CMDHISTLINES): manca l'inizio dei messaggi del recupero, il totale c'è; DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
+| `scrittura/dwg/libredwg/da-dwg/dwg-grande-2018.dwg` | sì | sì | 1 / 1 | 0 | — | 24.3 | DXF 2018 scritto (14.6 MB, 100000 LINE), non nel repository come nel passo 4; cronologia troncata da COPYHIST (solo le ultime righe, CMDHISTLINES): manca l'inizio dei messaggi del recupero, il totale c'è; DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
 
 ### Messaggi del recupero
 
@@ -251,6 +251,6 @@ Oggetti per tipo nel DXF 2018 dopo il recupero contro il DXF 2018 dell'originale
 | `libredwg/da-dxf/dwg-blocchi-2018` | `ENTITIES/SEQEND` | 2 | 0 |
 | `libredwg/da-dxf/dwg-blocchi-2018` | `BLOCKS/ATTDEF` | 7 | 5 |
 
-`dwg-grande` non ha il DXF dell'originale nel repository (15 MB): dopo il recupero il DXF ha **100 000 `LINE`**, come il disegno di partenza. Il recupero segnala ogni elemento della lista delle entità del modello («Failed to read id #… of 100000. Error 34 (eWrongObjectType). Ignored»), scarta il record del blocco (handle 70) e salva il database con tutte le linee; per questo la cronologia è troncata (`COPYHIST` porta solo le ultime righe, `CMDHISTLINES` non è stato cambiato).
+`dwg-grande` non ha il DXF dell'originale nel repository (15 MB): dopo il recupero il DXF 2018 (14.6 MB, non nel repository come nel passo 4) ha **100 000 `LINE`**, come il disegno di partenza. Il recupero segnala ogni elemento della lista delle entità del modello («Failed to read id #… of 100000. Error 34 (eWrongObjectType). Ignored»), scarta il record del blocco (handle 70) e salva il database con tutte le linee; per questo la cronologia è troncata (`COPYHIST` porta solo le ultime righe, `CMDHISTLINES` non è stato cambiato).
 
 Il giro è stato fatto due volte con lo stesso script: stessi recuperi, stessi errori trovati e corretti, stessi `AUDIT`.

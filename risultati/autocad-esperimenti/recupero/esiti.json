@@ -270,10 +270,11 @@
                       "audit_righe":  [
 
                                       ],
-                      "dxf":  "autocad-esperimenti/recupero/dxf/libredwg/da-dwg/dwg-grande-2018.dxf",
+                      "dxf":  null,
                       "log":  "autocad-esperimenti/recupero/log/libredwg/da-dwg/dwg-grande-2018.txt",
                       "secondi":  24.3,
                       "note":  [
+                         "DXF 2018 scritto (14.6 MB, 100000 LINE), non nel repository come nel passo 4",
                                    "cronologia troncata da COPYHIST (solo le ultime righe, CMDHISTLINES): manca l\u0027inizio dei messaggi del recupero, il totale c\u0027è",
                                    "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
                                ],
