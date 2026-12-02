@@ -1,0 +1,55 @@
+# Istruzioni per agenti IA
+
+Repository di prova di [Tecnigrafo](https://github.com/Matleyx78/tecnigrafo)
+per l'analisi di ACadSharp e LibreDWG
+([tecnigrafo#1082](https://github.com/Matleyx78/tecnigrafo/issues/1082)).
+Valgono le regole di Tecnigrafo che servono qui; se una richiesta le
+contraddice, fermati e segnalalo.
+
+## Regole
+
+- **Lingue:** codice, commenti nel codice e messaggi di commit in inglese;
+  documenti, tabelle dei risultati e pull request in italiano.
+- **Commit:** come `Matleyx78` con l'indirizzo noreply,
+  `git config user.name Matleyx78` e
+  `git config user.email 18114626+Matleyx78@users.noreply.github.com`; mai un
+  indirizzo personale. Conventional Commits, riga `Assisted-by: <strumento>`,
+  niente `git commit -s` (il `Signed-off-by` lo aggiunge il responsabile). La CI
+  scrive i suoi commit come `github-actions[bot]`, con il suo noreply.
+- **Merge:** solo il responsabile, con squash. Una pull request per passo
+  dell'analisi; nella descrizione strumento, modello e impegno (per esempio
+  «Claude Code, Claude Opus 5.5, impegno alto»).
+- **Niente dati personali:** nessun nome, percorso, utente o indirizzo
+  personale nei file, compresi log e risultati. I log della CI si ripuliscono
+  prima del commit (`bench/run.py`).
+- **Licenza:** GPL-3.0-or-later. Ogni file nuovo di codice comincia con
+  `SPDX-License-Identifier: GPL-3.0-or-later` e
+  `Copyright (C) 2026 The Tecnigrafo authors`.
+- **Niente codice copiato:** ACadSharp (MIT) e LibreDWG (GPL-3) non entrano nel
+  repository; la CI li scarica ai commit fissati in `bench/versions.env`. Le
+  citazioni nel documento di analisi indicano file e righe.
+- **Dati:** i DWG e i DXF di prova non si copiano; si prendono da
+  `Matleyx78/dxf-test-file`, cartella `dwg/`, al commit fissato in
+  `bench/versions.env`. Nel repository entrano solo i file **riscritti** dalle
+  librerie (passo 3).
+
+## Come si lavora
+
+- Le sessioni cloud non installano pacchetti e non scaricano log né artefatti
+  della CI: tutto gira in GitHub Actions su Linux
+  (`.github/workflows/bench.yml`), e la CI **scrive i risultati in
+  `risultati/` con un commit sul ramo**. Dopo ogni push aspetta la CI e fai
+  `git pull` prima di continuare.
+- La CI rifà il banco solo se cambia la firma (`bench/signature.sh`: il codice
+  del banco, le versioni e il workflow). Con la firma uguale a
+  `risultati/firma.txt` controlla soltanto che i risultati ci siano, ed è
+  verde. Su `main` non scrive mai.
+- Se un passo del banco fallisce, la CI scrive comunque i log ripuliti in
+  `risultati/` e mette le righe d'errore nelle annotazioni del controllo, che
+  si leggono con l'API REST (`gh api .../check-runs/<id>/annotations`).
+- Il documento di analisi è `docs/analisi.md`; lo scrive chi lavora, dai
+  risultati della CI. Le decisioni restano nella
+  [#1075](https://github.com/Matleyx78/tecnigrafo/issues/1075) di Tecnigrafo.
+- Gli script della seduta con AutoCAD (passo 4) stanno sul PC del
+  responsabile, mai qui; qui entrano solo gli esiti ripuliti, in
+  `risultati/autocad/`.
