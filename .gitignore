@@ -1,0 +1,4 @@
+/data/
+__pycache__/
+bench/acadsharp/bin/
+bench/acadsharp/obj/

@@ -1,0 +1,129 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 The Tecnigrafo authors
+#
+# The bench of tecnigrafo#1082 on Linux. Sessions without package installs
+# and without access to CI logs read the results from the repository, so the
+# job commits them to the branch (risultati/). It runs the bench again only
+# when the signature of the bench (bench/signature.sh) differs from
+# risultati/firma.txt; after a commit of results it starts itself again on
+# the new commit, which then only checks that the results are there.
+name: bench
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: bench-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  TOOLS: /home/runner/dwg-bench-tools
+  DOTNET_CLI_TELEMETRY_OPTOUT: "1"
+  DOTNET_NOLOGO: "1"
+
+jobs:
+  bench:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Signature
+        id: sig
+        run: |
+          sig=$(bench/signature.sh)
+          if [[ -f risultati/firma.txt && $(cat risultati/firma.txt) == "$sig" ]]; then
+            echo "Results are up to date (signature $sig)."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          elif [[ $GITHUB_REF == refs/heads/main ]]; then
+            echo "::error::risultati/ does not match the bench (signature $sig): run it on a branch."
+            exit 1
+          else
+            echo "Signature $sig differs from risultati/firma.txt: running the bench."
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Committed results
+        if: steps.sig.outputs.run == 'false'
+        run: |
+          for f in risultati/ambiente.md risultati/lettura/riepilogo.md \
+                   risultati/lettura/per-tipo.md risultati/lettura/coerenza.md; do
+            test -s "$f" || { echo "::error::$f is missing"; exit 1; }
+          done
+
+      - name: Pinned versions
+        if: steps.sig.outputs.run == 'true'
+        run: grep -E '^[A-Z_]+=' bench/versions.env >> "$GITHUB_ENV"
+
+      - name: Test files
+        if: steps.sig.outputs.run == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ env.DXF_TEST_FILE_REPO }}
+          ref: ${{ env.DXF_TEST_FILE_COMMIT }}
+          path: data/dxf-test-file
+          persist-credentials: false
+
+      - name: .NET
+        if: steps.sig.outputs.run == 'true'
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+
+      - name: Python
+        if: steps.sig.outputs.run == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: ezdxf
+        if: steps.sig.outputs.run == 'true'
+        run: python -m pip install --quiet "ezdxf==${EZDXF_VERSION}"
+
+      - name: LibreDWG cache
+        if: steps.sig.outputs.run == 'true'
+        uses: actions/cache@v4
+        with:
+          path: ${{ env.TOOLS }}/libredwg
+          key: libredwg-${{ env.LIBREDWG_COMMIT }}-${{ hashFiles('bench/build.sh') }}-ubuntu-24.04
+
+      - name: Bench
+        id: bench
+        if: steps.sig.outputs.run == 'true'
+        continue-on-error: true
+        run: bench/ci.sh "$TOOLS" data/dxf-test-file/dwg read
+
+      - name: Commit the results
+        if: steps.sig.outputs.run == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OUTCOME: ${{ steps.bench.outcome }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A risultati
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+          else
+            if [[ $OUTCOME == success ]]; then
+              msg="chore(results): update bench results"
+            else
+              msg="chore(results): logs of an incomplete bench run"
+            fi
+            git commit -q -m "$msg" -m "Signature: $(bench/signature.sh)"
+            git push origin "HEAD:refs/heads/${GITHUB_REF_NAME}"
+            if [[ $OUTCOME == success ]]; then
+              gh workflow run bench.yml --ref "$GITHUB_REF_NAME"
+            fi
+          fi
+          if [[ $OUTCOME != success ]]; then
+            echo "::error::The bench did not complete: see risultati/log/."
+            exit 1
+          fi
