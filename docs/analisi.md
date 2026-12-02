@@ -204,6 +204,8 @@ bit avanzati (`unknown_bits`): tutti i `TABLESTYLE`, gli
 
 ### 2.6 Che cosa ne viene per la 0.8.3 (provvisorio)
 
+Superato dal § 6, che tiene conto anche della scrittura e di AutoCAD.
+
 Le proposte vere arrivano al passo 6, con la scrittura e AutoCAD. Dalla
 lettura:
 
@@ -585,3 +587,258 @@ Due tipi di esempio:
   `DxfReader`. In tutte e due il DWG che ne esce non porta le versioni delle
   classi, che però AutoCAD tollera (§ 4.4); ACadSharp vi perde il segnaposto
   dello stile di stampa, ed è quello che fa rifiutare i suoi file.
+
+## 6. Passo 6: risultato
+
+Le decisioni sono del responsabile, nella
+[tecnigrafo#1075](https://github.com/Matleyx78/tecnigrafo/issues/1075): qui ci
+sono le proposte che vengono dai dati dei §§ 2–5. La bozza dell'ADR «DWG:
+lettura e scrittura» è in [`bozza-adr-dwg.md`](bozza-adr-dwg.md).
+
+### 6.1 Sintesi
+
+- **Lettura.** Tutte e due leggono tutti i 55 DWG. ACadSharp, dove
+  decodifica, è preciso: 20 dei 22 tipi gestiti da Tecnigrafo nel 2018. Però
+  non conosce 6 tipi (fra cui `ACDBDETAILVIEWSTYLE` e `ACDBSECTIONVIEWSTYLE`,
+  che stanno in ogni disegno) e ne scarta 8 già in lettura (66 oggetti, la
+  cronologia dei solidi). LibreDWG decodifica quasi tutto, ma sbaglia 9 dei
+  22 tipi gestiti (colore vero dei `LAYER`, `MTEXT`, `DIMSTYLE`, `VPORT`…).
+  Nessuna delle due è un oracolo senza filtro; il riferimento è il gemello di
+  AutoCAD (§ 2).
+- **Il DXF non è il DWG.** Gli oggetti sconosciuti del disegno vuoto sono due,
+  non tre: `CELLSTYLEMAP` non c'è nei DWG 2010–2018, e AutoCAD lo ricava da
+  `TABLESTYLE` quando salva il DXF; lo stesso per `TABLECONTENT` e
+  `TABLEGEOMETRY`. I DXF 2010 e 2013 hanno oggetti di round-trip che il DWG
+  non ha (§ 2.4).
+- **Scrittura da DWG.** AutoCAD LT 2026 accetta 48 su 52 riscritti di
+  LibreDWG, quasi alla lettera (9.070 oggetti uguali su 9.099), e 46 su 52 di
+  ACadSharp. ACadSharp però perde ciò che non conosce e cambia campi che legge
+  bene. Ognuna ha un guasto grave: LibreDWG rompe il file da 100.000 linee
+  (la lista delle entità del blocco), ACadSharp codifica male il `MINSERT` (§§
+  3, 4).
+- **Scrittura da DXF, il caso di Tecnigrafo:** 0 file superati su 104.
+  ACadSharp perde l'`ACDBPLACEHOLDER` puntato dallo stile di stampa, e quel
+  solo riferimento mancante fa rifiutare tutti i suoi file; LibreDWG lascia a
+  0 le variabili solo-DWG e codifica male gli attributi (§ 4.4).
+- **AutoCAD** rifiuta un file per un solo oggetto codificato male o per un
+  riferimento a un handle che non c'è, e tollera le versioni delle classi a 0
+  e i reattori verso oggetti scartati. Il recupero ha riparato tutti i 6 file
+  del campione e ha detto quale oggetto era rotto: il controllo della 0.8.4 è
+  netto e dice dove guardare (§ 4.5).
+- **Impianti.** Con due descrizioni per tipo (ACadSharp) lettore e scrittore
+  divergono, e i dati lo mostrano tipo per tipo; con una (LibreDWG) si
+  riscrive ciò che si legge, errori compresi (§ 5.3). Il contenitore di
+  ACadSharp regge i file grandi, quello di LibreDWG no.
+- **Velocità:** `dwg-grande` si legge in 0,35–0,6 s con LibreDWG, compreso il
+  DXF, e in 1,6–2,1 s con ACadSharp, compreso l'avvio di .NET.
+
+### 6.2 Il codec: port di ACadSharp o ibrido
+
+| | Port di ACadSharp (#634) | Port di LibreDWG | Ibrido proposto |
+|---|---|---|---|
+| Contenitore, bit, classi, mappa degli handle | provati anche sui file grandi | si rompono sui file grandi | da ACadSharp |
+| Tipi | due descrizioni (lettore 7.614 righe di codice, scrittore 6.718); divergono | una descrizione (15.231 righe, molti più tipi); legge male 9 tipi gestiti | una descrizione nostra, campi da tutte e due, verificati sui gemelli |
+| Oggetti sconosciuti | scartati, in lettura o in scrittura | riscritti come bit | riscritti come bit, e anche gli oggetti non modificati |
+| AutoCAD, riscritti da DWG | 46/52 | 48/52 | — |
+| Da riprogettare comunque | grezzi (D2), 14 tipi mancanti, `MINSERT`, `LEADER` | file grandi, macro C | l'interfaccia della descrizione |
+
+**Proposta: l'ibrido.** Dettagli nella bozza dell'ADR, punti 2, 3 e 7:
+
+- da ACadSharp si portano il flusso di bit, il contenitore R2004, le classi,
+  la mappa degli handle e la cornice degli oggetti. Sono la parte che AutoCAD
+  ha accettato in tutte e tre le versioni, file grande compreso;
+- i tipi e l'intestazione si scrivono da noi, con una **descrizione unica per
+  tipo**: un modello di funzione C++ istanziato per leggere e per scrivere,
+  come fanno `dwg.spec` e le macro di LibreDWG, ma senza macro. I campi vengono
+  dal lettore di ACadSharp e da `dwg.spec` e `header_variables.spec` di
+  LibreDWG, incrociati. Lo scrittore di ACadSharp, che è dove nascono le
+  divergenze, non si porta;
+- un oggetto non modificato si riscrive con i suoi bit originali, come fa
+  LibreDWG con i grezzi. La riscrittura fedele è la strada che AutoCAD ha
+  accettato quasi senza riserve.
+
+Ne viene un controllo che la CI può fare già nella 0.8.3: ogni oggetto di un
+tipo decodificato, ricodificato dalla descrizione, deve dare gli stessi bit
+dell'originale di AutoCAD. Nessuna delle due librerie l'ha misurato così, e il
+banco non l'ha provato: è una proposta, non un risultato.
+
+### 6.3 D4: tipi decodificati nella 0.8.3
+
+**Proposta: B, rivista con i dati.** Con la riscrittura dei bit originali,
+decodificare un tipo che Tecnigrafo non gestisce non serve al DWG → DWG nella
+stessa versione. Serve al DWG → DXF senza perdite (D3), al cambio di versione,
+al DXF → DWG e al disegno nuovo in DWG, che deve scrivere ciò che AutoCAD
+mette in ogni disegno. Quindi:
+
+| Gruppo | Tipi | Perché |
+|---|---|---|
+| Gestiti e struttura | i 22 gestiti, più `DICTIONARY`, `LAYOUT`, gli oggetti di controllo delle tabelle e `UCS` | il disegno |
+| Disegno vuoto | `XRECORD`, `DICTIONARYVAR`, `ACDBDICTIONARYWDFLT`, `ACDBPLACEHOLDER`, `MATERIAL`, `SCALE`, `VISUALSTYLE`, `MLEADERSTYLE`, `MLINESTYLE`, `TABLESTYLE`, `ACDBDETAILVIEWSTYLE`, `ACDBSECTIONVIEWSTYLE` | ogni DXF di AutoCAD li ha; senza codificatore un DXF non si salva in DWG (il `ACDBPLACEHOLDER` mancante è ciò che fa rifiutare i file di ACadSharp) |
+| Comuni | `POINT`, `MINSERT`, `POLYLINE` e `VERTEX`, `3DFACE`, `XLINE`, `RAY`, `LEADER`, `MULTILEADER`, `MLINE`, `VIEWPORT`, `ARC_DIMENSION`, `LARGE_RADIAL_DIMENSION`, `WIPEOUT` e `WIPEOUTVARIABLES`, `DIMASSOC`, `GROUP`, `SORTENTSTABLE`, `FIELD` e `FIELDLIST`, testo annotativo | la lista B della #1075, più ciò che i dati hanno trovato nei file di prova |
+| Grezzi | dati ACIS di `3DSOLID` e `REGION`, cronologia dei solidi (`ACSH_*`), `ACAD_EVALUATION_GRAPH`, `ACDBASSOCPERSSUBENTMANAGER`, `ACDBPERSSUBENTMANAGER`, `ACAD_TABLE`, oggetti delle applicazioni verticali, proxy | formati chiusi, nessuna fonte giusta, o tipi rari |
+
+I **buchi** veri, secondo i dati, non sono quelli che la #1075 si aspettava:
+`CELLSTYLEMAP` non è un oggetto del DWG, e i due stili di vista LibreDWG li
+decodifica (le differenze del 2010 e 2013 sono il round-trip). Restano:
+
+- `TABLESTYLE`: tutte e due lo leggono male in ogni file, e il DXF ne ricava
+  `CELLSTYLEMAP`. È il primo buco, da studiare con le ricette;
+- `ACAD_TABLE`: tutte e due sbagliano; resta grezzo;
+- `MLEADERSTYLE`: tutte e due lo riscrivono con 91, 93 e 94 diversi;
+- `ACDBASSOCPERSSUBENTMANAGER`: nessuna delle due lo conosce; resta grezzo.
+
+### 6.4 D5: LibreDWG come fonte
+
+**Proposta: A, sì.** Per `ACDBDETAILVIEWSTYLE`, `ACDBSECTIONVIEWSTYLE`,
+`LARGE_RADIAL_DIMENSION`, il testo annotativo e la cronologia dei solidi è la
+sola fonte libera; il suo `MINSERT` e il suo `LEADER` AutoCAD li accetta,
+quelli di ACadSharp no; la sua intestazione esce dalla riscrittura quasi senza
+cambiamenti (solo `$ACADMAINTVER` nel 2018). La licenza è GPL-3.0-or-later come Tecnigrafo. Con due limiti:
+
+- come fonte dei campi, non come codice da portare: le sue macro C non si
+  traducono riga per riga, e le sue letture sbagliate (`LAYER`, `MTEXT`,
+  `VPORT`, `DIMSTYLE`) non si copiano;
+- come oracolo, solo per «legge senza errori»: l'uguaglianza non vale,
+  perché sbaglia tipi che leggiamo giusti (§ 6.7).
+
+### 6.5 D6: rappresentazione intermedia e formato neutro
+
+**Proposta: A, con i bit originali accanto ai gruppi.** Il DXF ha funzionato
+come formato neutro per tutta l'analisi (confronto per handle con ezdxf, §
+1), e Tecnigrafo tiene già il disegno come gruppi DXF. Ma il DWG ha campi e
+variabili che il DXF non porta: tenendo solo i gruppi, un DWG aperto e salvato
+li perderebbe. Per questo il lettore conserva anche i bit originali di ogni
+oggetto, da cui vengono gli oggetti non modificati e i campi solo-DWG di quelli
+modificati (bozza dell'ADR, punti 4 e 7). Due regole dai dati:
+
+- il confronto di lettura vale sugli oggetti del disegno: il 2018 fa testo, il
+  2010 e il 2013 senza gli oggetti di round-trip;
+- gli oggetti solo-DXF (`CELLSTYLEMAP`, `TABLECONTENT`, `TABLEGEOMETRY`) e
+  quelli di round-trip non diventano oggetti del DWG.
+
+### 6.6 D8: ODA File Converter in CI
+
+**Proposta: A, no.** Il banco non l'ha provato. Non serve per due motivi:
+
+- il giudice della scrittura è AutoCAD, e il suo verdetto è netto (§ 4.5); in
+  CI bastano la rilettura nostra, la ricodifica bit per bit e LibreDWG;
+- l'accordo d'uso delle applicazioni gratuite di ODA (ODA Community User
+  Agreement, settembre 2025) dà una licenza limitata e revocabile anche con 30
+  giorni di preavviso, vieta l'uso in time-sharing o come service bureau e le
+  copie oltre l'uso previsto. Per una CI pubblica che lo scarica e lo tiene in
+  cache non è chiaro, e chiarirlo costa più di quanto rende.
+
+### 6.7 Correzioni alla #1075 e alle schede
+
+- **Tre oggetti persi a ogni salvataggio** (#1075, D2): sono due, perché
+  `CELLSTYLEMAP` non è nel DWG.
+- **Primi buchi** (#1075, scheda della 0.8.3): `TABLESTYLE` al posto di
+  `CELLSTYLEMAP`; i due stili di vista hanno già una fonte (§ 6.3).
+- **Criteri della 0.8.3:** «uguale al gemello di AutoCAD e a quello di
+  `dwg2dxf`» non si può soddisfare, perché LibreDWG sbaglia 9 tipi gestiti.
+  Proposta: uguale al gemello; LibreDWG legge senza errori. Il responsabile
+  ha deciso di togliere del tutto l'uguaglianza con LibreDWG (2026-12-02;
+  la decisione va scritta nella #1075). «Lo stesso disegno nelle tre versioni dà lo stesso documento»
+  vale sugli oggetti del disegno, non sugli oggetti di round-trip.
+- **Criteri della 0.8.4:** lo stesso per «LibreDWG lo legge senza errori e
+  uguale»: resta «senza errori».
+- **Riferimenti a oggetti cancellati** (#1075, D2 e ADR 0018, punto 4): nel
+  DWG un riferimento a un handle che non c'è fa rifiutare il file. Proposta:
+  negli oggetti decodificati il riferimento si toglie; i bit grezzi restano
+  come sono, e il caso va sondato (bozza dell'ADR, punto 9). Tocca la frase
+  della D2 «un riferimento a un oggetto cancellato resta».
+- **DXF → DWG, tipo senza codificatore** (#1075, «Oggetti non gestiti»):
+  l'omissione deve togliere anche le voci che lo puntano, per lo stesso
+  motivo.
+- **File di prova:** mancano `POLYLINE` e `VERTEX` (2D e 3D), che sono nella
+  lista D4 B; servono con `dwg-ellissi` e `dwg-spline`.
+
+### 6.8 Pacchetti dimensionati
+
+Stime in righe di codice C++, con la misura dei pacchetti di Tecnigrafo (al
+massimo circa 600 righe e una quindicina di file, un modulo). Vengono dalle
+righe di ACadSharp per il contenitore e i bit (§ 5.2) e dai metodi del suo
+lettore per i tipi, con la descrizione unica al posto di lettore e scrittore.
+Sono ordini di grandezza; le schede le fa il piano. Non contano i pacchetti
+fissi di ogni tappa (revisione delle interfacce, icone e voci, manuale, misura
+dei pacchetti) né quelli di riferimenti.
+
+**0.8.3 — circa 12.500 righe, 28 pacchetti.**
+
+| Onda | Pacchetto | Modulo | Righe | Fascia |
+|---|---|---|---|---|
+| 0 | LibreDWG 0.15 nella CI Linux (solo `dwgread` e `dwg2dxf`, CMake, cache; la scheda deve permettere di toccare `.github/`) | CI | 150 | media |
+| 0 | Comparatore DXF per handle: tolleranza, oggetti di round-trip, tipi buoni di LibreDWG | verifica | 500 | forte |
+| 0 | Casi DWG nel sistema di verifica, gemelli come riferimenti | verifica | 300 | media |
+| 1 | Flusso di bit nei due versi, CRC | io | 600 | forte |
+| 1 | Contenitore R2004 in lettura (intestazione, mappe, LZ77), limiti e fuzzing | io | 600 | forte |
+| 1 | Classi, mappa degli handle, cornice, bit originali di ogni oggetto | io | 500 | forte |
+| 1 | Descrizione unica: interfaccia e dati comuni (XDATA, reattori, dizionari d'estensione, colori, trasparenza) | io | 600 | forte |
+| 1 | Variabili d'intestazione (due pacchetti) | io | 1.200 | media |
+| 2 | Tabelle (`LAYER`, `LTYPE`, `STYLE`, `APPID`, `UCS`, `VIEW`, `VPORT`, controlli) | io | 600 | media |
+| 2 | `DIMSTYLE`, `BLOCK_RECORD`, `BLOCK`, `ENDBLK`, ordine delle entità | io | 550 | media |
+| 2 | Entità semplici (`LINE`, `ARC`, `CIRCLE`, `POINT`, `SOLID`, `3DFACE`, `XLINE`, `RAY`, `LWPOLYLINE`, `SEQEND`) | io | 450 | media |
+| 2 | Testi (`TEXT`, `ATTDEF`, `ATTRIB`, `MTEXT`, anche su più righe) | io | 550 | media |
+| 2 | `INSERT`, `MINSERT`, `POLYLINE` e `VERTEX` | io | 450 | media |
+| 2 | Quote, tutti i sottotipi, `ARC_DIMENSION`, `LARGE_RADIAL_DIMENSION` | io | 500 | media |
+| 2 | `HATCH`, `WIPEOUT`, `WIPEOUTVARIABLES` | io | 450 | media |
+| 2 | Oggetti di struttura (`DICTIONARY`, `ACDBDICTIONARYWDFLT`, `ACDBPLACEHOLDER`, `XRECORD`, `DICTIONARYVAR`, `LAYOUT`, `SCALE`, `GROUP`, `SORTENTSTABLE`) | io | 550 | media |
+| 2 | `VISUALSTYLE` e `MATERIAL` | io | 500 | media |
+| 2 | Stili (`MLEADERSTYLE`, `MLINESTYLE`, `TABLESTYLE`, i due stili di vista) | io | 600 | forte (buco di `TABLESTYLE`) |
+| 2 | `LEADER`, `MULTILEADER`, `MLINE` | io | 550 | media |
+| 2 | `VIEWPORT`, `FIELD`, `FIELDLIST`, `DIMASSOC`, testo annotativo | io | 450 | media |
+| 3 | `readDwg`: dai bit ai gruppi DXF nell'ordine di AutoCAD | io | 500 | forte |
+| 3 | `OPEN` di un `.dwg`, versioni rifiutate, rapporto | cmd | 400 | media |
+| 3 | Filtro dei file e rapporto | app | 300 | media |
+| 3 | `-INSERT` di un DWG come blocco | cmd | 400 | media |
+| 3 | DWG negli script | script | 150 | media |
+| 3 | DWG nel canale MCP | mcp | 100 | media |
+| 3 | Tempo di `dwg-grande` contro l'obiettivo della 1.0; lista di lavoro dei grezzi | documenti | — | media |
+
+Ogni pacchetto di tipi ha nei test la ricodifica bit per bit degli oggetti
+dei DWG di prova (§ 6.2).
+
+**0.8.4 — circa 7.400 righe, 19 pacchetti**, in quattro onde con un controllo
+con AutoCAD alla fine di ognuna (D7):
+
+| Onda | Pacchetto | Modulo | Righe | Fascia |
+|---|---|---|---|---|
+| 1 | LZ77 in compressione, CRC e checksum delle pagine | io | 450 | forte |
+| 1 | Contenitore R2004 in scrittura (pagine, mappe, intestazione cifrata) | io | 550 | forte |
+| 1 | Classi, mappa degli handle e intestazione in scrittura | io | 400 | media |
+| 1 | `writeDwg` nella stessa versione, con tutti gli oggetti copiati come bit | io | 400 | forte |
+| 1 | Determinismo e sigillo in CI | verifica | 300 | media |
+| 2 | Cornice in scrittura e ricodifica dei modificati con i campi solo-DWG dei bit originali | io | 500 | forte |
+| 2 | Liste delle entità dei blocchi, proprietari, reattori, `HANDSEED`, oggetti nuovi | io | 500 | forte |
+| 2 | Oggetti cancellati: nessun riferimento pendente negli oggetti decodificati | io | 350 | forte |
+| 2 | Campi che si calcolano solo in scrittura, per tipo | io | 500 | media |
+| 3 | Valori validi dei campi e delle variabili solo-DWG; versioni delle classi | io | 450 | media |
+| 3 | Oggetti solo-DXF e di round-trip (`CELLSTYLEMAP` in `TABLESTYLE`) | io | 450 | forte |
+| 3 | Tipi senza codificatore: avviso e omissione senza riferimenti pendenti | io | 350 | media |
+| 3 | Salvataggio in un'altra versione e avviso per i grezzi | io | 400 | media |
+| 3 | Disegno nuovo in DWG: oggetti e handle che AutoCAD pretende | io | 450 | forte |
+| 4 | `SAVE`, `QSAVE`, `SAVEAS` in DWG, avvisi | cmd | 500 | media |
+| 4 | Finestra di salvataggio, impostazione del formato dei disegni nuovi, avvisi | app | 500 | media |
+| 4 | DWG nella domanda `roundtrip` e negli script | script | 200 | media |
+| 4 | DWG nel canale MCP | mcp | 100 | media |
+| 4 | Giro finale con AutoCAD e sigillo | verifica | — | media |
+
+I controlli con AutoCAD per onda: dopo la 1, i DWG di AutoCAD riscritti senza
+modifiche; dopo la 2, i DWG modificati dalle ricette; dopo la 3, i DXF di
+dxf-test-file salvati in DWG, nelle tre versioni; dopo la 4, il giro finale.
+
+Rispetto alla #1075 (10.000–14.000 righe per tappa) la 0.8.3 resta nella
+stima e la 0.8.4 scende, perché i codificatori dei tipi escono dalla 0.8.4:
+la descrizione unica li dà con il lettore.
+
+### 6.9 Limiti
+
+- Tutti gli esiti di AutoCAD sono di **AutoCAD LT 2026**; AutoCAD 2021 non è
+  stato provato.
+- Mancano nei file di prova `ELLIPSE`, `SPLINE`, `POLYLINE`, `VERTEX`,
+  immagini, OLE e proxy.
+- La ricodifica bit per bit e la copia dei bit degli oggetti non modificati
+  sono proposte: il banco non le ha provate. La prova più vicina è LibreDWG da
+  DWG, che AutoCAD accetta quasi alla lettera.
+- Le righe dei pacchetti sono stime dalle righe delle librerie, non misure.
+- ODA File Converter non è stato provato.
