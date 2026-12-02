@@ -1,0 +1,22 @@
+{
+ "writer": "acadsharp",
+ "source": "dwg",
+ "case": "dwg-entita-base",
+ "version": "AC1027",
+ "read_ms": 244,
+ "write_ms": 76,
+ "messages": {
+  "read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1,
+  "read Warning: Unlisted object with DXF name ACDBSECTIONVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1
+ },
+ "exit": 0,
+ "ms": 421,
+ "bytes": 14256,
+ "sha256": "d80b63f1560b70d7347631593645db40a039fcbc3eb50abbd3e131719a5a8b80",
+ "magic": "AC1027",
+ "path": "scrittura/dwg/acadsharp/da-dwg/dwg-entita-base-AC1027.dwg",
+ "reread": {
+  "acadsharp": null,
+  "libredwg": null
+ }
+}

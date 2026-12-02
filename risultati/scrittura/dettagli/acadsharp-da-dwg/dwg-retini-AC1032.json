@@ -1,0 +1,22 @@
+{
+ "writer": "acadsharp",
+ "source": "dwg",
+ "case": "dwg-retini",
+ "version": "AC1032",
+ "read_ms": 240,
+ "write_ms": 83,
+ "messages": {
+  "read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1,
+  "read Warning: Unlisted object with DXF name ACDBSECTIONVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1
+ },
+ "exit": 0,
+ "ms": 413,
+ "bytes": 15856,
+ "sha256": "8edca1919bc535800a08b4bcf1f7cda752b2509ef30a4a458596a953d8e94b82",
+ "magic": "AC1032",
+ "path": "scrittura/dwg/acadsharp/da-dwg/dwg-retini-AC1032.dwg",
+ "reread": {
+  "acadsharp": null,
+  "libredwg": null
+ }
+}

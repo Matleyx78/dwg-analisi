@@ -1,0 +1,36 @@
+--- stderr
+Warning: Object handle not found 31/0x1F in 33 objects of max 0x11B handles
+Warning: Object handle not found 31/0x1F in 33 objects of max 0x11B handles
+ERROR: dwg_dynapi_entity_set_value: Invalid ASSOCPERSSUBENTMANAGER field numassocsteps
+ERROR: dwg_dynapi_entity_set_value: Invalid ASSOCPERSSUBENTMANAGER field numassocsubents
+ERROR: ASSOCPERSSUBENTMANAGER: Unexpected DXF code 290, expected 90 for "\"unknown_bl3\""
+Warning: EVALUATION_GRAPH.nodes[0].nextid = 1 [BL 95] != 32
+Warning: EVALUATION_GRAPH.nodes[0].nextid = 1 [BL 95] != 32
+Warning: EVALUATION_GRAPH.nodes[0].nextid = 1 [BL 95] != 32
+Warning: EVALUATION_GRAPH.nodes[0].nextid = 1 [BL 95] != 32
+Warning: EVALUATION_GRAPH.nodes[0].nextid = 1 [BL 95] != 32
+Warning: EVALUATION_GRAPH.nodes[0].nextid = 1 [BL 95] != 32
+ERROR: Illegal subclass AcDbShSphere in object ACSH_SPHERE_CLASS
+ERROR: Invalid DXF code 100 for ACSH_SPHERE_CLASS
+Warning: Skipping failed object "ACSH_SPHERE_CLASS", continuing
+
+ERROR: Illegal subclass AcDbShCylinder in object ACSH_CONE_CLASS
+ERROR: Invalid DXF code 100 for ACSH_CONE_CLASS
+Warning: Skipping failed object "ACSH_CONE_CLASS", continuing
+
+Warning: 
+Object ASSOCPERSSUBENTMANAGER unsupported
+Warning: Unhandled Class object 509 ACDBASSOCPERSSUBENTMANAGER (0x400) 54/96
+Warning: 
+Object PERSUBENTMGR unsupported
+Warning: Unstable Class object 510 ACDBPERSSUBENTMANAGER (0x400) 63/97
+Warning: 
+Object ACSH_EXTRUSION_CLASS unsupported
+Warning: Unstable Class object 517 ACSH_EXTRUSION_CLASS (0x481) 146/AA
+Warning: 
+Object ACSH_REVOLVE_CLASS unsupported
+Warning: Unstable Class object 518 ACSH_REVOLVE_CLASS (0x481) 147/AF
+
+--- stdout
+Reading DXF file <dati>/dwg-acis-2010.dxf
+Writing DWG file <risultati>/scrittura/dwg/libredwg/da-dxf/dwg-acis-2010.dwg as r2010

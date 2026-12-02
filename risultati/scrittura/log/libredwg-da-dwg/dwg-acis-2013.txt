@@ -1,0 +1,35 @@
+--- stderr
+Warning: Unhandled Class object 509 ACDBASSOCPERSSUBENTMANAGER (0x400) 132/0
+Warning: Unstable Class object 510 ACDBPERSSUBENTMANAGER (0x400) 133/0
+Warning: Unstable Class object 517 ACSH_EXTRUSION_CLASS (0x481) 151/0
+Warning: Unstable Class object 518 ACSH_REVOLVE_CLASS (0x481) 155/0
+Warning: AcDs _data_ segment yet unhandled
+Warning: AcDs schdat segment yet unhandled
+
+==========================================
+Warning: 
+Object UNKNOWN_OBJ unsupported
+Warning: 
+Object PERSUBENTMGR unsupported
+Warning: Unstable Class object 510 ACDBPERSSUBENTMANAGER (0x400) 133/97
+Warning: 
+Object ACSH_EXTRUSION_CLASS unsupported
+Warning: Unstable Class object 517 ACSH_EXTRUSION_CLASS (0x481) 151/AA
+Warning: 
+Object ACSH_REVOLVE_CLASS unsupported
+Warning: Unstable Class object 518 ACSH_REVOLVE_CLASS (0x481) 155/AF
+Warning: AcDs schdat segment yet unhandled
+
+==========================================
+Warning: Unhandled Class object 509 ACDBASSOCPERSSUBENTMANAGER (0x400) 132/0
+Warning: Unstable Class object 510 ACDBPERSSUBENTMANAGER (0x400) 133/0
+Warning: Unstable Class object 517 ACSH_EXTRUSION_CLASS (0x481) 151/0
+Warning: Unstable Class object 518 ACSH_REVOLVE_CLASS (0x481) 155/0
+Warning: AcDs _data_ segment yet unhandled
+Warning: AcDs schdat segment yet unhandled
+Warning: AcDs schdat segment yet unhandled
+
+--- stdout
+Reading DWG file <dati>/dwg-acis-2013.dwg
+Writing DWG file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-acis-2013.dwg
+Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-acis-2013.dwg

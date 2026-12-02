@@ -1,0 +1,22 @@
+{
+ "writer": "acadsharp",
+ "source": "dwg",
+ "case": "dwg-xref-parte",
+ "version": "AC1032",
+ "read_ms": 223,
+ "write_ms": 76,
+ "messages": {
+  "read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1,
+  "read Warning: Unlisted object with DXF name ACDBSECTIONVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1
+ },
+ "exit": 0,
+ "ms": 377,
+ "bytes": 12848,
+ "sha256": "69fe474cd80048391faaaa50fa903b3e3b5ee66e33eaa6199c0ccad9abb62e29",
+ "magic": "AC1032",
+ "path": "scrittura/dwg/acadsharp/da-dwg/dwg-xref-parte-AC1032.dwg",
+ "reread": {
+  "acadsharp": null,
+  "libredwg": null
+ }
+}

@@ -1757,10 +1757,10 @@
      }
     ],
     "codes": {
-     "350:count": 1,
      "350:different": 1,
-     "3:count": 1,
      "3:different": 1,
+     "350:count": 1,
+     "3:count": 1,
      "3:missing": 1,
      "360:missing": 1
     },
@@ -1885,13 +1885,13 @@
     ],
     "codes": {
      "70:count": 2,
-     "49:extra": 2,
      "289:extra": 2,
-     "42:extra": 1,
-     "272:extra": 1,
+     "49:extra": 2,
+     "274:extra": 1,
      "44:extra": 1,
+     "171:extra": 1,
      "50:extra": 1,
-     "274:extra": 1
+     "140:extra": 1
     }
    },
    "ENDBLK": {
@@ -2088,14 +2088,14 @@
      }
     ],
     "codes": {
-     "40:count": 1,
-     "62:count": 1,
      "92:extra": 1,
-     "301:extra": 1,
+     "144:extra": 1,
      "340:extra": 1,
-     "140:count": 1,
-     "300:extra": 1,
-     "94:extra": 1
+     "171:extra": 1,
+     "301:extra": 1,
+     "40:different": 1,
+     "62:different": 1,
+     "140:count": 1
     }
    },
    "VISUALSTYLE": {

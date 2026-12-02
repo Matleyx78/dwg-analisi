@@ -1,0 +1,7 @@
+--- stderr
+Warning: Object handle not found 31/0x1F in 56 objects of max 0x17E handles
+Warning: Object handle not found 31/0x1F in 56 objects of max 0x17E handles
+
+--- stdout
+Reading DXF file <dati>/dwg-simbolo-2018.dxf
+Writing DWG file <risultati>/scrittura/dwg/libredwg/da-dxf/dwg-simbolo-2018.dwg as r2018

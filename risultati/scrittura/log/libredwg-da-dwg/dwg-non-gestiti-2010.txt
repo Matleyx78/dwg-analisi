@@ -1,0 +1,56 @@
+--- stderr
+Warning: Unknown Class object 518 TABLECONTENT (0x480)
+
+==========================================
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: 
+Object UNKNOWN_OBJ unsupported
+
+==========================================
+Warning: Unknown Class object 518 TABLECONTENT (0x480)
+
+--- stdout
+Reading DWG file <dati>/dwg-non-gestiti-2010.dwg
+Writing DWG file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-non-gestiti-2010.dwg
+Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-non-gestiti-2010.dwg

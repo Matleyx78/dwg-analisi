@@ -1,0 +1,22 @@
+{
+ "writer": "acadsharp",
+ "source": "dwg",
+ "case": "dwg-specchiati",
+ "version": "AC1032",
+ "read_ms": 223,
+ "write_ms": 79,
+ "messages": {
+  "read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1,
+  "read Warning: Unlisted object with DXF name ACDBSECTIONVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1
+ },
+ "exit": 0,
+ "ms": 382,
+ "bytes": 13488,
+ "sha256": "ffe9c0ab79c24b77c47b54c8a5d38a44b361b8969eb764e841d1deae175a771c",
+ "magic": "AC1032",
+ "path": "scrittura/dwg/acadsharp/da-dwg/dwg-specchiati-AC1032.dwg",
+ "reread": {
+  "acadsharp": null,
+  "libredwg": null
+ }
+}

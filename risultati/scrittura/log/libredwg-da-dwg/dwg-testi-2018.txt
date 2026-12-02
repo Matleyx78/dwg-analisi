@@ -1,0 +1,17 @@
+--- stderr
+Warning: AcDs schdat segment yet unhandled
+Warning: AcDs _data_ segment yet unhandled
+Warning: AcDs prvsav segment yet unhandled
+
+==========================================
+Warning: AcDs schdat segment yet unhandled
+
+==========================================
+Warning: AcDs _data_ segment yet unhandled
+Warning: AcDs schdat segment yet unhandled
+Warning: AcDs schdat segment yet unhandled
+
+--- stdout
+Reading DWG file <dati>/dwg-testi-2018.dwg
+Writing DWG file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-testi-2018.dwg
+Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-testi-2018.dwg

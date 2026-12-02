@@ -1,0 +1,24 @@
+{
+ "writer": "acadsharp",
+ "source": "dwg",
+ "case": "dwg-acis",
+ "version": "AC1032",
+ "read_ms": 344,
+ "write_ms": 106,
+ "messages": {
+  "read Warning: Unlisted object with DXF name ACDBASSOCPERSSUBENTMANAGER has been read as an UnknownNonGraphicalObject": 1,
+  "read Warning: Unlisted object with DXF name ACDBPERSSUBENTMANAGER has been read as an UnknownNonGraphicalObject": 1,
+  "read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1,
+  "read Warning: Unlisted object with DXF name ACDBSECTIONVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1
+ },
+ "exit": 0,
+ "ms": 526,
+ "bytes": 30976,
+ "sha256": "9dfa83a91196c1218a34c06c5be7119cb82c2ba88641d34813a0e6e42d285920",
+ "magic": "AC1032",
+ "path": "scrittura/dwg/acadsharp/da-dwg/dwg-acis-AC1032.dwg",
+ "reread": {
+  "acadsharp": null,
+  "libredwg": null
+ }
+}

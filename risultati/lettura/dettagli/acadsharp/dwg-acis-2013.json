@@ -4,10 +4,10 @@
  "version": "2013",
  "run": {
   "exit": 0,
-  "ms": 433,
+  "ms": 391,
   "version": "AC1027",
-  "read_ms": 226,
-  "dxf_ms": 116,
+  "read_ms": 210,
+  "dxf_ms": 81,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "read Warning: Unlisted object with DXF name ACDBASSOCPERSSUBENTMANAGER has been read as an UnknownNonGraphicalObject": 1,
@@ -1837,7 +1837,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.2726263194"
+     "2461377.2816993054"
     ]
    ],
    "$TDUPDATE": [
@@ -1853,7 +1853,7 @@
      40,
      "close",
      "2461374.851990741",
-     "2461377.2726263194"
+     "2461377.2816993054"
     ]
    ],
    "$HANDSEED": [
@@ -1910,7 +1910,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 416
+  "ms": 401
  },
  "control": {
   "totals": {
@@ -2357,9 +2357,9 @@
      }
     ],
     "codes": {
+     "41:different": 1,
      "91:different": 1,
-     "40:different": 1,
-     "41:different": 1
+     "40:different": 1
     }
    },
    "VISUALSTYLE": {

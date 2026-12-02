@@ -1,0 +1,22 @@
+{
+ "writer": "acadsharp",
+ "source": "dwg",
+ "case": "dwg-simbolo-contatto",
+ "version": "AC1024",
+ "read_ms": 240,
+ "write_ms": 84,
+ "messages": {
+  "read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1,
+  "read Warning: Unlisted object with DXF name ACDBSECTIONVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1
+ },
+ "exit": 0,
+ "ms": 424,
+ "bytes": 21931,
+ "sha256": "b8053d9ff785915e7e07caf58457ac2f18e408381435e86e9af5fa96702b200f",
+ "magic": "AC1024",
+ "path": "scrittura/dwg/acadsharp/da-dwg/dwg-simbolo-contatto-AC1024.dwg",
+ "reread": {
+  "acadsharp": null,
+  "libredwg": null
+ }
+}

@@ -4,10 +4,10 @@
  "version": "2010",
  "run": {
   "exit": 0,
-  "ms": 472,
+  "ms": 440,
   "version": "AC1024",
-  "read_ms": 263,
-  "dxf_ms": 103,
+  "read_ms": 255,
+  "dxf_ms": 98,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "read Warning: Unlisted object with DXF name ACDB_TEXTOBJECTCONTEXTDATA_CLASS has been read as an UnknownNonGraphicalObject": 2,
@@ -420,7 +420,7 @@
    "FF"
   ]
  },
- "dxf_bytes": 115074,
+ "dxf_bytes": 115072,
  "compare": {
   "loader": [
    "ezdxf",
@@ -3174,7 +3174,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.2725226968"
+     "2461377.281596875"
     ]
    ],
    "$TDUPDATE": [
@@ -3190,7 +3190,7 @@
      40,
      "close",
      "2461374.832847222",
-     "2461377.2725226968"
+     "2461377.281596875"
     ]
    ],
    "$HANDSEED": [
@@ -3245,7 +3245,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 459
+  "ms": 446
  },
  "control": {
   "totals": {
@@ -3627,9 +3627,9 @@
     ],
     "codes": {
      "6:missing": 3,
+     "102:count": 1,
      "102:different": 1,
-     "360:extra": 1,
-     "102:count": 1
+     "360:extra": 1
     }
    },
    "LEADER": {
@@ -3658,8 +3658,8 @@
      }
     ],
     "codes": {
-     "40:different": 1,
-     "41:different": 1
+     "41:different": 1,
+     "40:different": 1
     }
    },
    "LINE": {
@@ -3868,9 +3868,9 @@
      }
     ],
     "codes": {
+     "41:different": 1,
      "91:different": 1,
-     "40:different": 1,
-     "41:different": 1
+     "40:different": 1
     }
    },
    "TEXT": {

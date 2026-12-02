@@ -1,0 +1,23 @@
+{
+ "writer": "acadsharp",
+ "source": "dwg",
+ "case": "dwg-quote",
+ "version": "AC1027",
+ "read_ms": 236,
+ "write_ms": 91,
+ "messages": {
+  "read Warning: Unlisted object with DXF name LARGE_RADIAL_DIMENSION has been read as an UnknownEntity": 1,
+  "read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1,
+  "read Warning: Unlisted object with DXF name ACDBSECTIONVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1
+ },
+ "exit": 0,
+ "ms": 408,
+ "bytes": 28954,
+ "sha256": "84b01a8a155399ed31c39bacdf5990fef8061be246135b253d47ef6e054f94ab",
+ "magic": "AC1027",
+ "path": "scrittura/dwg/acadsharp/da-dwg/dwg-quote-AC1027.dwg",
+ "reread": {
+  "acadsharp": null,
+  "libredwg": null
+ }
+}

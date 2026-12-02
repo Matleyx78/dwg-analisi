@@ -1,0 +1,21 @@
+--- stderr
+Warning: AcDs _data_ segment yet unhandled
+Warning: AcDs schdat segment yet unhandled
+
+==========================================
+ERROR: Too many sections: 190
+ERROR: Invalid entities 100000
+Warning: AcDs schdat segment yet unhandled
+
+==========================================
+ERROR: Invalid entities size 100000. Need min. 800000 bits for HANDLE, have 5 at @45.3 for BLOCK_HEADER.
+ERROR: bit_read_RC buffer overflow at 45.3 + 1 > 46
+ERROR: bit_read_RC buffer overflow at 45.3 + 1 > 46
+Warning: AcDs _data_ segment yet unhandled
+Warning: AcDs schdat segment yet unhandled
+Warning: AcDs schdat segment yet unhandled
+
+--- stdout
+Reading DWG file <dati>/dwg-grande-2013.dwg
+Writing DWG file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-grande-2013.dwg
+Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-grande-2013.dwg

@@ -1,0 +1,24 @@
+{
+ "writer": "acadsharp",
+ "source": "dwg",
+ "case": "dwg-non-gestiti",
+ "version": "AC1032",
+ "read_ms": 252,
+ "write_ms": 96,
+ "messages": {
+  "read Warning: Unlisted object with DXF name ACDB_TEXTOBJECTCONTEXTDATA_CLASS has been read as an UnknownNonGraphicalObject": 2,
+  "read Warning: XRecord with handle # reference with handle # not found.": 2,
+  "read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1,
+  "read Warning: Unlisted object with DXF name ACDBSECTIONVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1
+ },
+ "exit": 0,
+ "ms": 448,
+ "bytes": 18095,
+ "sha256": "bd7dafe9d6640ce4d0b280141b660eeab3f71b01faad6584cccb82a7ac478eb7",
+ "magic": "AC1032",
+ "path": "scrittura/dwg/acadsharp/da-dwg/dwg-non-gestiti-AC1032.dwg",
+ "reread": {
+  "acadsharp": null,
+  "libredwg": null
+ }
+}

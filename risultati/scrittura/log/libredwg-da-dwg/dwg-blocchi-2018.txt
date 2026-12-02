@@ -1,0 +1,47 @@
+--- stderr
+Warning: AcDs schdat segment yet unhandled
+Warning: AcDs _data_ segment yet unhandled
+Warning: AcDs prvsav segment yet unhandled
+
+==========================================
+Warning: Expected a CODE 4 handle, got a 3
+Warning: Expected a CODE 4 handle, got a 3
+Warning: Expected a CODE 4 handle, got a 3
+Warning: Expected a CODE 4 handle, got a 3
+Warning: Expected a CODE 4 handle, got a 3
+Warning: Expected a CODE 4 handle, got a 3
+Warning: Expected a CODE 4 handle, got a 3
+Warning: Expected a CODE 4 handle, got a 3
+Warning: Expected a CODE 4 handle, got a 3
+Warning: Expected a CODE 4 handle, got a 3
+Warning: Expected a CODE 4 handle, got a 3
+Warning: Expected a CODE 4 handle, got a 3
+ERROR: bit_read_RC buffer overflow at 0.0 >= 0
+ERROR: bit_read_RC buffer overflow at 0.0 >= 0
+ERROR: bit_read_RC buffer overflow at 0.0 >= 0
+ERROR: bit_read_RC buffer overflow at 0.0 >= 0
+ERROR: bit_read_RC buffer overflow at 0.0 >= 0
+ERROR: bit_read_RC buffer overflow at 0.0 >= 0
+ERROR: bit_read_RC buffer overflow at 0.0 >= 0
+ERROR: bit_read_RC buffer overflow at 0.0 >= 0
+ERROR: bit_read_RC buffer overflow at 0.0 >= 0
+Warning: AcDs schdat segment yet unhandled
+
+==========================================
+Warning: AcDs _data_ segment yet unhandled
+Warning: AcDs schdat segment yet unhandled
+ERROR: bit_read_RC buffer overflow at 128.0 >= 0
+ERROR: bit_read_RC buffer overflow at 128.0 >= 0
+ERROR: bit_read_RC buffer overflow at 128.0 >= 0
+ERROR: bit_read_RC buffer overflow at 128.0 >= 0
+ERROR: bit_read_RC buffer overflow at 128.0 >= 0
+ERROR: bit_read_RC buffer overflow at 128.0 >= 0
+ERROR: bit_read_RC buffer overflow at 128.0 >= 0
+ERROR: bit_read_RC buffer overflow at 128.0 >= 0
+ERROR: bit_read_RC buffer overflow at 128.0 >= 0
+Warning: AcDs schdat segment yet unhandled
+
+--- stdout
+Reading DWG file <dati>/dwg-blocchi-2018.dwg
+Writing DWG file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-blocchi-2018.dwg
+Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-blocchi-2018.dwg

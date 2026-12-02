@@ -2060,13 +2060,13 @@
     ],
     "codes": {
      "289:extra": 2,
-     "42:extra": 1,
-     "272:extra": 1,
-     "44:extra": 1,
      "274:extra": 1,
-     "271:extra": 1,
      "171:extra": 1,
-     "41:extra": 1
+     "44:extra": 1,
+     "140:extra": 1,
+     "271:extra": 1,
+     "141:extra": 1,
+     "147:extra": 1
     }
    },
    "ENDBLK": {
@@ -2133,9 +2133,9 @@
      }
     ],
     "codes": {
+     "102:count": 1,
      "102:different": 1,
-     "360:extra": 1,
-     "102:count": 1
+     "360:extra": 1
     }
    },
    "LINE": {
@@ -2259,8 +2259,8 @@
      }
     ],
     "codes": {
-     "102:extra": 1,
-     "360:extra": 1
+     "360:extra": 1,
+     "102:extra": 1
     }
    },
    "TABLESTYLE": {

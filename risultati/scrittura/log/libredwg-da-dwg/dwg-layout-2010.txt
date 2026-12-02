@@ -1,0 +1,50 @@
+--- stderr
+
+==========================================
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+
+==========================================
+
+--- stdout
+Reading DWG file <dati>/dwg-layout-2010.dwg
+Writing DWG file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-layout-2010.dwg
+Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-layout-2010.dwg

@@ -1,0 +1,301 @@
+read NotImplemented: NonGraphicalObject not supported read as an UnknownNonGraphicalObject: ACSH_HISTORY_CLASS
+read Warning: [ACSH_HISTORY_CLASS] Unidentified subclass AcDbShHistory
+read None: [AcDbShHistory] Unhandled dxf code 90 with value 33
+read None: [AcDbShHistory] Unhandled dxf code 91 with value 174
+read None: [AcDbShHistory] Unhandled dxf code 360 with value 154
+read None: [AcDbShHistory] Unhandled dxf code 92 with value 1
+read None: [AcDbShHistory] Unhandled dxf code 280 with value 0
+read None: [AcDbShHistory] Unhandled dxf code 281 with value 0
+read NotImplemented: NonGraphicalObject not supported read as an UnknownNonGraphicalObject: ACSH_HISTORY_CLASS
+read Warning: [ACSH_HISTORY_CLASS] Unidentified subclass AcDbShHistory
+read None: [AcDbShHistory] Unhandled dxf code 90 with value 33
+read None: [AcDbShHistory] Unhandled dxf code 91 with value 174
+read None: [AcDbShHistory] Unhandled dxf code 360 with value 158
+read None: [AcDbShHistory] Unhandled dxf code 92 with value 1
+read None: [AcDbShHistory] Unhandled dxf code 280 with value 0
+read None: [AcDbShHistory] Unhandled dxf code 281 with value 0
+read NotImplemented: NonGraphicalObject not supported read as an UnknownNonGraphicalObject: ACSH_HISTORY_CLASS
+read Warning: [ACSH_HISTORY_CLASS] Unidentified subclass AcDbShHistory
+read None: [AcDbShHistory] Unhandled dxf code 90 with value 33
+read None: [AcDbShHistory] Unhandled dxf code 91 with value 174
+read None: [AcDbShHistory] Unhandled dxf code 360 with value 162
+read None: [AcDbShHistory] Unhandled dxf code 92 with value 1
+read None: [AcDbShHistory] Unhandled dxf code 280 with value 0
+read None: [AcDbShHistory] Unhandled dxf code 281 with value 0
+read NotImplemented: NonGraphicalObject not supported read as an UnknownNonGraphicalObject: ACSH_HISTORY_CLASS
+read Warning: [ACSH_HISTORY_CLASS] Unidentified subclass AcDbShHistory
+read None: [AcDbShHistory] Unhandled dxf code 90 with value 33
+read None: [AcDbShHistory] Unhandled dxf code 91 with value 174
+read None: [AcDbShHistory] Unhandled dxf code 360 with value 166
+read None: [AcDbShHistory] Unhandled dxf code 92 with value 1
+read None: [AcDbShHistory] Unhandled dxf code 280 with value 0
+read None: [AcDbShHistory] Unhandled dxf code 281 with value 0
+read NotImplemented: NonGraphicalObject not supported read as an UnknownNonGraphicalObject: ACSH_HISTORY_CLASS
+read Warning: [ACSH_HISTORY_CLASS] Unidentified subclass AcDbShHistory
+read None: [AcDbShHistory] Unhandled dxf code 90 with value 33
+read None: [AcDbShHistory] Unhandled dxf code 91 with value 174
+read None: [AcDbShHistory] Unhandled dxf code 360 with value 171
+read None: [AcDbShHistory] Unhandled dxf code 92 with value 1
+read None: [AcDbShHistory] Unhandled dxf code 280 with value 0
+read None: [AcDbShHistory] Unhandled dxf code 281 with value 0
+read NotImplemented: NonGraphicalObject not supported read as an UnknownNonGraphicalObject: ACSH_HISTORY_CLASS
+read Warning: [ACSH_HISTORY_CLASS] Unidentified subclass AcDbShHistory
+read None: [AcDbShHistory] Unhandled dxf code 90 with value 33
+read None: [AcDbShHistory] Unhandled dxf code 91 with value 174
+read None: [AcDbShHistory] Unhandled dxf code 360 with value 176
+read None: [AcDbShHistory] Unhandled dxf code 92 with value 1
+read None: [AcDbShHistory] Unhandled dxf code 280 with value 0
+read None: [AcDbShHistory] Unhandled dxf code 281 with value 0
+read NotImplemented: NonGraphicalObject not supported read as an UnknownNonGraphicalObject: ACSH_HISTORY_CLASS
+read Warning: [ACSH_HISTORY_CLASS] Unidentified subclass AcDbShHistory
+read None: [AcDbShHistory] Unhandled dxf code 90 with value 33
+read None: [AcDbShHistory] Unhandled dxf code 91 with value 174
+read None: [AcDbShHistory] Unhandled dxf code 360 with value 180
+read None: [AcDbShHistory] Unhandled dxf code 92 with value 0
+read None: [AcDbShHistory] Unhandled dxf code 280 with value 0
+read None: [AcDbShHistory] Unhandled dxf code 281 with value 0
+read NotImplemented: NonGraphicalObject not supported read as an UnknownNonGraphicalObject: ACSH_HISTORY_CLASS
+read Warning: [ACSH_HISTORY_CLASS] Unidentified subclass AcDbShHistory
+read None: [AcDbShHistory] Unhandled dxf code 90 with value 33
+read None: [AcDbShHistory] Unhandled dxf code 91 with value 174
+read None: [AcDbShHistory] Unhandled dxf code 360 with value 188
+read None: [AcDbShHistory] Unhandled dxf code 92 with value 0
+read None: [AcDbShHistory] Unhandled dxf code 280 with value 0
+read None: [AcDbShHistory] Unhandled dxf code 281 with value 0
+read NotImplemented: NonGraphicalObject not supported read as an UnknownNonGraphicalObject: ACDBASSOCPERSSUBENTMANAGER
+read Warning: [ACDBASSOCPERSSUBENTMANAGER] Unidentified subclass AcDbAssocPersSubentManager
+read None: [AcDbAssocPersSubentManager] Unhandled dxf code 90 with value 2
+read None: [AcDbAssocPersSubentManager] Unhandled dxf code 90 with value 3
+read None: [AcDbAssocPersSubentManager] Unhandled dxf code 90 with value 0
+read None: [AcDbAssocPersSubentManager] Unhandled dxf code 90 with value 2
+read None: [AcDbAssocPersSubentManager] Unhandled dxf code 90 with value 10
+read None: [AcDbAssocPersSubentManager] Unhandled dxf code 90 with value 0
+read None: [AcDbAssocPersSubentManager] Unhandled dxf code 90 with value 6
+read None: [AcDbAssocPersSubentManager] Unhandled dxf code 90 with value 1
+read None: [AcDbAssocPersSubentManager] Unhandled dxf code 90 with value 2
+read None: [AcDbAssocPersSubentManager] Unhandled dxf code 90 with value 3
+read None: [AcDbAssocPersSubentManager] Unhandled dxf code 90 with value 4
+read None: [AcDbAssocPersSubentManager] Unhandled dxf code 90 with value 5
+read None: [AcDbAssocPersSubentManager] Unhandled dxf code 90 with value 6
+read None: [AcDbAssocPersSubentManager] Unhandled dxf code 90 with value 6
+read None: [AcDbAssocPersSubentManager] Unhandled dxf code 90 with value 1
+read None: [AcDbAssocPersSubentManager] Unhandled dxf code 90 with value 2
+read None: [AcDbAssocPersSubentManager] Unhandled dxf code 90 with value 3
+read None: [AcDbAssocPersSubentManager] Unhandled dxf code 90 with value 4
+read None: [AcDbAssocPersSubentManager] Unhandled dxf code 90 with value 5
+read None: [AcDbAssocPersSubentManager] Unhandled dxf code 90 with value 6
+read None: [AcDbAssocPersSubentManager] Unhandled dxf code 90 with value 0
+read None: [AcDbAssocPersSubentManager] Unhandled dxf code 290 with value False
+read NotImplemented: NonGraphicalObject not supported read as an UnknownNonGraphicalObject: ACDBPERSSUBENTMANAGER
+read Warning: [ACDBPERSSUBENTMANAGER] Unidentified subclass AcDbPersSubentManager
+read None: [AcDbPersSubentManager] Unhandled dxf code 90 with value 2
+read None: [AcDbPersSubentManager] Unhandled dxf code 90 with value 0
+read None: [AcDbPersSubentManager] Unhandled dxf code 90 with value 2
+read None: [AcDbPersSubentManager] Unhandled dxf code 90 with value 0
+read None: [AcDbPersSubentManager] Unhandled dxf code 90 with value 0
+read None: [AcDbPersSubentManager] Unhandled dxf code 90 with value 0
+read NotImplemented: NonGraphicalObject not supported read as an UnknownNonGraphicalObject: ACDBDETAILVIEWSTYLE
+read Warning: [ACDBDETAILVIEWSTYLE] Unidentified subclass AcDbModelDocViewStyle
+read None: [AcDbModelDocViewStyle] Unhandled dxf code 70 with value 0
+read None: [AcDbModelDocViewStyle] Unhandled dxf code 3 with value Metric50
+read None: [AcDbModelDocViewStyle] Unhandled dxf code 290 with value False
+read None: [AcDbModelDocViewStyle] Unhandled dxf code 300 with value Metric50
+read None: [AcDbModelDocViewStyle] Unhandled dxf code 90 with value 0
+read Warning: [ACDBDETAILVIEWSTYLE] Unidentified subclass AcDbDetailViewStyle
+read None: [AcDbDetailViewStyle] Unhandled dxf code 70 with value 0
+read None: [AcDbDetailViewStyle] Unhandled dxf code 71 with value 0
+read None: [AcDbDetailViewStyle] Unhandled dxf code 90 with value 3
+read None: [AcDbDetailViewStyle] Unhandled dxf code 71 with value 1
+read None: [AcDbDetailViewStyle] Unhandled dxf code 340 with value 85
+read None: [AcDbDetailViewStyle] Unhandled dxf code 62 with value 256
+read None: [AcDbDetailViewStyle] Unhandled dxf code 40 with value 5
+read None: [AcDbDetailViewStyle] Unhandled dxf code 340 with value 0
+read None: [AcDbDetailViewStyle] Unhandled dxf code 62 with value 256
+read None: [AcDbDetailViewStyle] Unhandled dxf code 40 with value 5
+read None: [AcDbDetailViewStyle] Unhandled dxf code 300 with value 
+read None: [AcDbDetailViewStyle] Unhandled dxf code 40 with value 0.36
+read None: [AcDbDetailViewStyle] Unhandled dxf code 280 with value 1
+read None: [AcDbDetailViewStyle] Unhandled dxf code 71 with value 2
+read None: [AcDbDetailViewStyle] Unhandled dxf code 340 with value 93
+read None: [AcDbDetailViewStyle] Unhandled dxf code 90 with value 25
+read None: [AcDbDetailViewStyle] Unhandled dxf code 62 with value 256
+read None: [AcDbDetailViewStyle] Unhandled dxf code 71 with value 3
+read None: [AcDbDetailViewStyle] Unhandled dxf code 340 with value 85
+read None: [AcDbDetailViewStyle] Unhandled dxf code 62 with value 256
+read None: [AcDbDetailViewStyle] Unhandled dxf code 40 with value 5
+read None: [AcDbDetailViewStyle] Unhandled dxf code 90 with value 0
+read None: [AcDbDetailViewStyle] Unhandled dxf code 40 with value 15
+read None: [AcDbDetailViewStyle] Unhandled dxf code 90 with value 1
+read None: [AcDbDetailViewStyle] Unhandled dxf code 300 with value %<\AcVar ViewDetailId>% (%<\AcVar ViewScale \f "%sn">%)
+read None: [AcDbDetailViewStyle] Unhandled dxf code 71 with value 4
+read None: [AcDbDetailViewStyle] Unhandled dxf code 340 with value 93
+read None: [AcDbDetailViewStyle] Unhandled dxf code 90 with value 25
+read None: [AcDbDetailViewStyle] Unhandled dxf code 62 with value 256
+read None: [AcDbDetailViewStyle] Unhandled dxf code 340 with value 93
+read None: [AcDbDetailViewStyle] Unhandled dxf code 90 with value 25
+read None: [AcDbDetailViewStyle] Unhandled dxf code 62 with value 256
+read None: [AcDbDetailViewStyle] Unhandled dxf code 280 with value 0
+read NotImplemented: NonGraphicalObject not supported read as an UnknownNonGraphicalObject: ACDBSECTIONVIEWSTYLE
+read Warning: [ACDBSECTIONVIEWSTYLE] Unidentified subclass AcDbModelDocViewStyle
+read None: [AcDbModelDocViewStyle] Unhandled dxf code 70 with value 0
+read None: [AcDbModelDocViewStyle] Unhandled dxf code 3 with value Metric50
+read None: [AcDbModelDocViewStyle] Unhandled dxf code 290 with value False
+read None: [AcDbModelDocViewStyle] Unhandled dxf code 300 with value Metric50
+read None: [AcDbModelDocViewStyle] Unhandled dxf code 90 with value 0
+read Warning: [ACDBSECTIONVIEWSTYLE] Unidentified subclass AcDbSectionViewStyle
+read None: [AcDbSectionViewStyle] Unhandled dxf code 70 with value 0
+read None: [AcDbSectionViewStyle] Unhandled dxf code 71 with value 0
+read None: [AcDbSectionViewStyle] Unhandled dxf code 90 with value 102
+read None: [AcDbSectionViewStyle] Unhandled dxf code 71 with value 1
+read None: [AcDbSectionViewStyle] Unhandled dxf code 340 with value 85
+read None: [AcDbSectionViewStyle] Unhandled dxf code 62 with value 256
+read None: [AcDbSectionViewStyle] Unhandled dxf code 40 with value 5
+read None: [AcDbSectionViewStyle] Unhandled dxf code 340 with value 0
+read None: [AcDbSectionViewStyle] Unhandled dxf code 340 with value 0
+read None: [AcDbSectionViewStyle] Unhandled dxf code 62 with value 256
+read None: [AcDbSectionViewStyle] Unhandled dxf code 40 with value 5
+read None: [AcDbSectionViewStyle] Unhandled dxf code 300 with value I, O, Q, S, X, Z
+read None: [AcDbSectionViewStyle] Unhandled dxf code 40 with value 10
+read None: [AcDbSectionViewStyle] Unhandled dxf code 90 with value 0
+read None: [AcDbSectionViewStyle] Unhandled dxf code 40 with value 2.5
+read None: [AcDbSectionViewStyle] Unhandled dxf code 90 with value 0
+read None: [AcDbSectionViewStyle] Unhandled dxf code 71 with value 2
+read None: [AcDbSectionViewStyle] Unhandled dxf code 340 with value 93
+read None: [AcDbSectionViewStyle] Unhandled dxf code 90 with value 25
+read None: [AcDbSectionViewStyle] Unhandled dxf code 62 with value 256
+read None: [AcDbSectionViewStyle] Unhandled dxf code 340 with value 93
+read None: [AcDbSectionViewStyle] Unhandled dxf code 90 with value 50
+read None: [AcDbSectionViewStyle] Unhandled dxf code 62 with value 256
+read None: [AcDbSectionViewStyle] Unhandled dxf code 40 with value 5
+read None: [AcDbSectionViewStyle] Unhandled dxf code 40 with value 2.5
+read None: [AcDbSectionViewStyle] Unhandled dxf code 40 with value 5
+read None: [AcDbSectionViewStyle] Unhandled dxf code 71 with value 3
+read None: [AcDbSectionViewStyle] Unhandled dxf code 340 with value 85
+read None: [AcDbSectionViewStyle] Unhandled dxf code 62 with value 256
+read None: [AcDbSectionViewStyle] Unhandled dxf code 40 with value 5
+read None: [AcDbSectionViewStyle] Unhandled dxf code 90 with value 0
+read None: [AcDbSectionViewStyle] Unhandled dxf code 40 with value 15
+read None: [AcDbSectionViewStyle] Unhandled dxf code 90 with value 1
+read None: [AcDbSectionViewStyle] Unhandled dxf code 300 with value %<\AcVar ViewSectionStartId>%-%<\AcVar ViewSectionEndId>% (%<\AcVar ViewScale \f "%sn">%)
+read None: [AcDbSectionViewStyle] Unhandled dxf code 71 with value 4
+read None: [AcDbSectionViewStyle] Unhandled dxf code 62 with value 256
+read None: [AcDbSectionViewStyle] Unhandled dxf code 62 with value 257
+read None: [AcDbSectionViewStyle] Unhandled dxf code 300 with value ANSI31
+read None: [AcDbSectionViewStyle] Unhandled dxf code 40 with value 1
+read None: [AcDbSectionViewStyle] Unhandled dxf code 90 with value 0
+read None: [AcDbSectionViewStyle] Unhandled dxf code 290 with value False
+read None: [AcDbSectionViewStyle] Unhandled dxf code 290 with value False
+read None: [AcDbSectionViewStyle] Unhandled dxf code 90 with value 6
+read None: [AcDbSectionViewStyle] Unhandled dxf code 40 with value 0
+read None: [AcDbSectionViewStyle] Unhandled dxf code 40 with value 1.570796326794896
+read None: [AcDbSectionViewStyle] Unhandled dxf code 40 with value 0.2617993877991494
+read None: [AcDbSectionViewStyle] Unhandled dxf code 40 with value 1.308996938995747
+read None: [AcDbSectionViewStyle] Unhandled dxf code 40 with value -0.2617993877991494
+read None: [AcDbSectionViewStyle] Unhandled dxf code 40 with value 1.832595714594045
+read NotImplemented: NonGraphicalObject not supported read as an UnknownNonGraphicalObject: ACSH_BOX_CLASS
+read Warning: [ACSH_BOX_CLASS] Unidentified subclass AcDbEvalExpr
+read None: [AcDbEvalExpr] Unhandled dxf code 90 with value 1
+read None: [AcDbEvalExpr] Unhandled dxf code 98 with value 33
+read None: [AcDbEvalExpr] Unhandled dxf code 99 with value 174
+read Warning: [ACSH_BOX_CLASS] Unidentified subclass AcDbShHistoryNode
+read None: [AcDbShHistoryNode] Unhandled dxf code 90 with value 33
+read None: [AcDbShHistoryNode] Unhandled dxf code 91 with value 174
+read None: [AcDbShHistoryNode] Unhandled dxf code 40 with value 1
+read None: [AcDbShHistoryNode] Unhandled dxf code 41 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 42 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 43 with value 24.25
+read None: [AcDbShHistoryNode] Unhandled dxf code 44 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 45 with value 1
+read None: [AcDbShHistoryNode] Unhandled dxf code 46 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 47 with value 49.29999999999999
+read None: [AcDbShHistoryNode] Unhandled dxf code 48 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 49 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 50 with value 57.29577951308232
+read None: [AcDbShHistoryNode] Unhandled dxf code 51 with value 323.7211542489151
+read None: [AcDbShHistoryNode] Unhandled dxf code 52 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 53 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 54 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 55 with value 57.29577951308232
+read None: [AcDbShHistoryNode] Unhandled dxf code 62 with value 256
+read None: [AcDbShHistoryNode] Unhandled dxf code 92 with value 1
+read None: [AcDbShHistoryNode] Unhandled dxf code 347 with value 17
+read Warning: [ACSH_BOX_CLASS] Unidentified subclass AcDbShPrimitive
+read Warning: [ACSH_BOX_CLASS] Unidentified subclass AcDbShBox
+read None: [AcDbShBox] Unhandled dxf code 90 with value 33
+read None: [AcDbShBox] Unhandled dxf code 91 with value 174
+read None: [AcDbShBox] Unhandled dxf code 40 with value 23.7
+read None: [AcDbShBox] Unhandled dxf code 41 with value 15.4
+read None: [AcDbShBox] Unhandled dxf code 42 with value 11.3
+read NotImplemented: NonGraphicalObject not supported read as an UnknownNonGraphicalObject: ACSH_CYLINDER_CLASS
+read Warning: [ACSH_CYLINDER_CLASS] Unidentified subclass AcDbEvalExpr
+read None: [AcDbEvalExpr] Unhandled dxf code 90 with value 1
+read None: [AcDbEvalExpr] Unhandled dxf code 98 with value 33
+read None: [AcDbEvalExpr] Unhandled dxf code 99 with value 174
+read Warning: [ACSH_CYLINDER_CLASS] Unidentified subclass AcDbShHistoryNode
+read None: [AcDbShHistoryNode] Unhandled dxf code 90 with value 33
+read None: [AcDbShHistoryNode] Unhandled dxf code 91 with value 174
+read None: [AcDbShHistoryNode] Unhandled dxf code 40 with value 1
+read None: [AcDbShHistoryNode] Unhandled dxf code 41 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 42 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 43 with value 52.7
+read None: [AcDbShHistoryNode] Unhandled dxf code 44 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 45 with value 1
+read None: [AcDbShHistoryNode] Unhandled dxf code 46 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 47 with value 49.29999999999999
+read None: [AcDbShHistoryNode] Unhandled dxf code 48 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 49 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 50 with value 57.29577951308232
+read None: [AcDbShHistoryNode] Unhandled dxf code 51 with value 534.2831439594927
+read None: [AcDbShHistoryNode] Unhandled dxf code 52 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 53 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 54 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 55 with value 57.29577951308232
+read None: [AcDbShHistoryNode] Unhandled dxf code 62 with value 256
+read None: [AcDbShHistoryNode] Unhandled dxf code 92 with value 2
+read None: [AcDbShHistoryNode] Unhandled dxf code 347 with value 17
+read Warning: [ACSH_CYLINDER_CLASS] Unidentified subclass AcDbShPrimitive
+read Warning: [ACSH_CYLINDER_CLASS] Unidentified subclass AcDbShCylinder
+read None: [AcDbShCylinder] Unhandled dxf code 90 with value 33
+read None: [AcDbShCylinder] Unhandled dxf code 91 with value 174
+read None: [AcDbShCylinder] Unhandled dxf code 40 with value 18.65
+read None: [AcDbShCylinder] Unhandled dxf code 41 with value 7.15
+read None: [AcDbShCylinder] Unhandled dxf code 42 with value 7.15
+read None: [AcDbShCylinder] Unhandled dxf code 43 with value 7.15
+read NotImplemented: NonGraphicalObject not supported read as an UnknownNonGraphicalObject: ACSH_SPHERE_CLASS
+read Warning: [ACSH_SPHERE_CLASS] Unidentified subclass AcDbEvalExpr
+read None: [AcDbEvalExpr] Unhandled dxf code 90 with value 1
+read None: [AcDbEvalExpr] Unhandled dxf code 98 with value 33
+read None: [AcDbEvalExpr] Unhandled dxf code 99 with value 174
+read Warning: [ACSH_SPHERE_CLASS] Unidentified subclass AcDbShHistoryNode
+read None: [AcDbShHistoryNode] Unhandled dxf code 90 with value 33
+read None: [AcDbShHistoryNode] Unhandled dxf code 91 with value 174
+read None: [AcDbShHistoryNode] Unhandled dxf code 40 with value 1
+read None: [AcDbShHistoryNode] Unhandled dxf code 41 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 42 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 43 with value 73.9
+read None: [AcDbShHistoryNode] Unhandled dxf code 44 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 45 with value 1
+read None: [AcDbShHistoryNode] Unhandled dxf code 46 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 47 with value 49.6
+read None: [AcDbShHistoryNode] Unhandled dxf code 48 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 49 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 50 with value 57.29577951308232
+read None: [AcDbShHistoryNode] Unhandled dxf code 51 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 52 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 53 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 54 with value 0
+read None: [AcDbShHistoryNode] Unhandled dxf code 55 with value 57.29577951308232
+read None: [AcDbShHistoryNode] Unhandled dxf code 62 with value 256
+read None: [AcDbShHistoryNode] Unhandled dxf code 92 with value 3
+read None: [AcDbShHistoryNode] Unhandled dxf code 347 with value 17
+read Warning: [ACSH_SPHERE_CLASS] Unidentified subclass AcDbShPrimitive
+read Warning: [ACSH_SPHERE_CLASS] Unidentified subclass AcDbShSphere
+read None: [AcDbShSphere] Unhandled dxf code 90 with value 33
+read None: [AcDbShSphere] Unhandled dxf code 91 with value 174
+read None: [AcDbShSphere] Unhandled dxf code 40 with value 8.45
+read NotImplemented: NonGraphicalObject not supported read as an UnknownNonGraphicalObject: ACSH_CONE_CLASS
+read Warning: [ACSH_CONE_CLASS] Unidentified subclass AcDbEvalExpr
+read None: [AcDbEvalExpr] Unhandled dxf code 90 with value 1
+read None: [AcDbEvalExpr] Unhandled dxf code 98 with value 33
+read None: [AcDbEvalExpr] Unhandled dxf code 99 with value 174
+... 494 more lines

@@ -1,0 +1,22 @@
+{
+ "writer": "acadsharp",
+ "source": "dwg",
+ "case": "dwg-blocchi",
+ "version": "AC1027",
+ "read_ms": 242,
+ "write_ms": 78,
+ "messages": {
+  "read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1,
+  "read Warning: Unlisted object with DXF name ACDBSECTIONVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1
+ },
+ "exit": 0,
+ "ms": 411,
+ "bytes": 17389,
+ "sha256": "5b7451e242f0564ba82d53c3da0289192bca7672816a6f26d0a28f640a7c2c3b",
+ "magic": "AC1027",
+ "path": "scrittura/dwg/acadsharp/da-dwg/dwg-blocchi-AC1027.dwg",
+ "reread": {
+  "acadsharp": null,
+  "libredwg": null
+ }
+}

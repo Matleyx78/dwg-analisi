@@ -1,0 +1,10 @@
+--- stderr
+Warning: Object handle not found 31/0x1F in 368 objects of max 0x38D handles
+Warning: Object handle not found 31/0x1F in 368 objects of max 0x38D handles
+Warning: 
+Object LARGE_RADIAL_DIMENSION unsupported
+Warning: Unstable Class entity 511 LARGE_RADIAL_DIMENSION (0x401) 386/141
+
+--- stdout
+Reading DXF file <dati>/dwg-quote-2018.dxf
+Writing DWG file <risultati>/scrittura/dwg/libredwg/da-dxf/dwg-quote-2018.dwg as r2018

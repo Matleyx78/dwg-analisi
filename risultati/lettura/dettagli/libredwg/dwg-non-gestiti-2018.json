@@ -4,7 +4,7 @@
  "version": "2018",
  "run": {
   "exit": 0,
-  "ms": 8,
+  "ms": 7,
   "messages": {
    "Warning: Unknown Class object # TABLECONTENT (#)": 1,
    "Warning: AcDs schdat segment yet unhandled": 1,
@@ -2522,7 +2522,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 13,
+  "ms": 16,
   "messages": {
    "Warning: Skipped TABLECONTENT DXF code # (AcDbLinkedTableData)": 1703,
    "Warning: Skipped TABLECONTENT DXF code # (AcDbFormattedTableData)": 10,
@@ -2630,14 +2630,14 @@
      }
     ],
     "codes": {
-     "94:count": 1,
      "300:different": 1,
-     "93:count": 1,
-     "1:count": 1,
+     "94:count": 1,
      "310:different": 1,
      "360:different": 1,
+     "93:count": 1,
      "93:different": 1,
-     "1:different": 1
+     "1:different": 1,
+     "1:count": 1
     }
    },
    "ACDBDETAILVIEWSTYLE": {
@@ -2893,13 +2893,13 @@
     ],
     "codes": {
      "70:count": 2,
-     "49:extra": 2,
      "289:extra": 2,
-     "42:extra": 1,
-     "272:extra": 1,
+     "49:extra": 2,
+     "274:extra": 1,
      "44:extra": 1,
+     "171:extra": 1,
      "50:extra": 1,
-     "274:extra": 1
+     "140:extra": 1
     }
    },
    "ENDBLK": {
@@ -2982,8 +2982,8 @@
      }
     ],
     "codes": {
-     "40:different": 1,
-     "41:different": 1
+     "41:different": 1,
+     "40:different": 1
     }
    },
    "LINE": {
@@ -3374,14 +3374,14 @@
      }
     ],
     "codes": {
-     "42:extra": 12,
+     "70:extra": 12,
+     "71:count": 12,
      "40:count": 12,
+     "101:extra": 12,
      "30:count": 12,
      "41:count": 12,
-     "70:extra": 12,
      "20:count": 12,
-     "10:count": 12,
-     "101:extra": 12
+     "43:extra": 12
     }
    },
    "MULTILEADER": {
@@ -3567,14 +3567,14 @@
      }
     ],
     "codes": {
-     "40:count": 1,
-     "62:count": 1,
      "92:extra": 1,
-     "301:extra": 1,
+     "144:extra": 1,
      "340:extra": 1,
-     "140:count": 1,
-     "300:extra": 1,
-     "94:extra": 1
+     "171:extra": 1,
+     "301:extra": 1,
+     "40:different": 1,
+     "62:different": 1,
+     "140:count": 1
     }
    },
    "TEXT": {
@@ -3708,8 +3708,8 @@
      }
     ],
     "codes": {
-     "91:different": 1,
      "24:count": 1,
+     "91:different": 1,
      "14:count": 1
     }
    },
