@@ -306,7 +306,7 @@ def mark_not_in_dwg(results, statuses):
                 cov["totals"]["not_in_dwg"] = cov["totals"].get("not_in_dwg", 0) + 1
                 st = statuses.get((r["library"], case, ver), {})
                 dwg = r.get("dwg")
-                if dwg and st.get(h) in ("missing", "ok"):
+                if dwg and st.get(h) in ("missing", "ok", "extra"):
                     old = st[h]
                     st[h] = "not_in_dwg"
                     row = dwg["by_type"].setdefault(t, {})

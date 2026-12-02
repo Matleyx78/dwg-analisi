@@ -295,10 +295,11 @@ def attribute(ref: Dxf, cand: Dxf, main: dict, control: dict | None):
     the DWG reader.
 
     Returns a JSON-ready summary and the verdict of every handle: 'ok' (no
-    issue from the DWG), 'dwg' (some) or 'missing' (only the DWG path lost
-    the object)."""
+    issue from the DWG), 'extra' (from the DWG only codes that AutoCAD does
+    not write, or numbers within 1e-6), 'dwg' (other issues) or 'missing'
+    (only the DWG path lost the object)."""
     verdicts = {}
-    by_type = defaultdict(lambda: {"autocad": 0, "ok": 0, "dwg": 0,
+    by_type = defaultdict(lambda: {"autocad": 0, "ok": 0, "extra": 0, "dwg": 0,
                                    "missing": 0, "codes": Counter(),
                                    "examples": []})
     for handle, (otype, _section, tags) in ref.objects.items():
@@ -316,11 +317,13 @@ def attribute(ref: Dxf, cand: Dxf, main: dict, control: dict | None):
             verdict = "ok"
         elif status == "missing":
             verdict = "missing"
+        elif all(kind in ("extra", "close") for _, kind in own):
+            verdict = "extra"
         else:
             verdict = "dwg"
         verdicts[handle] = verdict
         row[verdict] += 1
-        if verdict != "dwg":
+        if verdict not in ("dwg", "extra"):
             continue
         for code, kind in own:
             row["codes"][f"{code}:{kind}"] += 1
@@ -334,7 +337,7 @@ def attribute(ref: Dxf, cand: Dxf, main: dict, control: dict | None):
             row["examples"].append({"handle": handle, "issues": issues[:12]})
     totals = Counter()
     for row in by_type.values():
-        for key in ("autocad", "ok", "dwg", "missing"):
+        for key in ("autocad", "ok", "extra", "dwg", "missing"):
             totals[key] += row[key]
     summary = {
         "control": control is not None,
