@@ -17,9 +17,9 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 390,
+    "ms": 396,
     "version": "AC1027",
-    "read_ms": 237,
+    "read_ms": 233,
     "dxf_ms": 73
    },
    "messages": {

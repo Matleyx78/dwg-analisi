@@ -20,8 +20,8 @@
     "exit": 0,
     "ms": 394,
     "version": "AC1024",
-    "read_ms": 229,
-    "dxf_ms": 71
+    "read_ms": 230,
+    "dxf_ms": 72
    },
    "messages": {
     "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,

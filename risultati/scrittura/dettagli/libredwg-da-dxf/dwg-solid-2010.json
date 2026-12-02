@@ -17,9 +17,9 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 360,
+    "ms": 352,
     "version": "AC1024",
-    "read_ms": 202,
+    "read_ms": 187,
     "dxf_ms": 69
    },
    "messages": {
@@ -505,7 +505,7 @@
    "reader": "libredwg",
    "run": {
     "exit": 0,
-    "ms": 6,
+    "ms": 7,
     "dwgread_exit": 0
    },
    "messages": {},

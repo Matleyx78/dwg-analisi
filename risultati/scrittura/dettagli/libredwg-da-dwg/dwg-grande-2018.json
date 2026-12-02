@@ -14,7 +14,7 @@
   "Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-grande-#.dwg": 1
  },
  "exit": 0,
- "ms": 598,
+ "ms": 644,
  "bytes": 1953206,
  "sha256": "6af22fbc7d2c57e0be0f2df1c4ef7a9497dcc7c952b6b2d5300acca676dfdcc8",
  "magic": "AC1032",
@@ -24,10 +24,10 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 416,
+    "ms": 425,
     "version": "AC1032",
-    "read_ms": 266,
-    "dxf_ms": 61
+    "read_ms": 272,
+    "dxf_ms": 55
    },
    "messages": {
     "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
@@ -326,7 +326,7 @@
    "reader": "libredwg",
    "run": {
     "exit": 0,
-    "ms": 169,
+    "ms": 182,
     "dwgread_exit": 0
    },
    "messages": {

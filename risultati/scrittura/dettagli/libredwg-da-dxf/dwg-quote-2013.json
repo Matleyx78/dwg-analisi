@@ -9,7 +9,7 @@
   "Warning: Unstable Class entity # LARGE_RADIAL_DIMENSION (#) #/#": 1
  },
  "exit": 0,
- "ms": 13,
+ "ms": 10,
  "bytes": 32985,
  "sha256": "0e5ae0e969e27d01d9d92799dc1a62e5c37d857d8d0a5234e6f4f5520b22d8ac",
  "magic": "AC1027",
@@ -19,10 +19,10 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 410,
+    "ms": 352,
     "version": "AC1027",
-    "read_ms": 220,
-    "dxf_ms": 101
+    "read_ms": 201,
+    "dxf_ms": 67
    },
    "messages": {
     "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,

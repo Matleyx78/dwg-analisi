@@ -17,7 +17,7 @@
   "Warning: Unstable Class object # TABLECONTENT (#) #/#": 1
  },
  "exit": 0,
- "ms": 15,
+ "ms": 21,
  "bytes": 20145,
  "sha256": "5f559c16e3c5ea928cfd7a10d5e332fac30768bb5ac3a21388946923188dacdf",
  "magic": "AC1027",
@@ -27,11 +27,11 @@
    "reader": "acadsharp",
    "run": {
     "exit": 1,
-    "ms": 382,
+    "ms": 401,
     "dxf_exception": "InvalidOperationException: Cannot calculate the angle between two vectors, if one is zero.",
     "version": "AC1027",
-    "read_ms": 247,
-    "dxf_ms": 64
+    "read_ms": 258,
+    "dxf_ms": 62
    },
    "messages": {
     "read Warning: Field # not found for FieldList #": 4,

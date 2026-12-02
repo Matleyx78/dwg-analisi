@@ -4,10 +4,10 @@
  "version": "2010",
  "run": {
   "exit": 0,
-  "ms": 428,
+  "ms": 565,
   "version": "AC1024",
-  "read_ms": 218,
-  "dxf_ms": 120,
+  "read_ms": 369,
+  "dxf_ms": 97,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.DimensionAssociation": 13,
@@ -3845,7 +3845,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.281579236"
+     "2461377.284966852"
     ]
    ],
    "$TDUPDATE": [
@@ -3861,7 +3861,7 @@
      40,
      "different",
      "2461374.765254630",
-     "2461377.281579236"
+     "2461377.284966852"
     ]
    ],
    "$HANDSEED": [
@@ -3916,7 +3916,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 402
+  "ms": 405
  },
  "control": {
   "totals": {
@@ -4260,9 +4260,9 @@
     ],
     "codes": {
      "6:missing": 3,
+     "360:extra": 1,
      "102:count": 1,
-     "102:different": 1,
-     "360:extra": 1
+     "102:different": 1
     }
    },
    "LINE": {

@@ -8,7 +8,7 @@
   "Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-solid-#.dwg": 1
  },
  "exit": 0,
- "ms": 17,
+ "ms": 12,
  "bytes": 61513,
  "sha256": "8b8a31901a3a6baccc2cf620e122239f71d1fe622a16b7670aa6e6b4a1c25d49",
  "magic": "AC1024",
@@ -18,10 +18,10 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 395,
+    "ms": 373,
     "version": "AC1024",
-    "read_ms": 217,
-    "dxf_ms": 83
+    "read_ms": 206,
+    "dxf_ms": 78
    },
    "messages": {
     "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,

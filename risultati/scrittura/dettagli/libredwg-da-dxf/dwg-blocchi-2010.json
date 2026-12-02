@@ -7,7 +7,7 @@
   "Warning: Object handle not found #/# in # objects of max # handles": 2
  },
  "exit": 0,
- "ms": 9,
+ "ms": 10,
  "bytes": 20385,
  "sha256": "e7469face86ebe2e924ddfce8908f2b2eb1bce63992583c43a11fbee8e0bd67d",
  "magic": "AC1024",
@@ -17,9 +17,9 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 374,
+    "ms": 359,
     "version": "AC1024",
-    "read_ms": 207,
+    "read_ms": 199,
     "dxf_ms": 68
    },
    "messages": {

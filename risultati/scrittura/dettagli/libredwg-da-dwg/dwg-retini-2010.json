@@ -8,7 +8,7 @@
   "Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-retini-#.dwg": 1
  },
  "exit": 0,
- "ms": 13,
+ "ms": 12,
  "bytes": 69545,
  "sha256": "566298e916062b0783f875cf2a22e12fc234a5c8c209be81deabc4cfc55d4c47",
  "magic": "AC1024",
@@ -18,10 +18,10 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 398,
+    "ms": 392,
     "version": "AC1024",
-    "read_ms": 220,
-    "dxf_ms": 88
+    "read_ms": 206,
+    "dxf_ms": 91
    },
    "messages": {
     "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,

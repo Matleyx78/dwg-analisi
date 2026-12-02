@@ -8,7 +8,7 @@
   "Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-quote-z-#.dwg": 1
  },
  "exit": 0,
- "ms": 11,
+ "ms": 16,
  "bytes": 60457,
  "sha256": "1704c75db5af11eb9bd77ce513e92da2ce08a6710362047118507597163d7af3",
  "magic": "AC1024",
@@ -18,10 +18,10 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 418,
+    "ms": 366,
     "version": "AC1024",
-    "read_ms": 226,
-    "dxf_ms": 84
+    "read_ms": 217,
+    "dxf_ms": 78
    },
    "messages": {
     "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,

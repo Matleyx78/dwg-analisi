@@ -8,7 +8,7 @@
   "ERROR: Invalid entities #": 1
  },
  "exit": 0,
- "ms": 822,
+ "ms": 841,
  "bytes": 1966710,
  "sha256": "9017fcc68a355f9cebf4bda1f864aa0809eab8f3481ed9d71547491d8bb9f318",
  "magic": "AC1032",
@@ -18,10 +18,10 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 443,
+    "ms": 412,
     "version": "AC1032",
-    "read_ms": 273,
-    "dxf_ms": 65
+    "read_ms": 257,
+    "dxf_ms": 59
    },
    "messages": {
     "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
@@ -444,7 +444,7 @@
    "reader": "libredwg",
    "run": {
     "exit": 0,
-    "ms": 194,
+    "ms": 202,
     "dwgread_exit": 0
    },
    "messages": {

@@ -7,7 +7,7 @@
   "Warning: Object handle not found #/# in # objects of max # handles": 2
  },
  "exit": 0,
- "ms": 7,
+ "ms": 8,
  "bytes": 19153,
  "sha256": "8b1125dfb1f178e28d07bcc8f2618b17268abbe0b5ecc27ba8f2120085fea922",
  "magic": "AC1027",
@@ -17,10 +17,10 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 398,
+    "ms": 394,
     "version": "AC1027",
-    "read_ms": 239,
-    "dxf_ms": 69
+    "read_ms": 232,
+    "dxf_ms": 74
    },
    "messages": {
     "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
@@ -619,7 +619,7 @@
    "reader": "libredwg",
    "run": {
     "exit": 0,
-    "ms": 8,
+    "ms": 5,
     "dwgread_exit": 0
    },
    "messages": {

@@ -11,7 +11,7 @@
   "Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-non-gestiti-#.dwg": 1
  },
  "exit": 0,
- "ms": 9,
+ "ms": 18,
  "bytes": 28921,
  "sha256": "38900e639d090d6f2527f4e369fb76302be3414a3204996b7fb3d3c112376dee",
  "magic": "AC1027",
@@ -21,10 +21,10 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 423,
+    "ms": 434,
     "version": "AC1027",
-    "read_ms": 246,
-    "dxf_ms": 85
+    "read_ms": 265,
+    "dxf_ms": 78
    },
    "messages": {
     "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
@@ -483,7 +483,7 @@
    "reader": "libredwg",
    "run": {
     "exit": 0,
-    "ms": 8,
+    "ms": 7,
     "dwgread_exit": 0
    },
    "messages": {

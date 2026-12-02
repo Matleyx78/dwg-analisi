@@ -4,7 +4,7 @@
  "version": "2000",
  "run": {
   "exit": 0,
-  "ms": 15,
+  "ms": 17,
   "messages": {},
   "dwgread_exit": 0
  },
@@ -2312,9 +2312,9 @@
      }
     ],
     "codes": {
-     "1001:extra": 2,
      "1005:extra": 2,
-     "1000:extra": 2
+     "1000:extra": 2,
+     "1001:extra": 2
     }
    },
    "BLOCK": {
@@ -2395,9 +2395,9 @@
      }
     ],
     "codes": {
-     "1001:extra": 3,
      "1005:extra": 3,
-     "1000:extra": 3
+     "1000:extra": 3,
+     "1001:extra": 3
     }
    },
    "BLOCK_RECORD": {
@@ -2474,9 +2474,9 @@
      }
     ],
     "codes": {
-     "1001:extra": 2,
      "1005:extra": 2,
-     "1000:extra": 2
+     "1000:extra": 2,
+     "1001:extra": 2
     }
    },
    "DICTIONARY": {
@@ -2655,13 +2655,13 @@
     ],
     "codes": {
      "289:extra": 2,
-     "274:extra": 1,
-     "171:extra": 1,
      "44:extra": 1,
      "140:extra": 1,
      "271:extra": 1,
      "141:extra": 1,
-     "147:extra": 1
+     "147:extra": 1,
+     "41:extra": 1,
+     "278:extra": 1
     }
    },
    "ENDBLK": {
@@ -2742,9 +2742,9 @@
      }
     ],
     "codes": {
-     "1001:extra": 3,
      "1005:extra": 3,
-     "1000:extra": 3
+     "1000:extra": 3,
+     "1001:extra": 3
     }
    },
    "LAYER": {
@@ -2912,11 +2912,11 @@
      }
     ],
     "codes": {
-     "1001:extra": 3,
      "1005:extra": 3,
      "1000:extra": 3,
-     "1070:extra": 1,
-     "1071:extra": 1
+     "1001:extra": 3,
+     "1071:extra": 1,
+     "1070:extra": 1
     }
    },
    "LTYPE": {
@@ -2983,9 +2983,9 @@
      }
     ],
     "codes": {
-     "1001:extra": 2,
      "1005:extra": 2,
-     "1000:extra": 2
+     "1000:extra": 2,
+     "1001:extra": 2
     }
    },
    "MATERIAL": {
@@ -3141,9 +3141,9 @@
      }
     ],
     "codes": {
-     "1001:extra": 1,
      "1005:extra": 1,
-     "1000:extra": 1
+     "1000:extra": 1,
+     "1001:extra": 1
     }
    },
    "VISUALSTYLE": {

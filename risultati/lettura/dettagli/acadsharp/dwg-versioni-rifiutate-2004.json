@@ -4,10 +4,10 @@
  "version": "2004",
  "run": {
   "exit": 0,
-  "ms": 402,
+  "ms": 386,
   "version": "AC1018",
-  "read_ms": 220,
-  "dxf_ms": 85,
+  "read_ms": 213,
+  "dxf_ms": 80,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1,
@@ -349,7 +349,7 @@
    "1AB"
   ]
  },
- "dxf_bytes": 104977,
+ "dxf_bytes": 104979,
  "compare": {
   "loader": [
    "ezdxf",
@@ -2445,7 +2445,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.281674942"
+     "2461377.2850615163"
     ]
    ],
    "$TDUPDATE": [
@@ -2461,7 +2461,7 @@
      40,
      "close",
      "2461374.910497685",
-     "2461377.281674942"
+     "2461377.2850615163"
     ]
    ],
    "$TDINDWG": [
@@ -2546,7 +2546,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 411
+  "ms": 345
  },
  "control": {
   "totals": {
@@ -2942,9 +2942,9 @@
     ],
     "codes": {
      "6:missing": 3,
+     "360:extra": 1,
      "102:count": 1,
-     "102:different": 1,
-     "360:extra": 1
+     "102:different": 1
     }
    },
    "LINE": {

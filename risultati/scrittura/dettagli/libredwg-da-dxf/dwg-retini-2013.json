@@ -8,7 +8,7 @@
   "Warning: HATCH.num_seeds # but seeds NULL; force #": 1
  },
  "exit": 0,
- "ms": 8,
+ "ms": 15,
  "bytes": 19857,
  "sha256": "a103314ba8e913119890397e5accfe0a021b1e607b8cf3ea8f6ec47f100a0269",
  "magic": "AC1027",
@@ -18,10 +18,10 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 419,
+    "ms": 409,
     "version": "AC1027",
-    "read_ms": 228,
-    "dxf_ms": 93
+    "read_ms": 241,
+    "dxf_ms": 73
    },
    "messages": {
     "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,

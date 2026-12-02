@@ -8,7 +8,7 @@
   "ERROR: Invalid entities #": 1
  },
  "exit": 0,
- "ms": 880,
+ "ms": 893,
  "bytes": 1944390,
  "sha256": "dbd5461545fb50ac8b68e306acdcf4b6ed5edc2da6c6a0c3708e8c7a3d9b2206",
  "magic": "AC1024",
@@ -18,9 +18,9 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 436,
+    "ms": 392,
     "version": "AC1024",
-    "read_ms": 287,
+    "read_ms": 251,
     "dxf_ms": 60
    },
    "messages": {
@@ -482,7 +482,7 @@
    "reader": "libredwg",
    "run": {
     "exit": 0,
-    "ms": 188,
+    "ms": 194,
     "dwgread_exit": 0
    },
    "messages": {

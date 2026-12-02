@@ -4,10 +4,10 @@
  "version": "2000",
  "run": {
   "exit": 0,
-  "ms": 390,
+  "ms": 398,
   "version": "AC1015",
-  "read_ms": 198,
-  "dxf_ms": 80,
+  "read_ms": 215,
+  "dxf_ms": 74,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1,
@@ -2670,7 +2670,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.281567535"
+     "2461377.284953125"
     ]
    ],
    "$TDUPDATE": [
@@ -2686,7 +2686,7 @@
      40,
      "close",
      "2461374.910474537",
-     "2461377.281567535"
+     "2461377.284953125"
     ]
    ],
    "$TDINDWG": [
@@ -2754,7 +2754,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 393
+  "ms": 410
  },
  "control": {
   "totals": {
@@ -2944,9 +2944,9 @@
      }
     ],
     "codes": {
-     "1001:extra": 2,
      "1005:extra": 2,
-     "1000:extra": 2
+     "1000:extra": 2,
+     "1001:extra": 2
     }
    },
    "BLOCK": {
@@ -3068,9 +3068,9 @@
      }
     ],
     "codes": {
-     "1001:extra": 2,
      "1005:extra": 2,
-     "1000:extra": 2
+     "1000:extra": 2,
+     "1001:extra": 2
     }
    },
    "DICTIONARY": {
@@ -3340,11 +3340,11 @@
      }
     ],
     "codes": {
-     "1001:extra": 3,
      "1005:extra": 3,
      "1000:extra": 3,
-     "1070:extra": 1,
-     "1071:extra": 1
+     "1001:extra": 3,
+     "1071:extra": 1,
+     "1070:extra": 1
     }
    },
    "LTYPE": {
@@ -3469,9 +3469,9 @@
      }
     ],
     "codes": {
-     "1001:extra": 2,
      "1005:extra": 2,
-     "1000:extra": 2
+     "1000:extra": 2,
+     "1001:extra": 2
     }
    },
    "MATERIAL": {
@@ -3638,9 +3638,9 @@
      }
     ],
     "codes": {
-     "1001:extra": 1,
      "1005:extra": 1,
-     "1000:extra": 1
+     "1000:extra": 1,
+     "1001:extra": 1
     }
    },
    "VISUALSTYLE": {

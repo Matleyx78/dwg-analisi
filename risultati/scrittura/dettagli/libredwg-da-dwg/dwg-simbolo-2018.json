@@ -11,7 +11,7 @@
   "Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-simbolo-#.dwg": 1
  },
  "exit": 0,
- "ms": 7,
+ "ms": 6,
  "bytes": 18225,
  "sha256": "1648f234c13316e03eced22196dc9b7acbea3f557d42c8fac175c50f14e4b305",
  "magic": "AC1032",
@@ -21,10 +21,10 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 401,
+    "ms": 409,
     "version": "AC1032",
-    "read_ms": 235,
-    "dxf_ms": 69
+    "read_ms": 234,
+    "dxf_ms": 81
    },
    "messages": {
     "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,

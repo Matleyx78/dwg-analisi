@@ -10,7 +10,7 @@
   "Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-xref-#.dwg": 1
  },
  "exit": 0,
- "ms": 6,
+ "ms": 9,
  "bytes": 18929,
  "sha256": "464747bb93a7576404dbbc0a73b4844ef76e72939923da5a887d1e6a129fd78d",
  "magic": "AC1032",
@@ -20,9 +20,9 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 410,
+    "ms": 416,
     "version": "AC1032",
-    "read_ms": 230,
+    "read_ms": 231,
     "dxf_ms": 87
    },
    "messages": {
@@ -318,7 +318,7 @@
    "reader": "libredwg",
    "run": {
     "exit": 0,
-    "ms": 5,
+    "ms": 6,
     "dwgread_exit": 0
    },
    "messages": {

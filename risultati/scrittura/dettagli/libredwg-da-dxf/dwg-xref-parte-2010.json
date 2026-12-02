@@ -17,10 +17,10 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 405,
+    "ms": 358,
     "version": "AC1024",
-    "read_ms": 244,
-    "dxf_ms": 66
+    "read_ms": 195,
+    "dxf_ms": 69
    },
    "messages": {
     "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,

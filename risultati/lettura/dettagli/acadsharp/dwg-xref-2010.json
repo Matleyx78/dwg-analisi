@@ -4,10 +4,10 @@
  "version": "2010",
  "run": {
   "exit": 0,
-  "ms": 415,
+  "ms": 387,
   "version": "AC1024",
-  "read_ms": 228,
-  "dxf_ms": 86,
+  "read_ms": 219,
+  "dxf_ms": 75,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "dxf Warning: ACadSharp.Tables.LineType with name dwg-xref-parte-#|CENTER is not valid for version #.": 2,
@@ -316,7 +316,7 @@
    "FD"
   ]
  },
- "dxf_bytes": 100717,
+ "dxf_bytes": 100715,
  "compare": {
   "loader": [
    "ezdxf",
@@ -2041,7 +2041,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.2816291437"
+     "2461377.285017581"
     ]
    ],
    "$TDUPDATE": [
@@ -2057,7 +2057,7 @@
      40,
      "close",
      "2461375.182245371",
-     "2461377.2816291437"
+     "2461377.285017581"
     ]
    ],
    "$HANDSEED": [
@@ -2112,7 +2112,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 375
+  "ms": 354
  },
  "control": {
   "totals": {
@@ -2414,9 +2414,9 @@
     ],
     "codes": {
      "6:missing": 3,
+     "360:extra": 1,
      "102:count": 1,
-     "102:different": 1,
-     "360:extra": 1
+     "102:different": 1
     }
    },
    "LTYPE": {

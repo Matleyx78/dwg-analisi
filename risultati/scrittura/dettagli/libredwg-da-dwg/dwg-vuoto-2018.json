@@ -10,7 +10,7 @@
   "Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-vuoto-#.dwg": 1
  },
  "exit": 0,
- "ms": 7,
+ "ms": 11,
  "bytes": 16113,
  "sha256": "d18bd9a9774b55c8b7bf493a2956e22e5b9defce0d20a7522cf6d59444a4c6f8",
  "magic": "AC1032",
@@ -20,10 +20,10 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 305,
+    "ms": 361,
     "version": "AC1032",
-    "read_ms": 200,
-    "dxf_ms": 42
+    "read_ms": 213,
+    "dxf_ms": 65
    },
    "messages": {
     "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,

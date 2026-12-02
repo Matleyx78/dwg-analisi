@@ -8,7 +8,7 @@
   "Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-entita-base-#.dwg": 1
  },
  "exit": 0,
- "ms": 12,
+ "ms": 11,
  "bytes": 61673,
  "sha256": "d40746cc52190b9601490447001c0dd05bcf6460bea264c5f4f1772ff64c9491",
  "magic": "AC1024",
@@ -18,10 +18,10 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 391,
+    "ms": 382,
     "version": "AC1024",
-    "read_ms": 222,
-    "dxf_ms": 84
+    "read_ms": 200,
+    "dxf_ms": 83
    },
    "messages": {
     "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,

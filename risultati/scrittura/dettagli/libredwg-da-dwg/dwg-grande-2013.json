@@ -13,7 +13,7 @@
   "Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-grande-#.dwg": 1
  },
  "exit": 0,
- "ms": 618,
+ "ms": 598,
  "bytes": 1953430,
  "sha256": "1db8ca2b2489ae1ef76fc698854ff6173a450fee18ca22add704778f81774815",
  "magic": "AC1027",
@@ -23,9 +23,9 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 418,
+    "ms": 410,
     "version": "AC1027",
-    "read_ms": 264,
+    "read_ms": 258,
     "dxf_ms": 61
    },
    "messages": {
@@ -325,7 +325,7 @@
    "reader": "libredwg",
    "run": {
     "exit": 0,
-    "ms": 197,
+    "ms": 186,
     "dwgread_exit": 0
    },
    "messages": {

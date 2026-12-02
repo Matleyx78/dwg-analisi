@@ -4,10 +4,10 @@
  "version": "2010",
  "run": {
   "exit": 0,
-  "ms": 396,
+  "ms": 386,
   "version": "AC1024",
-  "read_ms": 226,
-  "dxf_ms": 84,
+  "read_ms": 225,
+  "dxf_ms": 77,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "dxf Warning: Encrypted SAB data is not supported in DXF version #.": 11,
@@ -1978,7 +1978,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.281571736"
+     "2461377.284960069"
     ]
    ],
    "$TDUPDATE": [
@@ -1994,7 +1994,7 @@
      40,
      "close",
      "2461374.851979167",
-     "2461377.281571736"
+     "2461377.284960069"
     ]
    ],
    "$TDINDWG": [
@@ -2065,7 +2065,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 370
+  "ms": 323
  },
  "control": {
   "totals": {
@@ -2483,9 +2483,9 @@
     ],
     "codes": {
      "6:missing": 3,
+     "360:extra": 1,
      "102:count": 1,
-     "102:different": 1,
-     "360:extra": 1
+     "102:different": 1
     }
    },
    "LTYPE": {

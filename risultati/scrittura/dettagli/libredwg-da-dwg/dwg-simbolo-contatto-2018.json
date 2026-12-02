@@ -10,7 +10,7 @@
   "Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-simbolo-contatto-#.dwg": 1
  },
  "exit": 0,
- "ms": 11,
+ "ms": 15,
  "bytes": 17745,
  "sha256": "73e36f092110fbcb20615676cc3caafc182ade87ddf826308acf8b29def1f048",
  "magic": "AC1032",
@@ -20,9 +20,9 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 389,
+    "ms": 391,
     "version": "AC1032",
-    "read_ms": 228,
+    "read_ms": 226,
     "dxf_ms": 71
    },
    "messages": {
@@ -326,7 +326,7 @@
    "reader": "libredwg",
    "run": {
     "exit": 0,
-    "ms": 6,
+    "ms": 5,
     "dwgread_exit": 0
    },
    "messages": {

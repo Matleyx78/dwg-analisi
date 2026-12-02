@@ -8,7 +8,7 @@
   "Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-testi-#.dwg": 1
  },
  "exit": 0,
- "ms": 22,
+ "ms": 12,
  "bytes": 66185,
  "sha256": "48d697b1fd67657fdd6e755e13eb61dc480dffb2056a97330110d1d3a6996d87",
  "magic": "AC1024",
@@ -18,10 +18,10 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 383,
+    "ms": 358,
     "version": "AC1024",
-    "read_ms": 209,
-    "dxf_ms": 80
+    "read_ms": 186,
+    "dxf_ms": 83
    },
    "messages": {
     "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
@@ -313,7 +313,7 @@
    "reader": "libredwg",
    "run": {
     "exit": 0,
-    "ms": 15,
+    "ms": 10,
     "dwgread_exit": 0
    },
    "messages": {},

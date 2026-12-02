@@ -13,7 +13,7 @@
   "Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-acis-#.dwg": 1
  },
  "exit": 0,
- "ms": 13,
+ "ms": 14,
  "bytes": 81657,
  "sha256": "6b0909f791df6f90e8e14107152223993f732e67aa60a110f6d1e4b2053d9a07",
  "magic": "AC1024",
@@ -23,10 +23,10 @@
    "reader": "acadsharp",
    "run": {
     "exit": 0,
-    "ms": 360,
+    "ms": 355,
     "version": "AC1024",
-    "read_ms": 193,
-    "dxf_ms": 78
+    "read_ms": 188,
+    "dxf_ms": 76
    },
    "messages": {
     "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
@@ -310,7 +310,7 @@
    "reader": "libredwg",
    "run": {
     "exit": 0,
-    "ms": 11,
+    "ms": 12,
     "dwgread_exit": 0
    },
    "messages": {
