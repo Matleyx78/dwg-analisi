@@ -119,9 +119,11 @@ def coverage(ref: dxfcmp.Dxf, objects: dict) -> dict:
         totals[state] += 1
     extra = Counter(name for h, (name, _s) in objects.items()
                     if h not in ref.objects)
+    absent = sorted(h for h in ref.objects if h not in objects)
     return {"totals": dict(totals),
             "by_type": {t: dict(c) for t, c in sorted(by_type.items())},
-            "extra": dict(extra)}
+            "extra": dict(extra),
+            "absent_handles": absent}
 
 
 def read_acadsharp(ctx, dwg: Path, work: Path):
@@ -234,6 +236,8 @@ def read_task(ctx, lib, case, ver):
         ref = dxfcmp.Dxf(twin)
         result["autocad"] = {"objects": len(ref.objects),
                              "types": dict(ref.types()),
+                             "handle_types": {h: o[0] for h, o in ref.objects.items()
+                                              if h not in (objects or {})},
                              "header": len(ref.header),
                              "classes": len(ref.classes)}
         if objects is not None:
@@ -272,6 +276,48 @@ def discover(data: Path):
     return cases
 
 
+def mark_not_in_dwg(results, statuses):
+    """Objects of the AutoCAD twin that neither library finds in the DWG.
+
+    AutoCAD writes some objects only when it saves the DXF (CELLSTYLEMAP,
+    the ACAD_ROUNDTRIP data of the older versions...), or gives them other
+    handles in the DWG. When both libraries read the DWG and neither has the
+    handle, the object is counted as "not in the DWG" instead of "lost"."""
+    by_file = {}
+    for r in results:
+        by_file.setdefault((r["case"], r["version"]), []).append(r)
+    for (case, ver), group in by_file.items():
+        covs = [r.get("coverage") for r in group]
+        if len(group) != len(LIBRARIES) or any(c is None for c in covs):
+            continue
+        common = set(covs[0]["absent_handles"])
+        for c in covs[1:]:
+            common &= set(c["absent_handles"])
+        for r in group:
+            cov = r["coverage"]
+            cov["not_in_dwg_handles"] = sorted(common)
+            types = r.get("autocad", {}).get("handle_types", {})
+            for h in common:
+                t = types.get(h, "?")
+                row = cov["by_type"].setdefault(t, {})
+                row["absent"] = row.get("absent", 0) - 1
+                row["not_in_dwg"] = row.get("not_in_dwg", 0) + 1
+                cov["totals"]["absent"] = cov["totals"].get("absent", 0) - 1
+                cov["totals"]["not_in_dwg"] = cov["totals"].get("not_in_dwg", 0) + 1
+                st = statuses.get((r["library"], case, ver), {})
+                dwg = r.get("dwg")
+                if dwg and st.get(h) in ("missing", "ok"):
+                    old = st[h]
+                    st[h] = "not_in_dwg"
+                    row = dwg["by_type"].setdefault(t, {})
+                    row[old] = row.get(old, 0) - 1
+                    row["not_in_dwg"] = row.get("not_in_dwg", 0) + 1
+                    dwg["totals"][old] = dwg["totals"].get(old, 0) - 1
+                    dwg["totals"]["not_in_dwg"] = dwg["totals"].get("not_in_dwg", 0) + 1
+        for r in group:
+            r.get("autocad", {}).pop("handle_types", None)
+
+
 def coherence(statuses):
     """statuses: (lib, case, ver) -> {handle: status}."""
     out = {}
@@ -308,17 +354,18 @@ def stage_read(ctx, out: Path, jobs: int, only: str | None):
             print(f"{lib:9} {case}-{ver}: "
                   f"{(result.get('compare') or {}).get('totals')}", flush=True)
             results.append(result)
-            if ver in TARGET_VERSIONS:
-                statuses[(lib, case, ver)] = st
-            details = target / "dettagli" / lib / f"{case}-{ver}.json"
-            details.parent.mkdir(parents=True, exist_ok=True)
-            details.write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n",
-                               encoding="utf-8")
+            statuses[(lib, case, ver)] = st
             logf = target / "log" / lib / f"{case}-{ver}.txt"
             logf.parent.mkdir(parents=True, exist_ok=True)
             logf.write_text(log, encoding="utf-8")
     results.sort(key=lambda r: (r["case"], r["version"], r["library"]))
-    coh = coherence(statuses)
+    mark_not_in_dwg(results, statuses)
+    for r in results:
+        details = target / "dettagli" / r["library"] / f"{r['case']}-{r['version']}.json"
+        details.parent.mkdir(parents=True, exist_ok=True)
+        details.write_text(json.dumps(r, ensure_ascii=False, indent=1) + "\n",
+                           encoding="utf-8")
+    coh = coherence({k: v for k, v in statuses.items() if k[2] in TARGET_VERSIONS})
     report.write_read(target, results, coh, TARGET_VERSIONS)
     failures = [r for r in results if r.get("bench_error")]
     for r in failures:

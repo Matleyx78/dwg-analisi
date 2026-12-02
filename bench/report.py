@@ -53,7 +53,7 @@ def _coverage_cell(r) -> str:
         return "—"
     part = f" (+{cov['partial']} parz.)" if cov.get("partial") else ""
     return (f"{cov.get('decoded', 0)}{part} / {cov.get('unknown', 0)} / "
-            f"{cov.get('absent', 0)}")
+            f"{cov.get('absent', 0)} / {cov.get('not_in_dwg', 0)}")
 
 
 def _compare_cell(r) -> str:
@@ -137,11 +137,13 @@ def _write_summary(target, results):
         "# Lettura: riepilogo per file\n",
         "Scritto dalla CI (`bench/run.py read`). Per ogni DWG di prova e per "
         "ogni libreria:\n",
-        "- **Letti / sconosciuti / persi:** gli handle del DXF gemello di "
-        "AutoCAD che la libreria ha decodificato, tenuto come oggetto "
-        "sconosciuto o non ha nel documento letto (ACadSharp: oggetti del "
-        "`CadDocument`; LibreDWG: `dwgread -O JSON`, «parz.» = decodificati "
-        "con bit avanzati).",
+        "- **Letti / sconosciuti / persi / non nel DWG:** gli handle del DXF "
+        "gemello di AutoCAD che la libreria ha decodificato, tenuto come "
+        "oggetto sconosciuto o non ha nel documento letto (ACadSharp: oggetti "
+        "del `CadDocument`; LibreDWG: `dwgread -O JSON`, «parz.» = decodificati "
+        "con bit avanzati). «Non nel DWG» = nessuna delle due librerie trova "
+        "l'handle nel DWG: AutoCAD scrive quegli oggetti solo nel DXF, o nel "
+        "DWG con altri handle (gli «oggetti in più» del confronto).",
         "- **DXF:** il DXF scritto dalla libreria (ACadSharp `DxfWriter`, "
         "LibreDWG `dwg2dxf`) confrontato per handle con il gemello: uguali / "
         "quasi (solo numeri entro 1e-6) / con codici in più (la libreria "
@@ -159,7 +161,7 @@ def _write_summary(target, results):
         "- **ezdxf:** il DXF della libreria aperto con `ezdxf.recover`: errori "
         "e correzioni dell'auditor.\n",
         _table(["File", "Versione", "Oggetti AutoCAD", "Libreria", "Esito", "ms",
-                "Letti / sconosciuti / persi",
+                "Letti / sconosciuti / persi / non nel DWG",
                 "DXF: uguali / quasi / codici in più / diversi / assenti / oggetti in più",
                 "Controllo DXF→DXF", "Dal DWG: ok / con differenze / persi",
                 "HEADER", "ezdxf"], rows),
@@ -216,10 +218,11 @@ def _write_types(target, results, versions):
         rows.append([t, n,
                      f"{a['cov_decoded']}/{a['cov_unknown']}/{a['cov_absent']}",
                      f"{l['cov_decoded'] + l['cov_partial']}/{l['cov_unknown']}/{l['cov_absent']}",
+                     a["cov_not_in_dwg"] or l["cov_not_in_dwg"],
                      f"{a['dwg_ok']}/{a['dwg_dwg']}/{a['dwg_missing']}",
                      f"{l['dwg_ok']}/{l['dwg_dwg']}/{l['dwg_missing']}"])
     text.append(_table(["Tipo", "AutoCAD", "ACadSharp letti/sconosc./persi",
-                        "LibreDWG letti/sconosc./persi",
+                        "LibreDWG letti/sconosc./persi", "non nel DWG",
                         "ACadSharp dal DWG ok/diff./persi",
                         "LibreDWG dal DWG ok/diff./persi"], rows))
     for lib in ("acadsharp", "libredwg"):
@@ -229,13 +232,14 @@ def _write_types(target, results, versions):
             c = agg[lib][t]
             rows.append([t, c["autocad"] or c["cov_autocad"], c["cov_decoded"],
                          c["cov_partial"], c["cov_unknown"], c["cov_absent"],
+                         c["cov_not_in_dwg"],
                          c["equal"], c["close"], c["superset"],
                          c["different"] + c["type"],
                          c["missing"], _codes(codes[lib][t]),
                          c["dwg_ok"], c["dwg_dwg"], c["dwg_missing"],
                          _codes(dwg_codes[lib][t])])
         text.append(_table(["Tipo", "AutoCAD", "letti", "parziali", "sconosciuti",
-                            "persi", "DXF uguali", "quasi", "codici in più", "diversi",
+                            "persi", "non nel DWG", "DXF uguali", "quasi", "codici in più", "diversi",
                             "assenti", "codici", "dal DWG ok", "dal DWG diff.",
                             "dal DWG persi", "codici dal DWG"], rows))
         if header_bad[lib]:
