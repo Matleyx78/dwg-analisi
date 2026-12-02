@@ -1,0 +1,409 @@
+{
+ "results": [
+  {
+   "library": "acadsharp",
+   "case": "dwg-polilinee",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 2442,
+    "version": "AC1024",
+    "read_ms": 797,
+    "dxf_ms": 142
+   },
+   "autocad_objects": 371,
+   "coverage": {
+    "autocad": 371,
+    "decoded": 305,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 371,
+    "equal": 48,
+    "close": 0,
+    "superset": 146,
+    "different": 58,
+    "missing": 119,
+    "type": 0,
+    "extra": 11
+   },
+   "control": {
+    "autocad": 371,
+    "equal": 55,
+    "close": 0,
+    "superset": 147,
+    "different": 58,
+    "missing": 111,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 371,
+    "ok": 194,
+    "extra": 106,
+    "dwg": 5,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-polilinee",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 10,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 371,
+   "coverage": {
+    "autocad": 371,
+    "decoded": 306,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 371,
+    "equal": 145,
+    "close": 0,
+    "superset": 124,
+    "different": 38,
+    "missing": 64,
+    "type": 0,
+    "extra": 64
+   },
+   "control": {
+    "autocad": 371,
+    "equal": 231,
+    "close": 0,
+    "superset": 92,
+    "different": 48,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 371,
+    "ok": 154,
+    "extra": 118,
+    "dwg": 35,
+    "missing": 0,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-polilinee",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 2439,
+    "version": "AC1027",
+    "read_ms": 750,
+    "dxf_ms": 119
+   },
+   "autocad_objects": 321,
+   "coverage": {
+    "autocad": 321,
+    "decoded": 305,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 321,
+    "equal": 47,
+    "close": 0,
+    "superset": 146,
+    "different": 59,
+    "missing": 69,
+    "type": 0,
+    "extra": 7
+   },
+   "control": {
+    "autocad": 321,
+    "equal": 52,
+    "close": 0,
+    "superset": 146,
+    "different": 60,
+    "missing": 63,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 321,
+    "ok": 195,
+    "extra": 106,
+    "dwg": 4,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-polilinee",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 6,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 321,
+   "coverage": {
+    "autocad": 321,
+    "decoded": 306,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 321,
+    "equal": 159,
+    "close": 0,
+    "superset": 112,
+    "different": 36,
+    "missing": 14,
+    "type": 0,
+    "extra": 12
+   },
+   "control": {
+    "autocad": 321,
+    "equal": 183,
+    "close": 0,
+    "superset": 92,
+    "different": 46,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 321,
+    "ok": 172,
+    "extra": 102,
+    "dwg": 33,
+    "missing": 0,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-polilinee",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 2255,
+    "version": "AC1032",
+    "read_ms": 806,
+    "dxf_ms": 122
+   },
+   "autocad_objects": 309,
+   "coverage": {
+    "autocad": 309,
+    "decoded": 305,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 309,
+    "equal": 47,
+    "close": 0,
+    "superset": 146,
+    "different": 59,
+    "missing": 57,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 309,
+    "equal": 47,
+    "close": 0,
+    "superset": 145,
+    "different": 59,
+    "missing": 58,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 309,
+    "ok": 195,
+    "extra": 106,
+    "dwg": 4,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-polilinee",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 5,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 309,
+   "coverage": {
+    "autocad": 309,
+    "decoded": 306,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 309,
+    "equal": 160,
+    "close": 0,
+    "superset": 112,
+    "different": 35,
+    "missing": 2,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 309,
+    "equal": 176,
+    "close": 0,
+    "superset": 91,
+    "different": 42,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 309,
+    "ok": 174,
+    "extra": 102,
+    "dwg": 31,
+    "missing": 0,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  }
+ ],
+ "coherence": {
+  "acadsharp": {
+   "dwg-polilinee": {
+    "common": 307,
+    "inconsistent": 1,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ]
+    ]
+   }
+  },
+  "libredwg": {
+   "dwg-polilinee": {
+    "common": 307,
+    "inconsistent": 20,
+    "examples": [
+     [
+      "111",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "113",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "119",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "120",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "69",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6B",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6D",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "6E",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "71",
+      "extra",
+      "ok",
+      "ok"
+     ]
+    ]
+   }
+  }
+ }
+}
