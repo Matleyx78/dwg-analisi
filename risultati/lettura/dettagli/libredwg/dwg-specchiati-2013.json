@@ -4,7 +4,7 @@
  "version": "2013",
  "run": {
   "exit": 0,
-  "ms": 5,
+  "ms": 8,
   "messages": {
    "Warning: AcDs _data_ segment yet unhandled": 1,
    "Warning: AcDs schdat segment yet unhandled": 1
@@ -1702,7 +1702,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 7,
+  "ms": 8,
   "messages": {
    "Warning: Object handle not found #/# in # objects of max # handles": 2,
    "SUCCESS": 1
@@ -1906,9 +1906,9 @@
     ],
     "codes": {
      "350:count": 1,
+     "3:different": 1,
      "350:different": 1,
      "3:count": 1,
-     "3:different": 1,
      "3:missing": 1,
      "360:missing": 1
     },
@@ -2032,14 +2032,14 @@
      }
     ],
     "codes": {
+     "289:extra": 2,
      "70:count": 2,
      "49:extra": 2,
-     "289:extra": 2,
-     "42:extra": 1,
-     "272:extra": 1,
      "44:extra": 1,
      "50:extra": 1,
-     "274:extra": 1
+     "140:extra": 1,
+     "271:extra": 1,
+     "141:extra": 1
     }
    },
    "ENDBLK": {
@@ -2227,14 +2227,14 @@
      }
     ],
     "codes": {
+     "340:extra": 1,
+     "94:extra": 1,
      "40:count": 1,
      "62:count": 1,
-     "92:extra": 1,
      "301:extra": 1,
-     "340:extra": 1,
+     "93:extra": 1,
      "140:count": 1,
-     "300:extra": 1,
-     "94:extra": 1
+     "40:different": 1
     }
    },
    "TEXT": {

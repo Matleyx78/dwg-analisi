@@ -213,3 +213,76 @@ lettura:
   casi giusti;
 - l'**oracolo** della 0.8.3 è il gemello di AutoCAD, con il 2018 come
   riferimento e i 2010 e 2013 senza gli oggetti di round-trip.
+
+## 3. Passo 3: scrittura
+
+Tabelle: [riepilogo per file](../risultati/scrittura/riepilogo.md),
+[per tipo](../risultati/scrittura/per-tipo.md),
+[messaggi](../risultati/scrittura/messaggi.md); i DWG scritti sono in
+[`risultati/scrittura/dwg/`](../risultati/scrittura/dwg/), elencati con gli
+SHA-256 in [elenco.md](../risultati/scrittura/elenco.md) ed
+[elenco.json](../risultati/scrittura/elenco.json).
+
+### 3.1 Che cosa si è fatto
+
+- Ogni libreria riscrive i 52 DWG 2010–2018 **nella stessa versione** in due
+  modi: dal DWG (ACadSharp `DwgReader` + `DwgWriter`, LibreDWG `dwgrewrite`)
+  e dal DXF gemello di AutoCAD (ACadSharp `DxfReader` + `DwgWriter`, LibreDWG
+  `dxf2dwg --as`). Il secondo è il caso di Tecnigrafo, che tiene il disegno
+  come gruppi DXF. Sono 208 DWG, 29 MB.
+- Ogni DWG scritto è **riletto dalle due librerie**, e il DXF che ne fanno è
+  confrontato per handle con il DXF che la stessa libreria fa dal DWG
+  originale. Così il confronto misura ciò che la riscrittura cambia, al netto
+  dei difetti di lettura del passo 2. Dal DXF, gli oggetti di round-trip
+  (§ 2.4) non contano.
+- Rilettura non vuol dire accettazione: due librerie possono rileggere un file
+  che AutoCAD vuole recuperare. Il giudice è il passo 4.
+
+### 3.2 In breve
+
+Somme sui 49 DWG senza `dwg-grande`, oggetti del DXF del lettore (gli
+oggetti con soli codici in più, pochi, non sono contati fra i diversi):
+
+| Scrittore, fonte | Riletto da ACadSharp: uguali / diversi / persi | Riletto da LibreDWG: uguali / diversi / persi |
+|---|---|---|
+| ACadSharp, da DWG | 6.020 / 315 / 101 su 6.436 | 7.547 / 2.277 / 346 su 10.188 |
+| ACadSharp, da DXF | 5.330 / 523 / 217 | 5.475 / 3.148 / 279 |
+| LibreDWG, da DWG | 6.435 / 1 / 0 | 9.540 / 648 / 0 |
+| LibreDWG, da DXF | 4.360 / 1.359 / 359 (3 file non convertiti) | 5.774 / 3.017 / 18 |
+
+- **Tutte e due scrivono tutti i file** senza eccezioni né uscite d'errore,
+  nelle tre versioni.
+- **LibreDWG da DWG** riscrive quasi alla lettera: nel 2013 e nel 2018 le due
+  librerie rileggono esattamente ciò che leggevano dall'originale; nel 2010
+  manca solo il materiale (347, «Disabling MATERIAL handle»), e i file 2010
+  pesano tre o quattro volte l'originale. **Ma `dwg-grande` si rompe**: le
+  100.000 linee spariscono per tutti e due i lettori («Invalid entities size»,
+  «Too many sections»), in tutte e tre le versioni e da tutte e due le fonti,
+  con uscita 0. Conferma l'avviso delle note di LibreDWG sui DWG grandi.
+- **ACadSharp da DWG** perde ciò che non conosce, in silenzio (nessuna
+  notifica): `ACDBDETAILVIEWSTYLE`, `ACDBSECTIONVIEWSTYLE`, `DIMASSOC`,
+  `ACAD_EVALUATION_GRAPH`, la cronologia dei solidi e il testo annotativo. È
+  il D2 della #1075 visto dai dati: un disegno vuoto di AutoCAD perde due
+  oggetti a ogni salvataggio (non tre, § 2.4). Cambia anche valori che legge
+  bene: `LAYOUT` 11/21, `LAYER` 347/390 (materiale e stile di stampa),
+  `DIMSTYLE` 176–178 (colori), `MTEXT` 42/43, i flag 70 di `DIMENSION`,
+  `VISUALSTYLE`, `VPORT` 348. `dwg-grande` invece esce intero.
+- **Dal DXF** tutte e due perdono di più, perché si aggiungono i limiti del
+  loro lettore DXF. ACadSharp: in più `MATERIAL`, `ACDBPLACEHOLDER`, il
+  contorno dei `HATCH` (10/20/98), `SEQEND`. LibreDWG: la trasparenza (440)
+  di quasi tutte le entità, i flag di `BLOCK` e `BLOCK_RECORD`, `MTEXT`,
+  `DIMSTYLE`; e ACadSharp non riesce a convertire in DXF i tre
+  `dwg-non-gestiti` scritti da `dxf2dwg` (eccezione «Cannot calculate the
+  angle between two vectors»), segno di un oggetto degenere nel file.
+
+### 3.3 Che cosa vuol dire per Tecnigrafo
+
+- Nessuna delle due è uno scrittore pronto. ACadSharp tiene i file grandi ma
+  scarta ciò che non conosce, contro il D2; LibreDWG tiene i bit ma rompe i
+  file grandi. Un ibrido che scrivesse il contenitore come ACadSharp e
+  copiasse i grezzi come LibreDWG avrebbe da tutte e due le parti buone; il
+  passo 4 dirà quali file AutoCAD accetta, e quindi da quale parte partire.
+- La strada di Tecnigrafo (DXF → DWG) è la più debole in tutte e due: il
+  codificatore del port va verificato sui gruppi DXF di Tecnigrafo, non su
+  quelli che arrivano da un lettore DXF di terzi. Il confronto utile, nella
+  0.8.4, è DWG di AutoCAD → nostro lettore → nostro scrittore → AutoCAD.

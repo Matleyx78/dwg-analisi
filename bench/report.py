@@ -301,3 +301,135 @@ def _write_messages(target, results):
         rows = [[m, n, files[m]] for m, n in total.most_common(60)]
         text.append(_table(["Messaggio", "Volte", "File"], rows))
     (target / "messaggi.md").write_text("\n".join(text), encoding="utf-8")
+
+
+def _write_outcome(w) -> str:
+    for key in ("read_exception", "write_exception"):
+        if key in w:
+            return ("eccezione in lettura" if key == "read_exception"
+                    else "eccezione in scrittura")
+    if w.get("exit") not in (0, None):
+        return f"uscita {w.get('exit')}" + (" (file scritto)" if w.get("bytes") else "")
+    if not w.get("bytes"):
+        return "nessun file"
+    return "ok"
+
+
+def _reread_cell(res) -> str:
+    if res is None:
+        return "—"
+    if res.get("bench_error"):
+        return "errore del banco"
+    run = res.get("run") or {}
+    for key in ("read_exception", "dxf_exception"):
+        if key in run:
+            return "eccezione"
+    if run.get("exit") not in (0, None):
+        head = f"uscita {run.get('exit')}"
+    else:
+        head = "ok"
+    t = (res.get("compare") or {}).get("totals")
+    if not t:
+        return head + ", nessun DXF"
+    return (f"{head}: {t.get('equal', 0)} / {t.get('close', 0) + t.get('superset', 0)} / "
+            f"{t.get('different', 0) + t.get('type', 0)} / {t.get('missing', 0)} / "
+            f"{t.get('extra', 0)}")
+
+
+def write_write(target: Path, writes, libraries):
+    target.mkdir(parents=True, exist_ok=True)
+    rows = []
+    for w in writes:
+        rows.append([w["case"], w["version"], NAMES[w["writer"]], w["source"].upper(),
+                     _write_outcome(w), w.get("bytes", "—"), w.get("ms", "—")]
+                    + [_reread_cell((w.get("reread") or {}).get(r)) for r in libraries])
+    text = [
+        "# Scrittura: riepilogo per file\n",
+        "Scritto dalla CI (`bench/run.py write`). Ogni libreria riscrive ogni "
+        "DWG di prova 2010, 2013 e 2018 nella stessa versione, partendo dal DWG "
+        "(ACadSharp `DwgReader` + `DwgWriter`, LibreDWG `dwgrewrite`) e dal DXF "
+        "gemello di AutoCAD (ACadSharp `DxfReader` + `DwgWriter`, LibreDWG "
+        "`dxf2dwg`). I file scritti sono in [`dwg/`](dwg/), elencati con gli "
+        "hash in [elenco.md](elenco.md).\n",
+        "**Riletto da:** la libreria rilegge il DWG scritto e ne fa il DXF, "
+        "confrontato per handle con il DXF che la stessa libreria fa dal DWG "
+        "originale di AutoCAD: uguali / quasi o con codici in più / diversi / "
+        "persi / in più. Dal DXF, gli oggetti che AutoCAD ha scritto solo nel "
+        "DWG o solo nel DXF, con handle diversi (i dati di round-trip dei 2010 "
+        "e 2013, § 2.4 di `docs/analisi.md`), non contano né fra i persi né "
+        "fra quelli in più. Ciò che cambia l'ha cambiato lo scrittore (o, dal "
+        "DXF, il lettore DXF). Un file che la libreria che l'ha scritto rilegge "
+        "uguale ma l'altra no è un indizio, non una prova: il giudice è "
+        "AutoCAD (passo 4).\n",
+        _table(["File", "Versione", "Scrittore", "Da", "Esito", "Byte", "ms"]
+               + [f"Riletto da {NAMES[r]}" for r in libraries], rows),
+    ]
+    (target / "riepilogo.md").write_text("\n".join(text), encoding="utf-8")
+
+    # Per type, per writer and source, summed over the files.
+    text = [
+        "# Scrittura: tabella per tipo di oggetto\n",
+        "Scritto dalla CI. Per ogni scrittore e fonte, la somma su tutti i file "
+        "riscritti: per tipo, gli oggetti del DXF che il lettore fa dal DWG "
+        "originale e come tornano dopo la riscrittura (uguali / quasi o con "
+        "codici in più / diversi / persi), riletti con ciascuna libreria.\n",
+    ]
+    for writer in libraries:
+        for source in ("dwg", "dxf"):
+            agg = defaultdict(Counter)
+            for w in writes:
+                if w["writer"] != writer or w["source"] != source:
+                    continue
+                for reader in libraries:
+                    res = (w.get("reread") or {}).get(reader) or {}
+                    for t, row in ((res.get("compare") or {}).get("by_type") or {}).items():
+                        for k in ("autocad", "equal", "close", "superset", "different",
+                                  "missing", "type"):
+                            agg[t][reader + k] += row.get(k, 0)
+            text.append(f"## {NAMES[writer]}, da {source.upper()}\n")
+            rows = []
+            for t in sorted(agg):
+                c = agg[t]
+                row = [t]
+                for r in libraries:
+                    row.append(f"{c[r + 'autocad']}: {c[r + 'equal']} / "
+                               f"{c[r + 'close'] + c[r + 'superset']} / "
+                               f"{c[r + 'different'] + c[r + 'type']} / {c[r + 'missing']}")
+                rows.append(row)
+            text.append(_table(["Tipo"] + [f"Riletto da {NAMES[r]}: oggetti: uguali / "
+                                           f"quasi / diversi / persi" for r in libraries],
+                               rows))
+    (target / "per-tipo.md").write_text("\n".join(text), encoding="utf-8")
+
+    # Messages of the writers.
+    text = ["# Scrittura: messaggi degli scrittori\n",
+            "Scritto dalla CI. Notifiche di ACadSharp e righe di avviso o "
+            "d'errore di `dwgrewrite` e `dxf2dwg`, con i numeri sostituiti da "
+            "`#`, sommate sui file. I log per file sono in `log/`.\n"]
+    for writer in libraries:
+        for source in ("dwg", "dxf"):
+            total, files = Counter(), Counter()
+            for w in writes:
+                if w["writer"] == writer and w["source"] == source:
+                    total.update(w.get("messages") or {})
+                    files.update((w.get("messages") or {}).keys())
+            text.append(f"## {NAMES[writer]}, da {source.upper()}\n")
+            text.append(_table(["Messaggio", "Volte", "File"],
+                               [[m, n, files[m]] for m, n in total.most_common(40)]))
+    (target / "messaggi.md").write_text("\n".join(text), encoding="utf-8")
+
+    # The list for the session with AutoCAD.
+    listed = [w for w in writes if w.get("bytes")]
+    rows = [[w["path"], NAMES[w["writer"]], w["source"].upper(), w["case"], w["version"],
+             w["bytes"], w["sha256"]] for w in listed]
+    text = ["# Scrittura: elenco dei DWG riscritti\n",
+            "Scritto dalla CI. I DWG da aprire con AutoCAD nel passo 4, con i "
+            "percorsi dentro `risultati/` e lo SHA-256; lo stesso elenco, per gli "
+            "script, è in [elenco.json](elenco.json).\n",
+            _table(["File", "Scrittore", "Da", "Disegno", "Versione", "Byte", "SHA-256"],
+                   rows)]
+    (target / "elenco.md").write_text("\n".join(text), encoding="utf-8")
+    (target / "elenco.json").write_text(json.dumps(
+        [{"file": w["path"], "writer": w["writer"], "source": w["source"],
+          "case": w["case"], "version": w["version"], "bytes": w["bytes"],
+          "sha256": w["sha256"]} for w in listed], indent=1) + "\n", encoding="utf-8")

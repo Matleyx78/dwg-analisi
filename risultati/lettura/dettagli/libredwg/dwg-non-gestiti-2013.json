@@ -2399,7 +2399,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 17,
+  "ms": 15,
   "messages": {
    "Warning: Skipped TABLECONTENT DXF code # (AcDbLinkedTableData)": 1703,
    "Warning: Skipped TABLECONTENT DXF code # (AcDbFormattedTableData)": 10,
@@ -2797,14 +2797,14 @@
      }
     ],
     "codes": {
+     "289:extra": 2,
      "70:count": 2,
      "49:extra": 2,
-     "289:extra": 2,
-     "42:extra": 1,
-     "272:extra": 1,
      "44:extra": 1,
      "50:extra": 1,
-     "274:extra": 1
+     "140:extra": 1,
+     "271:extra": 1,
+     "141:extra": 1
     }
    },
    "ENDBLK": {
@@ -2887,8 +2887,8 @@
      }
     ],
     "codes": {
-     "40:different": 1,
-     "41:different": 1
+     "41:different": 1,
+     "40:different": 1
     }
    },
    "LINE": {
@@ -3137,14 +3137,14 @@
      }
     ],
     "codes": {
+     "340:extra": 1,
+     "94:extra": 1,
      "40:count": 1,
      "62:count": 1,
-     "92:extra": 1,
      "301:extra": 1,
-     "340:extra": 1,
+     "93:extra": 1,
      "140:count": 1,
-     "300:extra": 1,
-     "94:extra": 1
+     "40:different": 1
     }
    },
    "TEXT": {
@@ -3278,9 +3278,9 @@
      }
     ],
     "codes": {
+     "14:count": 1,
      "91:different": 1,
-     "24:count": 1,
-     "14:count": 1
+     "24:count": 1
     }
    },
    "WIPEOUTVARIABLES": {

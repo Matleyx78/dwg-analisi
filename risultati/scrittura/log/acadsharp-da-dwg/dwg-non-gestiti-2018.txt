@@ -1,0 +1,9 @@
+read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject
+read Warning: Unlisted object with DXF name ACDBSECTIONVIEWSTYLE has been read as an UnknownNonGraphicalObject
+read Warning: Unlisted object with DXF name ACDB_TEXTOBJECTCONTEXTDATA_CLASS has been read as an UnknownNonGraphicalObject
+read Warning: Unlisted object with DXF name ACDB_TEXTOBJECTCONTEXTDATA_CLASS has been read as an UnknownNonGraphicalObject
+read Warning: XRecord with handle 457 reference with handle 454 not found.
+read Warning: XRecord with handle 457 reference with handle 455 not found.
+--- stderr
+
+--- stdout

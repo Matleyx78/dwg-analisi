@@ -4,9 +4,9 @@
  "version": "2013",
  "run": {
   "exit": 0,
-  "ms": 396,
+  "ms": 388,
   "version": "AC1027",
-  "read_ms": 222,
+  "read_ms": 223,
   "dxf_ms": 73,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
@@ -1959,7 +1959,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.272707199"
+     "2461377.285156458"
     ]
    ],
    "$TDUPDATE": [
@@ -1975,7 +1975,7 @@
      40,
      "close",
      "2461375.182256944",
-     "2461377.272707199"
+     "2461377.285156458"
     ]
    ],
    "$HANDSEED": [
@@ -2030,7 +2030,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 388
+  "ms": 393
  },
  "control": {
   "totals": {
@@ -2420,9 +2420,9 @@
      }
     ],
     "codes": {
+     "41:different": 1,
      "91:different": 1,
-     "40:different": 1,
-     "41:different": 1
+     "40:different": 1
     }
    },
    "TEXT": {

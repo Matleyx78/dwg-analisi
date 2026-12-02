@@ -1,0 +1,7 @@
+--- stderr
+Warning: Object handle not found 31/0x1F in 45 objects of max 0xFE handles
+Warning: Object handle not found 31/0x1F in 45 objects of max 0xFE handles
+
+--- stdout
+Reading DXF file <dati>/dwg-xref-2010.dxf
+Writing DWG file <risultati>/scrittura/dwg/libredwg/da-dxf/dwg-xref-2010.dwg as r2010

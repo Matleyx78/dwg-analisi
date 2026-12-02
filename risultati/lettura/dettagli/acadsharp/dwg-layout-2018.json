@@ -4,10 +4,10 @@
  "version": "2018",
  "run": {
   "exit": 0,
-  "ms": 358,
+  "ms": 349,
   "version": "AC1032",
-  "read_ms": 207,
-  "dxf_ms": 61,
+  "read_ms": 206,
+  "dxf_ms": 67,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1,
@@ -2415,8 +2415,7 @@
    "equal": 221,
    "close": [
     "$TDCREATE",
-    "$TDUPDATE",
-    "$TDUUPDATE"
+    "$TDUPDATE"
    ],
    "superset": [],
    "different": [
@@ -2425,6 +2424,7 @@
     "$DIMLTEX1",
     "$DIMLTEX2",
     "$TDUCREATE",
+    "$TDUUPDATE",
     "$HANDSEED",
     "$CELWEIGHT",
     "$XEDIT",
@@ -2511,7 +2511,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.2726863427"
+     "2461377.2851416897"
     ]
    ],
    "$TDUPDATE": [
@@ -2525,9 +2525,9 @@
    "$TDUUPDATE": [
     [
      40,
-     "close",
+     "different",
      "2461374.820405093",
-     "2461377.2726863427"
+     "2461377.2851416897"
     ]
    ],
    "$HANDSEED": [
@@ -2582,7 +2582,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 359
+  "ms": 400
  },
  "control": {
   "totals": {
@@ -2967,9 +2967,9 @@
      }
     ],
     "codes": {
+     "41:different": 1,
      "91:different": 1,
-     "40:different": 1,
-     "41:different": 1
+     "40:different": 1
     }
    },
    "TEXT": {

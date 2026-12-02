@@ -1,0 +1,624 @@
+write libredwg  da-dxf dwg-grande-2010: exit 0, 1944390 bytes
+write libredwg  da-dwg dwg-grande-2010: exit 0, 1969102 bytes
+write acadsharp da-dwg dwg-grande-2010: exit 0, 2250375 bytes
+write libredwg  da-dwg dwg-grande-2013: exit 0, 1953430 bytes
+write acadsharp da-dxf dwg-grande-2010: exit 0, 2248005 bytes
+write acadsharp da-dwg dwg-grande-2013: exit 0, 2251674 bytes
+write libredwg  da-dxf dwg-grande-2013: exit 0, 1968150 bytes
+write acadsharp da-dxf dwg-grande-2013: exit 0, 2268781 bytes
+write libredwg  da-dwg dwg-grande-2018: exit 0, 1953206 bytes
+write acadsharp da-dwg dwg-acis-2010: exit 0, 42007 bytes
+write libredwg  da-dxf dwg-grande-2018: exit 0, 1966710 bytes
+write libredwg  da-dwg dwg-acis-2010: exit 0, 81657 bytes
+write libredwg  da-dxf dwg-acis-2010: exit 0, 35177 bytes
+write acadsharp da-dwg dwg-grande-2018: exit 0, 2250714 bytes
+write acadsharp da-dxf dwg-acis-2010: exit 0, 33550 bytes
+write libredwg  da-dwg dwg-quote-2010: exit 0, 79953 bytes
+write libredwg  da-dxf dwg-quote-2010: exit 0, 34185 bytes
+write acadsharp da-dwg dwg-quote-2010: exit 0, 39094 bytes
+write acadsharp da-dxf dwg-quote-2010: exit 0, 32617 bytes
+write libredwg  da-dwg dwg-layout-2010: exit 0, 74465 bytes
+write libredwg  da-dxf dwg-layout-2010: exit 0, 18401 bytes
+write acadsharp da-dwg dwg-layout-2010: exit 0, 34629 bytes
+write acadsharp da-dxf dwg-layout-2010: exit 0, 19556 bytes
+write libredwg  da-dwg dwg-non-gestiti-2010: exit 0, 71665 bytes
+write libredwg  da-dxf dwg-non-gestiti-2010: exit 0, 21505 bytes
+write acadsharp da-dwg dwg-non-gestiti-2010: exit 0, 28589 bytes
+write acadsharp da-dxf dwg-non-gestiti-2010: exit 0, 21924 bytes
+write libredwg  da-dwg dwg-retini-2010: exit 0, 69545 bytes
+write libredwg  da-dxf dwg-retini-2010: exit 0, 19777 bytes
+write acadsharp da-dxf dwg-grande-2018: exit 0, 2268138 bytes
+write acadsharp da-dwg dwg-retini-2010: exit 0, 29801 bytes
+write libredwg  da-dwg dwg-blocchi-2010: exit 0, 67113 bytes
+write libredwg  da-dxf dwg-blocchi-2010: exit 0, 20385 bytes
+write acadsharp da-dxf dwg-retini-2010: exit 0, 20770 bytes
+write acadsharp da-dwg dwg-blocchi-2010: exit 0, 27373 bytes
+write libredwg  da-dwg dwg-testi-2010: exit 0, 66185 bytes
+write libredwg  da-dxf dwg-testi-2010: exit 0, 20161 bytes
+write acadsharp da-dxf dwg-blocchi-2010: exit 0, 21443 bytes
+write acadsharp da-dwg dwg-testi-2010: exit 0, 26667 bytes
+write libredwg  da-dwg dwg-simbolo-2010: exit 0, 60553 bytes
+write libredwg  da-dxf dwg-simbolo-2010: exit 0, 17249 bytes
+write acadsharp da-dxf dwg-testi-2010: exit 0, 21282 bytes
+write acadsharp da-dwg dwg-simbolo-2010: exit 0, 21420 bytes
+write libredwg  da-dwg dwg-xref-2010: exit 0, 62217 bytes
+write libredwg  da-dxf dwg-xref-2010: exit 0, 16897 bytes
+write acadsharp da-dxf dwg-simbolo-2010: exit 0, 18309 bytes
+write acadsharp da-dwg dwg-xref-2010: exit 0, 22986 bytes
+write libredwg  da-dwg dwg-entita-base-2010: exit 0, 61673 bytes
+write libredwg  da-dxf dwg-entita-base-2010: exit 0, 17025 bytes
+write acadsharp da-dxf dwg-xref-2010: exit 0, 17987 bytes
+write acadsharp da-dwg dwg-entita-base-2010: exit 0, 22698 bytes
+write libredwg  da-dwg dwg-solid-2010: exit 0, 61513 bytes
+write libredwg  da-dxf dwg-solid-2010: exit 0, 16481 bytes
+write acadsharp da-dxf dwg-entita-base-2010: exit 0, 17988 bytes
+write acadsharp da-dwg dwg-solid-2010: exit 0, 22697 bytes
+write libredwg  da-dwg dwg-quote-z-2010: exit 0, 60457 bytes
+write libredwg  da-dxf dwg-quote-z-2010: exit 0, 16609 bytes
+write acadsharp da-dxf dwg-solid-2010: exit 0, 17573 bytes
+write acadsharp da-dwg dwg-quote-z-2010: exit 0, 21645 bytes
+write libredwg  da-dwg dwg-simbolo-contatto-2010: exit 0, 60553 bytes
+write libredwg  da-dxf dwg-simbolo-contatto-2010: exit 0, 16289 bytes
+write acadsharp da-dxf dwg-quote-z-2010: exit 0, 17797 bytes
+write acadsharp da-dwg dwg-simbolo-contatto-2010: exit 0, 21931 bytes
+write libredwg  da-dwg dwg-xref-parte-2010: exit 0, 60457 bytes
+write libredwg  da-dxf dwg-xref-parte-2010: exit 0, 16321 bytes
+write acadsharp da-dxf dwg-simbolo-contatto-2010: exit 0, 17381 bytes
+write acadsharp da-dwg dwg-xref-parte-2010: exit 0, 21835 bytes
+write libredwg  da-dwg dwg-specchiati-2010: exit 0, 60361 bytes
+write libredwg  da-dxf dwg-specchiati-2010: exit 0, 17153 bytes
+write acadsharp da-dxf dwg-xref-parte-2010: exit 0, 17510 bytes
+write acadsharp da-dwg dwg-specchiati-2010: exit 0, 21520 bytes
+write libredwg  da-dwg dwg-vuoto-2010: exit 0, 57481 bytes
+write libredwg  da-dxf dwg-vuoto-2010: exit 0, 15553 bytes
+write acadsharp da-dxf dwg-specchiati-2010: exit 0, 18116 bytes
+write acadsharp da-dwg dwg-vuoto-2010: exit 0, 18764 bytes
+write libredwg  da-dwg dwg-quote-2013: exit 0, 37689 bytes
+write libredwg  da-dxf dwg-quote-2013: exit 0, 32985 bytes
+write acadsharp da-dxf dwg-vuoto-2010: exit 0, 16447 bytes
+write acadsharp da-dwg dwg-quote-2013: exit 0, 28954 bytes
+write libredwg  da-dwg dwg-acis-2018: exit 0, 36633 bytes
+write libredwg  da-dxf dwg-acis-2018: exit 0, 29433 bytes
+write acadsharp da-dxf dwg-quote-2013: exit 0, 28315 bytes
+write acadsharp da-dwg dwg-acis-2018: exit 0, 30976 bytes
+write libredwg  da-dwg dwg-quote-2018: exit 0, 37817 bytes
+write libredwg  da-dxf dwg-quote-2018: exit 0, 32089 bytes
+write acadsharp da-dxf dwg-acis-2018: exit 0, 27711 bytes
+write acadsharp da-dwg dwg-quote-2018: exit 0, 28855 bytes
+write libredwg  da-dwg dwg-acis-2013: exit 0, 37625 bytes
+write libredwg  da-dxf dwg-acis-2013: exit 0, 30457 bytes
+write acadsharp da-dxf dwg-quote-2018: exit 0, 28056 bytes
+write acadsharp da-dwg dwg-acis-2013: exit 0, 31871 bytes
+write libredwg  da-dwg dwg-non-gestiti-2013: exit 0, 28921 bytes
+write libredwg  da-dxf dwg-non-gestiti-2013: exit 0, 20145 bytes
+write acadsharp da-dxf dwg-acis-2013: exit 0, 28607 bytes
+write acadsharp da-dwg dwg-non-gestiti-2013: exit 0, 18767 bytes
+write libredwg  da-dwg dwg-non-gestiti-2018: exit 0, 28185 bytes
+write libredwg  da-dxf dwg-non-gestiti-2018: exit 0, 19249 bytes
+write acadsharp da-dxf dwg-non-gestiti-2013: exit 0, 17037 bytes
+write acadsharp da-dwg dwg-non-gestiti-2018: exit 0, 18095 bytes
+write libredwg  da-dwg dwg-retini-2013: exit 0, 26545 bytes
+write libredwg  da-dxf dwg-retini-2013: exit 0, 19857 bytes
+write acadsharp da-dxf dwg-non-gestiti-2018: exit 0, 16398 bytes
+write acadsharp da-dwg dwg-retini-2013: exit 0, 16656 bytes
+write libredwg  da-dwg dwg-retini-2018: exit 0, 25649 bytes
+write libredwg  da-dxf dwg-retini-2018: exit 0, 18961 bytes
+write acadsharp da-dxf dwg-retini-2013: exit 0, 15949 bytes
+write acadsharp da-dwg dwg-retini-2018: exit 0, 15856 bytes
+write libredwg  da-dwg dwg-testi-2013: exit 0, 23505 bytes
+write libredwg  da-dxf dwg-testi-2013: exit 0, 18513 bytes
+write acadsharp da-dxf dwg-retini-2018: exit 0, 15149 bytes
+write acadsharp da-dwg dwg-testi-2013: exit 0, 17168 bytes
+write libredwg  da-dwg dwg-blocchi-2013: exit 0, 24369 bytes
+write libredwg  da-dxf dwg-blocchi-2013: exit 0, 19153 bytes
+write acadsharp da-dxf dwg-testi-2013: exit 0, 16397 bytes
+write acadsharp da-dwg dwg-blocchi-2013: exit 0, 17389 bytes
+write libredwg  da-dwg dwg-layout-2013: exit 0, 23217 bytes
+write libredwg  da-dxf dwg-layout-2013: exit 0, 17713 bytes
+write acadsharp da-dxf dwg-blocchi-2013: exit 0, 16618 bytes
+write acadsharp da-dwg dwg-layout-2013: exit 0, 15345 bytes
+write libredwg  da-dwg dwg-blocchi-2018: exit 0, 23025 bytes
+write libredwg  da-dxf dwg-blocchi-2018: exit 0, 17649 bytes
+write acadsharp da-dxf dwg-layout-2013: exit 0, 14637 bytes
+write acadsharp da-dwg dwg-blocchi-2018: exit 0, 16079 bytes
+write libredwg  da-dwg dwg-testi-2018: exit 0, 21841 bytes
+write libredwg  da-dxf dwg-testi-2018: exit 0, 16753 bytes
+write acadsharp da-dxf dwg-blocchi-2018: exit 0, 15309 bytes
+write acadsharp da-dwg dwg-testi-2018: exit 0, 15600 bytes
+write libredwg  da-dwg dwg-layout-2018: exit 0, 22257 bytes
+write libredwg  da-dxf dwg-layout-2018: exit 0, 16849 bytes
+write acadsharp da-dxf dwg-testi-2018: exit 0, 14893 bytes
+write acadsharp da-dwg dwg-layout-2018: exit 0, 14576 bytes
+write libredwg  da-dwg dwg-specchiati-2018: exit 0, 18161 bytes
+write libredwg  da-dxf dwg-specchiati-2018: exit 0, 14033 bytes
+write acadsharp da-dxf dwg-layout-2018: exit 0, 13805 bytes
+write acadsharp da-dwg dwg-specchiati-2018: exit 0, 13488 bytes
+write libredwg  da-dwg dwg-entita-base-2013: exit 0, 19761 bytes
+write libredwg  da-dxf dwg-entita-base-2013: exit 0, 15281 bytes
+write acadsharp da-dxf dwg-specchiati-2018: exit 0, 12749 bytes
+write acadsharp da-dwg dwg-entita-base-2013: exit 0, 14256 bytes
+write libredwg  da-dwg dwg-entita-base-2018: exit 0, 18897 bytes
+write libredwg  da-dxf dwg-entita-base-2018: exit 0, 14353 bytes
+write acadsharp da-dxf dwg-entita-base-2013: exit 0, 13549 bytes
+write acadsharp da-dwg dwg-entita-base-2018: exit 0, 13488 bytes
+write libredwg  da-dwg dwg-xref-parte-2013: exit 0, 18481 bytes
+write libredwg  da-dxf dwg-xref-parte-2013: exit 0, 14321 bytes
+write acadsharp da-dxf dwg-entita-base-2018: exit 0, 12813 bytes
+write acadsharp da-dwg dwg-xref-parte-2013: exit 0, 13648 bytes
+write libredwg  da-dwg dwg-xref-2013: exit 0, 19825 bytes
+write libredwg  da-dxf dwg-xref-2013: exit 0, 15185 bytes
+write acadsharp da-dxf dwg-xref-parte-2013: exit 0, 12941 bytes
+write acadsharp da-dwg dwg-xref-2013: exit 0, 14000 bytes
+write libredwg  da-dwg dwg-specchiati-2013: exit 0, 19057 bytes
+write libredwg  da-dxf dwg-specchiati-2013: exit 0, 14929 bytes
+write acadsharp da-dxf dwg-xref-2013: exit 0, 13325 bytes
+write acadsharp da-dwg dwg-specchiati-2013: exit 0, 14288 bytes
+write libredwg  da-dwg dwg-versioni-rifiutate-2018: exit 0, 19313 bytes
+write libredwg  da-dxf dwg-versioni-rifiutate-2018: exit 0, 14769 bytes
+write acadsharp da-dxf dwg-specchiati-2013: exit 0, 13549 bytes
+write acadsharp da-dwg dwg-versioni-rifiutate-2018: exit 0, 13872 bytes
+write libredwg  da-dwg dwg-quote-z-2013: exit 0, 18801 bytes
+write libredwg  da-dxf dwg-quote-z-2013: exit 0, 14609 bytes
+write acadsharp da-dxf dwg-versioni-rifiutate-2018: exit 0, 13197 bytes
+write acadsharp da-dwg dwg-quote-z-2013: exit 0, 13872 bytes
+write libredwg  da-dwg dwg-simbolo-2013: exit 0, 19121 bytes
+write libredwg  da-dxf dwg-simbolo-2013: exit 0, 15025 bytes
+write acadsharp da-dxf dwg-quote-z-2013: exit 0, 13165 bytes
+write acadsharp da-dwg dwg-simbolo-2013: exit 0, 14352 bytes
+write libredwg  da-dwg dwg-simbolo-contatto-2013: exit 0, 18673 bytes
+write libredwg  da-dxf dwg-simbolo-contatto-2013: exit 0, 14417 bytes
+write acadsharp da-dxf dwg-simbolo-2013: exit 0, 13645 bytes
+write acadsharp da-dwg dwg-simbolo-contatto-2013: exit 0, 13616 bytes
+write libredwg  da-dwg dwg-solid-2013: exit 0, 18897 bytes
+write libredwg  da-dxf dwg-solid-2013: exit 0, 14577 bytes
+write acadsharp da-dxf dwg-simbolo-contatto-2013: exit 0, 12877 bytes
+write acadsharp da-dwg dwg-solid-2013: exit 0, 13744 bytes
+write libredwg  da-dwg dwg-xref-2018: exit 0, 18929 bytes
+write libredwg  da-dxf dwg-xref-2018: exit 0, 14257 bytes
+write acadsharp da-dxf dwg-solid-2013: exit 0, 13069 bytes
+write acadsharp da-dwg dwg-xref-2018: exit 0, 13200 bytes
+write libredwg  da-dwg dwg-solid-2018: exit 0, 17937 bytes
+write libredwg  da-dxf dwg-solid-2018: exit 0, 13681 bytes
+write acadsharp da-dxf dwg-xref-2018: exit 0, 12525 bytes
+write acadsharp da-dwg dwg-solid-2018: exit 0, 13008 bytes
+write libredwg  da-dwg dwg-simbolo-2018: exit 0, 18225 bytes
+write libredwg  da-dxf dwg-simbolo-2018: exit 0, 14097 bytes
+write acadsharp da-dxf dwg-solid-2018: exit 0, 12266 bytes
+write acadsharp da-dwg dwg-simbolo-2018: exit 0, 13552 bytes
+write libredwg  da-dwg dwg-quote-z-2018: exit 0, 17873 bytes
+write libredwg  da-dxf dwg-quote-z-2018: exit 0, 13681 bytes
+write acadsharp da-dxf dwg-simbolo-2018: exit 0, 12845 bytes
+write acadsharp da-dwg dwg-quote-z-2018: exit 0, 13072 bytes
+write libredwg  da-dwg dwg-vuoto-2013: exit 0, 17009 bytes
+write libredwg  da-dxf dwg-vuoto-2013: exit 0, 13265 bytes
+write acadsharp da-dxf dwg-quote-z-2018: exit 0, 12365 bytes
+write acadsharp da-dwg dwg-vuoto-2013: exit 0, 13008 bytes
+write libredwg  da-dwg dwg-simbolo-contatto-2018: exit 0, 17745 bytes
+write libredwg  da-dxf dwg-simbolo-contatto-2018: exit 0, 13489 bytes
+write acadsharp da-dxf dwg-vuoto-2013: exit 0, 12267 bytes
+write acadsharp da-dwg dwg-simbolo-contatto-2018: exit 0, 12816 bytes
+write libredwg  da-dwg dwg-xref-parte-2018: exit 0, 17585 bytes
+write acadsharp da-dxf dwg-simbolo-contatto-2018: exit 0, 12074 bytes
+write libredwg  da-dxf dwg-xref-parte-2018: exit 0, 13393 bytes
+write acadsharp da-dwg dwg-xref-parte-2018: exit 0, 12848 bytes
+write libredwg  da-dwg dwg-vuoto-2018: exit 0, 16113 bytes
+write libredwg  da-dxf dwg-vuoto-2018: exit 0, 12337 bytes
+write acadsharp da-dxf dwg-xref-parte-2018: exit 0, 12138 bytes
+write acadsharp da-dwg dwg-vuoto-2018: exit 0, 12205 bytes
+write acadsharp da-dxf dwg-vuoto-2018: exit 0, 11501 bytes
+reread ('libredwg', 'dwg', 'dwg-grande', '2010', 'acadsharp'): {'autocad': 100086, 'equal': 81, 'close': 0, 'superset': 0, 'different': 2, 'missing': 100003, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-grande', '2010', 'acadsharp'): {'autocad': 100086, 'equal': 63, 'close': 0, 'superset': 0, 'different': 8, 'missing': 100004, 'type': 0, 'extra': 0, 'not_in_source': 11, 'from_source': 10}
+reread ('libredwg', 'dwg', 'dwg-grande', '2010', 'libredwg'): {'autocad': 100194, 'equal': 187, 'close': 0, 'superset': 0, 'different': 7, 'missing': 100000, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-grande', '2010', 'libredwg'): {'autocad': 100194, 'equal': 89, 'close': 0, 'superset': 1, 'different': 40, 'missing': 100000, 'type': 0, 'extra': 0, 'not_in_source': 64, 'from_source': 64}
+reread ('libredwg', 'dwg', 'dwg-grande', '2013', 'acadsharp'): {'autocad': 100082, 'equal': 77, 'close': 0, 'superset': 0, 'different': 2, 'missing': 100003, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-grande', '2013', 'libredwg'): {'autocad': 100142, 'equal': 141, 'close': 0, 'superset': 0, 'different': 1, 'missing': 100000, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-grande', '2010', 'libredwg'): {'autocad': 100194, 'equal': 100151, 'close': 0, 'superset': 0, 'different': 37, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('acadsharp', 'dwg', 'dwg-grande', '2010', 'acadsharp'): {'autocad': 100086, 'equal': 100079, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-grande', '2010', 'acadsharp'): {'autocad': 100086, 'equal': 100063, 'close': 0, 'superset': 0, 'different': 8, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 11, 'from_source': 10}
+reread ('acadsharp', 'dxf', 'dwg-grande', '2010', 'libredwg'): {'autocad': 100194, 'equal': 78, 'close': 0, 'superset': 0, 'different': 100049, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 64, 'from_source': 59}
+reread ('acadsharp', 'dwg', 'dwg-grande', '2013', 'libredwg'): {'autocad': 100142, 'equal': 100097, 'close': 0, 'superset': 0, 'different': 39, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('acadsharp', 'dwg', 'dwg-grande', '2013', 'acadsharp'): {'autocad': 100082, 'equal': 100075, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-grande', '2013', 'acadsharp'): {'autocad': 100082, 'equal': 64, 'close': 0, 'superset': 0, 'different': 7, 'missing': 100004, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('libredwg', 'dxf', 'dwg-grande', '2013', 'libredwg'): {'autocad': 100142, 'equal': 97, 'close': 0, 'superset': 1, 'different': 32, 'missing': 100000, 'type': 0, 'extra': 0, 'not_in_source': 12, 'from_source': 14}
+reread ('libredwg', 'dwg', 'dwg-grande', '2018', 'acadsharp'): {'autocad': 100075, 'equal': 70, 'close': 0, 'superset': 0, 'different': 2, 'missing': 100003, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-acis', '2010', 'acadsharp'): {'autocad': 101, 'equal': 94, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-acis', '2010', 'libredwg'): {'autocad': 231, 'equal': 156, 'close': 0, 'superset': 0, 'different': 47, 'missing': 28, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dwg', 'dwg-grande', '2018', 'libredwg'): {'autocad': 100130, 'equal': 129, 'close': 0, 'superset': 0, 'different': 1, 'missing': 100000, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-grande', '2018', 'acadsharp'): {'autocad': 100075, 'equal': 64, 'close': 0, 'superset': 0, 'different': 7, 'missing': 100004, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-acis', '2010', 'acadsharp'): {'autocad': 101, 'equal': 101, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-acis', '2010', 'libredwg'): {'autocad': 231, 'equal': 225, 'close': 0, 'superset': 0, 'different': 6, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-acis', '2010', 'acadsharp'): {'autocad': 101, 'equal': 69, 'close': 0, 'superset': 0, 'different': 7, 'missing': 12, 'type': 0, 'extra': 0, 'not_in_source': 13, 'from_source': 12}
+reread ('libredwg', 'dxf', 'dwg-acis', '2010', 'libredwg'): {'autocad': 231, 'equal': 110, 'close': 0, 'superset': 1, 'different': 52, 'missing': 2, 'type': 0, 'extra': 0, 'not_in_source': 66, 'from_source': 66}
+reread ('acadsharp', 'dxf', 'dwg-grande', '2013', 'acadsharp'): {'autocad': 100082, 'equal': 100064, 'close': 0, 'superset': 0, 'different': 7, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('acadsharp', 'dxf', 'dwg-grande', '2013', 'libredwg'): {'autocad': 100142, 'equal': 100084, 'close': 0, 'superset': 0, 'different': 43, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 12, 'from_source': 9}
+reread ('acadsharp', 'dxf', 'dwg-acis', '2010', 'acadsharp'): {'autocad': 101, 'equal': 65, 'close': 0, 'superset': 8, 'different': 8, 'missing': 7, 'type': 0, 'extra': 0, 'not_in_source': 13, 'from_source': 12}
+reread ('acadsharp', 'dxf', 'dwg-acis', '2010', 'libredwg'): {'autocad': 231, 'equal': 78, 'close': 0, 'superset': 0, 'different': 62, 'missing': 25, 'type': 0, 'extra': 2, 'not_in_source': 66, 'from_source': 61}
+reread ('libredwg', 'dwg', 'dwg-quote', '2010', 'acadsharp'): {'autocad': 475, 'equal': 474, 'close': 0, 'superset': 0, 'different': 1, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-quote', '2010', 'libredwg'): {'autocad': 597, 'equal': 283, 'close': 0, 'superset': 0, 'different': 314, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-quote', '2010', 'acadsharp'): {'autocad': 475, 'equal': 159, 'close': 0, 'superset': 0, 'different': 303, 'missing': 1, 'type': 0, 'extra': 1, 'not_in_source': 12, 'from_source': 10}
+reread ('libredwg', 'dxf', 'dwg-quote', '2010', 'libredwg'): {'autocad': 597, 'equal': 152, 'close': 0, 'superset': 4, 'different': 377, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 64, 'from_source': 64}
+reread ('acadsharp', 'dwg', 'dwg-quote', '2010', 'acadsharp'): {'autocad': 475, 'equal': 442, 'close': 0, 'superset': 0, 'different': 31, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-quote', '2010', 'libredwg'): {'autocad': 597, 'equal': 490, 'close': 0, 'superset': 3, 'different': 83, 'missing': 21, 'type': 0, 'extra': 3}
+reread ('acadsharp', 'dxf', 'dwg-quote', '2010', 'acadsharp'): {'autocad': 475, 'equal': 412, 'close': 0, 'superset': 0, 'different': 47, 'missing': 4, 'type': 0, 'extra': 1, 'not_in_source': 12, 'from_source': 10}
+reread ('acadsharp', 'dxf', 'dwg-quote', '2010', 'libredwg'): {'autocad': 597, 'equal': 134, 'close': 0, 'superset': 1, 'different': 380, 'missing': 18, 'type': 0, 'extra': 3, 'not_in_source': 64, 'from_source': 59}
+reread ('libredwg', 'dwg', 'dwg-layout', '2010', 'acadsharp'): {'autocad': 134, 'equal': 134, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-layout', '2010', 'libredwg'): {'autocad': 242, 'equal': 222, 'close': 0, 'superset': 0, 'different': 20, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-layout', '2010', 'acadsharp'): {'autocad': 134, 'equal': 107, 'close': 0, 'superset': 0, 'different': 11, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 15, 'from_source': 10}
+reread ('libredwg', 'dxf', 'dwg-layout', '2010', 'libredwg'): {'autocad': 242, 'equal': 111, 'close': 0, 'superset': 1, 'different': 62, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 68, 'from_source': 64}
+reread ('acadsharp', 'dwg', 'dwg-layout', '2010', 'acadsharp'): {'autocad': 134, 'equal': 126, 'close': 0, 'superset': 0, 'different': 6, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-layout', '2010', 'libredwg'): {'autocad': 242, 'equal': 187, 'close': 0, 'superset': 0, 'different': 49, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-grande', '2018', 'libredwg'): {'autocad': 100130, 'equal': 97, 'close': 0, 'superset': 1, 'different': 32, 'missing': 100000, 'type': 0, 'extra': 0, 'from_source': 2}
+reread ('acadsharp', 'dxf', 'dwg-layout', '2010', 'libredwg'): {'autocad': 242, 'equal': 98, 'close': 0, 'superset': 0, 'different': 73, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 68, 'from_source': 59}
+reread ('acadsharp', 'dxf', 'dwg-layout', '2010', 'acadsharp'): {'autocad': 134, 'equal': 104, 'close': 0, 'superset': 0, 'different': 11, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 15, 'from_source': 10}
+reread ('libredwg', 'dwg', 'dwg-non-gestiti', '2010', 'libredwg'): {'autocad': 265, 'equal': 244, 'close': 0, 'superset': 0, 'different': 21, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-non-gestiti', '2010', 'acadsharp'): {'autocad': 156, 'equal': 156, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-non-gestiti', '2010', 'libredwg'): {'autocad': 265, 'equal': 111, 'close': 0, 'superset': 1, 'different': 79, 'missing': 4, 'type': 0, 'extra': 1, 'not_in_source': 70, 'from_source': 69}
+reread ('libredwg', 'dxf', 'dwg-non-gestiti', '2010', 'acadsharp'): {'autocad': 156, 'equal': 38, 'close': 0, 'superset': 0, 'different': 27, 'missing': 74, 'type': 0, 'extra': 2, 'not_in_source': 17, 'from_source': 0}
+reread ('acadsharp', 'dwg', 'dwg-non-gestiti', '2010', 'libredwg'): {'autocad': 265, 'equal': 208, 'close': 0, 'superset': 0, 'different': 48, 'missing': 9, 'type': 0, 'extra': 3}
+reread ('acadsharp', 'dwg', 'dwg-non-gestiti', '2010', 'acadsharp'): {'autocad': 156, 'equal': 146, 'close': 0, 'superset': 0, 'different': 7, 'missing': 3, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-non-gestiti', '2010', 'libredwg'): {'autocad': 265, 'equal': 120, 'close': 0, 'superset': 0, 'different': 70, 'missing': 5, 'type': 0, 'extra': 3, 'not_in_source': 70, 'from_source': 63}
+reread ('acadsharp', 'dxf', 'dwg-non-gestiti', '2010', 'acadsharp'): {'autocad': 156, 'equal': 121, 'close': 0, 'superset': 0, 'different': 13, 'missing': 5, 'type': 0, 'extra': 1, 'not_in_source': 17, 'from_source': 14}
+reread ('libredwg', 'dwg', 'dwg-retini', '2010', 'libredwg'): {'autocad': 227, 'equal': 194, 'close': 0, 'superset': 0, 'different': 33, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-retini', '2010', 'acadsharp'): {'autocad': 119, 'equal': 119, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-retini', '2010', 'libredwg'): {'autocad': 227, 'equal': 96, 'close': 0, 'superset': 1, 'different': 66, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 64, 'from_source': 64}
+reread ('libredwg', 'dxf', 'dwg-retini', '2010', 'acadsharp'): {'autocad': 119, 'equal': 91, 'close': 0, 'superset': 0, 'different': 16, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 11, 'from_source': 10}
+reread ('acadsharp', 'dwg', 'dwg-grande', '2018', 'libredwg'): {'autocad': 100130, 'equal': 100090, 'close': 0, 'superset': 0, 'different': 38, 'missing': 2, 'type': 0, 'extra': 2}
+reread ('acadsharp', 'dwg', 'dwg-retini', '2010', 'acadsharp'): {'autocad': 119, 'equal': 112, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-retini', '2010', 'libredwg'): {'autocad': 227, 'equal': 180, 'close': 0, 'superset': 0, 'different': 41, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dwg', 'dwg-blocchi', '2010', 'acadsharp'): {'autocad': 178, 'equal': 178, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-blocchi', '2010', 'libredwg'): {'autocad': 286, 'equal': 219, 'close': 0, 'superset': 0, 'different': 67, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-blocchi', '2010', 'acadsharp'): {'autocad': 178, 'equal': 118, 'close': 0, 'superset': 0, 'different': 18, 'missing': 15, 'type': 0, 'extra': 0, 'not_in_source': 27, 'from_source': 15}
+reread ('libredwg', 'dxf', 'dwg-blocchi', '2010', 'libredwg'): {'autocad': 286, 'equal': 94, 'close': 0, 'superset': 1, 'different': 111, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 80, 'from_source': 79}
+reread ('acadsharp', 'dxf', 'dwg-retini', '2010', 'acadsharp'): {'autocad': 119, 'equal': 86, 'close': 0, 'superset': 0, 'different': 18, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 11, 'from_source': 10}
+reread ('acadsharp', 'dxf', 'dwg-retini', '2010', 'libredwg'): {'autocad': 227, 'equal': 81, 'close': 0, 'superset': 0, 'different': 79, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 64, 'from_source': 59}
+reread ('acadsharp', 'dwg', 'dwg-blocchi', '2010', 'acadsharp'): {'autocad': 178, 'equal': 171, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-blocchi', '2010', 'libredwg'): {'autocad': 286, 'equal': 233, 'close': 0, 'superset': 3, 'different': 44, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('acadsharp', 'dwg', 'dwg-grande', '2018', 'acadsharp'): {'autocad': 100075, 'equal': 100069, 'close': 0, 'superset': 0, 'different': 4, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-testi', '2010', 'libredwg'): {'autocad': 234, 'equal': 208, 'close': 0, 'superset': 0, 'different': 26, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-testi', '2010', 'acadsharp'): {'autocad': 126, 'equal': 126, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-testi', '2010', 'libredwg'): {'autocad': 234, 'equal': 97, 'close': 0, 'superset': 1, 'different': 65, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 71, 'from_source': 70}
+reread ('libredwg', 'dxf', 'dwg-testi', '2010', 'acadsharp'): {'autocad': 126, 'equal': 94, 'close': 0, 'superset': 0, 'different': 13, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 18, 'from_source': 16}
+reread ('acadsharp', 'dxf', 'dwg-blocchi', '2010', 'libredwg'): {'autocad': 286, 'equal': 85, 'close': 0, 'superset': 0, 'different': 116, 'missing': 5, 'type': 0, 'extra': 4, 'not_in_source': 80, 'from_source': 74}
+reread ('acadsharp', 'dxf', 'dwg-blocchi', '2010', 'acadsharp'): {'autocad': 178, 'equal': 134, 'close': 0, 'superset': 0, 'different': 11, 'missing': 6, 'type': 0, 'extra': 2, 'not_in_source': 27, 'from_source': 25}
+reread ('acadsharp', 'dwg', 'dwg-testi', '2010', 'libredwg'): {'autocad': 234, 'equal': 188, 'close': 0, 'superset': 0, 'different': 40, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('acadsharp', 'dwg', 'dwg-testi', '2010', 'acadsharp'): {'autocad': 126, 'equal': 119, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-simbolo', '2010', 'libredwg'): {'autocad': 229, 'equal': 194, 'close': 0, 'superset': 0, 'different': 35, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-simbolo', '2010', 'acadsharp'): {'autocad': 121, 'equal': 121, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-simbolo', '2010', 'libredwg'): {'autocad': 229, 'equal': 93, 'close': 0, 'superset': 1, 'different': 71, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 64, 'from_source': 64}
+reread ('libredwg', 'dxf', 'dwg-simbolo', '2010', 'acadsharp'): {'autocad': 121, 'equal': 90, 'close': 0, 'superset': 0, 'different': 13, 'missing': 7, 'type': 0, 'extra': 0, 'not_in_source': 11, 'from_source': 10}
+reread ('acadsharp', 'dxf', 'dwg-testi', '2010', 'libredwg'): {'autocad': 234, 'equal': 86, 'close': 0, 'superset': 0, 'different': 74, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 71, 'from_source': 65}
+reread ('acadsharp', 'dxf', 'dwg-testi', '2010', 'acadsharp'): {'autocad': 126, 'equal': 94, 'close': 0, 'superset': 0, 'different': 10, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 18, 'from_source': 16}
+reread ('acadsharp', 'dwg', 'dwg-simbolo', '2010', 'libredwg'): {'autocad': 229, 'equal': 182, 'close': 0, 'superset': 0, 'different': 41, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('acadsharp', 'dwg', 'dwg-simbolo', '2010', 'acadsharp'): {'autocad': 121, 'equal': 114, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-xref', '2010', 'libredwg'): {'autocad': 214, 'equal': 199, 'close': 0, 'superset': 0, 'different': 15, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-xref', '2010', 'acadsharp'): {'autocad': 100, 'equal': 100, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-xref', '2010', 'libredwg'): {'autocad': 214, 'equal': 96, 'close': 0, 'superset': 1, 'different': 53, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 64, 'from_source': 64}
+reread ('libredwg', 'dxf', 'dwg-xref', '2010', 'acadsharp'): {'autocad': 100, 'equal': 79, 'close': 0, 'superset': 0, 'different': 9, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 11, 'from_source': 10}
+reread ('acadsharp', 'dxf', 'dwg-simbolo', '2010', 'libredwg'): {'autocad': 229, 'equal': 80, 'close': 0, 'superset': 0, 'different': 79, 'missing': 6, 'type': 0, 'extra': 5, 'not_in_source': 64, 'from_source': 59}
+reread ('acadsharp', 'dxf', 'dwg-simbolo', '2010', 'acadsharp'): {'autocad': 121, 'equal': 95, 'close': 0, 'superset': 0, 'different': 8, 'missing': 7, 'type': 0, 'extra': 3, 'not_in_source': 11, 'from_source': 10}
+reread ('acadsharp', 'dwg', 'dwg-xref', '2010', 'libredwg'): {'autocad': 214, 'equal': 164, 'close': 0, 'superset': 0, 'different': 44, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('acadsharp', 'dwg', 'dwg-xref', '2010', 'acadsharp'): {'autocad': 100, 'equal': 93, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-entita-base', '2010', 'libredwg'): {'autocad': 212, 'equal': 196, 'close': 0, 'superset': 0, 'different': 16, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-entita-base', '2010', 'acadsharp'): {'autocad': 104, 'equal': 104, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-entita-base', '2010', 'libredwg'): {'autocad': 212, 'equal': 98, 'close': 0, 'superset': 1, 'different': 49, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 64, 'from_source': 64}
+reread ('libredwg', 'dxf', 'dwg-entita-base', '2010', 'acadsharp'): {'autocad': 104, 'equal': 83, 'close': 0, 'superset': 0, 'different': 9, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 11, 'from_source': 10}
+reread ('acadsharp', 'dxf', 'dwg-xref', '2010', 'libredwg'): {'autocad': 214, 'equal': 82, 'close': 0, 'superset': 0, 'different': 65, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 64, 'from_source': 59}
+reread ('acadsharp', 'dxf', 'dwg-xref', '2010', 'acadsharp'): {'autocad': 100, 'equal': 77, 'close': 0, 'superset': 0, 'different': 8, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 11, 'from_source': 10}
+reread ('acadsharp', 'dwg', 'dwg-entita-base', '2010', 'libredwg'): {'autocad': 212, 'equal': 165, 'close': 0, 'superset': 0, 'different': 41, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('acadsharp', 'dwg', 'dwg-entita-base', '2010', 'acadsharp'): {'autocad': 104, 'equal': 97, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-solid', '2010', 'libredwg'): {'autocad': 207, 'equal': 190, 'close': 0, 'superset': 0, 'different': 17, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-solid', '2010', 'acadsharp'): {'autocad': 99, 'equal': 99, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-solid', '2010', 'libredwg'): {'autocad': 207, 'equal': 92, 'close': 0, 'superset': 1, 'different': 50, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 64, 'from_source': 64}
+reread ('libredwg', 'dxf', 'dwg-solid', '2010', 'acadsharp'): {'autocad': 99, 'equal': 79, 'close': 0, 'superset': 0, 'different': 8, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 11, 'from_source': 10}
+reread ('acadsharp', 'dxf', 'dwg-entita-base', '2010', 'libredwg'): {'autocad': 212, 'equal': 83, 'close': 0, 'superset': 0, 'different': 62, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 64, 'from_source': 59}
+reread ('acadsharp', 'dxf', 'dwg-entita-base', '2010', 'acadsharp'): {'autocad': 104, 'equal': 81, 'close': 0, 'superset': 0, 'different': 8, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 11, 'from_source': 10}
+reread ('acadsharp', 'dwg', 'dwg-solid', '2010', 'libredwg'): {'autocad': 207, 'equal': 162, 'close': 0, 'superset': 0, 'different': 39, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('acadsharp', 'dwg', 'dwg-solid', '2010', 'acadsharp'): {'autocad': 99, 'equal': 92, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-quote-z', '2010', 'libredwg'): {'autocad': 208, 'equal': 190, 'close': 0, 'superset': 0, 'different': 18, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-quote-z', '2010', 'acadsharp'): {'autocad': 100, 'equal': 100, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-quote-z', '2010', 'libredwg'): {'autocad': 208, 'equal': 92, 'close': 0, 'superset': 1, 'different': 51, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 64, 'from_source': 64}
+reread ('libredwg', 'dxf', 'dwg-quote-z', '2010', 'acadsharp'): {'autocad': 100, 'equal': 80, 'close': 0, 'superset': 0, 'different': 8, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 11, 'from_source': 10}
+reread ('acadsharp', 'dxf', 'dwg-solid', '2010', 'libredwg'): {'autocad': 207, 'equal': 79, 'close': 0, 'superset': 0, 'different': 61, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 64, 'from_source': 59}
+reread ('acadsharp', 'dxf', 'dwg-solid', '2010', 'acadsharp'): {'autocad': 99, 'equal': 76, 'close': 0, 'superset': 0, 'different': 8, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 11, 'from_source': 10}
+reread ('acadsharp', 'dwg', 'dwg-quote-z', '2010', 'libredwg'): {'autocad': 208, 'equal': 163, 'close': 0, 'superset': 0, 'different': 39, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('acadsharp', 'dwg', 'dwg-quote-z', '2010', 'acadsharp'): {'autocad': 100, 'equal': 93, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-simbolo-contatto', '2010', 'libredwg'): {'autocad': 207, 'equal': 191, 'close': 0, 'superset': 0, 'different': 16, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-simbolo-contatto', '2010', 'acadsharp'): {'autocad': 99, 'equal': 99, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-simbolo-contatto', '2010', 'libredwg'): {'autocad': 207, 'equal': 92, 'close': 0, 'superset': 1, 'different': 50, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 64, 'from_source': 64}
+reread ('acadsharp', 'dxf', 'dwg-grande', '2018', 'libredwg'): {'autocad': 100130, 'equal': 100085, 'close': 0, 'superset': 0, 'different': 42, 'missing': 3, 'type': 0, 'extra': 2, 'from_source': 1}
+reread ('acadsharp', 'dxf', 'dwg-quote-z', '2010', 'libredwg'): {'autocad': 208, 'equal': 78, 'close': 0, 'superset': 0, 'different': 63, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 64, 'from_source': 59}
+reread ('libredwg', 'dxf', 'dwg-simbolo-contatto', '2010', 'acadsharp'): {'autocad': 99, 'equal': 79, 'close': 0, 'superset': 0, 'different': 8, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 11, 'from_source': 10}
+reread ('acadsharp', 'dwg', 'dwg-simbolo-contatto', '2010', 'libredwg'): {'autocad': 207, 'equal': 163, 'close': 0, 'superset': 0, 'different': 38, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('acadsharp', 'dxf', 'dwg-quote-z', '2010', 'acadsharp'): {'autocad': 100, 'equal': 77, 'close': 0, 'superset': 0, 'different': 8, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 11, 'from_source': 10}
+reread ('libredwg', 'dwg', 'dwg-xref-parte', '2010', 'libredwg'): {'autocad': 207, 'equal': 192, 'close': 0, 'superset': 0, 'different': 15, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-simbolo-contatto', '2010', 'acadsharp'): {'autocad': 99, 'equal': 92, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-xref-parte', '2010', 'libredwg'): {'autocad': 207, 'equal': 93, 'close': 0, 'superset': 1, 'different': 49, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 64, 'from_source': 64}
+reread ('libredwg', 'dwg', 'dwg-xref-parte', '2010', 'acadsharp'): {'autocad': 99, 'equal': 99, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-simbolo-contatto', '2010', 'libredwg'): {'autocad': 207, 'equal': 80, 'close': 0, 'superset': 0, 'different': 60, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 64, 'from_source': 59}
+reread ('libredwg', 'dxf', 'dwg-xref-parte', '2010', 'acadsharp'): {'autocad': 99, 'equal': 79, 'close': 0, 'superset': 0, 'different': 8, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 11, 'from_source': 10}
+reread ('acadsharp', 'dwg', 'dwg-xref-parte', '2010', 'libredwg'): {'autocad': 207, 'equal': 161, 'close': 0, 'superset': 0, 'different': 40, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('acadsharp', 'dxf', 'dwg-simbolo-contatto', '2010', 'acadsharp'): {'autocad': 99, 'equal': 76, 'close': 0, 'superset': 0, 'different': 8, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 11, 'from_source': 10}
+reread ('libredwg', 'dwg', 'dwg-specchiati', '2010', 'libredwg'): {'autocad': 214, 'equal': 191, 'close': 0, 'superset': 0, 'different': 23, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-xref-parte', '2010', 'acadsharp'): {'autocad': 99, 'equal': 92, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-specchiati', '2010', 'libredwg'): {'autocad': 214, 'equal': 93, 'close': 0, 'superset': 1, 'different': 56, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 64, 'from_source': 64}
+reread ('libredwg', 'dwg', 'dwg-specchiati', '2010', 'acadsharp'): {'autocad': 106, 'equal': 106, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-xref-parte', '2010', 'libredwg'): {'autocad': 207, 'equal': 79, 'close': 0, 'superset': 0, 'different': 61, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 64, 'from_source': 59}
+reread ('libredwg', 'dxf', 'dwg-specchiati', '2010', 'acadsharp'): {'autocad': 106, 'equal': 87, 'close': 0, 'superset': 0, 'different': 7, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 11, 'from_source': 10}
+reread ('acadsharp', 'dwg', 'dwg-specchiati', '2010', 'libredwg'): {'autocad': 214, 'equal': 168, 'close': 0, 'superset': 0, 'different': 40, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('acadsharp', 'dxf', 'dwg-xref-parte', '2010', 'acadsharp'): {'autocad': 99, 'equal': 76, 'close': 0, 'superset': 0, 'different': 8, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 11, 'from_source': 10}
+reread ('libredwg', 'dwg', 'dwg-vuoto', '2010', 'libredwg'): {'autocad': 194, 'equal': 188, 'close': 0, 'superset': 0, 'different': 6, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-specchiati', '2010', 'acadsharp'): {'autocad': 106, 'equal': 99, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-vuoto', '2010', 'libredwg'): {'autocad': 194, 'equal': 90, 'close': 0, 'superset': 1, 'different': 39, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 64, 'from_source': 64}
+reread ('libredwg', 'dwg', 'dwg-vuoto', '2010', 'acadsharp'): {'autocad': 86, 'equal': 86, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-specchiati', '2010', 'libredwg'): {'autocad': 214, 'equal': 78, 'close': 0, 'superset': 0, 'different': 69, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 64, 'from_source': 59}
+reread ('libredwg', 'dxf', 'dwg-vuoto', '2010', 'acadsharp'): {'autocad': 86, 'equal': 67, 'close': 0, 'superset': 0, 'different': 7, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 11, 'from_source': 10}
+reread ('acadsharp', 'dwg', 'dwg-vuoto', '2010', 'libredwg'): {'autocad': 194, 'equal': 151, 'close': 0, 'superset': 0, 'different': 37, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('acadsharp', 'dxf', 'dwg-specchiati', '2010', 'acadsharp'): {'autocad': 106, 'equal': 83, 'close': 0, 'superset': 0, 'different': 8, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 11, 'from_source': 10}
+reread ('libredwg', 'dwg', 'dwg-quote', '2013', 'libredwg'): {'autocad': 545, 'equal': 545, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-vuoto', '2010', 'acadsharp'): {'autocad': 86, 'equal': 79, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-quote', '2013', 'libredwg'): {'autocad': 545, 'equal': 205, 'close': 0, 'superset': 23, 'different': 305, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 12, 'from_source': 14}
+reread ('libredwg', 'dwg', 'dwg-quote', '2013', 'acadsharp'): {'autocad': 471, 'equal': 471, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-vuoto', '2010', 'libredwg'): {'autocad': 194, 'equal': 78, 'close': 0, 'superset': 0, 'different': 49, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 64, 'from_source': 59}
+reread ('libredwg', 'dxf', 'dwg-quote', '2013', 'acadsharp'): {'autocad': 471, 'equal': 161, 'close': 0, 'superset': 0, 'different': 301, 'missing': 1, 'type': 0, 'extra': 1, 'not_in_source': 8, 'from_source': 8}
+reread ('acadsharp', 'dxf', 'dwg-grande', '2018', 'acadsharp'): {'autocad': 100075, 'equal': 100065, 'close': 0, 'superset': 0, 'different': 6, 'missing': 4, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('acadsharp', 'dwg', 'dwg-quote', '2013', 'libredwg'): {'autocad': 545, 'equal': 436, 'close': 0, 'superset': 3, 'different': 85, 'missing': 21, 'type': 0, 'extra': 3}
+reread ('acadsharp', 'dxf', 'dwg-vuoto', '2010', 'acadsharp'): {'autocad': 86, 'equal': 63, 'close': 0, 'superset': 0, 'different': 8, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 11, 'from_source': 10}
+reread ('libredwg', 'dwg', 'dwg-acis', '2018', 'libredwg'): {'autocad': 165, 'equal': 165, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-acis', '2018', 'libredwg'): {'autocad': 165, 'equal': 129, 'close': 0, 'superset': 1, 'different': 33, 'missing': 2, 'type': 0, 'extra': 0, 'from_source': 2}
+reread ('acadsharp', 'dwg', 'dwg-quote', '2013', 'acadsharp'): {'autocad': 471, 'equal': 438, 'close': 0, 'superset': 0, 'different': 31, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-acis', '2018', 'acadsharp'): {'autocad': 88, 'equal': 88, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-quote', '2013', 'libredwg'): {'autocad': 545, 'equal': 425, 'close': 0, 'superset': 1, 'different': 89, 'missing': 18, 'type': 0, 'extra': 3, 'not_in_source': 12, 'from_source': 9}
+reread ('acadsharp', 'dwg', 'dwg-acis', '2018', 'libredwg'): {'autocad': 165, 'equal': 90, 'close': 0, 'superset': 0, 'different': 51, 'missing': 24, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-acis', '2018', 'acadsharp'): {'autocad': 88, 'equal': 71, 'close': 0, 'superset': 0, 'different': 5, 'missing': 12, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-quote', '2018', 'libredwg'): {'autocad': 533, 'equal': 533, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-quote', '2013', 'acadsharp'): {'autocad': 471, 'equal': 413, 'close': 0, 'superset': 0, 'different': 46, 'missing': 4, 'type': 0, 'extra': 1, 'not_in_source': 8, 'from_source': 8}
+reread ('libredwg', 'dxf', 'dwg-quote', '2018', 'libredwg'): {'autocad': 533, 'equal': 205, 'close': 0, 'superset': 23, 'different': 305, 'missing': 0, 'type': 0, 'extra': 0, 'from_source': 2}
+reread ('acadsharp', 'dwg', 'dwg-acis', '2018', 'acadsharp'): {'autocad': 88, 'equal': 82, 'close': 0, 'superset': 0, 'different': 4, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-acis', '2018', 'libredwg'): {'autocad': 165, 'equal': 85, 'close': 0, 'superset': 0, 'different': 55, 'missing': 25, 'type': 0, 'extra': 2, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-quote', '2018', 'acadsharp'): {'autocad': 464, 'equal': 464, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-quote', '2018', 'libredwg'): {'autocad': 533, 'equal': 402, 'close': 0, 'superset': 3, 'different': 111, 'missing': 17, 'type': 0, 'extra': 3}
+reread ('libredwg', 'dxf', 'dwg-quote', '2018', 'acadsharp'): {'autocad': 464, 'equal': 161, 'close': 0, 'superset': 0, 'different': 301, 'missing': 1, 'type': 0, 'extra': 1, 'not_in_source': 1, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-acis', '2013', 'libredwg'): {'autocad': 178, 'equal': 178, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-acis', '2018', 'acadsharp'): {'autocad': 88, 'equal': 78, 'close': 0, 'superset': 0, 'different': 6, 'missing': 4, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('libredwg', 'dxf', 'dwg-acis', '2013', 'libredwg'): {'autocad': 178, 'equal': 129, 'close': 0, 'superset': 1, 'different': 33, 'missing': 2, 'type': 0, 'extra': 0, 'not_in_source': 13, 'from_source': 15}
+reread ('acadsharp', 'dwg', 'dwg-quote', '2018', 'acadsharp'): {'autocad': 464, 'equal': 432, 'close': 0, 'superset': 0, 'different': 30, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-quote', '2018', 'libredwg'): {'autocad': 533, 'equal': 399, 'close': 0, 'superset': 1, 'different': 115, 'missing': 18, 'type': 0, 'extra': 3, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-acis', '2013', 'acadsharp'): {'autocad': 96, 'equal': 96, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-acis', '2013', 'libredwg'): {'autocad': 178, 'equal': 98, 'close': 0, 'superset': 0, 'different': 52, 'missing': 28, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-acis', '2013', 'acadsharp'): {'autocad': 96, 'equal': 71, 'close': 0, 'superset': 0, 'different': 5, 'missing': 12, 'type': 0, 'extra': 0, 'not_in_source': 8, 'from_source': 9}
+reread ('libredwg', 'dwg', 'dwg-non-gestiti', '2013', 'libredwg'): {'autocad': 211, 'equal': 211, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-quote', '2018', 'acadsharp'): {'autocad': 464, 'equal': 414, 'close': 0, 'superset': 0, 'different': 45, 'missing': 4, 'type': 0, 'extra': 1, 'not_in_source': 1, 'from_source': 1}
+reread ('libredwg', 'dxf', 'dwg-non-gestiti', '2013', 'libredwg'): {'autocad': 211, 'equal': 130, 'close': 0, 'superset': 1, 'different': 60, 'missing': 4, 'type': 0, 'extra': 1, 'not_in_source': 16, 'from_source': 17}
+reread ('acadsharp', 'dwg', 'dwg-acis', '2013', 'acadsharp'): {'autocad': 96, 'equal': 89, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-acis', '2013', 'libredwg'): {'autocad': 178, 'equal': 84, 'close': 0, 'superset': 0, 'different': 56, 'missing': 25, 'type': 0, 'extra': 2, 'not_in_source': 13, 'from_source': 10}
+reread ('libredwg', 'dwg', 'dwg-non-gestiti', '2013', 'acadsharp'): {'autocad': 150, 'equal': 150, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-non-gestiti', '2013', 'libredwg'): {'autocad': 211, 'equal': 152, 'close': 0, 'superset': 0, 'different': 50, 'missing': 9, 'type': 0, 'extra': 3}
+reread ('libredwg', 'dxf', 'dwg-non-gestiti', '2013', 'acadsharp'): {'autocad': 150, 'equal': 38, 'close': 0, 'superset': 0, 'different': 27, 'missing': 74, 'type': 0, 'extra': 2, 'not_in_source': 11, 'from_source': 0}
+reread ('libredwg', 'dwg', 'dwg-non-gestiti', '2018', 'libredwg'): {'autocad': 199, 'equal': 199, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-acis', '2013', 'acadsharp'): {'autocad': 96, 'equal': 77, 'close': 0, 'superset': 0, 'different': 7, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 8, 'from_source': 9}
+reread ('libredwg', 'dxf', 'dwg-non-gestiti', '2018', 'libredwg'): {'autocad': 199, 'equal': 128, 'close': 0, 'superset': 1, 'different': 62, 'missing': 4, 'type': 0, 'extra': 1, 'not_in_source': 4, 'from_source': 5}
+reread ('acadsharp', 'dwg', 'dwg-non-gestiti', '2013', 'acadsharp'): {'autocad': 150, 'equal': 140, 'close': 0, 'superset': 0, 'different': 7, 'missing': 3, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-non-gestiti', '2018', 'acadsharp'): {'autocad': 143, 'equal': 143, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-non-gestiti', '2013', 'libredwg'): {'autocad': 211, 'equal': 137, 'close': 0, 'superset': 0, 'different': 53, 'missing': 5, 'type': 0, 'extra': 3, 'not_in_source': 16, 'from_source': 11}
+reread ('acadsharp', 'dwg', 'dwg-non-gestiti', '2018', 'libredwg'): {'autocad': 199, 'equal': 133, 'close': 0, 'superset': 0, 'different': 61, 'missing': 5, 'type': 0, 'extra': 3}
+reread ('libredwg', 'dxf', 'dwg-non-gestiti', '2018', 'acadsharp'): {'autocad': 143, 'equal': 38, 'close': 0, 'superset': 0, 'different': 27, 'missing': 74, 'type': 0, 'extra': 2, 'not_in_source': 4, 'from_source': 0}
+reread ('libredwg', 'dwg', 'dwg-retini', '2013', 'libredwg'): {'autocad': 175, 'equal': 175, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-non-gestiti', '2013', 'acadsharp'): {'autocad': 150, 'equal': 122, 'close': 0, 'superset': 0, 'different': 12, 'missing': 5, 'type': 0, 'extra': 1, 'not_in_source': 11, 'from_source': 10}
+reread ('libredwg', 'dxf', 'dwg-retini', '2013', 'libredwg'): {'autocad': 175, 'equal': 128, 'close': 0, 'superset': 1, 'different': 34, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 12, 'from_source': 14}
+reread ('acadsharp', 'dwg', 'dwg-non-gestiti', '2018', 'acadsharp'): {'autocad': 143, 'equal': 134, 'close': 0, 'superset': 0, 'different': 6, 'missing': 3, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-retini', '2013', 'acadsharp'): {'autocad': 115, 'equal': 115, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-non-gestiti', '2018', 'libredwg'): {'autocad': 199, 'equal': 126, 'close': 0, 'superset': 0, 'different': 64, 'missing': 5, 'type': 0, 'extra': 3, 'not_in_source': 4, 'from_source': 3}
+reread ('acadsharp', 'dwg', 'dwg-retini', '2013', 'libredwg'): {'autocad': 175, 'equal': 126, 'close': 0, 'superset': 0, 'different': 43, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-retini', '2013', 'acadsharp'): {'autocad': 115, 'equal': 93, 'close': 0, 'superset': 0, 'different': 14, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('libredwg', 'dwg', 'dwg-retini', '2018', 'libredwg'): {'autocad': 163, 'equal': 163, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-non-gestiti', '2018', 'acadsharp'): {'autocad': 143, 'equal': 123, 'close': 0, 'superset': 0, 'different': 11, 'missing': 5, 'type': 0, 'extra': 1, 'not_in_source': 4, 'from_source': 3}
+reread ('libredwg', 'dxf', 'dwg-retini', '2018', 'libredwg'): {'autocad': 163, 'equal': 128, 'close': 0, 'superset': 1, 'different': 34, 'missing': 0, 'type': 0, 'extra': 0, 'from_source': 2}
+reread ('acadsharp', 'dwg', 'dwg-retini', '2013', 'acadsharp'): {'autocad': 115, 'equal': 108, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-retini', '2013', 'libredwg'): {'autocad': 175, 'equal': 104, 'close': 0, 'superset': 0, 'different': 56, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 12, 'from_source': 9}
+reread ('libredwg', 'dwg', 'dwg-retini', '2018', 'acadsharp'): {'autocad': 108, 'equal': 108, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-retini', '2018', 'libredwg'): {'autocad': 163, 'equal': 119, 'close': 0, 'superset': 0, 'different': 42, 'missing': 2, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-retini', '2018', 'acadsharp'): {'autocad': 108, 'equal': 93, 'close': 0, 'superset': 0, 'different': 14, 'missing': 1, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-testi', '2013', 'libredwg'): {'autocad': 182, 'equal': 182, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-retini', '2013', 'acadsharp'): {'autocad': 115, 'equal': 87, 'close': 0, 'superset': 0, 'different': 17, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('libredwg', 'dxf', 'dwg-testi', '2013', 'libredwg'): {'autocad': 182, 'equal': 125, 'close': 0, 'superset': 1, 'different': 37, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 19, 'from_source': 20}
+reread ('acadsharp', 'dwg', 'dwg-retini', '2018', 'acadsharp'): {'autocad': 108, 'equal': 102, 'close': 0, 'superset': 0, 'different': 4, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-testi', '2013', 'acadsharp'): {'autocad': 122, 'equal': 122, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-retini', '2018', 'libredwg'): {'autocad': 163, 'equal': 105, 'close': 0, 'superset': 0, 'different': 55, 'missing': 3, 'type': 0, 'extra': 2, 'from_source': 1}
+reread ('acadsharp', 'dwg', 'dwg-testi', '2013', 'libredwg'): {'autocad': 182, 'equal': 134, 'close': 0, 'superset': 0, 'different': 42, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-testi', '2013', 'acadsharp'): {'autocad': 122, 'equal': 96, 'close': 0, 'superset': 0, 'different': 11, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 14, 'from_source': 14}
+reread ('libredwg', 'dwg', 'dwg-blocchi', '2013', 'libredwg'): {'autocad': 234, 'equal': 234, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-retini', '2018', 'acadsharp'): {'autocad': 108, 'equal': 88, 'close': 0, 'superset': 0, 'different': 16, 'missing': 4, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('acadsharp', 'dwg', 'dwg-testi', '2013', 'acadsharp'): {'autocad': 122, 'equal': 115, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-blocchi', '2013', 'libredwg'): {'autocad': 234, 'equal': 160, 'close': 0, 'superset': 1, 'different': 45, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 28, 'from_source': 29}
+reread ('acadsharp', 'dxf', 'dwg-testi', '2013', 'libredwg'): {'autocad': 182, 'equal': 112, 'close': 0, 'superset': 0, 'different': 48, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 19, 'from_source': 15}
+reread ('libredwg', 'dwg', 'dwg-blocchi', '2013', 'acadsharp'): {'autocad': 174, 'equal': 174, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-blocchi', '2013', 'libredwg'): {'autocad': 234, 'equal': 179, 'close': 0, 'superset': 3, 'different': 46, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-blocchi', '2013', 'acadsharp'): {'autocad': 174, 'equal': 122, 'close': 0, 'superset': 0, 'different': 16, 'missing': 13, 'type': 0, 'extra': 0, 'not_in_source': 23, 'from_source': 16}
+reread ('libredwg', 'dwg', 'dwg-layout', '2013', 'libredwg'): {'autocad': 186, 'equal': 186, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-testi', '2013', 'acadsharp'): {'autocad': 122, 'equal': 95, 'close': 0, 'superset': 0, 'different': 9, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 14, 'from_source': 14}
+reread ('libredwg', 'dxf', 'dwg-layout', '2013', 'libredwg'): {'autocad': 186, 'equal': 133, 'close': 0, 'superset': 1, 'different': 40, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 12, 'from_source': 14}
+reread ('acadsharp', 'dwg', 'dwg-blocchi', '2013', 'acadsharp'): {'autocad': 174, 'equal': 167, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-blocchi', '2013', 'libredwg'): {'autocad': 234, 'equal': 145, 'close': 0, 'superset': 0, 'different': 56, 'missing': 5, 'type': 0, 'extra': 4, 'not_in_source': 28, 'from_source': 24}
+reread ('libredwg', 'dwg', 'dwg-layout', '2013', 'acadsharp'): {'autocad': 126, 'equal': 126, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-layout', '2013', 'libredwg'): {'autocad': 186, 'equal': 129, 'close': 0, 'superset': 0, 'different': 51, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-layout', '2013', 'acadsharp'): {'autocad': 126, 'equal': 111, 'close': 0, 'superset': 0, 'different': 7, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('libredwg', 'dwg', 'dwg-blocchi', '2018', 'libredwg'): {'autocad': 206, 'equal': 206, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-blocchi', '2013', 'acadsharp'): {'autocad': 174, 'equal': 135, 'close': 0, 'superset': 0, 'different': 10, 'missing': 6, 'type': 0, 'extra': 2, 'not_in_source': 23, 'from_source': 23}
+reread ('libredwg', 'dxf', 'dwg-blocchi', '2018', 'libredwg'): {'autocad': 206, 'equal': 160, 'close': 0, 'superset': 1, 'different': 45, 'missing': 0, 'type': 0, 'extra': 0, 'from_source': 2}
+reread ('acadsharp', 'dwg', 'dwg-layout', '2013', 'acadsharp'): {'autocad': 126, 'equal': 118, 'close': 0, 'superset': 0, 'different': 6, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-layout', '2013', 'libredwg'): {'autocad': 186, 'equal': 116, 'close': 0, 'superset': 0, 'different': 55, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 12, 'from_source': 9}
+reread ('libredwg', 'dwg', 'dwg-blocchi', '2018', 'acadsharp'): {'autocad': 151, 'equal': 151, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-blocchi', '2018', 'libredwg'): {'autocad': 206, 'equal': 153, 'close': 0, 'superset': 3, 'different': 48, 'missing': 2, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-blocchi', '2018', 'acadsharp'): {'autocad': 151, 'equal': 120, 'close': 0, 'superset': 0, 'different': 16, 'missing': 15, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-testi', '2018', 'libredwg'): {'autocad': 163, 'equal': 163, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-layout', '2013', 'acadsharp'): {'autocad': 126, 'equal': 105, 'close': 0, 'superset': 0, 'different': 10, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('libredwg', 'dxf', 'dwg-testi', '2018', 'libredwg'): {'autocad': 163, 'equal': 123, 'close': 0, 'superset': 1, 'different': 39, 'missing': 0, 'type': 0, 'extra': 0, 'from_source': 2}
+reread ('acadsharp', 'dwg', 'dwg-blocchi', '2018', 'acadsharp'): {'autocad': 151, 'equal': 145, 'close': 0, 'superset': 0, 'different': 4, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-blocchi', '2018', 'libredwg'): {'autocad': 206, 'equal': 146, 'close': 0, 'superset': 0, 'different': 55, 'missing': 5, 'type': 0, 'extra': 4, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-testi', '2018', 'acadsharp'): {'autocad': 108, 'equal': 108, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-testi', '2018', 'libredwg'): {'autocad': 163, 'equal': 116, 'close': 0, 'superset': 0, 'different': 45, 'missing': 2, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-testi', '2018', 'acadsharp'): {'autocad': 108, 'equal': 96, 'close': 0, 'superset': 0, 'different': 11, 'missing': 1, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-layout', '2018', 'libredwg'): {'autocad': 174, 'equal': 174, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-blocchi', '2018', 'acadsharp'): {'autocad': 151, 'equal': 139, 'close': 0, 'superset': 0, 'different': 6, 'missing': 6, 'type': 0, 'extra': 2, 'from_source': 1}
+reread ('libredwg', 'dxf', 'dwg-layout', '2018', 'libredwg'): {'autocad': 174, 'equal': 133, 'close': 0, 'superset': 1, 'different': 40, 'missing': 0, 'type': 0, 'extra': 0, 'from_source': 2}
+reread ('acadsharp', 'dwg', 'dwg-testi', '2018', 'acadsharp'): {'autocad': 108, 'equal': 102, 'close': 0, 'superset': 0, 'different': 4, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-testi', '2018', 'libredwg'): {'autocad': 163, 'equal': 111, 'close': 0, 'superset': 0, 'different': 49, 'missing': 3, 'type': 0, 'extra': 2, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-layout', '2018', 'acadsharp'): {'autocad': 119, 'equal': 119, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-layout', '2018', 'libredwg'): {'autocad': 174, 'equal': 122, 'close': 0, 'superset': 0, 'different': 50, 'missing': 2, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-layout', '2018', 'acadsharp'): {'autocad': 119, 'equal': 111, 'close': 0, 'superset': 0, 'different': 7, 'missing': 1, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-specchiati', '2018', 'libredwg'): {'autocad': 150, 'equal': 150, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-testi', '2018', 'acadsharp'): {'autocad': 108, 'equal': 98, 'close': 0, 'superset': 0, 'different': 6, 'missing': 4, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('libredwg', 'dxf', 'dwg-specchiati', '2018', 'libredwg'): {'autocad': 150, 'equal': 118, 'close': 0, 'superset': 1, 'different': 31, 'missing': 0, 'type': 0, 'extra': 0, 'from_source': 2}
+reread ('acadsharp', 'dwg', 'dwg-layout', '2018', 'acadsharp'): {'autocad': 119, 'equal': 112, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-layout', '2018', 'libredwg'): {'autocad': 174, 'equal': 117, 'close': 0, 'superset': 0, 'different': 54, 'missing': 3, 'type': 0, 'extra': 2, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-specchiati', '2018', 'acadsharp'): {'autocad': 95, 'equal': 95, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-specchiati', '2018', 'libredwg'): {'autocad': 150, 'equal': 107, 'close': 0, 'superset': 0, 'different': 41, 'missing': 2, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-specchiati', '2018', 'acadsharp'): {'autocad': 95, 'equal': 89, 'close': 0, 'superset': 0, 'different': 5, 'missing': 1, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-entita-base', '2013', 'libredwg'): {'autocad': 160, 'equal': 160, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-layout', '2018', 'acadsharp'): {'autocad': 119, 'equal': 106, 'close': 0, 'superset': 0, 'different': 9, 'missing': 4, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('acadsharp', 'dwg', 'dwg-specchiati', '2018', 'acadsharp'): {'autocad': 95, 'equal': 89, 'close': 0, 'superset': 0, 'different': 4, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-entita-base', '2013', 'libredwg'): {'autocad': 160, 'equal': 114, 'close': 0, 'superset': 1, 'different': 33, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 12, 'from_source': 14}
+reread ('acadsharp', 'dxf', 'dwg-specchiati', '2018', 'libredwg'): {'autocad': 150, 'equal': 102, 'close': 0, 'superset': 0, 'different': 45, 'missing': 3, 'type': 0, 'extra': 2, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-entita-base', '2013', 'acadsharp'): {'autocad': 100, 'equal': 100, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-entita-base', '2013', 'libredwg'): {'autocad': 160, 'equal': 111, 'close': 0, 'superset': 0, 'different': 43, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-entita-base', '2013', 'acadsharp'): {'autocad': 100, 'equal': 85, 'close': 0, 'superset': 0, 'different': 7, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('libredwg', 'dwg', 'dwg-entita-base', '2018', 'libredwg'): {'autocad': 148, 'equal': 148, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-specchiati', '2018', 'acadsharp'): {'autocad': 95, 'equal': 85, 'close': 0, 'superset': 0, 'different': 6, 'missing': 4, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('libredwg', 'dxf', 'dwg-entita-base', '2018', 'libredwg'): {'autocad': 148, 'equal': 113, 'close': 0, 'superset': 1, 'different': 34, 'missing': 0, 'type': 0, 'extra': 0, 'from_source': 2}
+reread ('acadsharp', 'dwg', 'dwg-entita-base', '2013', 'acadsharp'): {'autocad': 100, 'equal': 93, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-entita-base', '2013', 'libredwg'): {'autocad': 160, 'equal': 98, 'close': 0, 'superset': 0, 'different': 47, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 12, 'from_source': 9}
+reread ('libredwg', 'dwg', 'dwg-entita-base', '2018', 'acadsharp'): {'autocad': 93, 'equal': 93, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-entita-base', '2018', 'libredwg'): {'autocad': 148, 'equal': 103, 'close': 0, 'superset': 0, 'different': 43, 'missing': 2, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-entita-base', '2018', 'acadsharp'): {'autocad': 93, 'equal': 85, 'close': 0, 'superset': 0, 'different': 7, 'missing': 1, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-xref-parte', '2013', 'libredwg'): {'autocad': 155, 'equal': 155, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-entita-base', '2013', 'acadsharp'): {'autocad': 100, 'equal': 82, 'close': 0, 'superset': 0, 'different': 7, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('acadsharp', 'dwg', 'dwg-entita-base', '2018', 'acadsharp'): {'autocad': 93, 'equal': 87, 'close': 0, 'superset': 0, 'different': 4, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-xref-parte', '2013', 'libredwg'): {'autocad': 155, 'equal': 110, 'close': 0, 'superset': 1, 'different': 32, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 12, 'from_source': 14}
+reread ('acadsharp', 'dxf', 'dwg-entita-base', '2018', 'libredwg'): {'autocad': 148, 'equal': 98, 'close': 0, 'superset': 0, 'different': 47, 'missing': 3, 'type': 0, 'extra': 2, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-xref-parte', '2013', 'acadsharp'): {'autocad': 95, 'equal': 95, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-xref-parte', '2013', 'libredwg'): {'autocad': 155, 'equal': 107, 'close': 0, 'superset': 0, 'different': 42, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-xref-parte', '2013', 'acadsharp'): {'autocad': 95, 'equal': 81, 'close': 0, 'superset': 0, 'different': 6, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('libredwg', 'dwg', 'dwg-xref', '2013', 'libredwg'): {'autocad': 162, 'equal': 162, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-entita-base', '2018', 'acadsharp'): {'autocad': 93, 'equal': 83, 'close': 0, 'superset': 0, 'different': 6, 'missing': 4, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('acadsharp', 'dwg', 'dwg-xref-parte', '2013', 'acadsharp'): {'autocad': 95, 'equal': 88, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-xref', '2013', 'libredwg'): {'autocad': 162, 'equal': 113, 'close': 0, 'superset': 1, 'different': 36, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 12, 'from_source': 14}
+reread ('acadsharp', 'dxf', 'dwg-xref-parte', '2013', 'libredwg'): {'autocad': 155, 'equal': 94, 'close': 0, 'superset': 0, 'different': 46, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 12, 'from_source': 9}
+reread ('libredwg', 'dwg', 'dwg-xref', '2013', 'acadsharp'): {'autocad': 96, 'equal': 96, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-xref', '2013', 'libredwg'): {'autocad': 162, 'equal': 110, 'close': 0, 'superset': 0, 'different': 46, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-xref', '2013', 'acadsharp'): {'autocad': 96, 'equal': 81, 'close': 0, 'superset': 0, 'different': 7, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('libredwg', 'dwg', 'dwg-specchiati', '2013', 'libredwg'): {'autocad': 162, 'equal': 162, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-xref-parte', '2013', 'acadsharp'): {'autocad': 95, 'equal': 77, 'close': 0, 'superset': 0, 'different': 7, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('libredwg', 'dxf', 'dwg-specchiati', '2013', 'libredwg'): {'autocad': 162, 'equal': 118, 'close': 0, 'superset': 1, 'different': 31, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 12, 'from_source': 14}
+reread ('acadsharp', 'dwg', 'dwg-xref', '2013', 'acadsharp'): {'autocad': 96, 'equal': 89, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-xref', '2013', 'libredwg'): {'autocad': 162, 'equal': 97, 'close': 0, 'superset': 0, 'different': 50, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 12, 'from_source': 9}
+reread ('libredwg', 'dwg', 'dwg-specchiati', '2013', 'acadsharp'): {'autocad': 102, 'equal': 102, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-specchiati', '2013', 'libredwg'): {'autocad': 162, 'equal': 114, 'close': 0, 'superset': 0, 'different': 42, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-specchiati', '2013', 'acadsharp'): {'autocad': 102, 'equal': 89, 'close': 0, 'superset': 0, 'different': 5, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('libredwg', 'dwg', 'dwg-versioni-rifiutate', '2018', 'libredwg'): {'autocad': 160, 'equal': 160, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-xref', '2013', 'acadsharp'): {'autocad': 96, 'equal': 78, 'close': 0, 'superset': 0, 'different': 7, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('libredwg', 'dxf', 'dwg-versioni-rifiutate', '2018', 'libredwg'): {'autocad': 160, 'equal': 125, 'close': 0, 'superset': 1, 'different': 34, 'missing': 0, 'type': 0, 'extra': 0, 'from_source': 2}
+reread ('acadsharp', 'dwg', 'dwg-specchiati', '2013', 'acadsharp'): {'autocad': 102, 'equal': 95, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-specchiati', '2013', 'libredwg'): {'autocad': 162, 'equal': 101, 'close': 0, 'superset': 0, 'different': 46, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 12, 'from_source': 9}
+reread ('libredwg', 'dwg', 'dwg-versioni-rifiutate', '2018', 'acadsharp'): {'autocad': 105, 'equal': 105, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-versioni-rifiutate', '2018', 'libredwg'): {'autocad': 160, 'equal': 115, 'close': 0, 'superset': 0, 'different': 43, 'missing': 2, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-versioni-rifiutate', '2018', 'acadsharp'): {'autocad': 105, 'equal': 97, 'close': 0, 'superset': 0, 'different': 7, 'missing': 1, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-quote-z', '2013', 'libredwg'): {'autocad': 156, 'equal': 156, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-specchiati', '2013', 'acadsharp'): {'autocad': 102, 'equal': 84, 'close': 0, 'superset': 0, 'different': 7, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('libredwg', 'dxf', 'dwg-quote-z', '2013', 'libredwg'): {'autocad': 156, 'equal': 112, 'close': 0, 'superset': 1, 'different': 31, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 12, 'from_source': 14}
+reread ('acadsharp', 'dwg', 'dwg-versioni-rifiutate', '2018', 'acadsharp'): {'autocad': 105, 'equal': 99, 'close': 0, 'superset': 0, 'different': 4, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-versioni-rifiutate', '2018', 'libredwg'): {'autocad': 160, 'equal': 110, 'close': 0, 'superset': 0, 'different': 47, 'missing': 3, 'type': 0, 'extra': 2, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-quote-z', '2013', 'acadsharp'): {'autocad': 96, 'equal': 96, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-quote-z', '2013', 'libredwg'): {'autocad': 156, 'equal': 109, 'close': 0, 'superset': 0, 'different': 41, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-quote-z', '2013', 'acadsharp'): {'autocad': 96, 'equal': 82, 'close': 0, 'superset': 0, 'different': 6, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('libredwg', 'dwg', 'dwg-simbolo', '2013', 'libredwg'): {'autocad': 177, 'equal': 177, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-versioni-rifiutate', '2018', 'acadsharp'): {'autocad': 105, 'equal': 95, 'close': 0, 'superset': 0, 'different': 6, 'missing': 4, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('libredwg', 'dxf', 'dwg-simbolo', '2013', 'libredwg'): {'autocad': 177, 'equal': 128, 'close': 0, 'superset': 1, 'different': 36, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 12, 'from_source': 14}
+reread ('acadsharp', 'dwg', 'dwg-quote-z', '2013', 'acadsharp'): {'autocad': 96, 'equal': 89, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-quote-z', '2013', 'libredwg'): {'autocad': 156, 'equal': 96, 'close': 0, 'superset': 0, 'different': 45, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 12, 'from_source': 9}
+reread ('libredwg', 'dwg', 'dwg-simbolo', '2013', 'acadsharp'): {'autocad': 117, 'equal': 117, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-simbolo', '2013', 'libredwg'): {'autocad': 177, 'equal': 128, 'close': 0, 'superset': 0, 'different': 43, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-simbolo', '2013', 'acadsharp'): {'autocad': 117, 'equal': 92, 'close': 0, 'superset': 0, 'different': 11, 'missing': 7, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('libredwg', 'dwg', 'dwg-simbolo-contatto', '2013', 'libredwg'): {'autocad': 155, 'equal': 155, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-quote-z', '2013', 'acadsharp'): {'autocad': 96, 'equal': 78, 'close': 0, 'superset': 0, 'different': 7, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('libredwg', 'dxf', 'dwg-simbolo-contatto', '2013', 'libredwg'): {'autocad': 155, 'equal': 109, 'close': 0, 'superset': 1, 'different': 33, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 12, 'from_source': 14}
+reread ('acadsharp', 'dwg', 'dwg-simbolo', '2013', 'acadsharp'): {'autocad': 117, 'equal': 110, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-simbolo', '2013', 'libredwg'): {'autocad': 177, 'equal': 112, 'close': 0, 'superset': 0, 'different': 47, 'missing': 6, 'type': 0, 'extra': 5, 'not_in_source': 12, 'from_source': 9}
+reread ('libredwg', 'dwg', 'dwg-simbolo-contatto', '2013', 'acadsharp'): {'autocad': 95, 'equal': 95, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-simbolo-contatto', '2013', 'libredwg'): {'autocad': 155, 'equal': 109, 'close': 0, 'superset': 0, 'different': 40, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-simbolo-contatto', '2013', 'acadsharp'): {'autocad': 95, 'equal': 81, 'close': 0, 'superset': 0, 'different': 6, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('libredwg', 'dwg', 'dwg-solid', '2013', 'libredwg'): {'autocad': 155, 'equal': 155, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-simbolo', '2013', 'acadsharp'): {'autocad': 117, 'equal': 96, 'close': 0, 'superset': 0, 'different': 7, 'missing': 7, 'type': 0, 'extra': 3, 'not_in_source': 7, 'from_source': 8}
+reread ('acadsharp', 'dwg', 'dwg-simbolo-contatto', '2013', 'acadsharp'): {'autocad': 95, 'equal': 88, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-solid', '2013', 'libredwg'): {'autocad': 155, 'equal': 110, 'close': 0, 'superset': 1, 'different': 32, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 12, 'from_source': 14}
+reread ('acadsharp', 'dxf', 'dwg-simbolo-contatto', '2013', 'libredwg'): {'autocad': 155, 'equal': 96, 'close': 0, 'superset': 0, 'different': 44, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 12, 'from_source': 9}
+reread ('libredwg', 'dwg', 'dwg-solid', '2013', 'acadsharp'): {'autocad': 95, 'equal': 95, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-solid', '2013', 'libredwg'): {'autocad': 155, 'equal': 108, 'close': 0, 'superset': 0, 'different': 41, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-solid', '2013', 'acadsharp'): {'autocad': 95, 'equal': 81, 'close': 0, 'superset': 0, 'different': 6, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('libredwg', 'dwg', 'dwg-xref', '2018', 'libredwg'): {'autocad': 150, 'equal': 150, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-simbolo-contatto', '2013', 'acadsharp'): {'autocad': 95, 'equal': 77, 'close': 0, 'superset': 0, 'different': 7, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('libredwg', 'dxf', 'dwg-xref', '2018', 'libredwg'): {'autocad': 150, 'equal': 113, 'close': 0, 'superset': 1, 'different': 36, 'missing': 0, 'type': 0, 'extra': 0, 'from_source': 2}
+reread ('acadsharp', 'dwg', 'dwg-solid', '2013', 'acadsharp'): {'autocad': 95, 'equal': 88, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-solid', '2013', 'libredwg'): {'autocad': 155, 'equal': 95, 'close': 0, 'superset': 0, 'different': 45, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 12, 'from_source': 9}
+reread ('libredwg', 'dwg', 'dwg-xref', '2018', 'acadsharp'): {'autocad': 89, 'equal': 89, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-xref', '2018', 'libredwg'): {'autocad': 150, 'equal': 103, 'close': 0, 'superset': 0, 'different': 45, 'missing': 2, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-xref', '2018', 'acadsharp'): {'autocad': 89, 'equal': 81, 'close': 0, 'superset': 0, 'different': 7, 'missing': 1, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-solid', '2018', 'libredwg'): {'autocad': 143, 'equal': 143, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-solid', '2013', 'acadsharp'): {'autocad': 95, 'equal': 77, 'close': 0, 'superset': 0, 'different': 7, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('libredwg', 'dxf', 'dwg-solid', '2018', 'libredwg'): {'autocad': 143, 'equal': 110, 'close': 0, 'superset': 1, 'different': 32, 'missing': 0, 'type': 0, 'extra': 0, 'from_source': 2}
+reread ('acadsharp', 'dwg', 'dwg-xref', '2018', 'acadsharp'): {'autocad': 89, 'equal': 83, 'close': 0, 'superset': 0, 'different': 4, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-xref', '2018', 'libredwg'): {'autocad': 150, 'equal': 98, 'close': 0, 'superset': 0, 'different': 49, 'missing': 3, 'type': 0, 'extra': 2, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-solid', '2018', 'acadsharp'): {'autocad': 88, 'equal': 88, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-solid', '2018', 'libredwg'): {'autocad': 143, 'equal': 101, 'close': 0, 'superset': 0, 'different': 40, 'missing': 2, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-solid', '2018', 'acadsharp'): {'autocad': 88, 'equal': 81, 'close': 0, 'superset': 0, 'different': 6, 'missing': 1, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-simbolo', '2018', 'libredwg'): {'autocad': 165, 'equal': 165, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-xref', '2018', 'acadsharp'): {'autocad': 89, 'equal': 79, 'close': 0, 'superset': 0, 'different': 6, 'missing': 4, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('libredwg', 'dxf', 'dwg-simbolo', '2018', 'libredwg'): {'autocad': 165, 'equal': 128, 'close': 0, 'superset': 1, 'different': 36, 'missing': 0, 'type': 0, 'extra': 0, 'from_source': 2}
+reread ('acadsharp', 'dwg', 'dwg-solid', '2018', 'acadsharp'): {'autocad': 88, 'equal': 82, 'close': 0, 'superset': 0, 'different': 4, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-solid', '2018', 'libredwg'): {'autocad': 143, 'equal': 96, 'close': 0, 'superset': 0, 'different': 44, 'missing': 3, 'type': 0, 'extra': 2, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-simbolo', '2018', 'acadsharp'): {'autocad': 110, 'equal': 110, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-simbolo', '2018', 'libredwg'): {'autocad': 165, 'equal': 121, 'close': 0, 'superset': 0, 'different': 42, 'missing': 2, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-simbolo', '2018', 'acadsharp'): {'autocad': 110, 'equal': 92, 'close': 0, 'superset': 0, 'different': 11, 'missing': 7, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-quote-z', '2018', 'libredwg'): {'autocad': 144, 'equal': 144, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-solid', '2018', 'acadsharp'): {'autocad': 88, 'equal': 78, 'close': 0, 'superset': 0, 'different': 6, 'missing': 4, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('libredwg', 'dxf', 'dwg-quote-z', '2018', 'libredwg'): {'autocad': 144, 'equal': 112, 'close': 0, 'superset': 1, 'different': 31, 'missing': 0, 'type': 0, 'extra': 0, 'from_source': 2}
+reread ('acadsharp', 'dwg', 'dwg-simbolo', '2018', 'acadsharp'): {'autocad': 110, 'equal': 104, 'close': 0, 'superset': 0, 'different': 4, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-simbolo', '2018', 'libredwg'): {'autocad': 165, 'equal': 113, 'close': 0, 'superset': 0, 'different': 46, 'missing': 6, 'type': 0, 'extra': 5, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-quote-z', '2018', 'acadsharp'): {'autocad': 89, 'equal': 89, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-quote-z', '2018', 'libredwg'): {'autocad': 144, 'equal': 102, 'close': 0, 'superset': 0, 'different': 40, 'missing': 2, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-quote-z', '2018', 'acadsharp'): {'autocad': 89, 'equal': 82, 'close': 0, 'superset': 0, 'different': 6, 'missing': 1, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-vuoto', '2013', 'libredwg'): {'autocad': 142, 'equal': 142, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-simbolo', '2018', 'acadsharp'): {'autocad': 110, 'equal': 97, 'close': 0, 'superset': 0, 'different': 6, 'missing': 7, 'type': 0, 'extra': 3, 'from_source': 1}
+reread ('libredwg', 'dxf', 'dwg-vuoto', '2013', 'libredwg'): {'autocad': 142, 'equal': 98, 'close': 0, 'superset': 1, 'different': 31, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 12, 'from_source': 14}
+reread ('acadsharp', 'dwg', 'dwg-quote-z', '2018', 'acadsharp'): {'autocad': 89, 'equal': 83, 'close': 0, 'superset': 0, 'different': 4, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-quote-z', '2018', 'libredwg'): {'autocad': 144, 'equal': 97, 'close': 0, 'superset': 0, 'different': 44, 'missing': 3, 'type': 0, 'extra': 2, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-vuoto', '2013', 'acadsharp'): {'autocad': 82, 'equal': 82, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-vuoto', '2013', 'libredwg'): {'autocad': 142, 'equal': 97, 'close': 0, 'superset': 0, 'different': 39, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-vuoto', '2013', 'acadsharp'): {'autocad': 82, 'equal': 69, 'close': 0, 'superset': 0, 'different': 5, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('libredwg', 'dwg', 'dwg-simbolo-contatto', '2018', 'libredwg'): {'autocad': 143, 'equal': 143, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-quote-z', '2018', 'acadsharp'): {'autocad': 89, 'equal': 79, 'close': 0, 'superset': 0, 'different': 6, 'missing': 4, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('libredwg', 'dxf', 'dwg-simbolo-contatto', '2018', 'libredwg'): {'autocad': 143, 'equal': 109, 'close': 0, 'superset': 1, 'different': 33, 'missing': 0, 'type': 0, 'extra': 0, 'from_source': 2}
+reread ('acadsharp', 'dwg', 'dwg-vuoto', '2013', 'acadsharp'): {'autocad': 82, 'equal': 75, 'close': 0, 'superset': 0, 'different': 5, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-vuoto', '2013', 'libredwg'): {'autocad': 142, 'equal': 84, 'close': 0, 'superset': 0, 'different': 43, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 12, 'from_source': 9}
+reread ('libredwg', 'dwg', 'dwg-simbolo-contatto', '2018', 'acadsharp'): {'autocad': 88, 'equal': 88, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-simbolo-contatto', '2018', 'libredwg'): {'autocad': 143, 'equal': 102, 'close': 0, 'superset': 0, 'different': 39, 'missing': 2, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-simbolo-contatto', '2018', 'acadsharp'): {'autocad': 88, 'equal': 81, 'close': 0, 'superset': 0, 'different': 6, 'missing': 1, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-xref-parte', '2018', 'libredwg'): {'autocad': 143, 'equal': 143, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-vuoto', '2013', 'acadsharp'): {'autocad': 82, 'equal': 64, 'close': 0, 'superset': 0, 'different': 7, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('acadsharp', 'dxf', 'dwg-simbolo-contatto', '2018', 'libredwg'): {'autocad': 143, 'equal': 97, 'close': 0, 'superset': 0, 'different': 43, 'missing': 3, 'type': 0, 'extra': 2, 'from_source': 1}
+reread ('acadsharp', 'dwg', 'dwg-simbolo-contatto', '2018', 'acadsharp'): {'autocad': 88, 'equal': 82, 'close': 0, 'superset': 0, 'different': 4, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-xref-parte', '2018', 'libredwg'): {'autocad': 143, 'equal': 110, 'close': 0, 'superset': 1, 'different': 32, 'missing': 0, 'type': 0, 'extra': 0, 'from_source': 2}
+reread ('libredwg', 'dwg', 'dwg-xref-parte', '2018', 'acadsharp'): {'autocad': 88, 'equal': 88, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-xref-parte', '2018', 'libredwg'): {'autocad': 143, 'equal': 100, 'close': 0, 'superset': 0, 'different': 41, 'missing': 2, 'type': 0, 'extra': 2}
+reread ('acadsharp', 'dxf', 'dwg-simbolo-contatto', '2018', 'acadsharp'): {'autocad': 88, 'equal': 78, 'close': 0, 'superset': 0, 'different': 6, 'missing': 4, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-vuoto', '2018', 'libredwg'): {'autocad': 130, 'equal': 130, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-xref-parte', '2018', 'acadsharp'): {'autocad': 88, 'equal': 81, 'close': 0, 'superset': 0, 'different': 6, 'missing': 1, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('libredwg', 'dxf', 'dwg-vuoto', '2018', 'libredwg'): {'autocad': 130, 'equal': 98, 'close': 0, 'superset': 1, 'different': 31, 'missing': 0, 'type': 0, 'extra': 0, 'from_source': 2}
+reread ('acadsharp', 'dwg', 'dwg-xref-parte', '2018', 'acadsharp'): {'autocad': 88, 'equal': 82, 'close': 0, 'superset': 0, 'different': 4, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-xref-parte', '2018', 'libredwg'): {'autocad': 143, 'equal': 95, 'close': 0, 'superset': 0, 'different': 45, 'missing': 3, 'type': 0, 'extra': 2, 'from_source': 1}
+reread ('libredwg', 'dwg', 'dwg-vuoto', '2018', 'acadsharp'): {'autocad': 75, 'equal': 75, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-vuoto', '2018', 'libredwg'): {'autocad': 130, 'equal': 90, 'close': 0, 'superset': 0, 'different': 38, 'missing': 2, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-vuoto', '2018', 'acadsharp'): {'autocad': 75, 'equal': 69, 'close': 0, 'superset': 0, 'different': 5, 'missing': 1, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('acadsharp', 'dxf', 'dwg-vuoto', '2018', 'libredwg'): {'autocad': 130, 'equal': 85, 'close': 0, 'superset': 0, 'different': 42, 'missing': 3, 'type': 0, 'extra': 2, 'from_source': 1}
+reread ('acadsharp', 'dxf', 'dwg-xref-parte', '2018', 'acadsharp'): {'autocad': 88, 'equal': 78, 'close': 0, 'superset': 0, 'different': 6, 'missing': 4, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('acadsharp', 'dwg', 'dwg-vuoto', '2018', 'acadsharp'): {'autocad': 75, 'equal': 69, 'close': 0, 'superset': 0, 'different': 4, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-vuoto', '2018', 'acadsharp'): {'autocad': 75, 'equal': 65, 'close': 0, 'superset': 0, 'different': 6, 'missing': 4, 'type': 0, 'extra': 0, 'from_source': 1}

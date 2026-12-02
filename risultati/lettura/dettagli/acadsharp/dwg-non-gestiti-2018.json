@@ -4,10 +4,10 @@
  "version": "2018",
  "run": {
   "exit": 0,
-  "ms": 384,
+  "ms": 413,
   "version": "AC1032",
-  "read_ms": 222,
-  "dxf_ms": 79,
+  "read_ms": 232,
+  "dxf_ms": 88,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "read Warning: Unlisted object with DXF name ACDB_TEXTOBJECTCONTEXTDATA_CLASS has been read as an UnknownNonGraphicalObject": 2,
@@ -3058,7 +3058,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.2726384955"
+     "2461377.2850967245"
     ]
    ],
    "$TDUPDATE": [
@@ -3074,7 +3074,7 @@
      40,
      "close",
      "2461374.832847222",
-     "2461377.2726384955"
+     "2461377.2850967245"
     ]
    ],
    "$HANDSEED": [
@@ -3129,7 +3129,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 540
+  "ms": 421
  },
  "control": {
   "totals": {
@@ -3521,8 +3521,8 @@
      }
     ],
     "codes": {
-     "40:different": 1,
-     "41:different": 1
+     "41:different": 1,
+     "40:different": 1
     }
    },
    "LINE": {
@@ -3703,9 +3703,9 @@
      }
     ],
     "codes": {
+     "41:different": 1,
      "91:different": 1,
-     "40:different": 1,
-     "41:different": 1
+     "40:different": 1
     }
    },
    "TEXT": {

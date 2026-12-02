@@ -2257,8 +2257,8 @@
      }
     ],
     "codes": {
-     "100:count": 1,
-     "100:different": 1
+     "100:different": 1,
+     "100:count": 1
     }
    },
    "ACSH_CYLINDER_CLASS": {
@@ -2450,9 +2450,9 @@
     ],
     "codes": {
      "350:count": 1,
+     "3:different": 1,
      "350:different": 1,
      "3:count": 1,
-     "3:different": 1,
      "3:missing": 1,
      "360:missing": 1
     },
@@ -2576,14 +2576,14 @@
      }
     ],
     "codes": {
+     "289:extra": 2,
      "70:count": 2,
      "49:extra": 2,
-     "289:extra": 2,
-     "42:extra": 1,
-     "272:extra": 1,
      "44:extra": 1,
      "50:extra": 1,
-     "274:extra": 1
+     "140:extra": 1,
+     "271:extra": 1,
+     "141:extra": 1
     }
    },
    "ENDBLK": {
@@ -2686,9 +2686,9 @@
      }
     ],
     "codes": {
-     "102:different": 1,
      "360:extra": 1,
-     "102:count": 1
+     "102:count": 1,
+     "102:different": 1
     }
    },
    "LTYPE": {
@@ -2899,14 +2899,14 @@
      }
     ],
     "codes": {
+     "340:extra": 1,
+     "94:extra": 1,
      "40:count": 1,
      "62:count": 1,
-     "92:extra": 1,
      "301:extra": 1,
-     "340:extra": 1,
+     "93:extra": 1,
      "140:count": 1,
-     "300:extra": 1,
-     "94:extra": 1
+     "40:different": 1
     }
    },
    "VISUALSTYLE": {

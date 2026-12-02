@@ -1,0 +1,83 @@
+--- stderr
+
+==========================================
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Expected a CODE 4 handle, got a 3
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Expected a CODE 4 handle, got a 3
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Expected a CODE 4 handle, got a 3
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+
+==========================================
+
+--- stdout
+Reading DWG file <dati>/dwg-simbolo-2010.dwg
+Writing DWG file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-simbolo-2010.dwg
+Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-simbolo-2010.dwg

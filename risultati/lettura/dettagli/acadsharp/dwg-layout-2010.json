@@ -4,9 +4,9 @@
  "version": "2010",
  "run": {
   "exit": 0,
-  "ms": 418,
+  "ms": 435,
   "version": "AC1024",
-  "read_ms": 234,
+  "read_ms": 228,
   "dxf_ms": 111,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
@@ -2558,8 +2558,7 @@
    "equal": 221,
    "close": [
     "$TDCREATE",
-    "$TDUPDATE",
-    "$TDUUPDATE"
+    "$TDUPDATE"
    ],
    "superset": [],
    "different": [
@@ -2568,6 +2567,7 @@
     "$DIMLTEX1",
     "$DIMLTEX2",
     "$TDUCREATE",
+    "$TDUUPDATE",
     "$HANDSEED",
     "$CELWEIGHT",
     "$XEDIT",
@@ -2653,7 +2653,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.2725101155"
+     "2461377.2849722803"
     ]
    ],
    "$TDUPDATE": [
@@ -2667,9 +2667,9 @@
    "$TDUUPDATE": [
     [
      40,
-     "close",
+     "different",
      "2461374.820347222",
-     "2461377.2725101155"
+     "2461377.2849722803"
     ]
    ],
    "$HANDSEED": [
@@ -2724,7 +2724,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 368
+  "ms": 365
  },
  "control": {
   "totals": {
@@ -3049,9 +3049,9 @@
     ],
     "codes": {
      "6:missing": 4,
-     "102:different": 3,
      "360:extra": 3,
-     "102:count": 3
+     "102:count": 3,
+     "102:different": 3
     }
    },
    "LINE": {
@@ -3181,9 +3181,9 @@
      }
     ],
     "codes": {
+     "41:different": 1,
      "91:different": 1,
-     "40:different": 1,
-     "41:different": 1
+     "40:different": 1
     }
    },
    "TEXT": {

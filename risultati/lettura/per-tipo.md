@@ -123,8 +123,8 @@ Scritto dalla CI. Somme su tutti i DWG di prova nelle versioni 2010, 2013, 2018;
 | INSERT | 108 | 108 | 0 | 0 | 0 | 0 | 0 | 0 | 93 | 15 | 0 | 210 in più ×108, 44 in più ×105, 45 in più ×105, 70 in più ×105 | 108 | 0 | 0 |  |
 | LARGE_RADIAL_DIMENSION | 3 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |  | 0 | 0 | 0 |  |
 | LAYER | 169 | 169 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 157 | 12 | 347 manca ×157, 390 diverso ×157, 290 in più ×151, 348 manca ×106 | 169 | 0 | 0 |  |
-| LAYOUT | 159 | 159 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 159 | 0 | 6 manca ×159, 70 numero ×159, 331 manca ×58, 102 diverso ×19 | 0 | 0 | 159 | 6 manca ×159, 102 diverso ×19, 360 in più ×19, 102 numero ×19 |
-| LEADER | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 40 diverso ×3, 41 diverso ×3, 62 in più ×3, 67 in più ×3 | 0 | 0 | 3 | 40 diverso ×3, 41 diverso ×3 |
+| LAYOUT | 159 | 159 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 159 | 0 | 6 manca ×159, 70 numero ×159, 331 manca ×58, 102 diverso ×19 | 0 | 0 | 159 | 6 manca ×159, 360 in più ×19, 102 numero ×19, 102 diverso ×19 |
+| LEADER | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 40 diverso ×3, 41 diverso ×3, 62 in più ×3, 67 in più ×3 | 0 | 0 | 3 | 41 diverso ×3, 40 diverso ×3 |
 | LINE | 300362 | 300360 | 0 | 0 | 0 | 2 | 0 | 0 | 335 | 300025 | 2 | 210 in più ×300360, 220 in più ×300360, 230 in più ×300360, 39 in più ×300357 | 300351 | 9 | 0 | 440 in più ×9 |
 | LTYPE | 186 | 186 | 0 | 0 | 0 | 0 | 180 | 0 | 0 | 0 | 6 |  | 186 | 0 | 0 |  |
 | LWPOLYLINE | 86 | 86 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 86 | 0 | 62 in più ×80, 38 in più ×77, 39 in più ×77, 40 in più ×75 | 80 | 6 | 0 | 440 in più ×6 |
@@ -145,7 +145,7 @@ Scritto dalla CI. Somme su tutti i DWG di prova nelle versioni 2010, 2013, 2018;
 | TABLE | 468 | 468 | 0 | 0 | 0 | 0 | 226 | 0 | 0 | 242 | 0 | 70 diverso ×165, 71 manca ×52, 1000 manca ×34, 1001 manca ×34 | 468 | 0 | 0 |  |
 | TABLECONTENT | 3 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 3 |  | 0 | 0 | 0 |  |
 | TABLEGEOMETRY | 3 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 3 |  | 0 | 0 | 0 |  |
-| TABLESTYLE | 52 | 52 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 52 | 0 | 1 manca ×52, 40 diverso ×52, 41 diverso ×52, 63 diverso ×52 | 0 | 0 | 52 | 91 diverso ×52, 40 diverso ×52, 41 diverso ×52 |
+| TABLESTYLE | 52 | 52 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 52 | 0 | 1 manca ×52, 40 diverso ×52, 41 diverso ×52, 63 diverso ×52 | 0 | 0 | 52 | 41 diverso ×52, 91 diverso ×52, 40 diverso ×52 |
 | TEXT | 106 | 106 | 0 | 0 | 0 | 0 | 0 | 0 | 103 | 3 | 0 | 62 in più ×106, 210 in più ×100, 220 in più ×100, 67 in più ×97 | 106 | 0 | 0 |  |
 | UCS | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 71 in più ×3 | 3 | 0 | 0 |  |
 | VIEWPORT | 24 | 24 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 0 | 1 manca ×24, 8 manca ×24, 61 manca ×24, 62 in più ×24 | 24 | 0 | 0 |  |
@@ -156,7 +156,7 @@ Scritto dalla CI. Somme su tutti i DWG di prova nelle versioni 2010, 2013, 2018;
 | XLINE | 6 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 | 0 | 62 in più ×6, 67 in più ×6 | 6 | 0 | 0 |  |
 | XRECORD | 1752 | 1015 | 0 | 0 | 0 | 737 | 79 | 0 | 0 | 0 | 1673 |  | 1015 | 0 | 0 |  |
 
-Variabili HEADER che più spesso non tornano (numero di file): `$ACADMAINTVER (manca)` ×52, `$LASTSAVEDBY (manca)` ×52, `$DIMBLK1 (manca)` ×52, `$DIMBLK2 (manca)` ×52, `$DIMTFILLCLR (manca)` ×52, `$UCSORTHOREF (manca)` ×52, `$UCSORTHOVIEW (manca)` ×52, `$PUCSORTHOREF (manca)` ×52, `$PUCSORTHOVIEW (manca)` ×52, `$OLESTARTUP (manca)` ×52, `$OBSCOLOR (manca)` ×52, `$OBSLTYPE (manca)` ×52, `$INTERSECTIONDISPLAY (manca)` ×52, `$INTERSECTIONCOLOR (manca)` ×52, `$TILEMODELIGHTSYNCH (manca)` ×52, `$CMATERIAL (manca)` ×52, `$REALWORLDSCALE (manca)` ×52, `$INTERFEREOBJVS (manca)` ×52, `$INTERFEREVPVS (manca)` ×52, `$DWGCODEPAGE (diversa)` ×52, `$DIMLTYPE (diversa)` ×52, `$DIMLTEX1 (diversa)` ×52, `$DIMLTEX2 (diversa)` ×52, `$TDUCREATE (diversa)` ×52, `$HANDSEED (diversa)` ×52, `$CELWEIGHT (diversa)` ×52, `$XEDIT (diversa)` ×52, `$EXTNAMES (diversa)` ×52, `$REQUIREDVERSIONS (manca)` ×35, `$TDUUPDATE (diversa)` ×27.
+Variabili HEADER che più spesso non tornano (numero di file): `$ACADMAINTVER (manca)` ×52, `$LASTSAVEDBY (manca)` ×52, `$DIMBLK1 (manca)` ×52, `$DIMBLK2 (manca)` ×52, `$DIMTFILLCLR (manca)` ×52, `$UCSORTHOREF (manca)` ×52, `$UCSORTHOVIEW (manca)` ×52, `$PUCSORTHOREF (manca)` ×52, `$PUCSORTHOVIEW (manca)` ×52, `$OLESTARTUP (manca)` ×52, `$OBSCOLOR (manca)` ×52, `$OBSLTYPE (manca)` ×52, `$INTERSECTIONDISPLAY (manca)` ×52, `$INTERSECTIONCOLOR (manca)` ×52, `$TILEMODELIGHTSYNCH (manca)` ×52, `$CMATERIAL (manca)` ×52, `$REALWORLDSCALE (manca)` ×52, `$INTERFEREOBJVS (manca)` ×52, `$INTERFEREVPVS (manca)` ×52, `$DWGCODEPAGE (diversa)` ×52, `$DIMLTYPE (diversa)` ×52, `$DIMLTEX1 (diversa)` ×52, `$DIMLTEX2 (diversa)` ×52, `$TDUCREATE (diversa)` ×52, `$HANDSEED (diversa)` ×52, `$CELWEIGHT (diversa)` ×52, `$XEDIT (diversa)` ×52, `$EXTNAMES (diversa)` ×52, `$REQUIREDVERSIONS (manca)` ×35, `$TDUUPDATE (diversa)` ×30.
 
 ## LibreDWG
 
@@ -174,7 +174,7 @@ Variabili HEADER che più spesso non tornano (numero di file): `$ACADMAINTVER (m
 | ACDBSECTIONVIEWSTYLE | 52 | 52 | 0 | 0 | 0 | 0 | 18 | 0 | 0 | 34 | 0 | 360 diverso ×34 | 18 | 0 | 34 | 360 diverso ×34 |
 | ACDB_TEXTOBJECTCONTEXTDATA_CLASS | 6 | 0 | 6 | 0 | 0 | 0 | 6 | 0 | 0 | 0 | 0 |  | 6 | 0 | 0 |  |
 | ACSH_BOX_CLASS | 3 | 3 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 |  | 3 | 0 | 0 |  |
-| ACSH_CONE_CLASS | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 100 diverso ×3, 100 numero ×3 | 0 | 0 | 3 | 100 numero ×3, 100 diverso ×3 |
+| ACSH_CONE_CLASS | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 100 diverso ×3, 100 numero ×3 | 0 | 0 | 3 | 100 diverso ×3, 100 numero ×3 |
 | ACSH_CYLINDER_CLASS | 3 | 3 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 |  | 3 | 0 | 0 |  |
 | ACSH_EXTRUSION_CLASS | 3 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 310 diverso ×3 | 3 | 0 | 0 |  |
 | ACSH_HISTORY_CLASS | 24 | 24 | 0 | 0 | 0 | 0 | 24 | 0 | 0 | 0 | 0 |  | 24 | 0 | 0 |  |
@@ -182,8 +182,8 @@ Variabili HEADER che più spesso non tornano (numero di file): `$ACADMAINTVER (m
 | ACSH_SPHERE_CLASS | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 100 diverso ×3 | 0 | 0 | 3 | 100 diverso ×3 |
 | APPID | 194 | 193 | 0 | 0 | 0 | 1 | 193 | 0 | 0 | 0 | 1 |  | 193 | 0 | 0 |  |
 | ARC | 50 | 50 | 0 | 0 | 0 | 0 | 34 | 0 | 16 | 0 | 0 | 347 in più ×16 | 34 | 16 | 0 | 347 in più ×16 |
-| ARC_DIMENSION | 3 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 1 in più ×3, 102 diverso ×3, 310 diverso ×1, 347 in più ×1 | 2 | 0 | 1 | 347 in più ×1, 310 diverso ×1 |
-| ATTDEF | 32 | 30 | 0 | 0 | 0 | 2 | 0 | 0 | 24 | 6 | 2 | 7 in più ×27, 11 in più ×26, 21 in più ×26, 31 in più ×26 | 16 | 8 | 6 | 347 in più ×9, 360 diverso ×2, 280 diverso ×2, 40 numero ×1 |
+| ARC_DIMENSION | 3 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 1 in più ×3, 102 diverso ×3, 310 diverso ×1, 347 in più ×1 | 2 | 0 | 1 | 310 diverso ×1, 347 in più ×1 |
+| ATTDEF | 32 | 30 | 0 | 0 | 0 | 2 | 0 | 0 | 24 | 6 | 2 | 7 in più ×27, 11 in più ×26, 21 in più ×26, 31 in più ×26 | 16 | 8 | 6 | 347 in più ×9, 360 diverso ×2, 280 diverso ×2, 11 numero ×1 |
 | ATTRIB | 49 | 45 | 0 | 0 | 0 | 4 | 0 | 0 | 39 | 6 | 4 | 7 in più ×39, 11 in più ×37, 21 in più ×37, 31 in più ×37 | 26 | 13 | 6 | 347 in più ×13, 360 diverso ×4, 40 numero ×2, 30 numero ×2 |
 | BLOCK | 291 | 291 | 0 | 0 | 0 | 0 | 154 | 0 | 76 | 61 | 0 | 347 in più ×96, 67 manca ×55, 70 diverso ×6 | 195 | 96 | 0 | 347 in più ×96 |
 | BLOCK_RECORD | 291 | 291 | 0 | 0 | 0 | 0 | 0 | 0 | 291 | 0 | 0 | 310 in più ×291 | 291 | 0 | 0 |  |
@@ -193,7 +193,7 @@ Variabili HEADER che più spesso non tornano (numero di file): `$ACADMAINTVER (m
 | DICTIONARYVAR | 376 | 376 | 0 | 0 | 0 | 0 | 376 | 0 | 0 | 0 | 0 |  | 376 | 0 | 0 |  |
 | DIMASSOC | 42 | 42 | 0 | 0 | 0 | 0 | 42 | 0 | 0 | 0 | 0 |  | 42 | 0 | 0 |  |
 | DIMENSION | 75 | 75 | 0 | 0 | 0 | 0 | 2 | 0 | 37 | 36 | 0 | 1 in più ×72, 102 diverso ×36, 347 in più ×22, 50 in più ×9 | 51 | 21 | 3 | 347 in più ×22, 70 diverso ×3 |
-| DIMSTYLE | 110 | 110 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 110 | 0 | 49 in più ×110, 70 numero ×110, 146 in più ×110, 273 in più ×110 | 0 | 0 | 110 | 70 numero ×110, 49 in più ×110, 289 in più ×110, 42 in più ×52 |
+| DIMSTYLE | 110 | 110 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 110 | 0 | 49 in più ×110, 70 numero ×110, 146 in più ×110, 273 in più ×110 | 0 | 0 | 110 | 289 in più ×110, 70 numero ×110, 49 in più ×110, 44 in più ×52 |
 | ENDBLK | 291 | 291 | 0 | 0 | 0 | 0 | 158 | 0 | 78 | 55 | 0 | 347 in più ×96, 67 manca ×55 | 195 | 96 | 0 | 347 in più ×96 |
 | FIELD | 12 | 12 | 0 | 0 | 0 | 0 | 12 | 0 | 0 | 0 | 0 |  | 12 | 0 | 0 |  |
 | FIELDLIST | 3 | 3 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 |  | 3 | 0 | 0 |  |
@@ -202,8 +202,8 @@ Variabili HEADER che più spesso non tornano (numero di file): `$ACADMAINTVER (m
 | INSERT | 108 | 108 | 0 | 0 | 0 | 0 | 70 | 0 | 38 | 0 | 0 | 347 in più ×36, 42 in più ×3, 43 in più ×3 | 72 | 36 | 0 | 347 in più ×36 |
 | LARGE_RADIAL_DIMENSION | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |  | 3 | 0 | 0 |  |
 | LAYER | 169 | 169 | 0 | 0 | 0 | 0 | 138 | 0 | 0 | 31 | 0 | 62 diverso ×19, 70 diverso ×12 | 150 | 0 | 19 | 62 diverso ×19 |
-| LAYOUT | 159 | 159 | 0 | 0 | 0 | 0 | 0 | 0 | 140 | 19 | 0 | 333 in più ×159, 102 diverso ×19, 102 numero ×19, 360 in più ×19 | 140 | 0 | 19 | 102 diverso ×19, 360 in più ×19, 102 numero ×19 |
-| LEADER | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 40 diverso ×3, 41 diverso ×3, 71 in più ×3, 72 in più ×3 | 0 | 0 | 3 | 40 diverso ×3, 41 diverso ×3, 347 in più ×1 |
+| LAYOUT | 159 | 159 | 0 | 0 | 0 | 0 | 0 | 0 | 140 | 19 | 0 | 333 in più ×159, 102 diverso ×19, 102 numero ×19, 360 in più ×19 | 140 | 0 | 19 | 360 in più ×19, 102 numero ×19, 102 diverso ×19 |
+| LEADER | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 40 diverso ×3, 41 diverso ×3, 71 in più ×3, 72 in più ×3 | 0 | 0 | 3 | 41 diverso ×3, 40 diverso ×3, 347 in più ×1 |
 | LINE | 300362 | 300360 | 0 | 0 | 0 | 2 | 200251 | 0 | 100109 | 0 | 2 | 347 in più ×100109 | 200251 | 100109 | 0 | 347 in più ×100109 |
 | LTYPE | 186 | 186 | 0 | 0 | 0 | 0 | 180 | 0 | 0 | 6 | 0 | 70 diverso ×6 | 180 | 0 | 6 | 70 diverso ×6 |
 | LWPOLYLINE | 86 | 86 | 0 | 0 | 0 | 0 | 38 | 0 | 19 | 29 | 0 | 42 diverso ×29, 42 numero ×29, 347 in più ×28, 43 in più ×7 | 58 | 28 | 0 | 347 in più ×28 |
@@ -211,7 +211,7 @@ Variabili HEADER che più spesso non tornano (numero di file): `$ACADMAINTVER (m
 | MLEADERSTYLE | 52 | 52 | 0 | 0 | 0 | 0 | 0 | 0 | 35 | 17 | 0 | 341 in più ×52, 343 in più ×52, 360 diverso ×17 | 35 | 0 | 17 | 360 diverso ×17 |
 | MLINE | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 2 manca ×3, 347 in più ×1 | 2 | 1 | 0 | 347 in più ×1 |
 | MLINESTYLE | 52 | 52 | 0 | 0 | 0 | 0 | 34 | 0 | 0 | 18 | 0 | 6 diverso ×18 | 52 | 0 | 0 |  |
-| MTEXT | 137 | 133 | 0 | 0 | 0 | 4 | 0 | 0 | 82 | 51 | 4 | 210 in più ×92, 220 in più ×92, 230 in più ×92, 7 in più ×90 | 82 | 0 | 51 | 42 in più ×44, 40 numero ×44, 30 numero ×44, 41 numero ×44 |
+| MTEXT | 137 | 133 | 0 | 0 | 0 | 4 | 0 | 0 | 82 | 51 | 4 | 210 in più ×92, 220 in più ×92, 230 in più ×92, 7 in più ×90 | 82 | 0 | 51 | 71 numero ×44, 40 numero ×44, 101 in più ×44, 30 numero ×44 |
 | MULTILEADER | 3 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 40 numero ×3, 92 numero ×3, 93 diverso ×3, 93 numero ×3 | 0 | 0 | 3 | 310 diverso ×2, 360 diverso ×1 |
 | POINT | 255 | 255 | 0 | 0 | 0 | 0 | 0 | 0 | 255 | 0 | 0 | 50 in più ×255, 347 in più ×85 | 170 | 85 | 0 | 347 in più ×85 |
 | RAY | 3 | 3 | 0 | 0 | 0 | 0 | 2 | 0 | 1 | 0 | 0 | 347 in più ×1 | 2 | 1 | 0 | 347 in più ×1 |
@@ -224,13 +224,13 @@ Variabili HEADER che più spesso non tornano (numero di file): `$ACADMAINTVER (m
 | TABLE | 468 | 468 | 0 | 0 | 0 | 0 | 410 | 0 | 0 | 58 | 0 | 70 diverso ×58 | 468 | 0 | 0 |  |
 | TABLECONTENT | 3 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 3 |  | 0 | 0 | 0 |  |
 | TABLEGEOMETRY | 3 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 3 |  | 0 | 0 | 0 |  |
-| TABLESTYLE | 52 | 0 | 52 | 0 | 0 | 0 | 0 | 0 | 0 | 52 | 0 | 1 diverso ×52, 1 numero ×52, 7 manca ×52, 40 diverso ×52 | 0 | 0 | 52 | 40 numero ×52, 62 numero ×52, 92 in più ×52, 301 in più ×52 |
+| TABLESTYLE | 52 | 0 | 52 | 0 | 0 | 0 | 0 | 0 | 0 | 52 | 0 | 1 diverso ×52, 1 numero ×52, 7 manca ×52, 40 diverso ×52 | 0 | 0 | 52 | 340 in più ×52, 94 in più ×52, 40 numero ×52, 62 numero ×52 |
 | TEXT | 106 | 106 | 0 | 0 | 0 | 0 | 30 | 0 | 76 | 0 | 0 | 11 in più ×55, 21 in più ×55, 31 in più ×55, 7 in più ×43 | 72 | 34 | 0 | 347 in più ×34 |
 | UCS | 3 | 3 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 |  | 3 | 0 | 0 |  |
 | VIEWPORT | 24 | 24 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 0 | 63 diverso ×24, 332 in più ×24, 333 in più ×24, 345 in più ×24 | 0 | 0 | 24 | 63 diverso ×24, 348 numero ×9, 347 in più ×2 |
 | VISUALSTYLE | 1248 | 1248 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1248 | 0 | 176 numero ×840, 177 diverso ×840, 176 diverso ×735, 360 diverso ×408 | 0 | 0 | 1248 | 177 diverso ×840, 360 diverso ×408, 67 diverso ×17 |
 | VPORT | 52 | 52 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 52 | 0 | 63 diverso ×52 | 0 | 0 | 52 | 63 diverso ×52 |
-| WIPEOUT | 3 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 14 numero ×3, 24 numero ×3, 91 diverso ×3, 347 in più ×1 | 0 | 0 | 3 | 91 diverso ×3, 24 numero ×3, 14 numero ×3, 347 in più ×1 |
+| WIPEOUT | 3 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 14 numero ×3, 24 numero ×3, 91 diverso ×3, 347 in più ×1 | 0 | 0 | 3 | 14 numero ×3, 24 numero ×3, 91 diverso ×3, 347 in più ×1 |
 | WIPEOUTVARIABLES | 3 | 3 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 0 | 0 |  | 3 | 0 | 0 |  |
 | XLINE | 6 | 6 | 0 | 0 | 0 | 0 | 4 | 0 | 2 | 0 | 0 | 347 in più ×2 | 4 | 2 | 0 | 347 in più ×2 |
 | XRECORD | 1752 | 1015 | 0 | 0 | 0 | 737 | 1012 | 0 | 0 | 3 | 737 | 420 diverso ×3 | 1015 | 0 | 0 |  |

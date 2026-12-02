@@ -1,0 +1,7 @@
+--- stderr
+Warning: Object handle not found 31/0x1F in 30 objects of max 0x13F handles
+Warning: Object handle not found 31/0x1F in 30 objects of max 0x13F handles
+
+--- stdout
+Reading DXF file <dati>/dwg-vuoto-2013.dxf
+Writing DWG file <risultati>/scrittura/dwg/libredwg/da-dxf/dwg-vuoto-2013.dwg as r2013

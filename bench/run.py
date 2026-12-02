@@ -16,6 +16,14 @@ back as DXF (ACadSharp DxfReader + DxfWriter, LibreDWG dxfwrite): the issues
 that the control shows too belong to the DXF path, the others to the DWG
 reader (dxfcmp.attribute).
 
+Stage "write" (step 3): each library writes every DWG of the versions 2010,
+2013 and 2018 again as DWG in the same version, from the DWG and from the
+AutoCAD twin DXF (ACadSharp DwgWriter; LibreDWG dwgrewrite and dxf2dwg). The
+written files go to risultati/scrittura/dwg/ for the session with AutoCAD.
+Both libraries read every written file back, and the DXF they write is
+compared by handle with the DXF the same library writes from the original
+DWG: what changes was lost or altered by the writer (or the DXF reader).
+
 Everything that goes into the repository is cleaned first: paths of the
 runner become <dati>, <lavoro> and <strumenti>.
 """
@@ -23,6 +31,7 @@ runner become <dati>, <lavoro> and <strumenti>.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -80,12 +89,15 @@ def normalize(line: str) -> str:
     return NORMALIZE.sub("#", line.strip())[:160]
 
 
-def run(cmd, timeout=TIMEOUT):
+def run(cmd, timeout=None):
+    timeout = timeout or TIMEOUT
     start = time.monotonic()
     try:
         proc = subprocess.run(cmd, capture_output=True, text=True,
                               errors="replace", timeout=timeout)
         code, out, err = proc.returncode, proc.stdout, proc.stderr
+    except OSError as ex:
+        code, out, err = "oserror", "", f"{type(ex).__name__}: {ex}"
     except subprocess.TimeoutExpired as ex:
         code = "timeout"
         out = ex.stdout.decode(errors="replace") if isinstance(ex.stdout, bytes) else (ex.stdout or "")
@@ -393,6 +405,213 @@ def stage_read(ctx, out: Path, jobs: int, only: str | None):
     return not failures
 
 
+REREAD_TIMEOUT = 300
+
+
+def sha256(path: Path) -> str:
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def base_task(ctx, reader, case, ver):
+    """Read an original DWG and keep the DXF: the baseline of the re-reads."""
+    work = Path(ctx["work"]) / "base" / reader / f"{case}-{ver}"
+    work.mkdir(parents=True, exist_ok=True)
+    dwg = Path(ctx["data"]) / f"{case}-{ver}.dwg"
+    try:
+        out_dxf, _info, _objects, _log = READERS[reader](ctx, dwg, work)
+    except Exception:  # noqa: BLE001 - no baseline, the re-read says so
+        return reader, case, ver, None
+    ok = out_dxf.exists() and out_dxf.stat().st_size > 0
+    return reader, case, ver, str(out_dxf) if ok else None
+
+
+def write_task(ctx, writer, source, case, ver, dst: Path):
+    clean = Cleaner(dati=ctx["data"], lavoro=ctx["work"], strumenti=ctx["tools"],
+                    risultati=ctx["out"])
+    src = Path(ctx["data"]) / f"{case}-{ver}.{source}"
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    if dst.exists():
+        dst.unlink()
+    work = Path(tempfile.mkdtemp(prefix=f"w-{writer}-{case}-{ver}-", dir=ctx["work"]))
+    info = {"writer": writer, "source": source, "case": case, "version": ver}
+    if writer == "acadsharp":
+        report_json = work / "report.json"
+        dll = Path(ctx["tools"]) / "dwgbench" / "DwgBench.dll"
+        res = run(["dotnet", str(dll), "write", str(src), str(dst), str(report_json)])
+        if report_json.exists():
+            data = json.loads(report_json.read_text(encoding="utf-8"))
+            for key in ("read_exception", "write_exception", "read_ms", "write_ms"):
+                if key in data:
+                    info[key] = data[key]
+            if "version" in data:
+                info["doc_version"] = data["version"]
+            notes = data.get("notifications", [])
+            info["messages"] = dict(Counter(
+                f"{n['Stage']} {n['Type']}: {normalize(n['Message'])}"
+                for n in notes).most_common(40))
+            log = [f"{n['Stage']} {n['Type']}: {n['Message']}" for n in notes]
+        else:
+            log = []
+    else:
+        bin_dir = Path(ctx["tools"]) / "libredwg" / "bin"
+        if source == "dwg":
+            cmd = [str(bin_dir / "dwgrewrite"), "-o", str(dst), str(src)]
+        else:
+            cmd = [str(bin_dir / "dxf2dwg"), "-y", "--as", f"r{ver}", "-o", str(dst), str(src)]
+        res = run(cmd)
+        lines = [normalize(x) for x in (res["stderr"] + res["stdout"]).splitlines()
+                 if re.search(r"(?i)error|warn|re-read", x)]
+        info["messages"] = dict(Counter(lines).most_common(40))
+        log = []
+    info["exit"] = res["code"]
+    info["ms"] = res["ms"]
+    log += ["--- stderr", res["stderr"][-20000:], "--- stdout", res["stdout"][-20000:]]
+    if dst.exists() and dst.stat().st_size == 0:
+        dst.unlink()
+    if dst.exists():
+        info["bytes"] = dst.stat().st_size
+        info["sha256"] = sha256(dst)
+        with open(dst, "rb") as f:
+            info["magic"] = f.read(6).decode("ascii", errors="replace")
+    shutil.rmtree(work, ignore_errors=True)
+    info = json.loads(clean(json.dumps(info, ensure_ascii=False)))
+    lines = clean("\n".join(log)).splitlines()
+    if len(lines) > LOG_LINES:
+        lines = lines[:LOG_LINES] + [f"... {len(lines) - LOG_LINES} more lines"]
+    return info, "\n".join(lines) + "\n"
+
+
+def not_in_source(summary, details, base, cand, source):
+    """From a DXF source, the objects that AutoCAD wrote only in the DWG (or
+    only in the DXF, with other handles) cannot survive the rewrite: they are
+    counted as 'not_in_source' instead of lost, and the objects the source
+    DXF brought are not counted as extra."""
+    for handle, (status, _keys) in details.items():
+        if status == "missing" and handle not in source.objects:
+            otype = base.objects[handle][0]
+            row = summary["by_type"][otype]
+            row["missing"] -= 1
+            row["not_in_source"] = row.get("not_in_source", 0) + 1
+            summary["totals"]["missing"] -= 1
+            summary["totals"]["not_in_source"] = summary["totals"].get("not_in_source", 0) + 1
+    from_source = [h for h in cand.objects
+                   if h not in base.objects and h in source.objects]
+    summary["totals"]["extra"] -= len(from_source)
+    summary["totals"]["from_source"] = len(from_source)
+
+
+def reread_task(ctx, key, reader, dwg: Path, base_dxf, source_dxf=None):
+    work = Path(tempfile.mkdtemp(prefix=f"r-{reader}-", dir=ctx["work"]))
+    dxfcmp.TOLERANCE = ctx["tolerance"]
+    result = {"reader": reader}
+    try:
+        global TIMEOUT
+        TIMEOUT = REREAD_TIMEOUT
+        out_dxf, info, objects, _log = READERS[reader](ctx, dwg, work)
+        result["run"] = {k: v for k, v in info.items()
+                         if k not in ("notifications", "messages")}
+        msgs = info.get("notifications") or info.get("messages") or {}
+        result["messages"] = dict(list(msgs.items())[:10])
+        if objects is not None:
+            result["objects"] = len(objects)
+        if base_dxf is None:
+            result["compare"] = None
+            result["note"] = "no baseline"
+        elif out_dxf.exists() and out_dxf.stat().st_size > 0:
+            base = dxfcmp.Dxf(base_dxf)
+            cand = dxfcmp.Dxf(out_dxf)
+            summary, details = dxfcmp.compare(base, cand)
+            if source_dxf is not None:
+                not_in_source(summary, details, base, cand, dxfcmp.Dxf(source_dxf))
+            result["compare"] = {k: summary[k] for k in
+                                 ("totals", "by_type", "extra_by_type", "header")}
+        else:
+            result["compare"] = None
+    except Exception as ex:  # noqa: BLE001
+        result["bench_error"] = f"{type(ex).__name__}: {ex}"[:500]
+    shutil.rmtree(work, ignore_errors=True)
+    clean = Cleaner(dati=ctx["data"], lavoro=ctx["work"], strumenti=ctx["tools"],
+                    risultati=ctx["out"])
+    return key, json.loads(clean(json.dumps(result, ensure_ascii=False)))
+
+
+def stage_write(ctx, out: Path, jobs: int, only: str | None):
+    cases = [c for c in discover(Path(ctx["data"])) if c[1] in TARGET_VERSIONS]
+    if only:
+        cases = [c for c in cases if re.search(only, c[0])]
+    cases.sort(key=lambda c: -c[2])
+    target = out / "scrittura"
+    shutil.rmtree(target, ignore_errors=True)
+    target.mkdir(parents=True)
+
+    bases = {}
+    with ProcessPoolExecutor(max_workers=jobs) as pool:
+        for fut in as_completed([pool.submit(base_task, ctx, lib, case, ver)
+                                 for case, ver, _ in cases for lib in LIBRARIES]):
+            reader, case, ver, path = fut.result()
+            bases[(reader, case, ver)] = path
+
+    writes = []
+    with ProcessPoolExecutor(max_workers=jobs) as pool:
+        futures = []
+        for case, ver, _ in cases:
+            for writer in LIBRARIES:
+                for source in ("dwg", "dxf"):
+                    dst = target / "dwg" / writer / f"da-{source}" / f"{case}-{ver}.dwg"
+                    futures.append(pool.submit(write_task, ctx, writer, source,
+                                               case, ver, dst))
+        for fut in as_completed(futures):
+            info, log = fut.result()
+            print(f"write {info['writer']:9} da-{info['source']} {info['case']}-"
+                  f"{info['version']}: exit {info['exit']}, {info.get('bytes')} bytes",
+                  flush=True)
+            info["path"] = (f"scrittura/dwg/{info['writer']}/da-{info['source']}/"
+                            f"{info['case']}-{info['version']}.dwg")
+            writes.append(info)
+            logf = (target / "log" / f"{info['writer']}-da-{info['source']}"
+                    / f"{info['case']}-{info['version']}.txt")
+            logf.parent.mkdir(parents=True, exist_ok=True)
+            logf.write_text(log, encoding="utf-8")
+
+    rereads = {}
+    with ProcessPoolExecutor(max_workers=jobs) as pool:
+        futures = []
+        for w in writes:
+            dwg = Path(ctx["out"]) / w["path"]
+            if not dwg.exists():
+                continue
+            for reader in LIBRARIES:
+                key = (w["writer"], w["source"], w["case"], w["version"], reader)
+                source_dxf = (Path(ctx["data"]) / f"{w['case']}-{w['version']}.dxf"
+                              if w["source"] == "dxf" else None)
+                futures.append(pool.submit(reread_task, ctx, key, reader, dwg,
+                                           bases.get((reader, w["case"], w["version"])),
+                                           source_dxf))
+        for fut in as_completed(futures):
+            key, res = fut.result()
+            rereads[key] = res
+            print(f"reread {key}: {(res.get('compare') or {}).get('totals')}", flush=True)
+
+    writes.sort(key=lambda w: (w["case"], w["version"], w["writer"], w["source"]))
+    for w in writes:
+        w["reread"] = {r: rereads.get((w["writer"], w["source"], w["case"], w["version"], r))
+                       for r in LIBRARIES}
+        details = (target / "dettagli" / f"{w['writer']}-da-{w['source']}"
+                   / f"{w['case']}-{w['version']}.json")
+        details.parent.mkdir(parents=True, exist_ok=True)
+        details.write_text(json.dumps(w, ensure_ascii=False, indent=1) + "\n",
+                           encoding="utf-8")
+    report.write_write(target, writes, LIBRARIES)
+    errors = [r for r in rereads.values() if r.get("bench_error")]
+    for r in errors:
+        print(f"::error::reread: {r['bench_error']}")
+    return not errors
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--tools", required=True)
@@ -400,7 +619,7 @@ def main():
     parser.add_argument("--out", required=True)
     parser.add_argument("--jobs", type=int, default=os.cpu_count() or 2)
     parser.add_argument("--only", help="regular expression on the case names")
-    parser.add_argument("stage", choices=["read"])
+    parser.add_argument("stage", choices=["read", "write"])
     args = parser.parse_args()
 
     versions = load_versions(Path(__file__).resolve().parent / "versions.env")
@@ -410,10 +629,12 @@ def main():
     ctx = {"tools": str(Path(args.tools).resolve()),
            "data": str(Path(args.data).resolve()),
            "work": str(work),
+           "out": str(Path(args.out).resolve()),
            "tolerance": float(versions.get("TOLERANCE", "1e-9"))}
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
-    ok = stage_read(ctx, out, args.jobs, args.only)
+    stage = stage_read if args.stage == "read" else stage_write
+    ok = stage(ctx, out, args.jobs, args.only)
     sys.exit(0 if ok else 1)
 
 

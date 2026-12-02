@@ -1,0 +1,301 @@
+--- stderr
+Warning: Unstable Class entity 511 LARGE_RADIAL_DIMENSION (0x401) 246/0
+
+==========================================
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: 
+Object LARGE_RADIAL_DIMENSION unsupported
+Warning: Unstable Class entity 511 LARGE_RADIAL_DIMENSION (0x401) 246/141
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+... 345 more lines

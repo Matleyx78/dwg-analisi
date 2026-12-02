@@ -1,0 +1,21 @@
+--- stderr
+Warning: Unknown Class object 518 TABLECONTENT (0x480)
+Warning: AcDs schdat segment yet unhandled
+Warning: AcDs _data_ segment yet unhandled
+Warning: AcDs prvsav segment yet unhandled
+
+==========================================
+Warning: 
+Object UNKNOWN_OBJ unsupported
+Warning: AcDs schdat segment yet unhandled
+
+==========================================
+Warning: Unknown Class object 518 TABLECONTENT (0x480)
+Warning: AcDs _data_ segment yet unhandled
+Warning: AcDs schdat segment yet unhandled
+Warning: AcDs schdat segment yet unhandled
+
+--- stdout
+Reading DWG file <dati>/dwg-non-gestiti-2018.dwg
+Writing DWG file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-non-gestiti-2018.dwg
+Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-non-gestiti-2018.dwg

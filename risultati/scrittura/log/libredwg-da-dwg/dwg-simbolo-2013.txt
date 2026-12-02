@@ -1,0 +1,19 @@
+--- stderr
+Warning: AcDs _data_ segment yet unhandled
+Warning: AcDs schdat segment yet unhandled
+
+==========================================
+Warning: Expected a CODE 4 handle, got a 3
+Warning: Expected a CODE 4 handle, got a 3
+Warning: Expected a CODE 4 handle, got a 3
+Warning: AcDs schdat segment yet unhandled
+
+==========================================
+Warning: AcDs _data_ segment yet unhandled
+Warning: AcDs schdat segment yet unhandled
+Warning: AcDs schdat segment yet unhandled
+
+--- stdout
+Reading DWG file <dati>/dwg-simbolo-2013.dwg
+Writing DWG file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-simbolo-2013.dwg
+Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-simbolo-2013.dwg

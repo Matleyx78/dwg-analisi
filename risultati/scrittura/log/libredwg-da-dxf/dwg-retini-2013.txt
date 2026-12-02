@@ -1,0 +1,8 @@
+--- stderr
+Warning: Object handle not found 31/0x1F in 36 objects of max 0x192 handles
+Warning: Object handle not found 31/0x1F in 36 objects of max 0x192 handles
+Warning: HATCH.num_seeds 1 but seeds NULL; force 0
+
+--- stdout
+Reading DXF file <dati>/dwg-retini-2013.dxf
+Writing DWG file <risultati>/scrittura/dwg/libredwg/da-dxf/dwg-retini-2013.dwg as r2013
