@@ -4,10 +4,10 @@
  "version": "2018",
  "run": {
   "exit": 0,
-  "ms": 401,
+  "ms": 374,
   "version": "AC1032",
-  "read_ms": 236,
-  "dxf_ms": 75,
+  "read_ms": 206,
+  "dxf_ms": 82,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "dxf Warning: ACadSharp.Tables.LineType with name dwg-xref-parte-#|CENTER is not valid for version #.": 2,
@@ -1931,7 +1931,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.2698256946"
+     "2461377.2727307174"
     ]
    ],
    "$TDUPDATE": [
@@ -1947,7 +1947,7 @@
      40,
      "close",
      "2461375.182256944",
-     "2461377.2698256946"
+     "2461377.2727307174"
     ]
    ],
    "$TDINDWG": [
@@ -2018,7 +2018,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 413
+  "ms": 385
  },
  "control": {
   "totals": {
@@ -2036,21 +2036,23 @@
   "control": true,
   "totals": {
    "autocad": 152,
-   "ok": 140,
+   "ok": 138,
    "extra": 4,
    "dwg": 6,
    "missing": 0,
+   "unknown": 2,
    "not_in_dwg": 2
   },
   "by_type": {
    "ACDBDETAILVIEWSTYLE": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "ACDBDICTIONARYWDFLT": {
     "autocad": 1,
@@ -2086,12 +2088,13 @@
    },
    "ACDBSECTIONVIEWSTYLE": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "APPID": {
     "autocad": 4,
@@ -2404,9 +2407,9 @@
      }
     ],
     "codes": {
-     "41:different": 1,
      "91:different": 1,
-     "40:different": 1
+     "40:different": 1,
+     "41:different": 1
     }
    },
    "TEXT": {

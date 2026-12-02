@@ -4,10 +4,10 @@
  "version": "2018",
  "run": {
   "exit": 0,
-  "ms": 404,
+  "ms": 361,
   "version": "AC1032",
-  "read_ms": 214,
-  "dxf_ms": 97,
+  "read_ms": 178,
+  "dxf_ms": 82,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "read Warning: Unlisted object with DXF name ACDBASSOCPERSSUBENTMANAGER has been read as an UnknownNonGraphicalObject": 1,
@@ -1807,7 +1807,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.269708993"
+     "2461377.272614097"
     ]
    ],
    "$TDUPDATE": [
@@ -1823,7 +1823,7 @@
      40,
      "close",
      "2461374.851990741",
-     "2461377.269708993"
+     "2461377.272614097"
     ]
    ],
    "$TDINDWG": [
@@ -1896,7 +1896,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 408
+  "ms": 402
  },
  "control": {
   "totals": {
@@ -1914,10 +1914,11 @@
   "control": true,
   "totals": {
    "autocad": 169,
-   "ok": 159,
+   "ok": 133,
    "extra": 4,
    "dwg": 4,
-   "missing": 0,
+   "missing": 22,
+   "unknown": 4,
    "not_in_dwg": 2
   },
   "by_type": {
@@ -1932,30 +1933,32 @@
    },
    "ACAD_EVALUATION_GRAPH": {
     "autocad": 8,
-    "ok": 8,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
-    "missing": 0,
+    "missing": 8,
     "examples": [],
     "codes": {}
    },
    "ACDBASSOCPERSSUBENTMANAGER": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "ACDBDETAILVIEWSTYLE": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "ACDBDICTIONARYWDFLT": {
     "autocad": 1,
@@ -1982,12 +1985,13 @@
    },
    "ACDBPERSSUBENTMANAGER": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "ACDBPLACEHOLDER": {
     "autocad": 1,
@@ -2000,73 +2004,74 @@
    },
    "ACDBSECTIONVIEWSTYLE": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "ACSH_BOX_CLASS": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
-    "missing": 0,
+    "missing": 1,
     "examples": [],
     "codes": {}
    },
    "ACSH_CONE_CLASS": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
-    "missing": 0,
+    "missing": 1,
     "examples": [],
     "codes": {}
    },
    "ACSH_CYLINDER_CLASS": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
-    "missing": 0,
+    "missing": 1,
     "examples": [],
     "codes": {}
    },
    "ACSH_EXTRUSION_CLASS": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
-    "missing": 0,
+    "missing": 1,
     "examples": [],
     "codes": {}
    },
    "ACSH_HISTORY_CLASS": {
     "autocad": 8,
-    "ok": 8,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
-    "missing": 0,
+    "missing": 8,
     "examples": [],
     "codes": {}
    },
    "ACSH_REVOLVE_CLASS": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
-    "missing": 0,
+    "missing": 1,
     "examples": [],
     "codes": {}
    },
    "ACSH_SPHERE_CLASS": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
-    "missing": 0,
+    "missing": 1,
     "examples": [],
     "codes": {}
    },
@@ -2337,9 +2342,9 @@
      }
     ],
     "codes": {
-     "41:different": 1,
      "91:different": 1,
-     "40:different": 1
+     "40:different": 1,
+     "41:different": 1
     }
    },
    "VISUALSTYLE": {

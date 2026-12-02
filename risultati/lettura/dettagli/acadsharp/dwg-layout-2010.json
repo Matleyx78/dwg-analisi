@@ -4,10 +4,10 @@
  "version": "2010",
  "run": {
   "exit": 0,
-  "ms": 427,
+  "ms": 418,
   "version": "AC1024",
-  "read_ms": 229,
-  "dxf_ms": 104,
+  "read_ms": 234,
+  "dxf_ms": 111,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1,
@@ -323,7 +323,7 @@
    "FF"
   ]
  },
- "dxf_bytes": 301058,
+ "dxf_bytes": 301060,
  "compare": {
   "loader": [
    "ezdxf",
@@ -2653,7 +2653,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.269610243"
+     "2461377.2725101155"
     ]
    ],
    "$TDUPDATE": [
@@ -2669,7 +2669,7 @@
      40,
      "close",
      "2461374.820347222",
-     "2461377.269610243"
+     "2461377.2725101155"
     ]
    ],
    "$HANDSEED": [
@@ -2724,7 +2724,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 409
+  "ms": 368
  },
  "control": {
   "totals": {
@@ -2742,21 +2742,23 @@
   "control": true,
   "totals": {
    "autocad": 238,
-   "ok": 163,
+   "ok": 161,
    "extra": 5,
    "dwg": 6,
    "missing": 0,
+   "unknown": 2,
    "not_in_dwg": 64
   },
   "by_type": {
    "ACDBDETAILVIEWSTYLE": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "ACDBDICTIONARYWDFLT": {
     "autocad": 1,
@@ -2792,12 +2794,13 @@
    },
    "ACDBSECTIONVIEWSTYLE": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "APPID": {
     "autocad": 4,
@@ -3046,9 +3049,9 @@
     ],
     "codes": {
      "6:missing": 4,
+     "102:different": 3,
      "360:extra": 3,
-     "102:count": 3,
-     "102:different": 3
+     "102:count": 3
     }
    },
    "LINE": {
@@ -3178,9 +3181,9 @@
      }
     ],
     "codes": {
-     "41:different": 1,
      "91:different": 1,
-     "40:different": 1
+     "40:different": 1,
+     "41:different": 1
     }
    },
    "TEXT": {

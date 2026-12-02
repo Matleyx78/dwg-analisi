@@ -2850,7 +2850,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 17,
+  "ms": 15,
   "messages": {
    "Warning: Object handle not found #/# in # objects of max # handles": 2,
    "ERROR: Invalid preview_size: # > #": 1,
@@ -3047,8 +3047,8 @@
      }
     ],
     "codes": {
-     "310:different": 1,
-     "347:extra": 1
+     "347:extra": 1,
+     "310:different": 1
     }
    },
    "BLOCK": {
@@ -3237,10 +3237,10 @@
      }
     ],
     "codes": {
-     "350:different": 1,
-     "3:different": 1,
      "350:count": 1,
+     "350:different": 1,
      "3:count": 1,
+     "3:different": 1,
      "3:missing": 1,
      "360:missing": 1
     },
@@ -3497,10 +3497,10 @@
      "49:extra": 4,
      "289:extra": 4,
      "278:extra": 2,
-     "140:extra": 1,
-     "43:extra": 1,
-     "141:extra": 1,
-     "147:extra": 1
+     "42:extra": 1,
+     "272:extra": 1,
+     "44:extra": 1,
+     "50:extra": 1
     }
    },
    "ENDBLK": {
@@ -3687,9 +3687,9 @@
      }
     ],
     "codes": {
+     "102:different": 1,
      "360:extra": 1,
-     "102:count": 1,
-     "102:different": 1
+     "102:count": 1
     }
    },
    "LINE": {
@@ -4113,14 +4113,14 @@
      }
     ],
     "codes": {
-     "140:count": 1,
-     "93:extra": 1,
-     "91:different": 1,
+     "40:count": 1,
      "62:count": 1,
-     "300:extra": 1,
-     "144:extra": 1,
      "92:extra": 1,
-     "301:extra": 1
+     "301:extra": 1,
+     "340:extra": 1,
+     "140:count": 1,
+     "300:extra": 1,
+     "94:extra": 1
     }
    },
    "VISUALSTYLE": {

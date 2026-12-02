@@ -6,7 +6,7 @@
   "exit": 0,
   "ms": 405,
   "version": "AC1032",
-  "read_ms": 245,
+  "read_ms": 239,
   "dxf_ms": 71,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
@@ -2586,7 +2586,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.269833912"
+     "2461377.272739456"
     ]
    ],
    "$TDUPDATE": [
@@ -2602,7 +2602,7 @@
      40,
      "close",
      "2461374.899791667",
-     "2461377.269833912"
+     "2461377.272739456"
     ]
    ],
    "$TDINDWG": [
@@ -2673,7 +2673,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 381
+  "ms": 403
  },
  "control": {
   "totals": {
@@ -2691,21 +2691,23 @@
   "control": true,
   "totals": {
    "autocad": 167,
-   "ok": 154,
+   "ok": 152,
    "extra": 5,
    "dwg": 6,
    "missing": 0,
+   "unknown": 2,
    "not_in_dwg": 2
   },
   "by_type": {
    "ACDBDETAILVIEWSTYLE": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "ACDBDICTIONARYWDFLT": {
     "autocad": 1,
@@ -2741,12 +2743,13 @@
    },
    "ACDBSECTIONVIEWSTYLE": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "APPID": {
     "autocad": 3,
@@ -3089,9 +3092,9 @@
      }
     ],
     "codes": {
-     "41:different": 1,
      "91:different": 1,
-     "40:different": 1
+     "40:different": 1,
+     "41:different": 1
     }
    },
    "VISUALSTYLE": {

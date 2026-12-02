@@ -4,7 +4,7 @@
  "version": "2007",
  "run": {
   "exit": 0,
-  "ms": 12,
+  "ms": 22,
   "messages": {},
   "dwgread_exit": 0
  },
@@ -1969,11 +1969,11 @@
      "70:count": 2,
      "49:extra": 2,
      "289:extra": 2,
-     "140:extra": 1,
-     "43:extra": 1,
-     "141:extra": 1,
-     "147:extra": 1,
-     "143:extra": 1
+     "42:extra": 1,
+     "272:extra": 1,
+     "44:extra": 1,
+     "50:extra": 1,
+     "274:extra": 1
     }
    },
    "ENDBLK": {
@@ -2040,9 +2040,9 @@
      }
     ],
     "codes": {
+     "102:different": 1,
      "360:extra": 1,
-     "102:count": 1,
-     "102:different": 1
+     "102:count": 1
     }
    },
    "LINE": {

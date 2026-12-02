@@ -4,10 +4,10 @@
  "version": "2010",
  "run": {
   "exit": 0,
-  "ms": 431,
+  "ms": 462,
   "version": "AC1024",
   "read_ms": 235,
-  "dxf_ms": 97,
+  "dxf_ms": 117,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.DimensionAssociation": 13,
@@ -3845,7 +3845,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.2696006713"
+     "2461377.2725056135"
     ]
    ],
    "$TDUPDATE": [
@@ -3861,7 +3861,7 @@
      40,
      "different",
      "2461374.765254630",
-     "2461377.2696006713"
+     "2461377.2725056135"
     ]
    ],
    "$HANDSEED": [
@@ -3916,7 +3916,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 427
+  "ms": 434
  },
  "control": {
   "totals": {
@@ -3934,21 +3934,23 @@
   "control": true,
   "totals": {
    "autocad": 598,
-   "ok": 493,
+   "ok": 490,
    "extra": 36,
    "dwg": 5,
    "missing": 0,
+   "unknown": 3,
    "not_in_dwg": 64
   },
   "by_type": {
    "ACDBDETAILVIEWSTYLE": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "ACDBDICTIONARYWDFLT": {
     "autocad": 1,
@@ -3984,12 +3986,13 @@
    },
    "ACDBSECTIONVIEWSTYLE": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "APPID": {
     "autocad": 5,
@@ -4179,12 +4182,13 @@
    },
    "LARGE_RADIAL_DIMENSION": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "LAYER": {
     "autocad": 4,
@@ -4256,9 +4260,9 @@
     ],
     "codes": {
      "6:missing": 3,
+     "102:different": 1,
      "360:extra": 1,
-     "102:count": 1,
-     "102:different": 1
+     "102:count": 1
     }
    },
    "LINE": {
@@ -4454,9 +4458,9 @@
      }
     ],
     "codes": {
-     "41:different": 1,
      "91:different": 1,
-     "40:different": 1
+     "40:different": 1,
+     "41:different": 1
     }
    },
    "VISUALSTYLE": {

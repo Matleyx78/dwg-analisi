@@ -4,10 +4,10 @@
  "version": "2010",
  "run": {
   "exit": 0,
-  "ms": 436,
+  "ms": 472,
   "version": "AC1024",
-  "read_ms": 245,
-  "dxf_ms": 95,
+  "read_ms": 263,
+  "dxf_ms": 103,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "read Warning: Unlisted object with DXF name ACDB_TEXTOBJECTCONTEXTDATA_CLASS has been read as an UnknownNonGraphicalObject": 2,
@@ -420,7 +420,7 @@
    "FF"
   ]
  },
- "dxf_bytes": 115072,
+ "dxf_bytes": 115074,
  "compare": {
   "loader": [
    "ezdxf",
@@ -3174,7 +3174,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.269622836"
+     "2461377.2725226968"
     ]
    ],
    "$TDUPDATE": [
@@ -3190,7 +3190,7 @@
      40,
      "close",
      "2461374.832847222",
-     "2461377.269622836"
+     "2461377.2725226968"
     ]
    ],
    "$HANDSEED": [
@@ -3245,7 +3245,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 462
+  "ms": 459
  },
  "control": {
   "totals": {
@@ -3263,10 +3263,11 @@
   "control": true,
   "totals": {
    "autocad": 265,
-   "ok": 182,
+   "ok": 178,
    "extra": 5,
    "dwg": 8,
    "missing": 0,
+   "unknown": 4,
    "not_in_dwg": 70
   },
   "by_type": {
@@ -3339,12 +3340,13 @@
    },
    "ACDBDETAILVIEWSTYLE": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "ACDBDICTIONARYWDFLT": {
     "autocad": 1,
@@ -3380,21 +3382,23 @@
    },
    "ACDBSECTIONVIEWSTYLE": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "ACDB_TEXTOBJECTCONTEXTDATA_CLASS": {
     "autocad": 2,
-    "ok": 2,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 2
    },
    "APPID": {
     "autocad": 6,
@@ -3623,9 +3627,9 @@
     ],
     "codes": {
      "6:missing": 3,
+     "102:different": 1,
      "360:extra": 1,
-     "102:count": 1,
-     "102:different": 1
+     "102:count": 1
     }
    },
    "LEADER": {
@@ -3654,8 +3658,8 @@
      }
     ],
     "codes": {
-     "41:different": 1,
-     "40:different": 1
+     "40:different": 1,
+     "41:different": 1
     }
    },
    "LINE": {
@@ -3864,9 +3868,9 @@
      }
     ],
     "codes": {
-     "41:different": 1,
      "91:different": 1,
-     "40:different": 1
+     "40:different": 1,
+     "41:different": 1
     }
    },
    "TEXT": {

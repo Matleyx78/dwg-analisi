@@ -4,10 +4,10 @@
  "version": "2010",
  "run": {
   "exit": 0,
-  "ms": 397,
+  "ms": 430,
   "version": "AC1024",
-  "read_ms": 220,
-  "dxf_ms": 84,
+  "read_ms": 242,
+  "dxf_ms": 86,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1,
@@ -1699,8 +1699,7 @@
    "equal": 221,
    "close": [
     "$TDCREATE",
-    "$TDUPDATE",
-    "$TDUUPDATE"
+    "$TDUPDATE"
    ],
    "superset": [],
    "different": [
@@ -1709,6 +1708,7 @@
     "$DIMLTEX1",
     "$DIMLTEX2",
     "$TDUCREATE",
+    "$TDUUPDATE",
     "$HANDSEED",
     "$CELWEIGHT",
     "$XEDIT",
@@ -1794,7 +1794,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.2696623495"
+     "2461377.2725673844"
     ]
    ],
    "$TDUPDATE": [
@@ -1808,9 +1808,9 @@
    "$TDUUPDATE": [
     [
      40,
-     "close",
+     "different",
      "2461374.809803241",
-     "2461377.2696623495"
+     "2461377.2725673844"
     ]
    ],
    "$HANDSEED": [
@@ -1865,7 +1865,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 401
+  "ms": 407
  },
  "control": {
   "totals": {
@@ -1883,21 +1883,23 @@
   "control": true,
   "totals": {
    "autocad": 207,
-   "ok": 134,
+   "ok": 132,
    "extra": 4,
    "dwg": 5,
    "missing": 0,
+   "unknown": 2,
    "not_in_dwg": 64
   },
   "by_type": {
    "ACDBDETAILVIEWSTYLE": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "ACDBDICTIONARYWDFLT": {
     "autocad": 1,
@@ -1933,12 +1935,13 @@
    },
    "ACDBSECTIONVIEWSTYLE": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "APPID": {
     "autocad": 3,
@@ -2120,9 +2123,9 @@
     ],
     "codes": {
      "6:missing": 3,
+     "102:different": 1,
      "360:extra": 1,
-     "102:count": 1,
-     "102:different": 1
+     "102:count": 1
     }
    },
    "LTYPE": {
@@ -2243,9 +2246,9 @@
      }
     ],
     "codes": {
-     "41:different": 1,
      "91:different": 1,
-     "40:different": 1
+     "40:different": 1,
+     "41:different": 1
     }
    },
    "UCS": {

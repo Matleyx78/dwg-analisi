@@ -4,7 +4,7 @@
  "version": "2000",
  "run": {
   "exit": 0,
-  "ms": 17,
+  "ms": 15,
   "messages": {},
   "dwgread_exit": 0
  },
@@ -2655,13 +2655,13 @@
     ],
     "codes": {
      "289:extra": 2,
-     "140:extra": 1,
-     "43:extra": 1,
-     "141:extra": 1,
-     "147:extra": 1,
-     "143:extra": 1,
+     "42:extra": 1,
+     "272:extra": 1,
+     "44:extra": 1,
+     "274:extra": 1,
      "271:extra": 1,
-     "42:extra": 1
+     "171:extra": 1,
+     "41:extra": 1
     }
    },
    "ENDBLK": {

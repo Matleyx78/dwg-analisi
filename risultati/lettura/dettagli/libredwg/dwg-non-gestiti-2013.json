@@ -4,7 +4,7 @@
  "version": "2013",
  "run": {
   "exit": 0,
-  "ms": 8,
+  "ms": 7,
   "messages": {
    "Warning: Unknown Class object # TABLECONTENT (#)": 1,
    "Warning: AcDs _data_ segment yet unhandled": 1,
@@ -2399,7 +2399,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 23,
+  "ms": 17,
   "messages": {
    "Warning: Skipped TABLECONTENT DXF code # (AcDbLinkedTableData)": 1703,
    "Warning: Skipped TABLECONTENT DXF code # (AcDbFormattedTableData)": 10,
@@ -2507,14 +2507,14 @@
      }
     ],
     "codes": {
-     "93:different": 1,
-     "1:different": 1,
+     "94:count": 1,
+     "300:different": 1,
      "93:count": 1,
      "1:count": 1,
-     "300:different": 1,
      "310:different": 1,
-     "94:count": 1,
-     "360:different": 1
+     "360:different": 1,
+     "93:different": 1,
+     "1:different": 1
     }
    },
    "ACDBDETAILVIEWSTYLE": {
@@ -2800,11 +2800,11 @@
      "70:count": 2,
      "49:extra": 2,
      "289:extra": 2,
-     "140:extra": 1,
-     "43:extra": 1,
-     "141:extra": 1,
-     "147:extra": 1,
-     "143:extra": 1
+     "42:extra": 1,
+     "272:extra": 1,
+     "44:extra": 1,
+     "50:extra": 1,
+     "274:extra": 1
     }
    },
    "ENDBLK": {
@@ -2887,8 +2887,8 @@
      }
     ],
     "codes": {
-     "41:different": 1,
-     "40:different": 1
+     "40:different": 1,
+     "41:different": 1
     }
    },
    "LINE": {
@@ -3137,14 +3137,14 @@
      }
     ],
     "codes": {
-     "140:count": 1,
-     "93:extra": 1,
-     "91:different": 1,
+     "40:count": 1,
      "62:count": 1,
-     "300:extra": 1,
-     "144:extra": 1,
      "92:extra": 1,
-     "301:extra": 1
+     "301:extra": 1,
+     "340:extra": 1,
+     "140:count": 1,
+     "300:extra": 1,
+     "94:extra": 1
     }
    },
    "TEXT": {
@@ -3278,9 +3278,9 @@
      }
     ],
     "codes": {
-     "14:count": 1,
+     "91:different": 1,
      "24:count": 1,
-     "91:different": 1
+     "14:count": 1
     }
    },
    "WIPEOUTVARIABLES": {

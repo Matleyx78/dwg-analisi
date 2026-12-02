@@ -4,10 +4,10 @@
  "version": "2013",
  "run": {
   "exit": 0,
-  "ms": 366,
+  "ms": 420,
   "version": "AC1027",
-  "read_ms": 190,
-  "dxf_ms": 78,
+  "read_ms": 233,
+  "dxf_ms": 82,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.DimensionAssociation": 13,
@@ -3769,7 +3769,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.269704954"
+     "2461377.272605081"
     ]
    ],
    "$TDUPDATE": [
@@ -3785,7 +3785,7 @@
      40,
      "different",
      "2461374.765254630",
-     "2461377.269704954"
+     "2461377.272605081"
     ]
    ],
    "$HANDSEED": [
@@ -3840,7 +3840,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 445
+  "ms": 405
  },
  "control": {
   "totals": {
@@ -3858,21 +3858,23 @@
   "control": true,
   "totals": {
    "autocad": 548,
-   "ok": 494,
+   "ok": 491,
    "extra": 36,
    "dwg": 4,
    "missing": 0,
+   "unknown": 3,
    "not_in_dwg": 14
   },
   "by_type": {
    "ACDBDETAILVIEWSTYLE": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "ACDBDICTIONARYWDFLT": {
     "autocad": 1,
@@ -3908,12 +3910,13 @@
    },
    "ACDBSECTIONVIEWSTYLE": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "APPID": {
     "autocad": 5,
@@ -4103,12 +4106,13 @@
    },
    "LARGE_RADIAL_DIMENSION": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "LAYER": {
     "autocad": 4,
@@ -4343,9 +4347,9 @@
      }
     ],
     "codes": {
-     "41:different": 1,
      "91:different": 1,
-     "40:different": 1
+     "40:different": 1,
+     "41:different": 1
     }
    },
    "VISUALSTYLE": {

@@ -6,8 +6,8 @@
   "exit": 0,
   "ms": 391,
   "version": "AC1032",
-  "read_ms": 231,
-  "dxf_ms": 67,
+  "read_ms": 228,
+  "dxf_ms": 74,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1,
@@ -1580,8 +1580,7 @@
    "equal": 221,
    "close": [
     "$TDCREATE",
-    "$TDUPDATE",
-    "$TDUUPDATE"
+    "$TDUPDATE"
    ],
    "superset": [],
    "different": [
@@ -1590,6 +1589,7 @@
     "$DIMLTEX1",
     "$DIMLTEX2",
     "$TDUCREATE",
+    "$TDUUPDATE",
     "$HANDSEED",
     "$CELWEIGHT",
     "$XEDIT",
@@ -1676,7 +1676,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.2698271642"
+     "2461377.2727325927"
     ]
    ],
    "$TDUPDATE": [
@@ -1690,9 +1690,9 @@
    "$TDUUPDATE": [
     [
      40,
-     "close",
+     "different",
      "2461374.809814815",
-     "2461377.2698271642"
+     "2461377.2727325927"
     ]
    ],
    "$HANDSEED": [
@@ -1747,7 +1747,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 374
+  "ms": 410
  },
  "control": {
   "totals": {
@@ -1765,21 +1765,23 @@
   "control": true,
   "totals": {
    "autocad": 145,
-   "ok": 135,
+   "ok": 133,
    "extra": 4,
    "dwg": 4,
    "missing": 0,
+   "unknown": 2,
    "not_in_dwg": 2
   },
   "by_type": {
    "ACDBDETAILVIEWSTYLE": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "ACDBDICTIONARYWDFLT": {
     "autocad": 1,
@@ -1815,12 +1817,13 @@
    },
    "ACDBSECTIONVIEWSTYLE": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "APPID": {
     "autocad": 3,
@@ -2089,9 +2092,9 @@
      }
     ],
     "codes": {
-     "41:different": 1,
      "91:different": 1,
-     "40:different": 1
+     "40:different": 1,
+     "41:different": 1
     }
    },
    "UCS": {

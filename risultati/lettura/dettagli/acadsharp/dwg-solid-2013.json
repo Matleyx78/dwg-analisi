@@ -4,10 +4,10 @@
  "version": "2013",
  "run": {
   "exit": 0,
-  "ms": 369,
+  "ms": 378,
   "version": "AC1027",
-  "read_ms": 205,
-  "dxf_ms": 75,
+  "read_ms": 239,
+  "dxf_ms": 71,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1,
@@ -1610,8 +1610,7 @@
    "equal": 221,
    "close": [
     "$TDCREATE",
-    "$TDUPDATE",
-    "$TDUUPDATE"
+    "$TDUPDATE"
    ],
    "superset": [],
    "different": [
@@ -1620,6 +1619,7 @@
     "$DIMLTEX1",
     "$DIMLTEX2",
     "$TDUCREATE",
+    "$TDUUPDATE",
     "$HANDSEED",
     "$CELWEIGHT",
     "$XEDIT",
@@ -1706,7 +1706,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.2698230557"
+     "2461377.2727289353"
     ]
    ],
    "$TDUPDATE": [
@@ -1720,9 +1720,9 @@
    "$TDUUPDATE": [
     [
      40,
-     "close",
+     "different",
      "2461374.809803241",
-     "2461377.2698230557"
+     "2461377.2727289353"
     ]
    ],
    "$HANDSEED": [
@@ -1777,7 +1777,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 397
+  "ms": 384
  },
  "control": {
   "totals": {
@@ -1795,21 +1795,23 @@
   "control": true,
   "totals": {
    "autocad": 157,
-   "ok": 135,
+   "ok": 133,
    "extra": 4,
    "dwg": 4,
    "missing": 0,
+   "unknown": 2,
    "not_in_dwg": 14
   },
   "by_type": {
    "ACDBDETAILVIEWSTYLE": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "ACDBDICTIONARYWDFLT": {
     "autocad": 1,
@@ -1845,12 +1847,13 @@
    },
    "ACDBSECTIONVIEWSTYLE": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "extra": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "unknown": 1
    },
    "APPID": {
     "autocad": 3,
@@ -2120,9 +2123,9 @@
      }
     ],
     "codes": {
-     "41:different": 1,
      "91:different": 1,
-     "40:different": 1
+     "40:different": 1,
+     "41:different": 1
     }
    },
    "UCS": {
