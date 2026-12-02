@@ -1,0 +1,42 @@
+read Warning: Unlisted object with DXF name ACDBASSOCPERSSUBENTMANAGER has been read as an UnknownNonGraphicalObject
+read Warning: Unlisted object with DXF name ACDBPERSSUBENTMANAGER has been read as an UnknownNonGraphicalObject
+read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject
+read Warning: Unlisted object with DXF name ACDBSECTIONVIEWSTYLE has been read as an UnknownNonGraphicalObject
+dxf Warning: Encrypted SAB data is not supported in DXF version AC1024.
+dxf Warning: Encrypted SAB data is not supported in DXF version AC1024.
+dxf Warning: Encrypted SAB data is not supported in DXF version AC1024.
+dxf Warning: Encrypted SAB data is not supported in DXF version AC1024.
+dxf Warning: Encrypted SAB data is not supported in DXF version AC1024.
+dxf Warning: Encrypted SAB data is not supported in DXF version AC1024.
+dxf Warning: Encrypted SAB data is not supported in DXF version AC1024.
+dxf Warning: Encrypted SAB data is not supported in DXF version AC1024.
+dxf Warning: Encrypted SAB data is not supported in DXF version AC1024.
+dxf Warning: Encrypted SAB data is not supported in DXF version AC1024.
+dxf Warning: Encrypted SAB data is not supported in DXF version AC1024.
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+--- stderr
+
+--- stdout

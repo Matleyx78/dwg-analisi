@@ -1,0 +1,35 @@
+read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject
+read Warning: Unlisted object with DXF name ACDBSECTIONVIEWSTYLE has been read as an UnknownNonGraphicalObject
+dxf Warning: ACadSharp.Tables.LineType with name dwg-xref-parte-2018|CENTER is not valid for version AC1024.
+dxf Warning: ACadSharp.Tables.LineType with name dwg-xref-parte-2013|CENTER is not valid for version AC1024.
+dxf Warning: ACadSharp.Tables.Layer with name dwg-xref-parte-2018|XP-CONTORNO is not valid for version AC1024.
+dxf Warning: ACadSharp.Tables.Layer with name dwg-xref-parte-2018|XP-ASSI is not valid for version AC1024.
+dxf Warning: ACadSharp.Tables.Layer with name dwg-xref-parte-2013|XP-CONTORNO is not valid for version AC1024.
+dxf Warning: ACadSharp.Tables.Layer with name dwg-xref-parte-2013|XP-ASSI is not valid for version AC1024.
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle
+--- stderr
+
+--- stdout

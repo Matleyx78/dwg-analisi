@@ -1,0 +1,7317 @@
+{
+ "results": [
+  {
+   "library": "acadsharp",
+   "case": "dwg-acis",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 429,
+    "version": "AC1024",
+    "read_ms": 224,
+    "dxf_ms": 90
+   },
+   "autocad_objects": 233,
+   "coverage": {
+    "autocad": 233,
+    "decoded": 141,
+    "absent": 22,
+    "unknown": 4,
+    "not_in_dwg": 66
+   },
+   "compare": {
+    "autocad": 233,
+    "equal": 41,
+    "close": 0,
+    "superset": 5,
+    "different": 42,
+    "missing": 145,
+    "type": 0,
+    "extra": 13
+   },
+   "control": {
+    "autocad": 233,
+    "equal": 50,
+    "close": 0,
+    "superset": 9,
+    "different": 39,
+    "missing": 135,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 233,
+    "ok": 121,
+    "extra": 4,
+    "dwg": 16,
+    "missing": 22,
+    "unknown": 4,
+    "not_in_dwg": 66
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-acis",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 12,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 233,
+   "coverage": {
+    "autocad": 233,
+    "decoded": 155,
+    "absent": 0,
+    "unknown": 1,
+    "partial": 11,
+    "not_in_dwg": 66
+   },
+   "compare": {
+    "autocad": 233,
+    "equal": 100,
+    "close": 0,
+    "superset": 12,
+    "different": 53,
+    "missing": 68,
+    "type": 0,
+    "extra": 66
+   },
+   "control": {
+    "autocad": 233,
+    "equal": 161,
+    "close": 0,
+    "superset": 14,
+    "different": 54,
+    "missing": 4,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 233,
+    "ok": 117,
+    "extra": 6,
+    "dwg": 43,
+    "missing": 0,
+    "unknown": 1,
+    "not_in_dwg": 66
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 2
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-acis",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 433,
+    "version": "AC1027",
+    "read_ms": 226,
+    "dxf_ms": 116
+   },
+   "autocad_objects": 182,
+   "coverage": {
+    "autocad": 182,
+    "decoded": 141,
+    "absent": 22,
+    "unknown": 4,
+    "not_in_dwg": 15
+   },
+   "compare": {
+    "autocad": 182,
+    "equal": 40,
+    "close": 0,
+    "superset": 8,
+    "different": 40,
+    "missing": 94,
+    "type": 0,
+    "extra": 8
+   },
+   "control": {
+    "autocad": 182,
+    "equal": 46,
+    "close": 0,
+    "superset": 8,
+    "different": 41,
+    "missing": 87,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 182,
+    "ok": 133,
+    "extra": 4,
+    "dwg": 4,
+    "missing": 22,
+    "unknown": 4,
+    "not_in_dwg": 15
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-acis",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 11,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 182,
+   "coverage": {
+    "autocad": 182,
+    "decoded": 155,
+    "unknown": 1,
+    "absent": 0,
+    "partial": 11,
+    "not_in_dwg": 15
+   },
+   "compare": {
+    "autocad": 182,
+    "equal": 104,
+    "close": 0,
+    "superset": 10,
+    "different": 51,
+    "missing": 17,
+    "type": 0,
+    "extra": 13
+   },
+   "control": {
+    "autocad": 182,
+    "equal": 112,
+    "close": 0,
+    "superset": 14,
+    "different": 52,
+    "missing": 4,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 182,
+    "ok": 120,
+    "extra": 0,
+    "dwg": 46,
+    "missing": 0,
+    "unknown": 1,
+    "not_in_dwg": 15
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 2
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-acis",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 361,
+    "version": "AC1032",
+    "read_ms": 178,
+    "dxf_ms": 82
+   },
+   "autocad_objects": 169,
+   "coverage": {
+    "autocad": 169,
+    "decoded": 141,
+    "absent": 22,
+    "unknown": 4,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 169,
+    "equal": 40,
+    "close": 0,
+    "superset": 8,
+    "different": 40,
+    "missing": 81,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 169,
+    "equal": 40,
+    "close": 0,
+    "superset": 7,
+    "different": 40,
+    "missing": 82,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 169,
+    "ok": 133,
+    "extra": 4,
+    "dwg": 4,
+    "missing": 22,
+    "unknown": 4,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-acis",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 9,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 169,
+   "coverage": {
+    "autocad": 169,
+    "decoded": 155,
+    "unknown": 1,
+    "absent": 0,
+    "partial": 11,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 169,
+    "equal": 105,
+    "close": 0,
+    "superset": 10,
+    "different": 50,
+    "missing": 4,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 169,
+    "equal": 105,
+    "close": 0,
+    "superset": 13,
+    "different": 47,
+    "missing": 4,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 169,
+    "ok": 122,
+    "extra": 0,
+    "dwg": 44,
+    "missing": 0,
+    "unknown": 1,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 2
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-blocchi",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 407,
+    "version": "AC1024",
+    "read_ms": 225,
+    "dxf_ms": 88
+   },
+   "autocad_objects": 285,
+   "coverage": {
+    "autocad": 285,
+    "decoded": 204,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 79
+   },
+   "compare": {
+    "autocad": 285,
+    "equal": 52,
+    "close": 0,
+    "superset": 16,
+    "different": 83,
+    "missing": 134,
+    "type": 0,
+    "extra": 27
+   },
+   "control": {
+    "autocad": 285,
+    "equal": 69,
+    "close": 0,
+    "superset": 17,
+    "different": 86,
+    "missing": 113,
+    "type": 0,
+    "extra": 2
+   },
+   "dwg": {
+    "autocad": 285,
+    "ok": 182,
+    "extra": 12,
+    "dwg": 10,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 79
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-blocchi",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 10,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 285,
+   "coverage": {
+    "autocad": 285,
+    "decoded": 205,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 79
+   },
+   "compare": {
+    "autocad": 285,
+    "equal": 86,
+    "close": 0,
+    "superset": 79,
+    "different": 41,
+    "missing": 79,
+    "type": 0,
+    "extra": 80
+   },
+   "control": {
+    "autocad": 285,
+    "equal": 176,
+    "close": 0,
+    "superset": 34,
+    "different": 75,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 285,
+    "ok": 102,
+    "extra": 66,
+    "dwg": 38,
+    "missing": 0,
+    "not_in_dwg": 79
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-blocchi",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 455,
+    "version": "AC1027",
+    "read_ms": 220,
+    "dxf_ms": 129
+   },
+   "autocad_objects": 235,
+   "coverage": {
+    "autocad": 235,
+    "decoded": 204,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 29
+   },
+   "compare": {
+    "autocad": 235,
+    "equal": 51,
+    "close": 0,
+    "superset": 16,
+    "different": 84,
+    "missing": 84,
+    "type": 0,
+    "extra": 23
+   },
+   "control": {
+    "autocad": 235,
+    "equal": 66,
+    "close": 0,
+    "superset": 16,
+    "different": 88,
+    "missing": 65,
+    "type": 0,
+    "extra": 2
+   },
+   "dwg": {
+    "autocad": 235,
+    "ok": 183,
+    "extra": 12,
+    "dwg": 9,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 29
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-blocchi",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 9,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 235,
+   "coverage": {
+    "autocad": 235,
+    "decoded": 205,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 29
+   },
+   "compare": {
+    "autocad": 235,
+    "equal": 133,
+    "close": 0,
+    "superset": 34,
+    "different": 39,
+    "missing": 29,
+    "type": 0,
+    "extra": 28
+   },
+   "control": {
+    "autocad": 235,
+    "equal": 128,
+    "close": 0,
+    "superset": 34,
+    "different": 73,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 235,
+    "ok": 170,
+    "extra": 0,
+    "dwg": 36,
+    "missing": 0,
+    "not_in_dwg": 29
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-blocchi",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 407,
+    "version": "AC1032",
+    "read_ms": 236,
+    "dxf_ms": 76
+   },
+   "autocad_objects": 208,
+   "coverage": {
+    "autocad": 208,
+    "decoded": 204,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 208,
+    "equal": 51,
+    "close": 0,
+    "superset": 16,
+    "different": 84,
+    "missing": 57,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 208,
+    "equal": 49,
+    "close": 0,
+    "superset": 15,
+    "different": 84,
+    "missing": 60,
+    "type": 0,
+    "extra": 2
+   },
+   "dwg": {
+    "autocad": 208,
+    "ok": 186,
+    "extra": 12,
+    "dwg": 6,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-blocchi",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 9,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 208,
+   "coverage": {
+    "autocad": 208,
+    "decoded": 205,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 208,
+    "equal": 134,
+    "close": 0,
+    "superset": 34,
+    "different": 38,
+    "missing": 2,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 208,
+    "equal": 109,
+    "close": 0,
+    "superset": 27,
+    "different": 72,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 208,
+    "ok": 172,
+    "extra": 0,
+    "dwg": 34,
+    "missing": 0,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-entita-base",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 408,
+    "version": "AC1024",
+    "read_ms": 231,
+    "dxf_ms": 90
+   },
+   "autocad_objects": 212,
+   "coverage": {
+    "autocad": 212,
+    "decoded": 146,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 212,
+    "equal": 45,
+    "close": 0,
+    "superset": 13,
+    "different": 35,
+    "missing": 119,
+    "type": 0,
+    "extra": 11
+   },
+   "control": {
+    "autocad": 212,
+    "equal": 52,
+    "close": 0,
+    "superset": 14,
+    "different": 35,
+    "missing": 111,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 212,
+    "ok": 137,
+    "extra": 4,
+    "dwg": 5,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-entita-base",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 10,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 212,
+   "coverage": {
+    "autocad": 212,
+    "decoded": 147,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 212,
+    "equal": 87,
+    "close": 0,
+    "superset": 21,
+    "different": 40,
+    "missing": 64,
+    "type": 0,
+    "extra": 64
+   },
+   "control": {
+    "autocad": 212,
+    "equal": 151,
+    "close": 0,
+    "superset": 16,
+    "different": 45,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 212,
+    "ok": 97,
+    "extra": 16,
+    "dwg": 35,
+    "missing": 0,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-entita-base",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 376,
+    "version": "AC1027",
+    "read_ms": 211,
+    "dxf_ms": 68
+   },
+   "autocad_objects": 162,
+   "coverage": {
+    "autocad": 162,
+    "decoded": 146,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 162,
+    "equal": 44,
+    "close": 0,
+    "superset": 13,
+    "different": 36,
+    "missing": 69,
+    "type": 0,
+    "extra": 7
+   },
+   "control": {
+    "autocad": 162,
+    "equal": 49,
+    "close": 0,
+    "superset": 13,
+    "different": 37,
+    "missing": 63,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 162,
+    "ok": 138,
+    "extra": 4,
+    "dwg": 4,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-entita-base",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 9,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 162,
+   "coverage": {
+    "autocad": 162,
+    "decoded": 147,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 162,
+    "equal": 98,
+    "close": 0,
+    "superset": 12,
+    "different": 38,
+    "missing": 14,
+    "type": 0,
+    "extra": 12
+   },
+   "control": {
+    "autocad": 162,
+    "equal": 103,
+    "close": 0,
+    "superset": 16,
+    "different": 43,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 162,
+    "ok": 115,
+    "extra": 0,
+    "dwg": 33,
+    "missing": 0,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-entita-base",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 386,
+    "version": "AC1032",
+    "read_ms": 236,
+    "dxf_ms": 71
+   },
+   "autocad_objects": 150,
+   "coverage": {
+    "autocad": 150,
+    "decoded": 146,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 150,
+    "equal": 44,
+    "close": 0,
+    "superset": 13,
+    "different": 36,
+    "missing": 57,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 150,
+    "equal": 44,
+    "close": 0,
+    "superset": 12,
+    "different": 36,
+    "missing": 58,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 150,
+    "ok": 138,
+    "extra": 4,
+    "dwg": 4,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-entita-base",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 7,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 150,
+   "coverage": {
+    "autocad": 150,
+    "decoded": 147,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 150,
+    "equal": 99,
+    "close": 0,
+    "superset": 11,
+    "different": 38,
+    "missing": 2,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 150,
+    "equal": 96,
+    "close": 0,
+    "superset": 15,
+    "different": 39,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 150,
+    "ok": 116,
+    "extra": 0,
+    "dwg": 32,
+    "missing": 0,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-grande",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 4448,
+    "version": "AC1024",
+    "read_ms": 1916,
+    "dxf_ms": 1602
+   },
+   "autocad_objects": 100194,
+   "coverage": {
+    "autocad": 100194,
+    "decoded": 100128,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 100194,
+    "equal": 41,
+    "close": 0,
+    "superset": 5,
+    "different": 100029,
+    "missing": 119,
+    "type": 0,
+    "extra": 11
+   },
+   "control": {
+    "autocad": 100194,
+    "equal": 48,
+    "close": 0,
+    "superset": 6,
+    "different": 100029,
+    "missing": 111,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 100194,
+    "ok": 100119,
+    "extra": 4,
+    "dwg": 5,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-grande",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 381,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 100194,
+   "coverage": {
+    "autocad": 100194,
+    "decoded": 100129,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 100194,
+    "equal": 81,
+    "close": 0,
+    "superset": 100012,
+    "different": 37,
+    "missing": 64,
+    "type": 0,
+    "extra": 64
+   },
+   "control": {
+    "autocad": 100194,
+    "equal": 100142,
+    "close": 0,
+    "superset": 14,
+    "different": 38,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 100194,
+    "ok": 90,
+    "extra": 100006,
+    "dwg": 34,
+    "missing": 0,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-grande",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 4305,
+    "version": "AC1027",
+    "read_ms": 1767,
+    "dxf_ms": 1682
+   },
+   "autocad_objects": 100144,
+   "coverage": {
+    "autocad": 100144,
+    "decoded": 100128,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 100144,
+    "equal": 40,
+    "close": 0,
+    "superset": 5,
+    "different": 100030,
+    "missing": 69,
+    "type": 0,
+    "extra": 7
+   },
+   "control": {
+    "autocad": 100144,
+    "equal": 45,
+    "close": 0,
+    "superset": 5,
+    "different": 100031,
+    "missing": 63,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 100144,
+    "ok": 100120,
+    "extra": 4,
+    "dwg": 4,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-grande",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 392,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 100144,
+   "coverage": {
+    "autocad": 100144,
+    "decoded": 100129,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 100144,
+    "equal": 100085,
+    "close": 0,
+    "superset": 10,
+    "different": 35,
+    "missing": 14,
+    "type": 0,
+    "extra": 12
+   },
+   "control": {
+    "autocad": 100144,
+    "equal": 100094,
+    "close": 0,
+    "superset": 14,
+    "different": 36,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 100144,
+    "ok": 100098,
+    "extra": 0,
+    "dwg": 32,
+    "missing": 0,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-grande",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 3789,
+    "version": "AC1032",
+    "read_ms": 1722,
+    "dxf_ms": 1760
+   },
+   "autocad_objects": 100132,
+   "coverage": {
+    "autocad": 100132,
+    "decoded": 100128,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 100132,
+    "equal": 40,
+    "close": 0,
+    "superset": 5,
+    "different": 100030,
+    "missing": 57,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 100132,
+    "equal": 40,
+    "close": 0,
+    "superset": 4,
+    "different": 100030,
+    "missing": 58,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 100132,
+    "ok": 100120,
+    "extra": 4,
+    "dwg": 4,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-grande",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 536,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 100132,
+   "coverage": {
+    "autocad": 100132,
+    "decoded": 100129,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 100132,
+    "equal": 100086,
+    "close": 0,
+    "superset": 10,
+    "different": 34,
+    "missing": 2,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 100132,
+    "equal": 100087,
+    "close": 0,
+    "superset": 13,
+    "different": 32,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 100132,
+    "ok": 100100,
+    "extra": 0,
+    "dwg": 30,
+    "missing": 0,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-layout",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 418,
+    "version": "AC1024",
+    "read_ms": 234,
+    "dxf_ms": 111
+   },
+   "autocad_objects": 238,
+   "coverage": {
+    "autocad": 238,
+    "decoded": 172,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 238,
+    "equal": 61,
+    "close": 0,
+    "superset": 12,
+    "different": 46,
+    "missing": 119,
+    "type": 0,
+    "extra": 15
+   },
+   "control": {
+    "autocad": 238,
+    "equal": 68,
+    "close": 0,
+    "superset": 13,
+    "different": 46,
+    "missing": 111,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 238,
+    "ok": 161,
+    "extra": 5,
+    "dwg": 6,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-layout",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 20,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 238,
+   "coverage": {
+    "autocad": 238,
+    "decoded": 173,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 238,
+    "equal": 102,
+    "close": 0,
+    "superset": 22,
+    "different": 50,
+    "missing": 64,
+    "type": 0,
+    "extra": 68
+   },
+   "control": {
+    "autocad": 238,
+    "equal": 168,
+    "close": 0,
+    "superset": 18,
+    "different": 52,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 238,
+    "ok": 112,
+    "extra": 18,
+    "dwg": 44,
+    "missing": 0,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-layout",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 409,
+    "version": "AC1027",
+    "read_ms": 227,
+    "dxf_ms": 71
+   },
+   "autocad_objects": 188,
+   "coverage": {
+    "autocad": 188,
+    "decoded": 172,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 188,
+    "equal": 60,
+    "close": 0,
+    "superset": 12,
+    "different": 47,
+    "missing": 69,
+    "type": 0,
+    "extra": 7
+   },
+   "control": {
+    "autocad": 188,
+    "equal": 65,
+    "close": 0,
+    "superset": 12,
+    "different": 48,
+    "missing": 63,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 188,
+    "ok": 162,
+    "extra": 5,
+    "dwg": 5,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-layout",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 7,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 188,
+   "coverage": {
+    "autocad": 188,
+    "decoded": 173,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 188,
+    "equal": 114,
+    "close": 0,
+    "superset": 14,
+    "different": 46,
+    "missing": 14,
+    "type": 0,
+    "extra": 12
+   },
+   "control": {
+    "autocad": 188,
+    "equal": 120,
+    "close": 0,
+    "superset": 18,
+    "different": 50,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 188,
+    "ok": 134,
+    "extra": 0,
+    "dwg": 40,
+    "missing": 0,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-layout",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 358,
+    "version": "AC1032",
+    "read_ms": 207,
+    "dxf_ms": 61
+   },
+   "autocad_objects": 176,
+   "coverage": {
+    "autocad": 176,
+    "decoded": 172,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 176,
+    "equal": 60,
+    "close": 0,
+    "superset": 12,
+    "different": 47,
+    "missing": 57,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 176,
+    "equal": 60,
+    "close": 0,
+    "superset": 11,
+    "different": 47,
+    "missing": 58,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 176,
+    "ok": 162,
+    "extra": 5,
+    "dwg": 5,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-layout",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 6,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 176,
+   "coverage": {
+    "autocad": 176,
+    "decoded": 173,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 176,
+    "equal": 115,
+    "close": 0,
+    "superset": 14,
+    "different": 45,
+    "missing": 2,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 176,
+    "equal": 113,
+    "close": 0,
+    "superset": 17,
+    "different": 46,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 176,
+    "ok": 136,
+    "extra": 0,
+    "dwg": 38,
+    "missing": 0,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-non-gestiti",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 472,
+    "version": "AC1024",
+    "read_ms": 263,
+    "dxf_ms": 103
+   },
+   "autocad_objects": 265,
+   "coverage": {
+    "autocad": 265,
+    "decoded": 191,
+    "absent": 0,
+    "unknown": 4,
+    "not_in_dwg": 70
+   },
+   "compare": {
+    "autocad": 265,
+    "equal": 55,
+    "close": 0,
+    "superset": 39,
+    "different": 45,
+    "missing": 126,
+    "type": 0,
+    "extra": 17
+   },
+   "control": {
+    "autocad": 265,
+    "equal": 66,
+    "close": 0,
+    "superset": 40,
+    "different": 45,
+    "missing": 114,
+    "type": 0,
+    "extra": 1
+   },
+   "dwg": {
+    "autocad": 265,
+    "ok": 178,
+    "extra": 5,
+    "dwg": 8,
+    "missing": 0,
+    "unknown": 4,
+    "not_in_dwg": 70
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-non-gestiti",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 12,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 265,
+   "coverage": {
+    "autocad": 265,
+    "decoded": 189,
+    "partial": 6,
+    "absent": 0,
+    "not_in_dwg": 70
+   },
+   "compare": {
+    "autocad": 265,
+    "equal": 115,
+    "close": 0,
+    "superset": 38,
+    "different": 42,
+    "missing": 70,
+    "type": 0,
+    "extra": 70
+   },
+   "control": {
+    "autocad": 265,
+    "equal": 172,
+    "close": 0,
+    "superset": 20,
+    "different": 68,
+    "missing": 5,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 265,
+    "ok": 138,
+    "extra": 19,
+    "dwg": 38,
+    "missing": 0,
+    "not_in_dwg": 70
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-non-gestiti",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 450,
+    "version": "AC1027",
+    "read_ms": 263,
+    "dxf_ms": 86
+   },
+   "autocad_objects": 213,
+   "coverage": {
+    "autocad": 213,
+    "decoded": 191,
+    "absent": 0,
+    "unknown": 4,
+    "not_in_dwg": 18
+   },
+   "compare": {
+    "autocad": 213,
+    "equal": 54,
+    "close": 0,
+    "superset": 39,
+    "different": 46,
+    "missing": 74,
+    "type": 0,
+    "extra": 11
+   },
+   "control": {
+    "autocad": 213,
+    "equal": 61,
+    "close": 0,
+    "superset": 39,
+    "different": 47,
+    "missing": 66,
+    "type": 0,
+    "extra": 1
+   },
+   "dwg": {
+    "autocad": 213,
+    "ok": 180,
+    "extra": 5,
+    "dwg": 6,
+    "missing": 0,
+    "unknown": 4,
+    "not_in_dwg": 18
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-non-gestiti",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 7,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 213,
+   "coverage": {
+    "autocad": 213,
+    "decoded": 189,
+    "partial": 6,
+    "absent": 0,
+    "not_in_dwg": 18
+   },
+   "compare": {
+    "autocad": 213,
+    "equal": 129,
+    "close": 0,
+    "superset": 26,
+    "different": 40,
+    "missing": 18,
+    "type": 0,
+    "extra": 16
+   },
+   "control": {
+    "autocad": 213,
+    "equal": 122,
+    "close": 0,
+    "superset": 20,
+    "different": 66,
+    "missing": 5,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 213,
+    "ok": 159,
+    "extra": 0,
+    "dwg": 36,
+    "missing": 0,
+    "not_in_dwg": 18
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-non-gestiti",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 384,
+    "version": "AC1032",
+    "read_ms": 222,
+    "dxf_ms": 79
+   },
+   "autocad_objects": 201,
+   "coverage": {
+    "autocad": 201,
+    "decoded": 191,
+    "absent": 0,
+    "unknown": 4,
+    "not_in_dwg": 6
+   },
+   "compare": {
+    "autocad": 201,
+    "equal": 54,
+    "close": 0,
+    "superset": 39,
+    "different": 46,
+    "missing": 62,
+    "type": 0,
+    "extra": 4
+   },
+   "control": {
+    "autocad": 201,
+    "equal": 56,
+    "close": 0,
+    "superset": 38,
+    "different": 46,
+    "missing": 61,
+    "type": 0,
+    "extra": 1
+   },
+   "dwg": {
+    "autocad": 201,
+    "ok": 180,
+    "extra": 5,
+    "dwg": 6,
+    "missing": 0,
+    "unknown": 4,
+    "not_in_dwg": 6
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-non-gestiti",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 8,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 201,
+   "coverage": {
+    "autocad": 201,
+    "decoded": 189,
+    "partial": 6,
+    "absent": 0,
+    "not_in_dwg": 6
+   },
+   "compare": {
+    "autocad": 201,
+    "equal": 130,
+    "close": 0,
+    "superset": 14,
+    "different": 51,
+    "missing": 6,
+    "type": 0,
+    "extra": 4
+   },
+   "control": {
+    "autocad": 201,
+    "equal": 115,
+    "close": 0,
+    "superset": 19,
+    "different": 62,
+    "missing": 5,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 201,
+    "ok": 149,
+    "extra": 0,
+    "dwg": 46,
+    "missing": 0,
+    "not_in_dwg": 6
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-quote",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 462,
+    "version": "AC1024",
+    "read_ms": 235,
+    "dxf_ms": 117
+   },
+   "autocad_objects": 598,
+   "coverage": {
+    "autocad": 598,
+    "decoded": 531,
+    "unknown": 3,
+    "absent": 0,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 598,
+    "equal": 72,
+    "close": 0,
+    "superset": 256,
+    "different": 135,
+    "missing": 135,
+    "type": 0,
+    "extra": 12
+   },
+   "control": {
+    "autocad": 598,
+    "equal": 79,
+    "close": 0,
+    "superset": 257,
+    "different": 135,
+    "missing": 127,
+    "type": 0,
+    "extra": 1
+   },
+   "dwg": {
+    "autocad": 598,
+    "ok": 490,
+    "extra": 36,
+    "dwg": 5,
+    "missing": 0,
+    "unknown": 3,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-quote",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 13,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 598,
+   "coverage": {
+    "autocad": 598,
+    "decoded": 532,
+    "partial": 2,
+    "absent": 0,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 598,
+    "equal": 115,
+    "close": 0,
+    "superset": 323,
+    "different": 95,
+    "missing": 65,
+    "type": 0,
+    "extra": 64
+   },
+   "control": {
+    "autocad": 598,
+    "equal": 217,
+    "close": 0,
+    "superset": 56,
+    "different": 324,
+    "missing": 1,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 598,
+    "ok": 183,
+    "extra": 312,
+    "dwg": 39,
+    "missing": 0,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 1
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-quote",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 420,
+    "version": "AC1027",
+    "read_ms": 233,
+    "dxf_ms": 82
+   },
+   "autocad_objects": 548,
+   "coverage": {
+    "autocad": 548,
+    "decoded": 531,
+    "unknown": 3,
+    "absent": 0,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 548,
+    "equal": 71,
+    "close": 0,
+    "superset": 256,
+    "different": 136,
+    "missing": 85,
+    "type": 0,
+    "extra": 8
+   },
+   "control": {
+    "autocad": 548,
+    "equal": 76,
+    "close": 0,
+    "superset": 256,
+    "different": 137,
+    "missing": 79,
+    "type": 0,
+    "extra": 1
+   },
+   "dwg": {
+    "autocad": 548,
+    "ok": 491,
+    "extra": 36,
+    "dwg": 4,
+    "missing": 0,
+    "unknown": 3,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-quote",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 9,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 548,
+   "coverage": {
+    "autocad": 548,
+    "decoded": 532,
+    "partial": 2,
+    "absent": 0,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 548,
+    "equal": 279,
+    "close": 0,
+    "superset": 161,
+    "different": 93,
+    "missing": 15,
+    "type": 0,
+    "extra": 12
+   },
+   "control": {
+    "autocad": 548,
+    "equal": 169,
+    "close": 0,
+    "superset": 56,
+    "different": 322,
+    "missing": 1,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 548,
+    "ok": 498,
+    "extra": 0,
+    "dwg": 36,
+    "missing": 0,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 1
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-quote",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 402,
+    "version": "AC1032",
+    "read_ms": 247,
+    "dxf_ms": 73
+   },
+   "autocad_objects": 536,
+   "coverage": {
+    "autocad": 536,
+    "decoded": 531,
+    "unknown": 3,
+    "absent": 0,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 536,
+    "equal": 71,
+    "close": 0,
+    "superset": 256,
+    "different": 136,
+    "missing": 73,
+    "type": 0,
+    "extra": 1
+   },
+   "control": {
+    "autocad": 536,
+    "equal": 71,
+    "close": 0,
+    "superset": 255,
+    "different": 136,
+    "missing": 74,
+    "type": 0,
+    "extra": 1
+   },
+   "dwg": {
+    "autocad": 536,
+    "ok": 491,
+    "extra": 36,
+    "dwg": 4,
+    "missing": 0,
+    "unknown": 3,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-quote",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 9,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 536,
+   "coverage": {
+    "autocad": 536,
+    "decoded": 532,
+    "partial": 2,
+    "absent": 0,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 536,
+    "equal": 280,
+    "close": 0,
+    "superset": 135,
+    "different": 118,
+    "missing": 3,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 536,
+    "equal": 162,
+    "close": 0,
+    "superset": 55,
+    "different": 318,
+    "missing": 1,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 536,
+    "ok": 474,
+    "extra": 0,
+    "dwg": 60,
+    "missing": 0,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 1
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-quote-z",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 415,
+    "version": "AC1024",
+    "read_ms": 222,
+    "dxf_ms": 88
+   },
+   "autocad_objects": 208,
+   "coverage": {
+    "autocad": 208,
+    "decoded": 142,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 208,
+    "equal": 41,
+    "close": 0,
+    "superset": 14,
+    "different": 34,
+    "missing": 119,
+    "type": 0,
+    "extra": 11
+   },
+   "control": {
+    "autocad": 208,
+    "equal": 48,
+    "close": 0,
+    "superset": 15,
+    "different": 34,
+    "missing": 111,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 208,
+    "ok": 133,
+    "extra": 4,
+    "dwg": 5,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-quote-z",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 10,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 208,
+   "coverage": {
+    "autocad": 208,
+    "decoded": 143,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 208,
+    "equal": 83,
+    "close": 0,
+    "superset": 22,
+    "different": 39,
+    "missing": 64,
+    "type": 0,
+    "extra": 64
+   },
+   "control": {
+    "autocad": 208,
+    "equal": 151,
+    "close": 0,
+    "superset": 15,
+    "different": 42,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 208,
+    "ok": 92,
+    "extra": 18,
+    "dwg": 34,
+    "missing": 0,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-quote-z",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 395,
+    "version": "AC1027",
+    "read_ms": 238,
+    "dxf_ms": 74
+   },
+   "autocad_objects": 158,
+   "coverage": {
+    "autocad": 158,
+    "decoded": 142,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 158,
+    "equal": 40,
+    "close": 0,
+    "superset": 14,
+    "different": 35,
+    "missing": 69,
+    "type": 0,
+    "extra": 7
+   },
+   "control": {
+    "autocad": 158,
+    "equal": 45,
+    "close": 0,
+    "superset": 14,
+    "different": 36,
+    "missing": 63,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 158,
+    "ok": 134,
+    "extra": 4,
+    "dwg": 4,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-quote-z",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 6,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 158,
+   "coverage": {
+    "autocad": 158,
+    "decoded": 143,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 158,
+    "equal": 96,
+    "close": 0,
+    "superset": 11,
+    "different": 37,
+    "missing": 14,
+    "type": 0,
+    "extra": 12
+   },
+   "control": {
+    "autocad": 158,
+    "equal": 103,
+    "close": 0,
+    "superset": 15,
+    "different": 40,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 158,
+    "ok": 112,
+    "extra": 0,
+    "dwg": 32,
+    "missing": 0,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-quote-z",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 408,
+    "version": "AC1032",
+    "read_ms": 226,
+    "dxf_ms": 77
+   },
+   "autocad_objects": 146,
+   "coverage": {
+    "autocad": 146,
+    "decoded": 142,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 146,
+    "equal": 40,
+    "close": 0,
+    "superset": 14,
+    "different": 35,
+    "missing": 57,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 146,
+    "equal": 40,
+    "close": 0,
+    "superset": 13,
+    "different": 35,
+    "missing": 58,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 146,
+    "ok": 134,
+    "extra": 4,
+    "dwg": 4,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-quote-z",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 6,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 146,
+   "coverage": {
+    "autocad": 146,
+    "decoded": 143,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 146,
+    "equal": 97,
+    "close": 0,
+    "superset": 11,
+    "different": 36,
+    "missing": 2,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 146,
+    "equal": 96,
+    "close": 0,
+    "superset": 14,
+    "different": 36,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 146,
+    "ok": 114,
+    "extra": 0,
+    "dwg": 30,
+    "missing": 0,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-retini",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 397,
+    "version": "AC1024",
+    "read_ms": 217,
+    "dxf_ms": 86
+   },
+   "autocad_objects": 227,
+   "coverage": {
+    "autocad": 227,
+    "decoded": 161,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 227,
+    "equal": 44,
+    "close": 0,
+    "superset": 21,
+    "different": 43,
+    "missing": 119,
+    "type": 0,
+    "extra": 11
+   },
+   "control": {
+    "autocad": 227,
+    "equal": 51,
+    "close": 0,
+    "superset": 14,
+    "different": 51,
+    "missing": 111,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 227,
+    "ok": 150,
+    "extra": 4,
+    "dwg": 7,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-retini",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 11,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 227,
+   "coverage": {
+    "autocad": 227,
+    "decoded": 162,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 227,
+    "equal": 86,
+    "close": 0,
+    "superset": 36,
+    "different": 41,
+    "missing": 64,
+    "type": 0,
+    "extra": 64
+   },
+   "control": {
+    "autocad": 227,
+    "equal": 168,
+    "close": 0,
+    "superset": 14,
+    "different": 45,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 227,
+    "ok": 95,
+    "extra": 32,
+    "dwg": 36,
+    "missing": 0,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-retini",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 357,
+    "version": "AC1027",
+    "read_ms": 214,
+    "dxf_ms": 72
+   },
+   "autocad_objects": 177,
+   "coverage": {
+    "autocad": 177,
+    "decoded": 161,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 177,
+    "equal": 43,
+    "close": 0,
+    "superset": 21,
+    "different": 44,
+    "missing": 69,
+    "type": 0,
+    "extra": 7
+   },
+   "control": {
+    "autocad": 177,
+    "equal": 48,
+    "close": 0,
+    "superset": 13,
+    "different": 53,
+    "missing": 63,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 177,
+    "ok": 151,
+    "extra": 4,
+    "dwg": 6,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-retini",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 8,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 177,
+   "coverage": {
+    "autocad": 177,
+    "decoded": 162,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 177,
+    "equal": 114,
+    "close": 0,
+    "superset": 10,
+    "different": 39,
+    "missing": 14,
+    "type": 0,
+    "extra": 12
+   },
+   "control": {
+    "autocad": 177,
+    "equal": 120,
+    "close": 0,
+    "superset": 14,
+    "different": 43,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 177,
+    "ok": 129,
+    "extra": 0,
+    "dwg": 34,
+    "missing": 0,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-retini",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 403,
+    "version": "AC1032",
+    "read_ms": 230,
+    "dxf_ms": 81
+   },
+   "autocad_objects": 165,
+   "coverage": {
+    "autocad": 165,
+    "decoded": 161,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 165,
+    "equal": 43,
+    "close": 0,
+    "superset": 21,
+    "different": 44,
+    "missing": 57,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 165,
+    "equal": 43,
+    "close": 0,
+    "superset": 12,
+    "different": 52,
+    "missing": 58,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 165,
+    "ok": 151,
+    "extra": 4,
+    "dwg": 6,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-retini",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 6,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 165,
+   "coverage": {
+    "autocad": 165,
+    "decoded": 162,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 165,
+    "equal": 115,
+    "close": 0,
+    "superset": 10,
+    "different": 38,
+    "missing": 2,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 165,
+    "equal": 113,
+    "close": 0,
+    "superset": 13,
+    "different": 39,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 165,
+    "ok": 131,
+    "extra": 0,
+    "dwg": 32,
+    "missing": 0,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-simbolo",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 386,
+    "version": "AC1024",
+    "read_ms": 206,
+    "dxf_ms": 87
+   },
+   "autocad_objects": 229,
+   "coverage": {
+    "autocad": 229,
+    "decoded": 163,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 229,
+    "equal": 48,
+    "close": 0,
+    "superset": 18,
+    "different": 44,
+    "missing": 119,
+    "type": 0,
+    "extra": 11
+   },
+   "control": {
+    "autocad": 229,
+    "equal": 52,
+    "close": 0,
+    "superset": 19,
+    "different": 44,
+    "missing": 114,
+    "type": 0,
+    "extra": 3
+   },
+   "dwg": {
+    "autocad": 229,
+    "ok": 151,
+    "extra": 5,
+    "dwg": 7,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-simbolo",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 10,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 229,
+   "coverage": {
+    "autocad": 229,
+    "decoded": 164,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 229,
+    "equal": 84,
+    "close": 0,
+    "superset": 44,
+    "different": 37,
+    "missing": 64,
+    "type": 0,
+    "extra": 64
+   },
+   "control": {
+    "autocad": 229,
+    "equal": 157,
+    "close": 0,
+    "superset": 19,
+    "different": 53,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 229,
+    "ok": 96,
+    "extra": 35,
+    "dwg": 34,
+    "missing": 0,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-simbolo",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 402,
+    "version": "AC1027",
+    "read_ms": 237,
+    "dxf_ms": 80
+   },
+   "autocad_objects": 179,
+   "coverage": {
+    "autocad": 179,
+    "decoded": 163,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 179,
+    "equal": 47,
+    "close": 0,
+    "superset": 18,
+    "different": 45,
+    "missing": 69,
+    "type": 0,
+    "extra": 7
+   },
+   "control": {
+    "autocad": 179,
+    "equal": 49,
+    "close": 0,
+    "superset": 18,
+    "different": 46,
+    "missing": 66,
+    "type": 0,
+    "extra": 3
+   },
+   "dwg": {
+    "autocad": 179,
+    "ok": 152,
+    "extra": 5,
+    "dwg": 6,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-simbolo",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 6,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 179,
+   "coverage": {
+    "autocad": 179,
+    "decoded": 164,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 179,
+    "equal": 112,
+    "close": 0,
+    "superset": 18,
+    "different": 35,
+    "missing": 14,
+    "type": 0,
+    "extra": 12
+   },
+   "control": {
+    "autocad": 179,
+    "equal": 109,
+    "close": 0,
+    "superset": 19,
+    "different": 51,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 179,
+    "ok": 133,
+    "extra": 0,
+    "dwg": 32,
+    "missing": 0,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-simbolo",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 405,
+    "version": "AC1032",
+    "read_ms": 239,
+    "dxf_ms": 71
+   },
+   "autocad_objects": 167,
+   "coverage": {
+    "autocad": 167,
+    "decoded": 163,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 167,
+    "equal": 47,
+    "close": 0,
+    "superset": 18,
+    "different": 45,
+    "missing": 57,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 167,
+    "equal": 44,
+    "close": 0,
+    "superset": 17,
+    "different": 45,
+    "missing": 61,
+    "type": 0,
+    "extra": 3
+   },
+   "dwg": {
+    "autocad": 167,
+    "ok": 152,
+    "extra": 5,
+    "dwg": 6,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-simbolo",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 5,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 167,
+   "coverage": {
+    "autocad": 167,
+    "decoded": 164,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 167,
+    "equal": 113,
+    "close": 0,
+    "superset": 18,
+    "different": 34,
+    "missing": 2,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 167,
+    "equal": 102,
+    "close": 0,
+    "superset": 18,
+    "different": 47,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 167,
+    "ok": 135,
+    "extra": 0,
+    "dwg": 30,
+    "missing": 0,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-simbolo-contatto",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 393,
+    "version": "AC1024",
+    "read_ms": 234,
+    "dxf_ms": 85
+   },
+   "autocad_objects": 207,
+   "coverage": {
+    "autocad": 207,
+    "decoded": 141,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 207,
+    "equal": 43,
+    "close": 0,
+    "superset": 10,
+    "different": 35,
+    "missing": 119,
+    "type": 0,
+    "extra": 11
+   },
+   "control": {
+    "autocad": 207,
+    "equal": 50,
+    "close": 0,
+    "superset": 11,
+    "different": 35,
+    "missing": 111,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 207,
+    "ok": 131,
+    "extra": 4,
+    "dwg": 6,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-simbolo-contatto",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 10,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 207,
+   "coverage": {
+    "autocad": 207,
+    "decoded": 142,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 207,
+    "equal": 83,
+    "close": 0,
+    "superset": 23,
+    "different": 37,
+    "missing": 64,
+    "type": 0,
+    "extra": 64
+   },
+   "control": {
+    "autocad": 207,
+    "equal": 148,
+    "close": 0,
+    "superset": 15,
+    "different": 44,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 207,
+    "ok": 93,
+    "extra": 16,
+    "dwg": 34,
+    "missing": 0,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-simbolo-contatto",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 427,
+    "version": "AC1027",
+    "read_ms": 235,
+    "dxf_ms": 77
+   },
+   "autocad_objects": 157,
+   "coverage": {
+    "autocad": 157,
+    "decoded": 141,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 157,
+    "equal": 42,
+    "close": 0,
+    "superset": 10,
+    "different": 36,
+    "missing": 69,
+    "type": 0,
+    "extra": 7
+   },
+   "control": {
+    "autocad": 157,
+    "equal": 47,
+    "close": 0,
+    "superset": 10,
+    "different": 37,
+    "missing": 63,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 157,
+    "ok": 132,
+    "extra": 4,
+    "dwg": 5,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-simbolo-contatto",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 6,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 157,
+   "coverage": {
+    "autocad": 157,
+    "decoded": 142,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 157,
+    "equal": 96,
+    "close": 0,
+    "superset": 12,
+    "different": 35,
+    "missing": 14,
+    "type": 0,
+    "extra": 12
+   },
+   "control": {
+    "autocad": 157,
+    "equal": 100,
+    "close": 0,
+    "superset": 15,
+    "different": 42,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 157,
+    "ok": 111,
+    "extra": 0,
+    "dwg": 32,
+    "missing": 0,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-simbolo-contatto",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 383,
+    "version": "AC1032",
+    "read_ms": 229,
+    "dxf_ms": 68
+   },
+   "autocad_objects": 145,
+   "coverage": {
+    "autocad": 145,
+    "decoded": 141,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 145,
+    "equal": 42,
+    "close": 0,
+    "superset": 10,
+    "different": 36,
+    "missing": 57,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 145,
+    "equal": 42,
+    "close": 0,
+    "superset": 9,
+    "different": 36,
+    "missing": 58,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 145,
+    "ok": 132,
+    "extra": 4,
+    "dwg": 5,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-simbolo-contatto",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 7,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 145,
+   "coverage": {
+    "autocad": 145,
+    "decoded": 142,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 145,
+    "equal": 97,
+    "close": 0,
+    "superset": 12,
+    "different": 34,
+    "missing": 2,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 145,
+    "equal": 93,
+    "close": 0,
+    "superset": 14,
+    "different": 38,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 145,
+    "ok": 113,
+    "extra": 0,
+    "dwg": 30,
+    "missing": 0,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-solid",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 430,
+    "version": "AC1024",
+    "read_ms": 242,
+    "dxf_ms": 86
+   },
+   "autocad_objects": 207,
+   "coverage": {
+    "autocad": 207,
+    "decoded": 141,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 207,
+    "equal": 41,
+    "close": 0,
+    "superset": 7,
+    "different": 40,
+    "missing": 119,
+    "type": 0,
+    "extra": 11
+   },
+   "control": {
+    "autocad": 207,
+    "equal": 48,
+    "close": 0,
+    "superset": 8,
+    "different": 40,
+    "missing": 111,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 207,
+    "ok": 132,
+    "extra": 4,
+    "dwg": 5,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-solid",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 9,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 207,
+   "coverage": {
+    "autocad": 207,
+    "decoded": 142,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 207,
+    "equal": 82,
+    "close": 0,
+    "superset": 12,
+    "different": 49,
+    "missing": 64,
+    "type": 0,
+    "extra": 64
+   },
+   "control": {
+    "autocad": 207,
+    "equal": 143,
+    "close": 0,
+    "superset": 14,
+    "different": 50,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 207,
+    "ok": 91,
+    "extra": 17,
+    "dwg": 35,
+    "missing": 0,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-solid",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 378,
+    "version": "AC1027",
+    "read_ms": 239,
+    "dxf_ms": 71
+   },
+   "autocad_objects": 157,
+   "coverage": {
+    "autocad": 157,
+    "decoded": 141,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 157,
+    "equal": 40,
+    "close": 0,
+    "superset": 7,
+    "different": 41,
+    "missing": 69,
+    "type": 0,
+    "extra": 7
+   },
+   "control": {
+    "autocad": 157,
+    "equal": 45,
+    "close": 0,
+    "superset": 7,
+    "different": 42,
+    "missing": 63,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 157,
+    "ok": 133,
+    "extra": 4,
+    "dwg": 4,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-solid",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 7,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 157,
+   "coverage": {
+    "autocad": 157,
+    "decoded": 142,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 157,
+    "equal": 86,
+    "close": 0,
+    "superset": 10,
+    "different": 47,
+    "missing": 14,
+    "type": 0,
+    "extra": 12
+   },
+   "control": {
+    "autocad": 157,
+    "equal": 95,
+    "close": 0,
+    "superset": 14,
+    "different": 48,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 157,
+    "ok": 110,
+    "extra": 0,
+    "dwg": 33,
+    "missing": 0,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-solid",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 391,
+    "version": "AC1032",
+    "read_ms": 228,
+    "dxf_ms": 74
+   },
+   "autocad_objects": 145,
+   "coverage": {
+    "autocad": 145,
+    "decoded": 141,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 145,
+    "equal": 40,
+    "close": 0,
+    "superset": 7,
+    "different": 41,
+    "missing": 57,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 145,
+    "equal": 40,
+    "close": 0,
+    "superset": 6,
+    "different": 41,
+    "missing": 58,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 145,
+    "ok": 133,
+    "extra": 4,
+    "dwg": 4,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-solid",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 5,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 145,
+   "coverage": {
+    "autocad": 145,
+    "decoded": 142,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 145,
+    "equal": 87,
+    "close": 0,
+    "superset": 10,
+    "different": 46,
+    "missing": 2,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 145,
+    "equal": 88,
+    "close": 0,
+    "superset": 13,
+    "different": 44,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 145,
+    "ok": 112,
+    "extra": 0,
+    "dwg": 31,
+    "missing": 0,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-specchiati",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 426,
+    "version": "AC1024",
+    "read_ms": 208,
+    "dxf_ms": 118
+   },
+   "autocad_objects": 214,
+   "coverage": {
+    "autocad": 214,
+    "decoded": 148,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 214,
+    "equal": 41,
+    "close": 0,
+    "superset": 18,
+    "different": 36,
+    "missing": 119,
+    "type": 0,
+    "extra": 11
+   },
+   "control": {
+    "autocad": 214,
+    "equal": 48,
+    "close": 0,
+    "superset": 19,
+    "different": 36,
+    "missing": 111,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 214,
+    "ok": 139,
+    "extra": 4,
+    "dwg": 5,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-specchiati",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 10,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 214,
+   "coverage": {
+    "autocad": 214,
+    "decoded": 149,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 214,
+    "equal": 84,
+    "close": 0,
+    "superset": 25,
+    "different": 41,
+    "missing": 64,
+    "type": 0,
+    "extra": 64
+   },
+   "control": {
+    "autocad": 214,
+    "equal": 149,
+    "close": 0,
+    "superset": 17,
+    "different": 48,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 214,
+    "ok": 93,
+    "extra": 23,
+    "dwg": 34,
+    "missing": 0,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-specchiati",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 369,
+    "version": "AC1027",
+    "read_ms": 218,
+    "dxf_ms": 66
+   },
+   "autocad_objects": 164,
+   "coverage": {
+    "autocad": 164,
+    "decoded": 148,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 164,
+    "equal": 40,
+    "close": 0,
+    "superset": 18,
+    "different": 37,
+    "missing": 69,
+    "type": 0,
+    "extra": 7
+   },
+   "control": {
+    "autocad": 164,
+    "equal": 45,
+    "close": 0,
+    "superset": 18,
+    "different": 38,
+    "missing": 63,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 164,
+    "ok": 140,
+    "extra": 4,
+    "dwg": 4,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-specchiati",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 5,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 164,
+   "coverage": {
+    "autocad": 164,
+    "decoded": 149,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 164,
+    "equal": 95,
+    "close": 0,
+    "superset": 16,
+    "different": 39,
+    "missing": 14,
+    "type": 0,
+    "extra": 12
+   },
+   "control": {
+    "autocad": 164,
+    "equal": 101,
+    "close": 0,
+    "superset": 17,
+    "different": 46,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 164,
+    "ok": 118,
+    "extra": 0,
+    "dwg": 32,
+    "missing": 0,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-specchiati",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 380,
+    "version": "AC1032",
+    "read_ms": 217,
+    "dxf_ms": 70
+   },
+   "autocad_objects": 152,
+   "coverage": {
+    "autocad": 152,
+    "decoded": 148,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 152,
+    "equal": 40,
+    "close": 0,
+    "superset": 18,
+    "different": 37,
+    "missing": 57,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 152,
+    "equal": 40,
+    "close": 0,
+    "superset": 17,
+    "different": 37,
+    "missing": 58,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 152,
+    "ok": 140,
+    "extra": 4,
+    "dwg": 4,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-specchiati",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 6,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 152,
+   "coverage": {
+    "autocad": 152,
+    "decoded": 149,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 152,
+    "equal": 96,
+    "close": 0,
+    "superset": 16,
+    "different": 38,
+    "missing": 2,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 152,
+    "equal": 94,
+    "close": 0,
+    "superset": 16,
+    "different": 42,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 152,
+    "ok": 120,
+    "extra": 0,
+    "dwg": 30,
+    "missing": 0,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-testi",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 401,
+    "version": "AC1024",
+    "read_ms": 209,
+    "dxf_ms": 82
+   },
+   "autocad_objects": 233,
+   "coverage": {
+    "autocad": 233,
+    "decoded": 161,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 70
+   },
+   "compare": {
+    "autocad": 233,
+    "equal": 43,
+    "close": 0,
+    "superset": 27,
+    "different": 38,
+    "missing": 125,
+    "type": 0,
+    "extra": 18
+   },
+   "control": {
+    "autocad": 233,
+    "equal": 52,
+    "close": 0,
+    "superset": 33,
+    "different": 37,
+    "missing": 111,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 233,
+    "ok": 150,
+    "extra": 4,
+    "dwg": 7,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 70
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-testi",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 10,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 233,
+   "coverage": {
+    "autocad": 233,
+    "decoded": 162,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 70
+   },
+   "compare": {
+    "autocad": 233,
+    "equal": 89,
+    "close": 0,
+    "superset": 34,
+    "different": 40,
+    "missing": 70,
+    "type": 0,
+    "extra": 71
+   },
+   "control": {
+    "autocad": 233,
+    "equal": 149,
+    "close": 0,
+    "superset": 27,
+    "different": 57,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 233,
+    "ok": 100,
+    "extra": 26,
+    "dwg": 37,
+    "missing": 0,
+    "not_in_dwg": 70
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-testi",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 419,
+    "version": "AC1027",
+    "read_ms": 214,
+    "dxf_ms": 84
+   },
+   "autocad_objects": 183,
+   "coverage": {
+    "autocad": 183,
+    "decoded": 161,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 20
+   },
+   "compare": {
+    "autocad": 183,
+    "equal": 42,
+    "close": 0,
+    "superset": 27,
+    "different": 39,
+    "missing": 75,
+    "type": 0,
+    "extra": 14
+   },
+   "control": {
+    "autocad": 183,
+    "equal": 49,
+    "close": 0,
+    "superset": 32,
+    "different": 39,
+    "missing": 63,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 183,
+    "ok": 151,
+    "extra": 4,
+    "dwg": 6,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 20
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-testi",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 6,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 183,
+   "coverage": {
+    "autocad": 183,
+    "decoded": 162,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 20
+   },
+   "compare": {
+    "autocad": 183,
+    "equal": 108,
+    "close": 0,
+    "superset": 17,
+    "different": 38,
+    "missing": 20,
+    "type": 0,
+    "extra": 19
+   },
+   "control": {
+    "autocad": 183,
+    "equal": 101,
+    "close": 0,
+    "superset": 27,
+    "different": 55,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 183,
+    "ok": 128,
+    "extra": 0,
+    "dwg": 35,
+    "missing": 0,
+    "not_in_dwg": 20
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-testi",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 361,
+    "version": "AC1032",
+    "read_ms": 205,
+    "dxf_ms": 69
+   },
+   "autocad_objects": 165,
+   "coverage": {
+    "autocad": 165,
+    "decoded": 161,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 165,
+    "equal": 42,
+    "close": 0,
+    "superset": 28,
+    "different": 38,
+    "missing": 57,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 165,
+    "equal": 42,
+    "close": 0,
+    "superset": 27,
+    "different": 38,
+    "missing": 58,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 165,
+    "ok": 153,
+    "extra": 4,
+    "dwg": 4,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-testi",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 10,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 165,
+   "coverage": {
+    "autocad": 165,
+    "decoded": 162,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 165,
+    "equal": 109,
+    "close": 0,
+    "superset": 15,
+    "different": 39,
+    "missing": 2,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 165,
+    "equal": 90,
+    "close": 0,
+    "superset": 23,
+    "different": 52,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 165,
+    "ok": 128,
+    "extra": 0,
+    "dwg": 35,
+    "missing": 0,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-versioni-rifiutate",
+   "version": "2000",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 374,
+    "version": "AC1015",
+    "read_ms": 200,
+    "dxf_ms": 82
+   },
+   "autocad_objects": 239,
+   "coverage": {
+    "autocad": 239,
+    "decoded": 158,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 79
+   },
+   "compare": {
+    "autocad": 239,
+    "equal": 44,
+    "close": 0,
+    "superset": 19,
+    "different": 42,
+    "missing": 134,
+    "type": 0,
+    "extra": 27
+   },
+   "control": {
+    "autocad": 239,
+    "equal": 73,
+    "close": 0,
+    "superset": 19,
+    "different": 33,
+    "missing": 114,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 239,
+    "ok": 120,
+    "extra": 15,
+    "dwg": 23,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 79
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-versioni-rifiutate",
+   "version": "2000",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 15,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 239,
+   "coverage": {
+    "autocad": 239,
+    "decoded": 159,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 79
+   },
+   "compare": {
+    "autocad": 239,
+    "equal": 97,
+    "close": 0,
+    "superset": 23,
+    "different": 40,
+    "missing": 79,
+    "type": 0,
+    "extra": 84
+   },
+   "control": {
+    "autocad": 239,
+    "equal": 162,
+    "close": 0,
+    "superset": 10,
+    "different": 67,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 239,
+    "ok": 104,
+    "extra": 20,
+    "dwg": 36,
+    "missing": 0,
+    "not_in_dwg": 79
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-versioni-rifiutate",
+   "version": "2004",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 392,
+    "version": "AC1018",
+    "read_ms": 212,
+    "dxf_ms": 82
+   },
+   "autocad_objects": 232,
+   "coverage": {
+    "autocad": 232,
+    "decoded": 158,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 72
+   },
+   "compare": {
+    "autocad": 232,
+    "equal": 43,
+    "close": 0,
+    "superset": 18,
+    "different": 44,
+    "missing": 127,
+    "type": 0,
+    "extra": 19
+   },
+   "control": {
+    "autocad": 232,
+    "equal": 65,
+    "close": 0,
+    "superset": 18,
+    "different": 35,
+    "missing": 114,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 232,
+    "ok": 130,
+    "extra": 5,
+    "dwg": 23,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 72
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-versioni-rifiutate",
+   "version": "2004",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 10,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 232,
+   "coverage": {
+    "autocad": 232,
+    "decoded": 159,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 72
+   },
+   "compare": {
+    "autocad": 232,
+    "equal": 110,
+    "close": 0,
+    "superset": 11,
+    "different": 39,
+    "missing": 72,
+    "type": 0,
+    "extra": 76
+   },
+   "control": {
+    "autocad": 232,
+    "equal": 153,
+    "close": 0,
+    "superset": 13,
+    "different": 66,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 232,
+    "ok": 123,
+    "extra": 3,
+    "dwg": 34,
+    "missing": 0,
+    "not_in_dwg": 72
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-versioni-rifiutate",
+   "version": "2007",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 407,
+    "version": "AC1021",
+    "read_ms": 240,
+    "dxf_ms": 89
+   },
+   "autocad_objects": 225,
+   "coverage": {
+    "autocad": 225,
+    "decoded": 158,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 65
+   },
+   "compare": {
+    "autocad": 225,
+    "equal": 57,
+    "close": 0,
+    "superset": 13,
+    "different": 35,
+    "missing": 120,
+    "type": 0,
+    "extra": 13
+   },
+   "control": {
+    "autocad": 225,
+    "equal": 65,
+    "close": 0,
+    "superset": 14,
+    "different": 35,
+    "missing": 111,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 225,
+    "ok": 149,
+    "extra": 4,
+    "dwg": 5,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 65
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-versioni-rifiutate",
+   "version": "2007",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 22,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 225,
+   "coverage": {
+    "autocad": 225,
+    "decoded": 159,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 65
+   },
+   "compare": {
+    "autocad": 225,
+    "equal": 111,
+    "close": 0,
+    "superset": 10,
+    "different": 39,
+    "missing": 65,
+    "type": 0,
+    "extra": 67
+   },
+   "control": {
+    "autocad": 225,
+    "equal": 165,
+    "close": 0,
+    "superset": 16,
+    "different": 44,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 225,
+    "ok": 126,
+    "extra": 0,
+    "dwg": 34,
+    "missing": 0,
+    "not_in_dwg": 65
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-versioni-rifiutate",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 389,
+    "version": "AC1032",
+    "read_ms": 225,
+    "dxf_ms": 71
+   },
+   "autocad_objects": 162,
+   "coverage": {
+    "autocad": 162,
+    "decoded": 158,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 162,
+    "equal": 57,
+    "close": 0,
+    "superset": 13,
+    "different": 35,
+    "missing": 57,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 162,
+    "equal": 57,
+    "close": 0,
+    "superset": 12,
+    "different": 35,
+    "missing": 58,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 162,
+    "ok": 150,
+    "extra": 4,
+    "dwg": 4,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-versioni-rifiutate",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 5,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 162,
+   "coverage": {
+    "autocad": 162,
+    "decoded": 159,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 162,
+    "equal": 111,
+    "close": 0,
+    "superset": 11,
+    "different": 38,
+    "missing": 2,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 162,
+    "equal": 108,
+    "close": 0,
+    "superset": 15,
+    "different": 39,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 162,
+    "ok": 128,
+    "extra": 0,
+    "dwg": 32,
+    "missing": 0,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-vuoto",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 396,
+    "version": "AC1024",
+    "read_ms": 213,
+    "dxf_ms": 80
+   },
+   "autocad_objects": 194,
+   "coverage": {
+    "autocad": 194,
+    "decoded": 128,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 194,
+    "equal": 41,
+    "close": 0,
+    "superset": 5,
+    "different": 29,
+    "missing": 119,
+    "type": 0,
+    "extra": 11
+   },
+   "control": {
+    "autocad": 194,
+    "equal": 48,
+    "close": 0,
+    "superset": 6,
+    "different": 29,
+    "missing": 111,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 194,
+    "ok": 119,
+    "extra": 4,
+    "dwg": 5,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-vuoto",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 10,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 194,
+   "coverage": {
+    "autocad": 194,
+    "decoded": 129,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 194,
+    "equal": 81,
+    "close": 0,
+    "superset": 12,
+    "different": 37,
+    "missing": 64,
+    "type": 0,
+    "extra": 64
+   },
+   "control": {
+    "autocad": 194,
+    "equal": 142,
+    "close": 0,
+    "superset": 14,
+    "different": 38,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 194,
+    "ok": 90,
+    "extra": 6,
+    "dwg": 34,
+    "missing": 0,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-vuoto",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 384,
+    "version": "AC1027",
+    "read_ms": 229,
+    "dxf_ms": 65
+   },
+   "autocad_objects": 144,
+   "coverage": {
+    "autocad": 144,
+    "decoded": 128,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 144,
+    "equal": 40,
+    "close": 0,
+    "superset": 5,
+    "different": 30,
+    "missing": 69,
+    "type": 0,
+    "extra": 7
+   },
+   "control": {
+    "autocad": 144,
+    "equal": 45,
+    "close": 0,
+    "superset": 5,
+    "different": 31,
+    "missing": 63,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 144,
+    "ok": 120,
+    "extra": 4,
+    "dwg": 4,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-vuoto",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 5,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 144,
+   "coverage": {
+    "autocad": 144,
+    "decoded": 129,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 144,
+    "equal": 85,
+    "close": 0,
+    "superset": 10,
+    "different": 35,
+    "missing": 14,
+    "type": 0,
+    "extra": 12
+   },
+   "control": {
+    "autocad": 144,
+    "equal": 94,
+    "close": 0,
+    "superset": 14,
+    "different": 36,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 144,
+    "ok": 98,
+    "extra": 0,
+    "dwg": 32,
+    "missing": 0,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-vuoto",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 386,
+    "version": "AC1032",
+    "read_ms": 221,
+    "dxf_ms": 77
+   },
+   "autocad_objects": 132,
+   "coverage": {
+    "autocad": 132,
+    "decoded": 128,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 132,
+    "equal": 40,
+    "close": 0,
+    "superset": 5,
+    "different": 30,
+    "missing": 57,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 132,
+    "equal": 40,
+    "close": 0,
+    "superset": 4,
+    "different": 30,
+    "missing": 58,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 132,
+    "ok": 120,
+    "extra": 4,
+    "dwg": 4,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-vuoto",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 6,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 132,
+   "coverage": {
+    "autocad": 132,
+    "decoded": 129,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 132,
+    "equal": 86,
+    "close": 0,
+    "superset": 10,
+    "different": 34,
+    "missing": 2,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 132,
+    "equal": 87,
+    "close": 0,
+    "superset": 13,
+    "different": 32,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 132,
+    "ok": 100,
+    "extra": 0,
+    "dwg": 30,
+    "missing": 0,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-xref",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 386,
+    "version": "AC1024",
+    "read_ms": 213,
+    "dxf_ms": 82
+   },
+   "autocad_objects": 214,
+   "coverage": {
+    "autocad": 214,
+    "decoded": 148,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 214,
+    "equal": 44,
+    "close": 0,
+    "superset": 9,
+    "different": 36,
+    "missing": 125,
+    "type": 0,
+    "extra": 11
+   },
+   "control": {
+    "autocad": 214,
+    "equal": 51,
+    "close": 0,
+    "superset": 10,
+    "different": 36,
+    "missing": 117,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 214,
+    "ok": 137,
+    "extra": 4,
+    "dwg": 7,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-xref",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 11,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 214,
+   "coverage": {
+    "autocad": 214,
+    "decoded": 149,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 214,
+    "equal": 81,
+    "close": 0,
+    "superset": 21,
+    "different": 48,
+    "missing": 64,
+    "type": 0,
+    "extra": 64
+   },
+   "control": {
+    "autocad": 214,
+    "equal": 145,
+    "close": 0,
+    "superset": 15,
+    "different": 54,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 214,
+    "ok": 98,
+    "extra": 15,
+    "dwg": 37,
+    "missing": 0,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-xref",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 396,
+    "version": "AC1027",
+    "read_ms": 222,
+    "dxf_ms": 73
+   },
+   "autocad_objects": 164,
+   "coverage": {
+    "autocad": 164,
+    "decoded": 148,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 164,
+    "equal": 43,
+    "close": 0,
+    "superset": 9,
+    "different": 37,
+    "missing": 75,
+    "type": 0,
+    "extra": 7
+   },
+   "control": {
+    "autocad": 164,
+    "equal": 48,
+    "close": 0,
+    "superset": 9,
+    "different": 38,
+    "missing": 69,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 164,
+    "ok": 138,
+    "extra": 4,
+    "dwg": 6,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-xref",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 8,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 164,
+   "coverage": {
+    "autocad": 164,
+    "decoded": 149,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 164,
+    "equal": 91,
+    "close": 0,
+    "superset": 13,
+    "different": 46,
+    "missing": 14,
+    "type": 0,
+    "extra": 12
+   },
+   "control": {
+    "autocad": 164,
+    "equal": 97,
+    "close": 0,
+    "superset": 15,
+    "different": 52,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 164,
+    "ok": 115,
+    "extra": 0,
+    "dwg": 35,
+    "missing": 0,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-xref",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 374,
+    "version": "AC1032",
+    "read_ms": 206,
+    "dxf_ms": 82
+   },
+   "autocad_objects": 152,
+   "coverage": {
+    "autocad": 152,
+    "decoded": 148,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 152,
+    "equal": 43,
+    "close": 0,
+    "superset": 9,
+    "different": 37,
+    "missing": 63,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 152,
+    "equal": 43,
+    "close": 0,
+    "superset": 8,
+    "different": 37,
+    "missing": 64,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 152,
+    "ok": 138,
+    "extra": 4,
+    "dwg": 6,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-xref",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 6,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 152,
+   "coverage": {
+    "autocad": 152,
+    "decoded": 149,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 152,
+    "equal": 92,
+    "close": 0,
+    "superset": 13,
+    "different": 45,
+    "missing": 2,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 152,
+    "equal": 90,
+    "close": 0,
+    "superset": 14,
+    "different": 48,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 152,
+    "ok": 117,
+    "extra": 0,
+    "dwg": 33,
+    "missing": 0,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-xref-parte",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 368,
+    "version": "AC1024",
+    "read_ms": 201,
+    "dxf_ms": 78
+   },
+   "autocad_objects": 207,
+   "coverage": {
+    "autocad": 207,
+    "decoded": 141,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 207,
+    "equal": 43,
+    "close": 0,
+    "superset": 9,
+    "different": 36,
+    "missing": 119,
+    "type": 0,
+    "extra": 11
+   },
+   "control": {
+    "autocad": 207,
+    "equal": 50,
+    "close": 0,
+    "superset": 10,
+    "different": 36,
+    "missing": 111,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 207,
+    "ok": 131,
+    "extra": 5,
+    "dwg": 5,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-xref-parte",
+   "version": "2010",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 10,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 207,
+   "coverage": {
+    "autocad": 207,
+    "decoded": 142,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 64
+   },
+   "compare": {
+    "autocad": 207,
+    "equal": 84,
+    "close": 0,
+    "superset": 22,
+    "different": 37,
+    "missing": 64,
+    "type": 0,
+    "extra": 64
+   },
+   "control": {
+    "autocad": 207,
+    "equal": 148,
+    "close": 0,
+    "superset": 15,
+    "different": 44,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 207,
+    "ok": 94,
+    "extra": 15,
+    "dwg": 34,
+    "missing": 0,
+    "not_in_dwg": 64
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-xref-parte",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 382,
+    "version": "AC1027",
+    "read_ms": 219,
+    "dxf_ms": 69
+   },
+   "autocad_objects": 157,
+   "coverage": {
+    "autocad": 157,
+    "decoded": 141,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 157,
+    "equal": 42,
+    "close": 0,
+    "superset": 9,
+    "different": 37,
+    "missing": 69,
+    "type": 0,
+    "extra": 7
+   },
+   "control": {
+    "autocad": 157,
+    "equal": 47,
+    "close": 0,
+    "superset": 9,
+    "different": 38,
+    "missing": 63,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 157,
+    "ok": 132,
+    "extra": 5,
+    "dwg": 4,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-xref-parte",
+   "version": "2013",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 6,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 157,
+   "coverage": {
+    "autocad": 157,
+    "decoded": 142,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 14
+   },
+   "compare": {
+    "autocad": 157,
+    "equal": 96,
+    "close": 0,
+    "superset": 12,
+    "different": 35,
+    "missing": 14,
+    "type": 0,
+    "extra": 12
+   },
+   "control": {
+    "autocad": 157,
+    "equal": 100,
+    "close": 0,
+    "superset": 15,
+    "different": 42,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 157,
+    "ok": 111,
+    "extra": 0,
+    "dwg": 32,
+    "missing": 0,
+    "not_in_dwg": 14
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "acadsharp",
+   "case": "dwg-xref-parte",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 375,
+    "version": "AC1032",
+    "read_ms": 216,
+    "dxf_ms": 70
+   },
+   "autocad_objects": 145,
+   "coverage": {
+    "autocad": 145,
+    "decoded": 141,
+    "absent": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 145,
+    "equal": 42,
+    "close": 0,
+    "superset": 9,
+    "different": 37,
+    "missing": 57,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 145,
+    "equal": 42,
+    "close": 0,
+    "superset": 8,
+    "different": 37,
+    "missing": 58,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 145,
+    "ok": 132,
+    "extra": 5,
+    "dwg": 4,
+    "missing": 0,
+    "unknown": 2,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  },
+  {
+   "library": "libredwg",
+   "case": "dwg-xref-parte",
+   "version": "2018",
+   "outcome": "ok",
+   "run": {
+    "exit": 0,
+    "ms": 7,
+    "dwgread_exit": 0
+   },
+   "autocad_objects": 145,
+   "coverage": {
+    "autocad": 145,
+    "decoded": 142,
+    "absent": 0,
+    "partial": 1,
+    "not_in_dwg": 2
+   },
+   "compare": {
+    "autocad": 145,
+    "equal": 97,
+    "close": 0,
+    "superset": 12,
+    "different": 34,
+    "missing": 2,
+    "type": 0,
+    "extra": 0
+   },
+   "control": {
+    "autocad": 145,
+    "equal": 93,
+    "close": 0,
+    "superset": 14,
+    "different": 38,
+    "missing": 0,
+    "type": 0,
+    "extra": 0
+   },
+   "dwg": {
+    "autocad": 145,
+    "ok": 113,
+    "extra": 0,
+    "dwg": 30,
+    "missing": 0,
+    "not_in_dwg": 2
+   },
+   "ezdxf": {
+    "ok": true,
+    "errors": 0,
+    "fixes": 0
+   }
+  }
+ ],
+ "coherence": {
+  "acadsharp": {
+   "dwg-acis": {
+    "common": 167,
+    "inconsistent": 12,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "8F",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "91",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "93",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "98",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "9C",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "A0",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "A4",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "A9",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "AE",
+      "dwg",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-blocchi": {
+    "common": 206,
+    "inconsistent": 4,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "C9",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "E1",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "E9",
+      "dwg",
+      "dwg",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-entita-base": {
+    "common": 148,
+    "inconsistent": 1,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-grande": {
+    "common": 100130,
+    "inconsistent": 1,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-layout": {
+    "common": 174,
+    "inconsistent": 1,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-non-gestiti": {
+    "common": 195,
+    "inconsistent": 2,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "95",
+      "dwg",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-quote": {
+    "common": 534,
+    "inconsistent": 1,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-quote-z": {
+    "common": 144,
+    "inconsistent": 1,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-retini": {
+    "common": 163,
+    "inconsistent": 1,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-simbolo": {
+    "common": 165,
+    "inconsistent": 1,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-simbolo-contatto": {
+    "common": 143,
+    "inconsistent": 1,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-solid": {
+    "common": 143,
+    "inconsistent": 1,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-specchiati": {
+    "common": 150,
+    "inconsistent": 1,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-testi": {
+    "common": 163,
+    "inconsistent": 3,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "B2",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "B7",
+      "dwg",
+      "dwg",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-vuoto": {
+    "common": 130,
+    "inconsistent": 1,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-xref": {
+    "common": 150,
+    "inconsistent": 1,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-xref-parte": {
+    "common": 143,
+    "inconsistent": 1,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ]
+    ]
+   }
+  },
+  "libredwg": {
+   "dwg-acis": {
+    "common": 167,
+    "inconsistent": 15,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "69",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6B",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6D",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "6E",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "71",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "72",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "73",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "75",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "76",
+      "extra",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-blocchi": {
+    "common": 206,
+    "inconsistent": 70,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "69",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6B",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6D",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "6E",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "71",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "72",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "73",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "75",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "76",
+      "extra",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-entita-base": {
+    "common": 148,
+    "inconsistent": 21,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "69",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6B",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6D",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "6E",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "71",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "72",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "73",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "75",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "76",
+      "extra",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-grande": {
+    "common": 100130,
+    "inconsistent": 100010,
+    "examples": [
+     [
+      "100",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "1000",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "10000",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "10001",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "10002",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "10003",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "10004",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "10005",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "10006",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "10007",
+      "extra",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-layout": {
+    "common": 174,
+    "inconsistent": 24,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "69",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6B",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6D",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "6E",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "6F",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "71",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "72",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "73",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "75",
+      "extra",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-non-gestiti": {
+    "common": 195,
+    "inconsistent": 35,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "69",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6B",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6D",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "6E",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "71",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "72",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "73",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "75",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "76",
+      "extra",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-quote": {
+    "common": 534,
+    "inconsistent": 343,
+    "examples": [
+     [
+      "100",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "108",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "109",
+      "ok",
+      "ok",
+      "dwg"
+     ],
+     [
+      "10A",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "10B",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "10C",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "10D",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "10F",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "111",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "112",
+      "extra",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-quote-z": {
+    "common": 144,
+    "inconsistent": 22,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "69",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6B",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6D",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "6E",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "71",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "72",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "73",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "75",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "76",
+      "extra",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-retini": {
+    "common": 163,
+    "inconsistent": 36,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "69",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6B",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6D",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "6E",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "71",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "72",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "73",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "75",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "76",
+      "extra",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-simbolo": {
+    "common": 165,
+    "inconsistent": 39,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "69",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6B",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6D",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "6E",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "71",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "72",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "73",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "75",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "76",
+      "extra",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-simbolo-contatto": {
+    "common": 143,
+    "inconsistent": 20,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "69",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6B",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6D",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "6E",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "71",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "72",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "73",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "75",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "76",
+      "extra",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-solid": {
+    "common": 143,
+    "inconsistent": 21,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "69",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6B",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6D",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "6E",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "71",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "72",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "73",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "75",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "76",
+      "extra",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-specchiati": {
+    "common": 150,
+    "inconsistent": 27,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "69",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6B",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6D",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "6E",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "71",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "72",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "73",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "75",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "76",
+      "extra",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-testi": {
+    "common": 163,
+    "inconsistent": 32,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "69",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6B",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6D",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "6E",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "71",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "72",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "73",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "75",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "76",
+      "extra",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-vuoto": {
+    "common": 130,
+    "inconsistent": 10,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "69",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6B",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6D",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "6E",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "71",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "72",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "73",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "75",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "76",
+      "extra",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-xref": {
+    "common": 150,
+    "inconsistent": 19,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "69",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6B",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6D",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "6E",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "71",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "72",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "73",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "75",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "76",
+      "extra",
+      "ok",
+      "ok"
+     ]
+    ]
+   },
+   "dwg-xref-parte": {
+    "common": 143,
+    "inconsistent": 19,
+    "examples": [
+     [
+      "67",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "69",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6B",
+      "dwg",
+      "dwg",
+      "ok"
+     ],
+     [
+      "6D",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "6E",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "71",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "72",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "73",
+      "dwg",
+      "ok",
+      "ok"
+     ],
+     [
+      "75",
+      "extra",
+      "ok",
+      "ok"
+     ],
+     [
+      "76",
+      "extra",
+      "ok",
+      "ok"
+     ]
+    ]
+   }
+  }
+ }
+}

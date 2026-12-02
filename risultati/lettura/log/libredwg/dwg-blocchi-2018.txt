@@ -1,0 +1,23 @@
+--- dwg2dxf stderr
+Warning: AcDs schdat segment yet unhandled
+Warning: AcDs _data_ segment yet unhandled
+Warning: AcDs prvsav segment yet unhandled
+
+--- dwgread stderr
+Warning: AcDs schdat segment yet unhandled
+Warning: AcDs _data_ segment yet unhandled
+Warning: AcDs prvsav segment yet unhandled
+
+ERROR: bit_read_RC buffer overflow at 54.3 >= 0
+ERROR: bit_read_RC buffer overflow at 54.3 >= 0
+ERROR: bit_read_RC buffer overflow at 54.3 >= 0
+ERROR: bit_read_RC buffer overflow at 54.3 >= 0
+ERROR: bit_read_RC buffer overflow at 54.3 >= 0
+ERROR: bit_read_RC buffer overflow at 54.3 >= 0
+ERROR: bit_read_RC buffer overflow at 54.3 >= 0
+ERROR: bit_read_RC buffer overflow at 54.3 >= 0
+ERROR: bit_read_RC buffer overflow at 54.3 >= 0
+Warning: AcDs schdat segment yet unhandled
+Warning: AcDs _data_ segment yet unhandled
+Warning: AcDs prvsav segment yet unhandled
+SUCCESS

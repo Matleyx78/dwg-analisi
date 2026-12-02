@@ -1,0 +1,11 @@
+--- dwg2dxf stderr
+Warning: AcDs schdat segment yet unhandled
+Warning: AcDs _data_ segment yet unhandled
+Warning: AcDs prvsav segment yet unhandled
+
+--- dwgread stderr
+Warning: AcDs schdat segment yet unhandled
+Warning: AcDs _data_ segment yet unhandled
+Warning: AcDs prvsav segment yet unhandled
+
+SUCCESS

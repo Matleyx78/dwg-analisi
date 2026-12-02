@@ -1,0 +1,15 @@
+--- dwg2dxf stderr
+Warning: Unknown Class object 518 TABLECONTENT (0x480)
+Warning: AcDs schdat segment yet unhandled
+Warning: AcDs _data_ segment yet unhandled
+Warning: AcDs prvsav segment yet unhandled
+Warning: Downconverting TABLE with losing information
+Warning: Unknown object, skipping eed/reactors/xdic
+
+--- dwgread stderr
+Warning: AcDs schdat segment yet unhandled
+Warning: AcDs _data_ segment yet unhandled
+Warning: AcDs prvsav segment yet unhandled
+
+Warning: AcDs schdat segment yet unhandled
+SUCCESS
