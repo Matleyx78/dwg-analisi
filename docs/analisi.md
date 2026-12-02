@@ -737,8 +737,8 @@ modificati (bozza dell'ADR, punti 4 e 7). Due regole dai dati:
 - **Criteri della 0.8.3:** «uguale al gemello di AutoCAD e a quello di
   `dwg2dxf`» non si può soddisfare, perché LibreDWG sbaglia 9 tipi gestiti.
   Proposta: uguale al gemello; LibreDWG legge senza errori. Il responsabile
-  ha deciso di togliere del tutto l'uguaglianza con LibreDWG (#1082,
-  2026-12-02). «Lo stesso disegno nelle tre versioni dà lo stesso documento»
+  ha deciso di togliere del tutto l'uguaglianza con LibreDWG (2026-12-02;
+  la decisione va scritta nella #1075). «Lo stesso disegno nelle tre versioni dà lo stesso documento»
   vale sugli oggetti del disegno, non sugli oggetti di round-trip.
 - **Criteri della 0.8.4:** lo stesso per «LibreDWG lo legge senza errori e
   uguale»: resta «senza errori».
