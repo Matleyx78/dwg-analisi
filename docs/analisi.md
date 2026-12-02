@@ -240,14 +240,15 @@ SHA-256 in [elenco.md](../risultati/scrittura/elenco.md) ed
 
 ### 3.2 In breve
 
-Somme sui 49 DWG senza `dwg-grande`, oggetti del DXF del lettore:
+Somme sui 49 DWG senza `dwg-grande`, oggetti del DXF del lettore (gli
+oggetti con soli codici in più, pochi, non sono contati fra i diversi):
 
 | Scrittore, fonte | Riletto da ACadSharp: uguali / diversi / persi | Riletto da LibreDWG: uguali / diversi / persi |
 |---|---|---|
-| ACadSharp, da DWG | 6.020 / 315 / 101 su 6.436 | 7.547 / 2.295 / 346 su 10.188 |
-| ACadSharp, da DXF | 5.330 / 531 / 217 | 5.475 / 3.151 / 279 |
+| ACadSharp, da DWG | 6.020 / 315 / 101 su 6.436 | 7.547 / 2.277 / 346 su 10.188 |
+| ACadSharp, da DXF | 5.330 / 523 / 217 | 5.475 / 3.148 / 279 |
 | LibreDWG, da DWG | 6.435 / 1 / 0 | 9.540 / 648 / 0 |
-| LibreDWG, da DXF | 4.360 / 1.359 / 359 (3 file non riletti) | 5.774 / 3.113 / 18 |
+| LibreDWG, da DXF | 4.360 / 1.359 / 359 (3 file non convertiti) | 5.774 / 3.017 / 18 |
 
 - **Tutte e due scrivono tutti i file** senza eccezioni né uscite d'errore,
   nelle tre versioni.
