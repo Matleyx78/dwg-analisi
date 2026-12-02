@@ -1,0 +1,14 @@
+Redirect stdout (file: <profilo>).
+AcCoreConsole: StdOutConsoleMode: processed-output: disabled,auto
+AutoCAD Core Engine Console - Copyright 2025 Autodesk, Inc.  All rights reserved. (W.164.0.0)
+
+Execution Path:
+<autocad>\accoreconsole.exe
+Current Directory: <build>\file_cad\lavoro\passo4\run\acadsharp\da-dxf\dwg-testi-2018
+
+Version Number: W.164.0.0 (UNICODE)
+LogFilePath has been set to the working folder.
+CoreHeartBeat
+LogFilePath has been restored to ''.
+
+ERROR: Something went wrong. ErrorStatus=53 (AcCoreConsole.cpp:1711).
