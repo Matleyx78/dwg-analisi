@@ -1,0 +1,1462 @@
+[
+ {
+  "type": "3DFACE",
+  "category": "Entità",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "bene",
+  "acad-acadsharp-dwg": "bene",
+  "write-acadsharp-dxf": "2010: diff. 1/1 · 2013, 2018: bene",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: diff. 1/1 · 2013, 2018: bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "diff. 1/1",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 1/1"
+ },
+ {
+  "type": "3DSOLID",
+  "category": "Entità",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 8,
+   "2013": 8,
+   "2018": 8
+  },
+  "read-acadsharp": "2010: diff. 8/8 · 2013, 2018: bene",
+  "read-libredwg": "2010: diff. 3/8 · 2013, 2018: diff. 8/8",
+  "write-acadsharp-dwg": "diff. 8/8",
+  "acad-acadsharp-dwg": "diff. 8/8",
+  "write-acadsharp-dxf": "diff. 8/8",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "perso",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: in 1/1 file non aperti"
+ },
+ {
+  "type": "ACAD_EVALUATION_GRAPH",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 8,
+   "2013": 8,
+   "2018": 8
+  },
+  "read-acadsharp": "perso",
+  "read-libredwg": "bene (bit avanzati)",
+  "write-acadsharp-dwg": "perso",
+  "acad-acadsharp-dwg": "perso",
+  "write-acadsharp-dxf": "perso",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "diff. 2/8",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: in 1/1 file non aperti"
+ },
+ {
+  "type": "ACAD_TABLE",
+  "category": "Entità",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "diff. 1/1",
+  "read-libredwg": "diff. 1/1",
+  "write-acadsharp-dwg": "diff. 1/1",
+  "acad-acadsharp-dwg": "diff. 1/1",
+  "write-acadsharp-dxf": "diff. 1/1",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "diff. 1/1",
+  "write-libredwg-dxf": "perso",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 1/1"
+ },
+ {
+  "type": "ACDBASSOCPERSSUBENTMANAGER",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "sconosciuto",
+  "read-libredwg": "sconosciuto",
+  "write-acadsharp-dwg": "—",
+  "acad-acadsharp-dwg": "—",
+  "write-acadsharp-dxf": "—",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "—",
+  "acad-libredwg-dwg": "—",
+  "write-libredwg-dxf": "—",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: in 1/1 file non aperti"
+ },
+ {
+  "type": "ACDBDETAILVIEWSTYLE",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 17,
+   "2013": 17,
+   "2018": 18
+  },
+  "read-acadsharp": "sconosciuto",
+  "read-libredwg": "2010, 2013: diff. 17/17 · 2018: bene",
+  "write-acadsharp-dwg": "perso",
+  "acad-acadsharp-dwg": "perso",
+  "write-acadsharp-dxf": "perso",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010, 2013: diff. 17/17 · 2018: diff. 18/18",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 15/15"
+ },
+ {
+  "type": "ACDBDICTIONARYWDFLT",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 17,
+   "2013": 17,
+   "2018": 18
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "bene",
+  "acad-acadsharp-dwg": "bene",
+  "write-acadsharp-dxf": "perso",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010, 2013: persi 1/17 · 2018: persi 1/18",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene"
+ },
+ {
+  "type": "ACDBPERSSUBENTMANAGER",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "sconosciuto",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "—",
+  "acad-acadsharp-dwg": "—",
+  "write-acadsharp-dxf": "—",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "—",
+  "acad-libredwg-dwg": "—",
+  "write-libredwg-dxf": "—",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: in 1/1 file non aperti"
+ },
+ {
+  "type": "ACDBPLACEHOLDER",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 17,
+   "2013": 17,
+   "2018": 18
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "bene",
+  "acad-acadsharp-dwg": "bene",
+  "write-acadsharp-dxf": "perso",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010, 2013: persi 1/17 · 2018: persi 1/18",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene"
+ },
+ {
+  "type": "ACDBSECTIONVIEWSTYLE",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 17,
+   "2013": 17,
+   "2018": 18
+  },
+  "read-acadsharp": "sconosciuto",
+  "read-libredwg": "2010, 2013: diff. 17/17 · 2018: bene",
+  "write-acadsharp-dwg": "perso",
+  "acad-acadsharp-dwg": "perso",
+  "write-acadsharp-dxf": "perso",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010, 2013: diff. 17/17 · 2018: diff. 18/18",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 15/15"
+ },
+ {
+  "type": "ACDB_TEXTOBJECTCONTEXTDATA_CLASS",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 2,
+   "2013": 2,
+   "2018": 2
+  },
+  "read-acadsharp": "sconosciuto",
+  "read-libredwg": "bene (bit avanzati)",
+  "write-acadsharp-dwg": "perso",
+  "acad-acadsharp-dwg": "perso",
+  "write-acadsharp-dxf": "perso",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "bene",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene"
+ },
+ {
+  "type": "ACSH_BOX_CLASS",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "perso",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "perso",
+  "acad-acadsharp-dwg": "perso",
+  "write-acadsharp-dxf": "perso",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "bene",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: in 1/1 file non aperti"
+ },
+ {
+  "type": "ACSH_CONE_CLASS",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "perso",
+  "read-libredwg": "diff. 1/1",
+  "write-acadsharp-dwg": "perso",
+  "acad-acadsharp-dwg": "perso",
+  "write-acadsharp-dxf": "perso",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "perso",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: in 1/1 file non aperti"
+ },
+ {
+  "type": "ACSH_CYLINDER_CLASS",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "perso",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "perso",
+  "acad-acadsharp-dwg": "perso",
+  "write-acadsharp-dxf": "perso",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "bene",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: in 1/1 file non aperti"
+ },
+ {
+  "type": "ACSH_EXTRUSION_CLASS",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "perso",
+  "read-libredwg": "bene (bit avanzati)",
+  "write-acadsharp-dwg": "perso",
+  "acad-acadsharp-dwg": "perso",
+  "write-acadsharp-dxf": "perso",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "bene",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: in 1/1 file non aperti"
+ },
+ {
+  "type": "ACSH_HISTORY_CLASS",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 8,
+   "2013": 8,
+   "2018": 8
+  },
+  "read-acadsharp": "perso",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "perso",
+  "acad-acadsharp-dwg": "perso",
+  "write-acadsharp-dxf": "perso",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "bene",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: in 1/1 file non aperti"
+ },
+ {
+  "type": "ACSH_REVOLVE_CLASS",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "perso",
+  "read-libredwg": "bene (bit avanzati)",
+  "write-acadsharp-dwg": "perso",
+  "acad-acadsharp-dwg": "perso",
+  "write-acadsharp-dxf": "perso",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "bene",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: in 1/1 file non aperti"
+ },
+ {
+  "type": "ACSH_SPHERE_CLASS",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "perso",
+  "read-libredwg": "diff. 1/1",
+  "write-acadsharp-dwg": "perso",
+  "acad-acadsharp-dwg": "perso",
+  "write-acadsharp-dxf": "perso",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "perso",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: in 1/1 file non aperti"
+ },
+ {
+  "type": "APPID",
+  "category": "Tabelle",
+  "tecnigrafo": "gestito",
+  "objects": {
+   "2010": 64,
+   "2013": 63,
+   "2018": 67
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "bene",
+  "acad-acadsharp-dwg": "bene",
+  "write-acadsharp-dxf": "bene",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "bene",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene"
+ },
+ {
+  "type": "ARC",
+  "category": "Entità",
+  "tecnigrafo": "gestito",
+  "objects": {
+   "2010": 16,
+   "2013": 16,
+   "2018": 18
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "2010, 2013: diff. 3/16 · 2018: diff. 3/18",
+  "acad-acadsharp-dwg": "2010, 2013: diff. 3/15, in 1/5 file non aperti · 2018: diff. 3/17, in 1/6 file non aperti",
+  "write-acadsharp-dxf": "2010: diff. 16/16 · 2013: diff. 3/16 · 2018: diff. 3/18",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: diff. 16/16 · 2013, 2018: bene",
+  "acad-libredwg-dwg": "2010: persi 2/16 · 2013, 2018: bene",
+  "write-libredwg-dxf": "2010: diff. 16/16 · 2013: diff. 6/16 · 2018: diff. 6/18",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene, in 1/6 file non aperti"
+ },
+ {
+  "type": "ARC_DIMENSION",
+  "category": "Entità",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "2010: diff. 1/1 · 2013, 2018: bene (bit avanzati)",
+  "write-acadsharp-dwg": "diff. 1/1",
+  "acad-acadsharp-dwg": "diff. 1/1",
+  "write-acadsharp-dxf": "diff. 1/1",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: diff. 1/1 · 2013, 2018: bene",
+  "acad-libredwg-dwg": "2010, 2018: diff. 1/1 · 2013: bene",
+  "write-libredwg-dxf": "diff. 1/1",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 1/1"
+ },
+ {
+  "type": "ATTDEF",
+  "category": "Entità",
+  "tecnigrafo": "gestito",
+  "objects": {
+   "2010": 11,
+   "2013": 11,
+   "2018": 10
+  },
+  "read-acadsharp": "2010, 2013: diff. 1/10 · 2018: bene",
+  "read-libredwg": "diff. 2/10",
+  "write-acadsharp-dwg": "2010, 2013: bene · 2018: diff. 1/10",
+  "acad-acadsharp-dwg": "bene, in 1/3 file non aperti",
+  "write-acadsharp-dxf": "2010: diff. 10/10 · 2013, 2018: diff. 2/10",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: diff. 9/11 · 2013, 2018: bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010: diff. 10/10 · 2013, 2018: diff. 2/10",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene, in 1/3 file non aperti"
+ },
+ {
+  "type": "ATTRIB",
+  "category": "Entità",
+  "tecnigrafo": "gestito",
+  "objects": {
+   "2010": 17,
+   "2013": 17,
+   "2018": 15
+  },
+  "read-acadsharp": "2010, 2013: diff. 2/15 · 2018: bene",
+  "read-libredwg": "diff. 2/15",
+  "write-acadsharp-dwg": "2010, 2013: bene · 2018: diff. 2/15",
+  "acad-acadsharp-dwg": "bene, in 1/2 file non aperti",
+  "write-acadsharp-dxf": "2010: diff. 15/15 · 2013, 2018: diff. 4/15",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: diff. 13/17 · 2013, 2018: bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010, 2018: perso · 2013: diff. 1/15, persi 14/15",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: perso, in 1/2 file non aperti"
+ },
+ {
+  "type": "BLOCK",
+  "category": "Blocchi",
+  "tecnigrafo": "gestito",
+  "objects": {
+   "2010": 96,
+   "2013": 96,
+   "2018": 99
+  },
+  "read-acadsharp": "2010, 2013: diff. 7/96 · 2018: diff. 7/99",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "2010, 2013: diff. 1/96 · 2018: diff. 1/99",
+  "acad-acadsharp-dwg": "2010, 2013: persi 1/83 · 2018: persi 1/86",
+  "write-acadsharp-dxf": "2010: diff. 96/96 · 2013: diff. 1/96 · 2018: diff. 1/99",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: diff. 96/96 · 2013: persi 1/96 · 2018: persi 1/99",
+  "acad-libredwg-dwg": "2010: persi 1/93 · 2013, 2018: bene",
+  "write-libredwg-dxf": "2010: diff. 96/96 · 2013: diff. 33/96 · 2018: diff. 33/99",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 48/83"
+ },
+ {
+  "type": "BLOCK_RECORD",
+  "category": "Tabelle",
+  "tecnigrafo": "gestito",
+  "objects": {
+   "2010": 96,
+   "2013": 96,
+   "2018": 99
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "2010, 2013: diff. 8/96 · 2018: diff. 8/99",
+  "acad-acadsharp-dwg": "2010: diff. 1/83, persi 1/83 · 2013: persi 1/83 · 2018: persi 1/86",
+  "write-acadsharp-dxf": "2010, 2013: diff. 8/96 · 2018: diff. 8/99",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010, 2013: persi 1/96 · 2018: persi 1/99",
+  "acad-libredwg-dwg": "2010: persi 1/93 · 2013: diff. 1/93 · 2018: diff. 1/96",
+  "write-libredwg-dxf": "2010, 2013: diff. 14/96, persi 1/96 · 2018: diff. 14/99, persi 1/99",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 51/83"
+ },
+ {
+  "type": "CELLSTYLEMAP",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 17,
+   "2013": 17,
+   "2018": 18
+  },
+  "read-acadsharp": "non nel DWG",
+  "read-libredwg": "non nel DWG",
+  "write-acadsharp-dwg": "—",
+  "acad-acadsharp-dwg": "perso",
+  "write-acadsharp-dxf": "—",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "—",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "—",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: non nella fonte"
+ },
+ {
+  "type": "CIRCLE",
+  "category": "Entità",
+  "tecnigrafo": "gestito",
+  "objects": {
+   "2010": 32,
+   "2013": 32,
+   "2018": 34
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "2010, 2013: diff. 3/32 · 2018: diff. 3/34",
+  "acad-acadsharp-dwg": "2010, 2013: diff. 3/27, in 1/11 file non aperti · 2018: diff. 3/29, in 1/12 file non aperti",
+  "write-acadsharp-dxf": "2010: diff. 32/32 · 2013: diff. 3/32 · 2018: diff. 3/34",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: diff. 32/32 · 2013, 2018: bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010: diff. 32/32 · 2013: persi 3/32 · 2018: persi 3/34",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene, in 1/12 file non aperti"
+ },
+ {
+  "type": "DICTIONARY",
+  "category": "Oggetti",
+  "tecnigrafo": "struttura",
+  "objects": {
+   "2010": 890,
+   "2013": 464,
+   "2018": 392
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "2010, 2013: diff. 34/371 · 2018: diff. 36/391",
+  "write-acadsharp-dwg": "2010: diff. 18/314, persi 35/314 · 2013: diff. 99/464, persi 35/464 · 2018: diff. 104/392, persi 1/392",
+  "acad-acadsharp-dwg": "2010: diff. 111/358, persi 3/358 · 2013: diff. 111/341, persi 3/341 · 2018: diff. 117/360, persi 3/360",
+  "write-acadsharp-dxf": "2010, 2013: diff. 99/371, persi 1/371 · 2018: diff. 104/391, persi 1/391",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010, 2013: diff. 16/235, persi 21/235 · 2018: diff. 17/247, persi 21/247",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 32/331"
+ },
+ {
+  "type": "DICTIONARYVAR",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 119,
+   "2013": 119,
+   "2018": 138
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "bene",
+  "acad-acadsharp-dwg": "2010, 2013: diff. 30/105 · 2018: diff. 32/124",
+  "write-acadsharp-dxf": "bene",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010, 2013: persi 7/119 · 2018: persi 7/138",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene"
+ },
+ {
+  "type": "DIMASSOC",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 14,
+   "2013": 14,
+   "2018": 14
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "perso",
+  "acad-acadsharp-dwg": "perso",
+  "write-acadsharp-dxf": "perso",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "bene",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 14/14"
+ },
+ {
+  "type": "DIMENSION",
+  "category": "Entità",
+  "tecnigrafo": "gestito in parte (lineari, raggio, diametro)",
+  "objects": {
+   "2010": 25,
+   "2013": 25,
+   "2018": 25
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "diff. 1/25",
+  "write-acadsharp-dwg": "diff. 25/25",
+  "acad-acadsharp-dwg": "diff. 25/25",
+  "write-acadsharp-dxf": "diff. 25/25",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: diff. 22/25 · 2013, 2018: bene",
+  "acad-libredwg-dwg": "2010: bene, AUDIT 2 · 2013, 2018: bene",
+  "write-libredwg-dxf": "diff. 25/25",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 25/25"
+ },
+ {
+  "type": "DIMSTYLE",
+  "category": "Tabelle",
+  "tecnigrafo": "gestito",
+  "objects": {
+   "2010": 36,
+   "2013": 36,
+   "2018": 38
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "2010, 2013: diff. 36/36 · 2018: diff. 38/38",
+  "write-acadsharp-dwg": "2010, 2013: diff. 35/36 · 2018: diff. 37/38",
+  "acad-acadsharp-dwg": "2010, 2013: diff. 32/32 · 2018: diff. 34/34",
+  "write-acadsharp-dxf": "2010, 2013: diff. 35/36 · 2018: diff. 37/38",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010, 2013: diff. 19/36, persi 17/36 · 2018: diff. 20/38, persi 18/38",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene, AUDIT 4"
+ },
+ {
+  "type": "ENDBLK",
+  "category": "Blocchi",
+  "tecnigrafo": "gestito",
+  "objects": {
+   "2010": 96,
+   "2013": 96,
+   "2018": 99
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "bene",
+  "acad-acadsharp-dwg": "2010, 2013: persi 1/83 · 2018: persi 1/86",
+  "write-acadsharp-dxf": "2010: diff. 96/96 · 2013, 2018: bene",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: diff. 96/96 · 2013: persi 1/96 · 2018: persi 1/99",
+  "acad-libredwg-dwg": "2010: persi 1/93 · 2013, 2018: bene",
+  "write-libredwg-dxf": "2010: diff. 96/96 · 2013: persi 1/96 · 2018: persi 1/99",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene"
+ },
+ {
+  "type": "FIELD",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 4,
+   "2013": 4,
+   "2018": 4
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "bene",
+  "acad-acadsharp-dwg": "bene",
+  "write-acadsharp-dxf": "bene",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "perso",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: perso"
+ },
+ {
+  "type": "FIELDLIST",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "bene",
+  "acad-acadsharp-dwg": "bene",
+  "write-acadsharp-dxf": "bene",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "perso",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 1/1"
+ },
+ {
+  "type": "GROUP",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "bene",
+  "acad-acadsharp-dwg": "bene",
+  "write-acadsharp-dxf": "bene",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "perso",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene"
+ },
+ {
+  "type": "HATCH",
+  "category": "Entità",
+  "tecnigrafo": "gestito",
+  "objects": {
+   "2010": 10,
+   "2013": 10,
+   "2018": 10
+  },
+  "read-acadsharp": "diff. 2/10",
+  "read-libredwg": "diff. 1/10",
+  "write-acadsharp-dwg": "diff. 1/10",
+  "acad-acadsharp-dwg": "bene",
+  "write-acadsharp-dxf": "diff. 10/10",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: diff. 10/10 · 2013, 2018: bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010: diff. 10/10 · 2013, 2018: diff. 9/10",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 9/10"
+ },
+ {
+  "type": "INSERT",
+  "category": "Entità",
+  "tecnigrafo": "gestito",
+  "objects": {
+   "2010": 36,
+   "2013": 36,
+   "2018": 36
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "diff. 1/36",
+  "acad-acadsharp-dwg": "bene, in 1/6 file non aperti",
+  "write-acadsharp-dxf": "2010: diff. 36/36 · 2013, 2018: diff. 1/36",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: diff. 36/36 · 2013, 2018: bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010: diff. 36/36 · 2013: diff. 10/36 · 2018: diff. 11/36",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene, in 1/6 file non aperti"
+ },
+ {
+  "type": "LARGE_RADIAL_DIMENSION",
+  "category": "Entità",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "sconosciuto",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "—",
+  "acad-acadsharp-dwg": "perso",
+  "write-acadsharp-dxf": "—",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "—",
+  "acad-libredwg-dwg": "2010, 2018: diff. 1/1 · 2013: bene",
+  "write-libredwg-dxf": "—",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 1/1"
+ },
+ {
+  "type": "LAYER",
+  "category": "Tabelle",
+  "tecnigrafo": "gestito",
+  "objects": {
+   "2010": 55,
+   "2013": 55,
+   "2018": 59
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "2010, 2013: diff. 6/55 · 2018: diff. 7/59",
+  "write-acadsharp-dwg": "2010, 2013: diff. 55/55 · 2018: diff. 59/59",
+  "acad-acadsharp-dwg": "bene",
+  "write-acadsharp-dxf": "2010, 2013: diff. 55/55 · 2018: diff. 59/59",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "bene",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 6/52"
+ },
+ {
+  "type": "LAYOUT",
+  "category": "Oggetti",
+  "tecnigrafo": "struttura",
+  "objects": {
+   "2010": 52,
+   "2013": 52,
+   "2018": 55
+  },
+  "read-acadsharp": "2010, 2013: diff. 52/52 · 2018: diff. 55/55",
+  "read-libredwg": "2010: diff. 19/52 · 2013, 2018: bene",
+  "write-acadsharp-dwg": "2010, 2013: diff. 52/52 · 2018: diff. 55/55",
+  "acad-acadsharp-dwg": "2010, 2013: diff. 31/46 · 2018: diff. 33/49",
+  "write-acadsharp-dxf": "2010, 2013: diff. 52/52 · 2018: diff. 55/55",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010, 2013: diff. 1/52 · 2018: diff. 1/55",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010: diff. 18/52, persi 3/52 · 2013: diff. 1/52, persi 3/52 · 2018: diff. 1/55, persi 3/55",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene"
+ },
+ {
+  "type": "LEADER",
+  "category": "Entità",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "diff. 1/1",
+  "read-libredwg": "diff. 1/1",
+  "write-acadsharp-dwg": "diff. 1/1",
+  "acad-acadsharp-dwg": "diff. 1/1, AUDIT 2",
+  "write-acadsharp-dxf": "diff. 1/1",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: diff. 1/1 · 2013, 2018: bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "diff. 1/1",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene"
+ },
+ {
+  "type": "LINE",
+  "category": "Entità",
+  "tecnigrafo": "gestito",
+  "objects": {
+   "2010": 100120,
+   "2013": 100120,
+   "2018": 100122
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "2010, 2013: diff. 5/100120 · 2018: diff. 5/100122",
+  "acad-acadsharp-dwg": "2010, 2013: diff. 5/117, persi 3/117, in 1/12 file non aperti · 2018: diff. 5/120, persi 3/120, in 1/12 file non aperti",
+  "write-acadsharp-dxf": "2010: diff. 100109/100119 · 2013: diff. 5/100119 · 2018: diff. 5/100122",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: diff. 109/100120, persi 100000/100120 · 2013: persi 100000/100120 · 2018: persi 100000/100122",
+  "acad-libredwg-dwg": "2010: persi 2/119, in 1/12 file non aperti · 2013, 2018: bene, in 1/12 file non aperti",
+  "write-libredwg-dxf": "2010: diff. 119/100119, persi 100000/100119 · 2013: diff. 87/100119, persi 100001/100119 · 2018: diff. 89/100122, persi 100001/100122",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 14/120, in 2/12 file non aperti"
+ },
+ {
+  "type": "LTYPE",
+  "category": "Tabelle",
+  "tecnigrafo": "gestito",
+  "objects": {
+   "2010": 60,
+   "2013": 60,
+   "2018": 66
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "2010, 2013: diff. 2/60 · 2018: diff. 2/66",
+  "write-acadsharp-dwg": "bene",
+  "acad-acadsharp-dwg": "bene",
+  "write-acadsharp-dxf": "bene",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010, 2013: diff. 2/60 · 2018: diff. 2/66",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 2/56"
+ },
+ {
+  "type": "LWPOLYLINE",
+  "category": "Entità",
+  "tecnigrafo": "gestito",
+  "objects": {
+   "2010": 28,
+   "2013": 28,
+   "2018": 30
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "bene",
+  "acad-acadsharp-dwg": "2010, 2013: bene, in 1/9 file non aperti · 2018: bene, in 1/10 file non aperti",
+  "write-acadsharp-dxf": "2010: diff. 28/28 · 2013, 2018: bene",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: diff. 28/28 · 2013, 2018: bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010: diff. 28/28 · 2013, 2018: bene",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene, in 1/10 file non aperti"
+ },
+ {
+  "type": "MATERIAL",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 51,
+   "2013": 51,
+   "2018": 54
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "bene",
+  "acad-acadsharp-dwg": "bene",
+  "write-acadsharp-dxf": "2010, 2013: diff. 51/51 · 2018: diff. 54/54",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "bene",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene"
+ },
+ {
+  "type": "MLEADERSTYLE",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 17,
+   "2013": 17,
+   "2018": 18
+  },
+  "read-acadsharp": "2010: diff. 17/17 · 2013, 2018: bene",
+  "read-libredwg": "2010: diff. 17/17 · 2013, 2018: bene",
+  "write-acadsharp-dwg": "2010, 2013: diff. 17/17 · 2018: diff. 18/18",
+  "acad-acadsharp-dwg": "2010, 2013: diff. 15/15 · 2018: diff. 16/16",
+  "write-acadsharp-dxf": "2010, 2013: diff. 17/17 · 2018: diff. 18/18",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010: diff. 16/17, persi 1/17 · 2013: persi 1/17 · 2018: persi 1/18",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene"
+ },
+ {
+  "type": "MLINE",
+  "category": "Entità",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "bene",
+  "acad-acadsharp-dwg": "bene",
+  "write-acadsharp-dxf": "2010: diff. 1/1 · 2013, 2018: bene",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: diff. 1/1 · 2013, 2018: bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010: diff. 1/1 · 2013, 2018: bene",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene"
+ },
+ {
+  "type": "MLINESTYLE",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 17,
+   "2013": 17,
+   "2018": 18
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "2010, 2013: diff. 17/17 · 2018: bene",
+  "acad-acadsharp-dwg": "2010, 2013: diff. 15/15 · 2018: bene",
+  "write-acadsharp-dxf": "2010, 2013: diff. 17/17 · 2018: bene",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010, 2013: diff. 16/17, persi 1/17 · 2018: diff. 17/18, persi 1/18",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 15/15"
+ },
+ {
+  "type": "MTEXT",
+  "category": "Entità",
+  "tecnigrafo": "gestito",
+  "objects": {
+   "2010": 46,
+   "2013": 46,
+   "2018": 45
+  },
+  "read-acadsharp": "2010, 2013: diff. 2/44 · 2018: bene",
+  "read-libredwg": "2010, 2013: diff. 3/44 · 2018: diff. 45/45",
+  "write-acadsharp-dwg": "2010, 2013: bene · 2018: diff. 45/45",
+  "acad-acadsharp-dwg": "2010, 2013: persi 1/44 · 2018: diff. 1/45, persi 1/45",
+  "write-acadsharp-dxf": "2010, 2013: diff. 2/44 · 2018: diff. 45/45",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "2010: persi 1/44 · 2013, 2018: bene",
+  "write-libredwg-dxf": "2010, 2013: diff. 39/44, persi 2/44 · 2018: diff. 45/45",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 16/45"
+ },
+ {
+  "type": "MULTILEADER",
+  "category": "Entità",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "2010: diff. 1/1 · 2013, 2018: bene",
+  "read-libredwg": "diff. 1/1",
+  "write-acadsharp-dwg": "diff. 1/1",
+  "acad-acadsharp-dwg": "diff. 1/1",
+  "write-acadsharp-dxf": "diff. 1/1",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "diff. 1/1",
+  "write-libredwg-dxf": "perso",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 1/1"
+ },
+ {
+  "type": "POINT",
+  "category": "Entità",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 85,
+   "2013": 85,
+   "2018": 85
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "bene",
+  "acad-acadsharp-dwg": "persi 3/85",
+  "write-acadsharp-dxf": "2010: diff. 85/85 · 2013, 2018: bene",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: diff. 85/85 · 2013, 2018: bene",
+  "acad-libredwg-dwg": "2010: persi 4/85 · 2013, 2018: bene",
+  "write-libredwg-dxf": "2010: diff. 85/85 · 2013, 2018: diff. 84/85",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene"
+ },
+ {
+  "type": "RAY",
+  "category": "Entità",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "bene",
+  "acad-acadsharp-dwg": "bene",
+  "write-acadsharp-dxf": "2010: diff. 1/1 · 2013, 2018: bene",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: diff. 1/1 · 2013, 2018: bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010: diff. 1/1 · 2013, 2018: bene",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene"
+ },
+ {
+  "type": "REGION",
+  "category": "Entità",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 3,
+   "2013": 3,
+   "2018": 3
+  },
+  "read-acadsharp": "2010: diff. 3/3 · 2013, 2018: bene",
+  "read-libredwg": "diff. 3/3",
+  "write-acadsharp-dwg": "2010: bene · 2013, 2018: diff. 3/3",
+  "acad-acadsharp-dwg": "bene",
+  "write-acadsharp-dxf": "diff. 3/3",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "perso",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: in 1/1 file non aperti"
+ },
+ {
+  "type": "SCALE",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 289,
+   "2013": 289,
+   "2018": 306
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "bene",
+  "acad-acadsharp-dwg": "bene",
+  "write-acadsharp-dxf": "bene",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010, 2013: persi 17/289 · 2018: persi 17/306",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene"
+ },
+ {
+  "type": "SEQEND",
+  "category": "Entità",
+  "tecnigrafo": "gestito",
+  "objects": {
+   "2010": 5,
+   "2013": 5,
+   "2018": 5
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "bene",
+  "acad-acadsharp-dwg": "bene, in 1/2 file non aperti",
+  "write-acadsharp-dxf": "perso",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: diff. 5/5 · 2013, 2018: bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010, 2018: perso · 2013: persi 4/5",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene, in 1/2 file non aperti"
+ },
+ {
+  "type": "SOLID",
+  "category": "Entità",
+  "tecnigrafo": "gestito",
+  "objects": {
+   "2010": 53,
+   "2013": 53,
+   "2018": 53
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "diff. 1/53",
+  "acad-acadsharp-dwg": "persi 1/53",
+  "write-acadsharp-dxf": "2010: diff. 53/53 · 2013, 2018: diff. 1/53",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: diff. 53/53 · 2013, 2018: bene",
+  "acad-libredwg-dwg": "2010: persi 2/53 · 2013, 2018: bene",
+  "write-libredwg-dxf": "2010: diff. 53/53 · 2013, 2018: diff. 43/53",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 1/53"
+ },
+ {
+  "type": "SORTENTSTABLE",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "bene",
+  "acad-acadsharp-dwg": "bene",
+  "write-acadsharp-dxf": "bene",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "perso",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene"
+ },
+ {
+  "type": "STYLE",
+  "category": "Tabelle",
+  "tecnigrafo": "gestito",
+  "objects": {
+   "2010": 43,
+   "2013": 43,
+   "2018": 45
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "bene",
+  "acad-acadsharp-dwg": "bene",
+  "write-acadsharp-dxf": "bene",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010, 2013: diff. 7/43 · 2018: diff. 7/45",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 6/38"
+ },
+ {
+  "type": "TABLE",
+  "category": "Tabelle",
+  "tecnigrafo": "struttura",
+  "objects": {
+   "2010": 153,
+   "2013": 153,
+   "2018": 162
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "2010, 2013: diff. 3/153 · 2018: diff. 3/162",
+  "acad-acadsharp-dwg": "2010, 2013: diff. 2/135 · 2018: diff. 2/144",
+  "write-acadsharp-dxf": "2010, 2013: diff. 3/153 · 2018: diff. 3/162",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010, 2013: diff. 1/153 · 2018: diff. 1/162",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010, 2013: diff. 19/153 · 2018: diff. 20/162",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 19/135"
+ },
+ {
+  "type": "TABLECONTENT",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "non nel DWG",
+  "read-libredwg": "non nel DWG",
+  "write-acadsharp-dwg": "—",
+  "acad-acadsharp-dwg": "perso",
+  "write-acadsharp-dxf": "—",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "—",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "—",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: non nella fonte"
+ },
+ {
+  "type": "TABLEGEOMETRY",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "non nel DWG",
+  "read-libredwg": "non nel DWG",
+  "write-acadsharp-dwg": "perso",
+  "acad-acadsharp-dwg": "perso",
+  "write-acadsharp-dxf": "non nella fonte",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "non nella fonte",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: non nella fonte"
+ },
+ {
+  "type": "TABLESTYLE",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 17,
+   "2013": 17,
+   "2018": 18
+  },
+  "read-acadsharp": "2010, 2013: diff. 17/17 · 2018: diff. 18/18",
+  "read-libredwg": "2010, 2013: diff. 17/17 · 2018: diff. 18/18",
+  "write-acadsharp-dwg": "2010, 2013: diff. 17/17 · 2018: diff. 18/18",
+  "acad-acadsharp-dwg": "2010, 2013: diff. 15/15 · 2018: diff. 16/16",
+  "write-acadsharp-dxf": "2010, 2013: diff. 17/17 · 2018: diff. 18/18",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010, 2013: diff. 16/17, persi 1/17 · 2018: diff. 17/18, persi 1/18",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 15/15"
+ },
+ {
+  "type": "TEXT",
+  "category": "Entità",
+  "tecnigrafo": "gestito",
+  "objects": {
+   "2010": 35,
+   "2013": 35,
+   "2018": 36
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "bene",
+  "acad-acadsharp-dwg": "2010, 2013: bene, in 1/9 file non aperti · 2018: bene, in 1/10 file non aperti",
+  "write-acadsharp-dxf": "2010: diff. 34/35 · 2013, 2018: bene",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: diff. 34/35 · 2013, 2018: bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010: diff. 34/35 · 2013: diff. 1/35, persi 2/35 · 2018: diff. 1/36, persi 2/36",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene, in 1/10 file non aperti"
+ },
+ {
+  "type": "UCS",
+  "category": "Tabelle",
+  "tecnigrafo": "struttura",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "bene",
+  "acad-acadsharp-dwg": "bene",
+  "write-acadsharp-dxf": "bene",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "bene",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene"
+ },
+ {
+  "type": "VIEWPORT",
+  "category": "Entità",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 8,
+   "2013": 8,
+   "2018": 8
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "diff. 8/8",
+  "write-acadsharp-dwg": "diff. 8/8",
+  "acad-acadsharp-dwg": "diff. 8/8",
+  "write-acadsharp-dxf": "diff. 8/8",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: diff. 2/8 · 2013, 2018: bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "diff. 8/8",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 8/8"
+ },
+ {
+  "type": "VISUALSTYLE",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 408,
+   "2013": 408,
+   "2018": 432
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "2010, 2013: diff. 408/408 · 2018: diff. 432/432",
+  "write-acadsharp-dwg": "2010: diff. 374/408 · 2013: diff. 408/408 · 2018: diff. 432/432",
+  "acad-acadsharp-dwg": "2010: diff. 330/360 · 2013: diff. 360/360 · 2018: diff. 384/384",
+  "write-acadsharp-dxf": "2010, 2013: diff. 408/408 · 2018: diff. 432/432",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010, 2013: diff. 408/408 · 2018: diff. 432/432",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 360/360"
+ },
+ {
+  "type": "VPORT",
+  "category": "Tabelle",
+  "tecnigrafo": "gestito",
+  "objects": {
+   "2010": 17,
+   "2013": 17,
+   "2018": 18
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "2010, 2013: diff. 17/17 · 2018: diff. 18/18",
+  "write-acadsharp-dwg": "2010, 2013: diff. 17/17 · 2018: diff. 18/18",
+  "acad-acadsharp-dwg": "2010, 2013: diff. 1/15 · 2018: diff. 1/16",
+  "write-acadsharp-dxf": "2010, 2013: diff. 17/17 · 2018: diff. 18/18",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "bene",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 15/15"
+ },
+ {
+  "type": "WIPEOUT",
+  "category": "Entità",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "diff. 1/1",
+  "write-acadsharp-dwg": "diff. 1/1",
+  "acad-acadsharp-dwg": "bene",
+  "write-acadsharp-dxf": "diff. 1/1",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: diff. 1/1 · 2013, 2018: bene",
+  "acad-libredwg-dwg": "2010: diff. 1/1 · 2013, 2018: bene",
+  "write-libredwg-dxf": "perso",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 1/1"
+ },
+ {
+  "type": "WIPEOUTVARIABLES",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 1,
+   "2013": 1,
+   "2018": 1
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "bene",
+  "acad-acadsharp-dwg": "bene",
+  "write-acadsharp-dxf": "bene",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "perso",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene"
+ },
+ {
+  "type": "XLINE",
+  "category": "Entità",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 2,
+   "2013": 2,
+   "2018": 2
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "bene",
+  "acad-acadsharp-dwg": "bene",
+  "write-acadsharp-dxf": "2010: diff. 2/2 · 2013, 2018: bene",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: diff. 2/2 · 2013, 2018: bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010: diff. 2/2 · 2013, 2018: bene",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: bene"
+ },
+ {
+  "type": "XRECORD",
+  "category": "Oggetti",
+  "tecnigrafo": "conserva",
+  "objects": {
+   "2010": 904,
+   "2013": 478,
+   "2018": 370
+  },
+  "read-acadsharp": "bene",
+  "read-libredwg": "bene",
+  "write-acadsharp-dwg": "2010: diff. 1/909, persi 34/909 · 2013: diff. 1/464, persi 34/464 · 2018: diff. 1/353",
+  "acad-acadsharp-dwg": "2010, 2013: persi 18/318 · 2018: persi 19/338",
+  "write-acadsharp-dxf": "bene",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "bene",
+  "acad-libredwg-dwg": "bene",
+  "write-libredwg-dxf": "2010, 2013: diff. 1/26, persi 1/26 · 2018: diff. 1/27, persi 1/27",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: diff. 1/294"
+ },
+ {
+  "type": "HEADER",
+  "category": "Intestazione",
+  "tecnigrafo": "gestito in parte",
+  "objects": {
+   "2010": 0,
+   "2013": 0,
+   "2018": 0
+  },
+  "read-acadsharp": "2010: 212 diverse, 323 assenti su 4284 · 2013: 210 diverse, 340 assenti su 4301 · 2018: 228 diverse, 360 assenti su 4554",
+  "read-libredwg": "2010: 152 diverse, 34 assenti su 4284 · 2013: 144 diverse, 34 assenti su 4301 · 2018: 164 diverse, 36 assenti su 4554",
+  "write-acadsharp-dwg": "2010: 153 diverse, 51 assenti su 4284 · 2013: 153 diverse, 51 assenti su 4301 · 2018: 162 diverse, 54 assenti su 4554",
+  "acad-acadsharp-dwg": "2010, 2013: 180 diverse su 3795, in 1/17 file non aperti · 2018: 192 diverse su 4048, in 1/18 file non aperti",
+  "write-acadsharp-dxf": "2010: 221 diverse, 68 assenti su 4284 · 2013: 221 diverse, 68 assenti su 4301 · 2018: 234 diverse, 72 assenti su 4554",
+  "acad-acadsharp-dxf": "nessun file si apre",
+  "write-libredwg-dwg": "2010: bene (4284) · 2013: bene (4301) · 2018: 18 diverse su 4554",
+  "acad-libredwg-dwg": "2010: 54 diverse su 4048, in 1/17 file non aperti · 2013: 62 diverse su 4048, in 1/17 file non aperti · 2018: 67 diverse su 4301, in 1/18 file non aperti",
+  "write-libredwg-dxf": "2010: 102 diverse, 17 assenti su 4284 · 2013: 94 diverse, 17 assenti su 4301 · 2018: 112 diverse, 18 assenti su 4554",
+  "acad-libredwg-dxf": "2010, 2013: nessun file si apre · 2018: 131 diverse su 3795, AUDIT 60, in 3/18 file non aperti"
+ }
+]

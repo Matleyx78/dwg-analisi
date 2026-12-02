@@ -1,0 +1,2619 @@
+[
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-acis",
+  "version": "2010",
+  "new": 0,
+  "base": 2,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-acis",
+  "version": "2013",
+  "new": 0,
+  "base": 2,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-acis",
+  "version": "2018",
+  "new": 0,
+  "base": 2,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-blocchi",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-blocchi",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-blocchi",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-entita-base",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-entita-base",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-entita-base",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-grande",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-grande",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-grande",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-layout",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-layout",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-layout",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-non-gestiti",
+  "version": "2010",
+  "new": 0,
+  "base": 1,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-non-gestiti",
+  "version": "2013",
+  "new": 0,
+  "base": 1,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-non-gestiti",
+  "version": "2018",
+  "new": 0,
+  "base": 1,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-quote",
+  "version": "2010",
+  "new": 28,
+  "base": 3,
+  "by": {
+   "DIMENSION 330 → DIMASSOC": 12,
+   "LINE 330 → DIMASSOC": 8,
+   "CIRCLE 330 → DIMASSOC": 4,
+   "ARC 330 → DIMASSOC": 3,
+   "ARC_DIMENSION 330 → DIMASSOC": 1
+  },
+  "examples": [
+   [
+    "10F",
+    "DIMENSION",
+    330,
+    "124",
+    "DIMASSOC"
+   ],
+   [
+    "125",
+    "ARC_DIMENSION",
+    330,
+    "140",
+    "DIMASSOC"
+   ],
+   [
+    "157",
+    "DIMENSION",
+    330,
+    "170",
+    "DIMASSOC"
+   ],
+   [
+    "171",
+    "DIMENSION",
+    330,
+    "18A",
+    "DIMASSOC"
+   ],
+   [
+    "18B",
+    "DIMENSION",
+    330,
+    "1A2",
+    "DIMASSOC"
+   ],
+   [
+    "1BE",
+    "DIMENSION",
+    330,
+    "1CD",
+    "DIMASSOC"
+   ],
+   [
+    "1CE",
+    "DIMENSION",
+    330,
+    "1DD",
+    "DIMASSOC"
+   ],
+   [
+    "28A",
+    "DIMENSION",
+    330,
+    "29D",
+    "DIMASSOC"
+   ],
+   [
+    "90",
+    "LINE",
+    330,
+    "1CD",
+    "DIMASSOC"
+   ],
+   [
+    "90",
+    "LINE",
+    330,
+    "B3",
+    "DIMASSOC"
+   ]
+  ]
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-quote",
+  "version": "2013",
+  "new": 28,
+  "base": 3,
+  "by": {
+   "DIMENSION 330 → DIMASSOC": 12,
+   "LINE 330 → DIMASSOC": 8,
+   "CIRCLE 330 → DIMASSOC": 4,
+   "ARC 330 → DIMASSOC": 3,
+   "ARC_DIMENSION 330 → DIMASSOC": 1
+  },
+  "examples": [
+   [
+    "10F",
+    "DIMENSION",
+    330,
+    "124",
+    "DIMASSOC"
+   ],
+   [
+    "125",
+    "ARC_DIMENSION",
+    330,
+    "140",
+    "DIMASSOC"
+   ],
+   [
+    "157",
+    "DIMENSION",
+    330,
+    "170",
+    "DIMASSOC"
+   ],
+   [
+    "171",
+    "DIMENSION",
+    330,
+    "18A",
+    "DIMASSOC"
+   ],
+   [
+    "18B",
+    "DIMENSION",
+    330,
+    "1A2",
+    "DIMASSOC"
+   ],
+   [
+    "1BE",
+    "DIMENSION",
+    330,
+    "1CD",
+    "DIMASSOC"
+   ],
+   [
+    "1CE",
+    "DIMENSION",
+    330,
+    "1DD",
+    "DIMASSOC"
+   ],
+   [
+    "28A",
+    "DIMENSION",
+    330,
+    "29D",
+    "DIMASSOC"
+   ],
+   [
+    "90",
+    "LINE",
+    330,
+    "1CD",
+    "DIMASSOC"
+   ],
+   [
+    "90",
+    "LINE",
+    330,
+    "B3",
+    "DIMASSOC"
+   ]
+  ]
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-quote",
+  "version": "2018",
+  "new": 28,
+  "base": 3,
+  "by": {
+   "DIMENSION 330 → DIMASSOC": 12,
+   "LINE 330 → DIMASSOC": 8,
+   "CIRCLE 330 → DIMASSOC": 4,
+   "ARC 330 → DIMASSOC": 3,
+   "ARC_DIMENSION 330 → DIMASSOC": 1
+  },
+  "examples": [
+   [
+    "10F",
+    "DIMENSION",
+    330,
+    "124",
+    "DIMASSOC"
+   ],
+   [
+    "125",
+    "ARC_DIMENSION",
+    330,
+    "140",
+    "DIMASSOC"
+   ],
+   [
+    "157",
+    "DIMENSION",
+    330,
+    "170",
+    "DIMASSOC"
+   ],
+   [
+    "171",
+    "DIMENSION",
+    330,
+    "18A",
+    "DIMASSOC"
+   ],
+   [
+    "18B",
+    "DIMENSION",
+    330,
+    "1A2",
+    "DIMASSOC"
+   ],
+   [
+    "1BE",
+    "DIMENSION",
+    330,
+    "1CD",
+    "DIMASSOC"
+   ],
+   [
+    "1CE",
+    "DIMENSION",
+    330,
+    "1DD",
+    "DIMASSOC"
+   ],
+   [
+    "28A",
+    "DIMENSION",
+    330,
+    "29D",
+    "DIMASSOC"
+   ],
+   [
+    "90",
+    "LINE",
+    330,
+    "1CD",
+    "DIMASSOC"
+   ],
+   [
+    "90",
+    "LINE",
+    330,
+    "B3",
+    "DIMASSOC"
+   ]
+  ]
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-quote-z",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-quote-z",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-quote-z",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-retini",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-retini",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-retini",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-simbolo",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-simbolo",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-simbolo",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-simbolo-contatto",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-simbolo-contatto",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-simbolo-contatto",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-solid",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-solid",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-solid",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-specchiati",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-specchiati",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-specchiati",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-testi",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-testi",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-testi",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-versioni-rifiutate",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-vuoto",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-vuoto",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-vuoto",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-xref",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-xref",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-xref",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-xref-parte",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-xref-parte",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-xref-parte",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-acis",
+  "version": "2010",
+  "new": 0,
+  "base": 2,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-acis",
+  "version": "2013",
+  "new": 0,
+  "base": 2,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-acis",
+  "version": "2018",
+  "new": 0,
+  "base": 2,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-blocchi",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-blocchi",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-blocchi",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-entita-base",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-entita-base",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-entita-base",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-grande",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-grande",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-grande",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-layout",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-layout",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-layout",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-non-gestiti",
+  "version": "2010",
+  "new": 0,
+  "base": 1,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-non-gestiti",
+  "version": "2013",
+  "new": 0,
+  "base": 1,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-non-gestiti",
+  "version": "2018",
+  "new": 0,
+  "base": 1,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-quote",
+  "version": "2010",
+  "new": 28,
+  "base": 3,
+  "by": {
+   "DIMENSION 330 → DIMASSOC": 12,
+   "LINE 330 → DIMASSOC": 8,
+   "CIRCLE 330 → DIMASSOC": 4,
+   "ARC 330 → DIMASSOC": 3,
+   "ARC_DIMENSION 330 → DIMASSOC": 1
+  },
+  "examples": [
+   [
+    "10F",
+    "DIMENSION",
+    330,
+    "124",
+    "DIMASSOC"
+   ],
+   [
+    "125",
+    "ARC_DIMENSION",
+    330,
+    "140",
+    "DIMASSOC"
+   ],
+   [
+    "157",
+    "DIMENSION",
+    330,
+    "170",
+    "DIMASSOC"
+   ],
+   [
+    "171",
+    "DIMENSION",
+    330,
+    "18A",
+    "DIMASSOC"
+   ],
+   [
+    "18B",
+    "DIMENSION",
+    330,
+    "1A2",
+    "DIMASSOC"
+   ],
+   [
+    "1BE",
+    "DIMENSION",
+    330,
+    "1CD",
+    "DIMASSOC"
+   ],
+   [
+    "1CE",
+    "DIMENSION",
+    330,
+    "1DD",
+    "DIMASSOC"
+   ],
+   [
+    "28A",
+    "DIMENSION",
+    330,
+    "29D",
+    "DIMASSOC"
+   ],
+   [
+    "90",
+    "LINE",
+    330,
+    "1CD",
+    "DIMASSOC"
+   ],
+   [
+    "90",
+    "LINE",
+    330,
+    "B3",
+    "DIMASSOC"
+   ]
+  ]
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-quote",
+  "version": "2013",
+  "new": 28,
+  "base": 3,
+  "by": {
+   "DIMENSION 330 → DIMASSOC": 12,
+   "LINE 330 → DIMASSOC": 8,
+   "CIRCLE 330 → DIMASSOC": 4,
+   "ARC 330 → DIMASSOC": 3,
+   "ARC_DIMENSION 330 → DIMASSOC": 1
+  },
+  "examples": [
+   [
+    "10F",
+    "DIMENSION",
+    330,
+    "124",
+    "DIMASSOC"
+   ],
+   [
+    "125",
+    "ARC_DIMENSION",
+    330,
+    "140",
+    "DIMASSOC"
+   ],
+   [
+    "157",
+    "DIMENSION",
+    330,
+    "170",
+    "DIMASSOC"
+   ],
+   [
+    "171",
+    "DIMENSION",
+    330,
+    "18A",
+    "DIMASSOC"
+   ],
+   [
+    "18B",
+    "DIMENSION",
+    330,
+    "1A2",
+    "DIMASSOC"
+   ],
+   [
+    "1BE",
+    "DIMENSION",
+    330,
+    "1CD",
+    "DIMASSOC"
+   ],
+   [
+    "1CE",
+    "DIMENSION",
+    330,
+    "1DD",
+    "DIMASSOC"
+   ],
+   [
+    "28A",
+    "DIMENSION",
+    330,
+    "29D",
+    "DIMASSOC"
+   ],
+   [
+    "90",
+    "LINE",
+    330,
+    "1CD",
+    "DIMASSOC"
+   ],
+   [
+    "90",
+    "LINE",
+    330,
+    "B3",
+    "DIMASSOC"
+   ]
+  ]
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-quote",
+  "version": "2018",
+  "new": 28,
+  "base": 3,
+  "by": {
+   "DIMENSION 330 → DIMASSOC": 12,
+   "LINE 330 → DIMASSOC": 8,
+   "CIRCLE 330 → DIMASSOC": 4,
+   "ARC 330 → DIMASSOC": 3,
+   "ARC_DIMENSION 330 → DIMASSOC": 1
+  },
+  "examples": [
+   [
+    "10F",
+    "DIMENSION",
+    330,
+    "124",
+    "DIMASSOC"
+   ],
+   [
+    "125",
+    "ARC_DIMENSION",
+    330,
+    "140",
+    "DIMASSOC"
+   ],
+   [
+    "157",
+    "DIMENSION",
+    330,
+    "170",
+    "DIMASSOC"
+   ],
+   [
+    "171",
+    "DIMENSION",
+    330,
+    "18A",
+    "DIMASSOC"
+   ],
+   [
+    "18B",
+    "DIMENSION",
+    330,
+    "1A2",
+    "DIMASSOC"
+   ],
+   [
+    "1BE",
+    "DIMENSION",
+    330,
+    "1CD",
+    "DIMASSOC"
+   ],
+   [
+    "1CE",
+    "DIMENSION",
+    330,
+    "1DD",
+    "DIMASSOC"
+   ],
+   [
+    "28A",
+    "DIMENSION",
+    330,
+    "29D",
+    "DIMASSOC"
+   ],
+   [
+    "90",
+    "LINE",
+    330,
+    "1CD",
+    "DIMASSOC"
+   ],
+   [
+    "90",
+    "LINE",
+    330,
+    "B3",
+    "DIMASSOC"
+   ]
+  ]
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-quote-z",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-quote-z",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-quote-z",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-retini",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-retini",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-retini",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-simbolo",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-simbolo",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-simbolo",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-simbolo-contatto",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-simbolo-contatto",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-simbolo-contatto",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-solid",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-solid",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-solid",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-specchiati",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-specchiati",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-specchiati",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-testi",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-testi",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-testi",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-versioni-rifiutate",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-vuoto",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-vuoto",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-vuoto",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-xref",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-xref",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-xref",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-xref-parte",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-xref-parte",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-xref-parte",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-acis",
+  "version": "2010",
+  "new": 0,
+  "base": 2,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-acis",
+  "version": "2013",
+  "new": 0,
+  "base": 2,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-acis",
+  "version": "2018",
+  "new": 0,
+  "base": 2,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-blocchi",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-blocchi",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-blocchi",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-entita-base",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-entita-base",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-entita-base",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-grande",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-grande",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-grande",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-layout",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-layout",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-layout",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-non-gestiti",
+  "version": "2010",
+  "new": 0,
+  "base": 1,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-non-gestiti",
+  "version": "2013",
+  "new": 0,
+  "base": 1,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-non-gestiti",
+  "version": "2018",
+  "new": 0,
+  "base": 1,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-quote",
+  "version": "2010",
+  "new": 0,
+  "base": 3,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-quote",
+  "version": "2013",
+  "new": 0,
+  "base": 3,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-quote",
+  "version": "2018",
+  "new": 0,
+  "base": 3,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-quote-z",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-quote-z",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-quote-z",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-retini",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-retini",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-retini",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-simbolo",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-simbolo",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-simbolo",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-simbolo-contatto",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-simbolo-contatto",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-simbolo-contatto",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-solid",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-solid",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-solid",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-specchiati",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-specchiati",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-specchiati",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-testi",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-testi",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-testi",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-versioni-rifiutate",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-vuoto",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-vuoto",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-vuoto",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-xref",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-xref",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-xref",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-xref-parte",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-xref-parte",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-xref-parte",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-acis",
+  "version": "2010",
+  "new": 0,
+  "base": 2,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-acis",
+  "version": "2013",
+  "new": 0,
+  "base": 2,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-acis",
+  "version": "2018",
+  "new": 0,
+  "base": 2,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-blocchi",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-blocchi",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-blocchi",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-entita-base",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-entita-base",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-entita-base",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-grande",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-grande",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-grande",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-layout",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-layout",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-layout",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-non-gestiti",
+  "version": "2010",
+  "new": 3,
+  "base": 1,
+  "by": {
+   "DICTIONARY 360 → FIELD": 2,
+   "XRECORD 360 → ?": 1
+  },
+  "examples": [
+   [
+    "A4",
+    "DICTIONARY",
+    360,
+    "A5",
+    "FIELD"
+   ],
+   [
+    "AA",
+    "DICTIONARY",
+    360,
+    "AB",
+    "FIELD"
+   ],
+   [
+    "F1",
+    "XRECORD",
+    360,
+    "EE",
+    "?"
+   ]
+  ]
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-non-gestiti",
+  "version": "2013",
+  "new": 3,
+  "base": 1,
+  "by": {
+   "DICTIONARY 360 → FIELD": 2,
+   "XRECORD 360 → ?": 1
+  },
+  "examples": [
+   [
+    "18C",
+    "XRECORD",
+    360,
+    "189",
+    "?"
+   ],
+   [
+    "A4",
+    "DICTIONARY",
+    360,
+    "A5",
+    "FIELD"
+   ],
+   [
+    "AA",
+    "DICTIONARY",
+    360,
+    "AB",
+    "FIELD"
+   ]
+  ]
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-non-gestiti",
+  "version": "2018",
+  "new": 3,
+  "base": 1,
+  "by": {
+   "DICTIONARY 360 → FIELD": 2,
+   "XRECORD 360 → ?": 1
+  },
+  "examples": [
+   [
+    "1BD",
+    "XRECORD",
+    360,
+    "1BA",
+    "?"
+   ],
+   [
+    "A4",
+    "DICTIONARY",
+    360,
+    "A5",
+    "FIELD"
+   ],
+   [
+    "AA",
+    "DICTIONARY",
+    360,
+    "AB",
+    "FIELD"
+   ]
+  ]
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-quote",
+  "version": "2010",
+  "new": 0,
+  "base": 3,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-quote",
+  "version": "2013",
+  "new": 0,
+  "base": 3,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-quote",
+  "version": "2018",
+  "new": 0,
+  "base": 3,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-quote-z",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-quote-z",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-quote-z",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-retini",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-retini",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-retini",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-simbolo",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-simbolo",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-simbolo",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-simbolo-contatto",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-simbolo-contatto",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-simbolo-contatto",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-solid",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-solid",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-solid",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-specchiati",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-specchiati",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-specchiati",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-testi",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-testi",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-testi",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-versioni-rifiutate",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-vuoto",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-vuoto",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-vuoto",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-xref",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-xref",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-xref",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-xref-parte",
+  "version": "2010",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-xref-parte",
+  "version": "2013",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ },
+ {
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-xref-parte",
+  "version": "2018",
+  "new": 0,
+  "base": 0,
+  "by": {},
+  "examples": []
+ }
+]
