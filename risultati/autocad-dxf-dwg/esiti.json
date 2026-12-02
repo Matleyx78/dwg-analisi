@@ -1,0 +1,1593 @@
+{
+    "passo":  "da-fare 1",
+    "issue":  "Matleyx78/tecnigrafo#1082",
+    "data":  "2026-12-02",
+    "postazione":  "lavoro",
+    "prodotto":  "AutoCAD LT 2026 (accoreconsole W.164.0.0)",
+    "lingua":  "en-US",
+    "dxf_test_file":  "ecc948b59378c1b028797ae9f843f83e1646b713",
+    "ricetta":  [
+                    "_.AUDIT",
+                    "_N",
+                    "_.SAVEAS",
+                    "_DXF",
+                    "_V",
+                    "_2018",
+                    "16",
+                    "\u003cdxf\u003e",
+                    "_.SAVEAS",
+                    "2018",
+                    "\u003cdwg di scarto\u003e"
+                ],
+    "tempo_massimo_minuti":  10,
+    "criteri":  {
+                    "aperto":  "codice d\u0027uscita 0, nessuna riga \u0027ErrorStatus=\u0027, domanda di AUDIT (\u0027Fix any errors detected?\u0027) raggiunta, console non fermata dal tempo massimo (10 minuti)",
+                    "non_aperto":  "riga \u0027ErrorStatus=(-?\\d+)\u0027 (con /i la console non apre il file e termina con quel codice), oppure console fermata dal tempo massimo",
+                    "recupero":  "una riga del log che corrisponde a \u0027(?i)recover|not valid|damaged|corrupt|needs? recovery|requires? recovery\u0027; null se il file non si apre: con /i la console non chiede e non fa il recupero, e _RECOVER in uno script perde lo script",
+                    "audit":  "riga \u0027Total errors found (\\d+) fixed (\\d+)\u0027 dopo \u0027_.AUDIT _N\u0027; audit_righe = le righe fra la domanda e il totale che non sono di avanzamento (^\\s*Auditing , ^\\s*Pass \\d+ +\\d+ +objects audited$, ^\\s*\\d+ +Blocks audited$, ^\\s*Erased \\d+ objects$); audit_completo = c\u0027è \u0027Auditing Blocks\u0027 prima del totale (se no AUDIT si è fermato prima delle entità e il totale conta solo quello che ha visto)",
+                    "dxf":  "se il file si apre ma la console non arriva al salvataggio (script fermato dopo AUDIT), secondo giro con il solo \u0027_.SAVEAS\u0027, senza AUDIT, scritto nelle note",
+                    "note":  "le altre righe del log che non sono quelle di ogni apertura (riferimenti esterni, font, domande inattese), il tempo massimo, l\u0027ultima riga di una console fermata",
+                    "superato":  "aperto, nessun recupero, zero errori di AUDIT"
+                },
+    "esiti":  [
+                  {
+                      "file":  "dxf-test-file:dwg/dwg-polilinee-2010.dwg",
+                      "scrittore":  "autocad",
+                      "fonte":  "originale",
+                      "variante":  "originale",
+                      "disegno":  "dwg-polilinee",
+                      "versione":  "2010",
+                      "sha256":  "f876dc18f640e947e6eba6a0ca25ea90cd9e17bfca8d80c93c7e803f7fb6f747",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/originali/dwg-polilinee-2010.dxf",
+                      "log":  "autocad-dxf-dwg/log/originali/dwg-polilinee-2010.txt",
+                      "secondi":  2.8,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-test-file:dwg/dwg-polilinee-2013.dwg",
+                      "scrittore":  "autocad",
+                      "fonte":  "originale",
+                      "variante":  "originale",
+                      "disegno":  "dwg-polilinee",
+                      "versione":  "2013",
+                      "sha256":  "68141730710bf98064d25e82c9ba4067263becd791ceff6ce69e4ee09c8f482d",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/originali/dwg-polilinee-2013.dxf",
+                      "log":  "autocad-dxf-dwg/log/originali/dwg-polilinee-2013.txt",
+                      "secondi":  1.5,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-test-file:dwg/dwg-polilinee-2018.dwg",
+                      "scrittore":  "autocad",
+                      "fonte":  "originale",
+                      "variante":  "originale",
+                      "disegno":  "dwg-polilinee",
+                      "versione":  "2018",
+                      "sha256":  "ae9ad899a3fea8082d16946770ce958a465800d3f279fee5c5d1d65b2b877b21",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/originali/dwg-polilinee-2018.dxf",
+                      "log":  "autocad-dxf-dwg/log/originali/dwg-polilinee-2018.txt",
+                      "secondi":  1.7,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-acis-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-acis",
+                      "versione":  "2010",
+                      "sha256":  "f93a824c04b5e1a0713a2301d4a30eba4d09fbb80e4bdf6c7cf89aa578bcf7a9",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-acis-2010.txt",
+                      "secondi":  2.8,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53",
+                                   "Modeling Operation Error:",
+                                   "Error Code Number is 58000"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-acis-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-acis",
+                      "versione":  "2013",
+                      "sha256":  "ada4e48a07a69a63b2667eeea981aadcfbaf7f05eb2e4ae894a6eec9ebe214b2",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-acis-2013.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-acis-2013.txt",
+                      "secondi":  2.1,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-acis-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-acis",
+                      "versione":  "2018",
+                      "sha256":  "30e5c9503ab2905629d63f9748db772b6915639132da187b90832891afa74f03",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-acis-2018.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-acis-2018.txt",
+                      "secondi":  2.4,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-entita-base-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-entita-base",
+                      "versione":  "2010",
+                      "sha256":  "76f5d010c24ecf33f849a6d0e7258fd961b81f3d82dfdce807d424c49073ba1e",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-entita-base-2010.txt",
+                      "secondi":  3.4,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-entita-base-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-entita-base",
+                      "versione":  "2013",
+                      "sha256":  "31d61022c6b03d38f9a0d189aa53d0e73e37105ee450653e297dce59660d2f35",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-entita-base-2013.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-entita-base-2013.txt",
+                      "secondi":  2,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-entita-base-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-entita-base",
+                      "versione":  "2018",
+                      "sha256":  "bfc656636b8d826b2bc3ceedc2db83b1d3e51abcf9bba912cd754bf832d94aac",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-entita-base-2018.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-entita-base-2018.txt",
+                      "secondi":  2.3,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-grande-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-grande",
+                      "versione":  "2010",
+                      "sha256":  "4556c3ddee6c5569787dba56be9b125f25f1652ccdb563c6b66fa815e46d1172",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-grande-2010.txt",
+                      "secondi":  2.8,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-grande-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-grande",
+                      "versione":  "2013",
+                      "sha256":  "b7141b140de350990d03136b87270d2444d31f220f8ae5182c704008636cb5fd",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-grande-2013.txt",
+                      "secondi":  4,
+                      "note":  [
+                                   "DXF 2018 scritto (14.3 MB), non nel repository"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-grande-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-grande",
+                      "versione":  "2018",
+                      "sha256":  "8523e175c5773b349f74a9f98fc5090d125e1e7fbb8e9fd82acfd0e4d9ed64c4",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-grande-2018.txt",
+                      "secondi":  4.1,
+                      "note":  [
+                                   "DXF 2018 scritto (14.3 MB), non nel repository"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-layout-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-layout",
+                      "versione":  "2010",
+                      "sha256":  "c09eb8b7ef0e1d5ebd48a5132ab0aca8589ec8757e4ec32bd4a4edab7a00686a",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-layout-2010.txt",
+                      "secondi":  2.6,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-layout-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-layout",
+                      "versione":  "2013",
+                      "sha256":  "c1ac3d8fb4d0fa245d7bdc8c3f77569d8158e3e7a6be7522e8429f5f41b71728",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-layout-2013.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-layout-2013.txt",
+                      "secondi":  1.6,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-layout-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-layout",
+                      "versione":  "2018",
+                      "sha256":  "e8373fab63dc7dcd032ca68163fbe5e44c0904e0b4d9ad461da113866fae140d",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-layout-2018.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-layout-2018.txt",
+                      "secondi":  2.1,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-non-gestiti-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-non-gestiti",
+                      "versione":  "2010",
+                      "sha256":  "2bb66009d9d9a9743561dc0fafef90a4e01bee80b3a353b2f0c7b0df190d3fd8",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-non-gestiti-2010.txt",
+                      "secondi":  3.3,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-non-gestiti-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-non-gestiti",
+                      "versione":  "2013",
+                      "sha256":  "2b1a3c60b595df7ed7a1b4e2271a450c7ec76312b742ca4ee2cbcf3b8c4b1d8f",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-non-gestiti-2013.txt",
+                      "secondi":  2.5,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-non-gestiti-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-non-gestiti",
+                      "versione":  "2018",
+                      "sha256":  "1ff35f7dd131f94e2e22aa1c875f8841e628b717c484ee50f4eb1e556f212967",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-non-gestiti-2018.txt",
+                      "secondi":  2.7,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-quote-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-quote",
+                      "versione":  "2010",
+                      "sha256":  "8e871fb70adcf45ee4c34983d30541d9a096115194b402ae352d98d42fa4ed9e",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-quote-2010.txt",
+                      "secondi":  2.4,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-quote-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-quote",
+                      "versione":  "2013",
+                      "sha256":  "5e48644ed6ab33c3d46bdee33188a69901ac90d1e3764301004f17634a6c0cdc",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-quote-2013.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-quote-2013.txt",
+                      "secondi":  2.1,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-quote-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-quote",
+                      "versione":  "2018",
+                      "sha256":  "ebad66146804618b10bfeedcdab2279f80358d43543f139cb4fb14422ae1321e",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-quote-2018.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-quote-2018.txt",
+                      "secondi":  2.1,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-quote-z-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-quote-z",
+                      "versione":  "2010",
+                      "sha256":  "a80a7dfba61e8c203b57a2081568ca608e078785419eaaf95642a647e830f254",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-quote-z-2010.txt",
+                      "secondi":  2.5,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-quote-z-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-quote-z",
+                      "versione":  "2013",
+                      "sha256":  "083b2f1aad10761062857bd2efea7f4abaf0bb0c3d1441d959efb8db8eafc08d",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-quote-z-2013.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-quote-z-2013.txt",
+                      "secondi":  1.7,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-quote-z-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-quote-z",
+                      "versione":  "2018",
+                      "sha256":  "758d98e176ffaea40bd64716869fd0fe58f26a38eea0431ea19914710d666420",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-quote-z-2018.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-quote-z-2018.txt",
+                      "secondi":  1.8,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-retini-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-retini",
+                      "versione":  "2010",
+                      "sha256":  "7ff703ed9712b44d3be7332de008a85520ca794802c2b4bc3900255ba0dc9050",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-retini-2010.txt",
+                      "secondi":  3,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-retini-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-retini",
+                      "versione":  "2013",
+                      "sha256":  "964f31ec4cf1fe6216b3fcbd3a39a4443fb94bff1a8ca9e0974cdc948e0bda29",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-retini-2013.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-retini-2013.txt",
+                      "secondi":  1.6,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-retini-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-retini",
+                      "versione":  "2018",
+                      "sha256":  "1e8e475e6a74d3affdac0243803fa1cefe608e315c3fea3132408d07c3477525",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-retini-2018.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-retini-2018.txt",
+                      "secondi":  1.9,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-simbolo-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-simbolo",
+                      "versione":  "2010",
+                      "sha256":  "f510f423ea75373f17c0bb8d1aa9a259efc09578e34dbf8dca306bb951df0778",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-simbolo-2010.txt",
+                      "secondi":  2.9,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-simbolo-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-simbolo",
+                      "versione":  "2013",
+                      "sha256":  "c0d1bd3b7a3b3ae15105f86ba1e6667bfc3dcece58922dafae206b98a054bc61",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-simbolo-2013.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-simbolo-2013.txt",
+                      "secondi":  1.5,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-simbolo-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-simbolo",
+                      "versione":  "2018",
+                      "sha256":  "f447fafa5c33d8ab78f10f862fef3fd991959417e7194e8ea67387addcb8e61d",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-simbolo-2018.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-simbolo-2018.txt",
+                      "secondi":  1.9,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-simbolo-contatto-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-simbolo-contatto",
+                      "versione":  "2010",
+                      "sha256":  "dd6bd7badec1aafdc4f871fb1c275bacf37e3c48d66698ce8bece0d9cd4b095e",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-simbolo-contatto-2010.txt",
+                      "secondi":  3,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-simbolo-contatto-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-simbolo-contatto",
+                      "versione":  "2013",
+                      "sha256":  "07eac223f9cc951f8de0df588f5d7c36a88e376c328da0bab4037824191e1e85",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-simbolo-contatto-2013.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-simbolo-contatto-2013.txt",
+                      "secondi":  1.5,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-simbolo-contatto-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-simbolo-contatto",
+                      "versione":  "2018",
+                      "sha256":  "4c678d46b5bd42f65b19d1b3297f9e4f9f48627dd9edb1d43e0ddd603165e25d",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-simbolo-contatto-2018.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-simbolo-contatto-2018.txt",
+                      "secondi":  1.7,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-solid-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-solid",
+                      "versione":  "2010",
+                      "sha256":  "fbc6fcc85f1ad2a8c1137385de7cb9dab903264d0ce182a3b187d98d7f7ce74d",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-solid-2010.txt",
+                      "secondi":  3,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-solid-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-solid",
+                      "versione":  "2013",
+                      "sha256":  "a9f29632dd27aae07938c477080a23b0862304f773d73fa5e0a99166a0148331",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-solid-2013.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-solid-2013.txt",
+                      "secondi":  1.4,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-solid-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-solid",
+                      "versione":  "2018",
+                      "sha256":  "82b5695fdb45758edced27ac1e4304116a2c45ef96754fd91245af6d36b88b82",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-solid-2018.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-solid-2018.txt",
+                      "secondi":  1.7,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-specchiati-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-specchiati",
+                      "versione":  "2010",
+                      "sha256":  "734d07b5ba5714b632524bfc9ea39b0a537c35db765146265e2a5c91bda7b152",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-specchiati-2010.txt",
+                      "secondi":  3,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-specchiati-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-specchiati",
+                      "versione":  "2013",
+                      "sha256":  "339e2f519b375a4755890ad410c188bb4b4bccc46ec39b07ad2ccc434d5c8d12",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-specchiati-2013.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-specchiati-2013.txt",
+                      "secondi":  1.5,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-specchiati-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-specchiati",
+                      "versione":  "2018",
+                      "sha256":  "9e33476bb8975c034733f3edef1a1c9360d2d8e547483562fc5b423e4d453adc",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-specchiati-2018.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-specchiati-2018.txt",
+                      "secondi":  1.8,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-testi-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-testi",
+                      "versione":  "2010",
+                      "sha256":  "33cfda51ce65cfd932f106a04205413bda082bd0ac656c6375f30e0674c91285",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-testi-2010.txt",
+                      "secondi":  2.6,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-testi-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-testi",
+                      "versione":  "2013",
+                      "sha256":  "09efd268bffe0db11ebac2cbba0d4d479a116e83bae68fc2e2f8d1967a313627",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-testi-2013.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-testi-2013.txt",
+                      "secondi":  2.2,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-testi-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-testi",
+                      "versione":  "2018",
+                      "sha256":  "77bb6f8083dac8c8b31074ea86aef05e080dee7740f22cf6a49c06aeaddc16bd",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-testi-2018.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-testi-2018.txt",
+                      "secondi":  2.1,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-vuoto-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-vuoto",
+                      "versione":  "2010",
+                      "sha256":  "7c48d4870be4734d05ecfb15932796c1cbe9118b71b6fe17c64f4ee318a20dbc",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-vuoto-2010.txt",
+                      "secondi":  2.8,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-vuoto-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-vuoto",
+                      "versione":  "2013",
+                      "sha256":  "e11cc26c0ad7270f37fd293f6081a553d4efa59fa51b242fecbeffc601b570bc",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-vuoto-2013.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-vuoto-2013.txt",
+                      "secondi":  1.6,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-vuoto-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-vuoto",
+                      "versione":  "2018",
+                      "sha256":  "7d5769ca84b1d5dfc7cdf9c13155044cea3115d8ae0e0452d0d127557815a640",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-vuoto-2018.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-vuoto-2018.txt",
+                      "secondi":  1.9,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-xref-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-xref",
+                      "versione":  "2010",
+                      "sha256":  "f5a07928133b12c53d9dd0e254dbd54c32911b5043355b8178dbbbec290a5cdc",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-xref-2010.txt",
+                      "secondi":  3,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-xref-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-xref",
+                      "versione":  "2013",
+                      "sha256":  "ab38c40124aff56df145c3d346b9a003af8643cd559cb9c271baedfd688bb6d4",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-xref-2013.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-xref-2013.txt",
+                      "secondi":  1.5,
+                      "note":  [
+                                   "Resolve Xref \"dwg-xref-parte-2018\": dwg-xref-parte-2018.dwg",
+                                   "\"dwg-xref-parte-2018\" loaded: \u003cbuild\u003e\\file_cad\\lavoro\\dxf-dwg\\in\\segnaposto\\dwg-xref-parte-2018.dwg",
+                                   "\"dwg-xref-parte-2018\" reference file may have changed since host drawing was last saved.",
+                                   "Resolve Xref \"dwg-xref-parte-2013\": dwg-xref-parte-2013.dwg",
+                                   "\"dwg-xref-parte-2013\" loaded: \u003cbuild\u003e\\file_cad\\lavoro\\dxf-dwg\\in\\segnaposto\\dwg-xref-parte-2013.dwg",
+                                   "\"dwg-xref-parte-2013\" reference file may have changed since host drawing was last saved."
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-xref-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-xref",
+                      "versione":  "2018",
+                      "sha256":  "97f031830cbf00e6c5f7f092b5d389a5de4faa87eed1e04e1cff98c72b5ee038",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-xref-2018.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-xref-2018.txt",
+                      "secondi":  1.8,
+                      "note":  [
+                                   "Resolve Xref \"dwg-xref-parte-2018\": dwg-xref-parte-2018.dwg",
+                                   "\"dwg-xref-parte-2018\" loaded: \u003cbuild\u003e\\file_cad\\lavoro\\dxf-dwg\\in\\segnaposto\\dwg-xref-parte-2018.dwg",
+                                   "\"dwg-xref-parte-2018\" reference file may have changed since host drawing was last saved.",
+                                   "Resolve Xref \"dwg-xref-parte-2013\": dwg-xref-parte-2013.dwg",
+                                   "\"dwg-xref-parte-2013\" loaded: \u003cbuild\u003e\\file_cad\\lavoro\\dxf-dwg\\in\\segnaposto\\dwg-xref-parte-2013.dwg",
+                                   "\"dwg-xref-parte-2013\" reference file may have changed since host drawing was last saved."
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-xref-parte-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-xref-parte",
+                      "versione":  "2010",
+                      "sha256":  "22c6ebe2db51360476586b5405c822727ca40c2805f9dfe4a0e952a5620a7bec",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-xref-parte-2010.txt",
+                      "secondi":  2.5,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-xref-parte-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-xref-parte",
+                      "versione":  "2013",
+                      "sha256":  "2621a9029c77a576f500f5e1747e4bdd27b5d6530b95476d347a220b1a6961eb",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-xref-parte-2013.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-xref-parte-2013.txt",
+                      "secondi":  1.5,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-xref-parte-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "segnaposto",
+                      "disegno":  "dwg-xref-parte",
+                      "versione":  "2018",
+                      "sha256":  "4ab592b105d3c61c301ce947195ed704139af703ff755432da919c8a76a198ad",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  18,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+                                          "AcDbTableStyle(65)                was not repaired.",
+                                          "AcDbTableStyle(65)                was not repaired."
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/segnaposto/dwg-xref-parte-2018.dxf",
+                      "log":  "autocad-dxf-dwg/log/segnaposto/dwg-xref-parte-2018.txt",
+                      "secondi":  1.8,
+                      "note":  [
+
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "aggiunte/scrittura/dwg/acadsharp/da-dwg/dwg-polilinee-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dwg",
+                      "variante":  "polilinee-riscritte",
+                      "disegno":  "dwg-polilinee",
+                      "versione":  "2010",
+                      "sha256":  "00f4d28f44950c58145cca318a1ec0f32076adbb20347d6353b94cb6ab574745",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/polilinee/acadsharp/da-dwg/dwg-polilinee-2010.dxf",
+                      "log":  "autocad-dxf-dwg/log/polilinee/acadsharp/da-dwg/dwg-polilinee-2010.txt",
+                      "secondi":  1.9,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "aggiunte/scrittura/dwg/acadsharp/da-dxf/dwg-polilinee-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "polilinee-riscritte",
+                      "disegno":  "dwg-polilinee",
+                      "versione":  "2010",
+                      "sha256":  "f7df328c0f0dedbfe427280d17602bc398d903799f4189a7559585f575cd0489",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/polilinee/acadsharp/da-dxf/dwg-polilinee-2010.txt",
+                      "secondi":  2.7,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "aggiunte/scrittura/dwg/libredwg/da-dwg/dwg-polilinee-2010.dwg",
+                      "scrittore":  "libredwg",
+                      "fonte":  "da-dwg",
+                      "variante":  "polilinee-riscritte",
+                      "disegno":  "dwg-polilinee",
+                      "versione":  "2010",
+                      "sha256":  "1a101d890e523113e6a343ba3cb3aabcef9e895543471b68ca3bdcf0902286df",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/polilinee/libredwg/da-dwg/dwg-polilinee-2010.dxf",
+                      "log":  "autocad-dxf-dwg/log/polilinee/libredwg/da-dwg/dwg-polilinee-2010.txt",
+                      "secondi":  1.6,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "aggiunte/scrittura/dwg/libredwg/da-dxf/dwg-polilinee-2010.dwg",
+                      "scrittore":  "libredwg",
+                      "fonte":  "da-dxf",
+                      "variante":  "polilinee-riscritte",
+                      "disegno":  "dwg-polilinee",
+                      "versione":  "2010",
+                      "sha256":  "b19d1bd5c469fd7fe78856a3ee92fc62fcbd526a8fc2f1c5a299e7f18ad7eff5",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/polilinee/libredwg/da-dxf/dwg-polilinee-2010.txt",
+                      "secondi":  3,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "aggiunte/scrittura/dwg/acadsharp/da-dwg/dwg-polilinee-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dwg",
+                      "variante":  "polilinee-riscritte",
+                      "disegno":  "dwg-polilinee",
+                      "versione":  "2013",
+                      "sha256":  "bda9d947d19985d162fc0e3b50e647b2c5f85c25459e004c57bfdad13a588037",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/polilinee/acadsharp/da-dwg/dwg-polilinee-2013.dxf",
+                      "log":  "autocad-dxf-dwg/log/polilinee/acadsharp/da-dwg/dwg-polilinee-2013.txt",
+                      "secondi":  1.5,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "aggiunte/scrittura/dwg/acadsharp/da-dxf/dwg-polilinee-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "polilinee-riscritte",
+                      "disegno":  "dwg-polilinee",
+                      "versione":  "2013",
+                      "sha256":  "c5b49af1111d63af500cf3e744ed5a27bc4df85d674c75050eb4791ed97c0eb2",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/polilinee/acadsharp/da-dxf/dwg-polilinee-2013.txt",
+                      "secondi":  2.5,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "aggiunte/scrittura/dwg/libredwg/da-dwg/dwg-polilinee-2013.dwg",
+                      "scrittore":  "libredwg",
+                      "fonte":  "da-dwg",
+                      "variante":  "polilinee-riscritte",
+                      "disegno":  "dwg-polilinee",
+                      "versione":  "2013",
+                      "sha256":  "81c75b52b28537d5a5545e95bad4f426657b5b382e4ec25b76563d5ec8bb357d",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/polilinee/libredwg/da-dwg/dwg-polilinee-2013.dxf",
+                      "log":  "autocad-dxf-dwg/log/polilinee/libredwg/da-dwg/dwg-polilinee-2013.txt",
+                      "secondi":  1.5,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "aggiunte/scrittura/dwg/libredwg/da-dxf/dwg-polilinee-2013.dwg",
+                      "scrittore":  "libredwg",
+                      "fonte":  "da-dxf",
+                      "variante":  "polilinee-riscritte",
+                      "disegno":  "dwg-polilinee",
+                      "versione":  "2013",
+                      "sha256":  "1266e552610b42bf3e466f4881ef619ce57ae5344d76b0866af6dab7a61f8ba0",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/polilinee/libredwg/da-dxf/dwg-polilinee-2013.txt",
+                      "secondi":  2.5,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "aggiunte/scrittura/dwg/acadsharp/da-dwg/dwg-polilinee-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dwg",
+                      "variante":  "polilinee-riscritte",
+                      "disegno":  "dwg-polilinee",
+                      "versione":  "2018",
+                      "sha256":  "8cfa1f4901c1ff298f6b4d3771205443457096571c46c68f58a7a9932be2c850",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/polilinee/acadsharp/da-dwg/dwg-polilinee-2018.dxf",
+                      "log":  "autocad-dxf-dwg/log/polilinee/acadsharp/da-dwg/dwg-polilinee-2018.txt",
+                      "secondi":  1.5,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "aggiunte/scrittura/dwg/acadsharp/da-dxf/dwg-polilinee-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "polilinee-riscritte",
+                      "disegno":  "dwg-polilinee",
+                      "versione":  "2018",
+                      "sha256":  "bf9ecf9346c281ec0d9a5361b4f927bf7aa82def7de22602e8649b423545d883",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/log/polilinee/acadsharp/da-dxf/dwg-polilinee-2018.txt",
+                      "secondi":  2.5,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "aggiunte/scrittura/dwg/libredwg/da-dwg/dwg-polilinee-2018.dwg",
+                      "scrittore":  "libredwg",
+                      "fonte":  "da-dwg",
+                      "variante":  "polilinee-riscritte",
+                      "disegno":  "dwg-polilinee",
+                      "versione":  "2018",
+                      "sha256":  "74af718edd7525d7a7897115664dcd70211fcfb58dd39c3af3d07a6d4496eda3",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/polilinee/libredwg/da-dwg/dwg-polilinee-2018.dxf",
+                      "log":  "autocad-dxf-dwg/log/polilinee/libredwg/da-dwg/dwg-polilinee-2018.txt",
+                      "secondi":  1.5,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "aggiunte/scrittura/dwg/libredwg/da-dxf/dwg-polilinee-2018.dwg",
+                      "scrittore":  "libredwg",
+                      "fonte":  "da-dxf",
+                      "variante":  "polilinee-riscritte",
+                      "disegno":  "dwg-polilinee",
+                      "versione":  "2018",
+                      "sha256":  "8ee57e88250001be0184f1b0b67a7ab1df473b8f9217bc99d3da267a550b39df",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  4,
+                      "audit_completo":  false,
+                      "audit_righe":  [
+                                          " UXAREA      0.00                 0.00                    1.00",
+                                          " UXDWG       0.00                 0.00                   4.121486E+011",
+                                          " UXLENI      0.00                 0.00                    1.00",
+                                          " UXLENO      0.00                 0.00                    1.00",
+                                          "Error found in auditing header variables"
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/dxf/polilinee/libredwg/da-dxf/dwg-polilinee-2018.dxf",
+                      "log":  "autocad-dxf-dwg/log/polilinee/libredwg/da-dxf/dwg-polilinee-2018.txt",
+                      "secondi":  3.4,
+                      "note":  [
+                                   "AUDIT interrotto dopo \u0027Auditing Tables\u0027: entità e blocchi non controllati, il totale conta solo quello che ha visto",
+                                   "script fermato dopo AUDIT (ultima riga: \u0027Erased 0 objects\u0027): DXF scritto con un secondo giro senza AUDIT"
+                               ],
+                      "superato":  false
+                  }
+              ]
+}
