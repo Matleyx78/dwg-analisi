@@ -54,11 +54,12 @@ else
     fetch_commit "$LIBREDWG_REPO" "$LIBREDWG_COMMIT" "$tools/src/libredwg"
     git -C "$tools/src/libredwg" submodule update -q --init --depth 1
     rm -rf "$tools/build-libredwg" "$tools/libredwg"
-    cmake -S "$tools/src/libredwg" -B "$tools/build-libredwg" \
+    # From the source directory: CMakeLists.txt takes the version from
+    # "git describe" in the current directory.
+    (cd "$tools/src/libredwg" && cmake -S . -B "$tools/build-libredwg" \
         -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=OFF \
-        -DENABLE_LTO=OFF -DDISABLE_WERROR=ON \
-        -DCMAKE_INSTALL_PREFIX="$tools/libredwg" > /dev/null
-    programs=(dwgread dwg2dxf dwgrewrite dxf2dwg)
+        -DENABLE_LTO=OFF -DDISABLE_WERROR=ON > /dev/null)
+    programs=(dwgread dwg2dxf dwgrewrite dxf2dwg dxfwrite)
     cmake --build "$tools/build-libredwg" -j "$(nproc)" \
         --target "${programs[@]}" > /dev/null
     mkdir -p "$tools/libredwg/bin"

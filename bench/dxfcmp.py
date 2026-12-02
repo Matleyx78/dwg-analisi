@@ -215,8 +215,9 @@ def compare_tags(ref, cand):
 def compare(ref: Dxf, cand: Dxf):
     """Compare a library DXF with the AutoCAD twin.
 
-    Returns a JSON-ready summary and the status of every reference handle."""
-    statuses = {}
+    Returns a JSON-ready summary and, for every reference handle, its status
+    and the set of (code, kind) of its issues."""
+    details = {}
     by_type = defaultdict(lambda: {
         "autocad": 0, "equal": 0, "close": 0, "superset": 0, "different": 0,
         "missing": 0, "type": 0, "codes": Counter(), "examples": []})
@@ -225,13 +226,15 @@ def compare(ref: Dxf, cand: Dxf):
         row["autocad"] += 1
         other = cand.objects.get(handle)
         if other is None:
-            status, issues = "missing", []
+            status, issues = "missing", [(0, "missing", otype, None)]
         elif other[0] != otype:
             status, issues = "type", [(0, "type", otype, other[0])]
         else:
             status, issues = compare_tags(tags, other[2])
-        statuses[handle] = status
+        details[handle] = (status, frozenset((c, k) for c, k, _, _ in issues))
         row[status] += 1
+        if status == "missing":
+            continue
         for code, kind, _, _ in issues:
             row["codes"][f"{code}:{kind}"] += 1
         if issues and len(row["examples"]) < MAX_EXAMPLES:
@@ -244,8 +247,7 @@ def compare(ref: Dxf, cand: Dxf):
                     if h not in ref.objects)
 
     header = {"equal": 0, "close": [], "superset": [], "different": [],
-              "missing": [],
-              "extra": sorted(set(cand.header) - set(ref.header))}
+              "missing": [], "extra": sorted(set(cand.header) - set(ref.header))}
     header_examples = {}
     for name, tags in ref.header.items():
         if name not in cand.header:
@@ -279,4 +281,66 @@ def compare(ref: Dxf, cand: Dxf):
         "no_handle": dict(cand.no_handle),
         "duplicates": cand.duplicates,
     }
-    return summary, statuses
+    return summary, details
+
+
+def attribute(ref: Dxf, cand: Dxf, main: dict, control: dict | None):
+    """Separate the issues that come from reading the DWG.
+
+    main: details of the library DXF written from the DWG; control: details
+    of the DXF the same library wrote from the AutoCAD twin (DXF -> DXF), or
+    None when the control failed. An issue (code, kind) of an object is
+    "from the DWG" when the control does not show it for the same object:
+    what both paths show belongs to the DXF writer (or the DXF reader), not to
+    the DWG reader.
+
+    Returns a JSON-ready summary and the verdict of every handle: 'ok' (no
+    issue from the DWG), 'dwg' (some) or 'missing' (only the DWG path lost
+    the object)."""
+    verdicts = {}
+    by_type = defaultdict(lambda: {"autocad": 0, "ok": 0, "dwg": 0,
+                                   "missing": 0, "codes": Counter(),
+                                   "examples": []})
+    for handle, (otype, _section, tags) in ref.objects.items():
+        row = by_type[otype]
+        row["autocad"] += 1
+        status, keys = main[handle]
+        cstatus, ckeys = (control or {}).get(handle, ("missing", frozenset()))
+        if control is None:
+            own = keys
+        elif status == "missing":
+            own = frozenset() if cstatus == "missing" else keys
+        else:
+            own = keys - ckeys
+        if not own:
+            verdict = "ok"
+        elif status == "missing":
+            verdict = "missing"
+        else:
+            verdict = "dwg"
+        verdicts[handle] = verdict
+        row[verdict] += 1
+        if verdict != "dwg":
+            continue
+        for code, kind in own:
+            row["codes"][f"{code}:{kind}"] += 1
+        if len(row["examples"]) < MAX_EXAMPLES:
+            other = cand.objects.get(handle)
+            if other is not None and other[0] == otype:
+                _, issues = compare_tags(tags, other[2])
+                issues = [list(x) for x in issues if (x[0], x[1]) in own]
+            else:
+                issues = [[c, k, None, None] for c, k in sorted(own)]
+            row["examples"].append({"handle": handle, "issues": issues[:12]})
+    totals = Counter()
+    for row in by_type.values():
+        for key in ("autocad", "ok", "dwg", "missing"):
+            totals[key] += row[key]
+    summary = {
+        "control": control is not None,
+        "totals": dict(totals),
+        "by_type": {t: {**{k: v for k, v in row.items() if k != "codes"},
+                        "codes": dict(row["codes"].most_common(8))}
+                    for t, row in sorted(by_type.items())},
+    }
+    return summary, verdicts

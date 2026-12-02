@@ -65,6 +65,21 @@ def _compare_cell(r) -> str:
             f"{t.get('extra', 0)}")
 
 
+def _control_cell(r) -> str:
+    t = (r.get("control") or {}).get("totals")
+    if not t:
+        return "—"
+    return (f"{t.get('equal', 0)} / {t.get('close', 0)} / {t.get('superset', 0)} / "
+            f"{t.get('different', 0) + t.get('type', 0)} / {t.get('missing', 0)}")
+
+
+def _dwg_cell(r) -> str:
+    t = (r.get("dwg") or {}).get("totals")
+    if not t:
+        return "—"
+    return f"{t.get('ok', 0)} / {t.get('dwg', 0)} / {t.get('missing', 0)}"
+
+
 def _header_cell(r) -> str:
     h = (r.get("compare") or {}).get("header")
     if not h:
@@ -99,6 +114,8 @@ def write_read(target: Path, results, coherence, versions):
             "autocad_objects": (r.get("autocad") or {}).get("objects"),
             "coverage": (r.get("coverage") or {}).get("totals"),
             "compare": (r.get("compare") or {}).get("totals"),
+            "control": (r.get("control") or {}).get("totals"),
+            "dwg": (r.get("dwg") or {}).get("totals"),
             "ezdxf": r.get("ezdxf"),
         })
     (target / "dati.json").write_text(
@@ -113,7 +130,8 @@ def _write_summary(target, results):
         rows.append([
             r["case"], r["version"], (r.get("autocad") or {}).get("objects", "—"),
             NAMES[r["library"]], _outcome(r), run.get("ms", "—"),
-            _coverage_cell(r), _compare_cell(r), _header_cell(r), _ezdxf_cell(r),
+            _coverage_cell(r), _compare_cell(r), _control_cell(r), _dwg_cell(r),
+            _header_cell(r), _ezdxf_cell(r),
         ])
     text = [
         "# Lettura: riepilogo per file\n",
@@ -130,12 +148,20 @@ def _write_summary(target, results):
         "aggiunge solo valori facoltativi che AutoCAD non scrive) / diversi / "
         "assenti / oggetti in più. "
         "Tolleranza 1e-9, ADR 0018 di Tecnigrafo, punto 6.",
+        "- **Controllo DXF→DXF:** la stessa libreria legge il gemello di "
+        "AutoCAD e lo riscrive in DXF (ACadSharp `DxfReader` + `DxfWriter`, "
+        "LibreDWG `dxfwrite`); stesse colonne, senza gli oggetti in più.",
+        "- **Dal DWG: ok / con differenze / persi:** per ogni oggetto del "
+        "gemello, le differenze del DXF che il controllo non ha (codice di "
+        "gruppo e genere): quelle sono della lettura del DWG, le altre della "
+        "via DXF. «Persi» = l'oggetto manca solo nella via DWG.",
         "- **HEADER:** variabili uguali / diverse / assenti.",
         "- **ezdxf:** il DXF della libreria aperto con `ezdxf.recover`: errori "
         "e correzioni dell'auditor.\n",
         _table(["File", "Versione", "Oggetti AutoCAD", "Libreria", "Esito", "ms",
                 "Letti / sconosciuti / persi",
                 "DXF: uguali / quasi / codici in più / diversi / assenti / oggetti in più",
+                "Controllo DXF→DXF", "Dal DWG: ok / con differenze / persi",
                 "HEADER", "ezdxf"], rows),
     ]
     (target / "riepilogo.md").write_text("\n".join(text), encoding="utf-8")
@@ -144,6 +170,7 @@ def _write_summary(target, results):
 def _write_types(target, results, versions):
     agg = defaultdict(lambda: defaultdict(Counter))  # lib -> type -> counter
     codes = defaultdict(lambda: defaultdict(Counter))
+    dwg_codes = defaultdict(lambda: defaultdict(Counter))
     header_bad = defaultdict(Counter)
     classes_missing = defaultdict(Counter)
     for r in results:
@@ -159,6 +186,11 @@ def _write_types(target, results, versions):
                       "missing", "type"):
                 agg[lib][otype][k] += row.get(k, 0)
             codes[lib][otype].update(row.get("codes", {}))
+        dwg = r.get("dwg") or {}
+        for otype, row in (dwg.get("by_type") or {}).items():
+            for k in ("ok", "dwg", "missing"):
+                agg[lib][otype]["dwg_" + k] += row.get(k, 0)
+            dwg_codes[lib][otype].update(row.get("codes", {}))
         h = comp.get("header") or {}
         for name in h.get("missing", []):
             header_bad[lib][f"{name} (manca)"] += 1
@@ -184,12 +216,12 @@ def _write_types(target, results, versions):
         rows.append([t, n,
                      f"{a['cov_decoded']}/{a['cov_unknown']}/{a['cov_absent']}",
                      f"{l['cov_decoded'] + l['cov_partial']}/{l['cov_unknown']}/{l['cov_absent']}",
-                     f"{a['equal']}+{a['close'] + a['superset']}",
-                     f"{l['equal']}+{l['close'] + l['superset']}"])
+                     f"{a['dwg_ok']}/{a['dwg_dwg']}/{a['dwg_missing']}",
+                     f"{l['dwg_ok']}/{l['dwg_dwg']}/{l['dwg_missing']}"])
     text.append(_table(["Tipo", "AutoCAD", "ACadSharp letti/sconosc./persi",
                         "LibreDWG letti/sconosc./persi",
-                        "ACadSharp DXF uguali+quasi", "LibreDWG DXF uguali+quasi"],
-                       rows))
+                        "ACadSharp dal DWG ok/diff./persi",
+                        "LibreDWG dal DWG ok/diff./persi"], rows))
     for lib in ("acadsharp", "libredwg"):
         text.append(f"## {NAMES[lib]}\n")
         rows = []
@@ -199,11 +231,13 @@ def _write_types(target, results, versions):
                          c["cov_partial"], c["cov_unknown"], c["cov_absent"],
                          c["equal"], c["close"], c["superset"],
                          c["different"] + c["type"],
-                         c["missing"], _codes(codes[lib][t])])
+                         c["missing"], _codes(codes[lib][t]),
+                         c["dwg_ok"], c["dwg_dwg"], c["dwg_missing"],
+                         _codes(dwg_codes[lib][t])])
         text.append(_table(["Tipo", "AutoCAD", "letti", "parziali", "sconosciuti",
                             "persi", "DXF uguali", "quasi", "codici in più", "diversi",
-                            "assenti",
-                            "codici"], rows))
+                            "assenti", "codici", "dal DWG ok", "dal DWG diff.",
+                            "dal DWG persi", "codici dal DWG"], rows))
         if header_bad[lib]:
             text.append(f"Variabili HEADER che più spesso non tornano "
                         f"(numero di file): "
@@ -222,9 +256,11 @@ def _write_coherence(target, coherence, versions):
     text = [
         "# Lettura: coerenza fra le versioni\n",
         f"Scritto dalla CI. Per ogni disegno e libreria, gli handle presenti nei "
-        f"gemelli {', '.join(versions)}: quanti hanno lo stesso esito del "
-        "confronto nelle tre versioni e, per quelli che no, i primi esempi "
-        "(handle ed esito in ogni versione).\n",
+        f"gemelli {', '.join(versions)}: quanti hanno lo stesso esito nelle "
+        "tre versioni e, per quelli che no, i primi esempi (handle ed esito in "
+        "ogni versione). L'esito è quello della colonna «Dal DWG» di "
+        "[riepilogo.md](riepilogo.md): `ok`, `dwg` (differenze dalla lettura "
+        "del DWG) o `missing` (perso solo dalla via DWG).\n",
     ]
     for lib in ("acadsharp", "libredwg"):
         text.append(f"## {NAMES[lib]}\n")

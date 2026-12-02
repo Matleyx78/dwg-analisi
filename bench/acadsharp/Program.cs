@@ -8,6 +8,10 @@
 //         DXF with DxfWriter (all header variables) and report the objects
 //         of the document, the notifications and the exceptions.
 //
+//     DwgBench dxf <in.dxf> <out.dxf> <report.json>
+//         The same from a DXF read with DxfReader: the control that tells
+//         the differences of the DWG reader from those of DxfWriter.
+//
 // The report lists every object of the document with its handle, its C#
 // class, its DXF name and whether ACadSharp kept it as an unknown object.
 
@@ -40,12 +44,12 @@ internal static class Program
         CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
         Encoding.RegisterProvider(CodePagesEncodingProvider.Instance);
 
-        if (args.Length == 4 && args[0] == "read")
+        if (args.Length == 4 && (args[0] == "read" || args[0] == "dxf"))
         {
-            return Read(args[1], args[2], args[3]);
+            return Read(args[1], args[2], args[3], args[0] == "dxf");
         }
 
-        Console.Error.WriteLine("usage: DwgBench read <in.dwg> <out.dxf> <report.json>");
+        Console.Error.WriteLine("usage: DwgBench read|dxf <in> <out.dxf> <report.json>");
         return 2;
     }
 
@@ -59,7 +63,7 @@ internal static class Program
         });
     }
 
-    private static int Read(string input, string outDxf, string reportPath)
+    private static int Read(string input, string outDxf, string reportPath, bool fromDxf)
     {
         var notes = new List<Note>();
         var report = new Dictionary<string, object>();
@@ -69,13 +73,26 @@ internal static class Program
         var watch = Stopwatch.StartNew();
         try
         {
-            var configuration = new DwgReaderConfiguration
+            if (fromDxf)
             {
-                Failsafe = true,
-                KeepUnknownEntities = true,
-                KeepUnknownNonGraphicalObjects = true,
-            };
-            doc = DwgReader.Read(input, configuration, Collect(notes, "read"));
+                var configuration = new DxfReaderConfiguration
+                {
+                    Failsafe = true,
+                    KeepUnknownEntities = true,
+                    KeepUnknownNonGraphicalObjects = true,
+                };
+                doc = DxfReader.Read(input, configuration, Collect(notes, "read"));
+            }
+            else
+            {
+                var configuration = new DwgReaderConfiguration
+                {
+                    Failsafe = true,
+                    KeepUnknownEntities = true,
+                    KeepUnknownNonGraphicalObjects = true,
+                };
+                doc = DwgReader.Read(input, configuration, Collect(notes, "read"));
+            }
         }
         catch (Exception ex)
         {

@@ -11,6 +11,11 @@ dwgread -O JSON for the list of decoded objects). Each DXF written by a
 library is compared by handle with the DXF twin that AutoCAD saved in the
 same session (bench/dxfcmp.py) and opened with ezdxf's recover module.
 
+As a control, each library also reads the AutoCAD twin itself and writes it
+back as DXF (ACadSharp DxfReader + DxfWriter, LibreDWG dxfwrite): the issues
+that the control shows too belong to the DXF path, the others to the DWG
+reader (dxfcmp.attribute).
+
 Everything that goes into the repository is cleaned first: paths of the
 runner become <dati>, <lavoro> and <strumenti>.
 """
@@ -147,6 +152,20 @@ def read_acadsharp(ctx, dwg: Path, work: Path):
     return out_dxf, info, objects, log
 
 
+def control_acadsharp(ctx, twin: Path, ver: str, work: Path):
+    out_dxf = work / "control.dxf"
+    out_json = work / "control.json"
+    dll = Path(ctx["tools"]) / "dwgbench" / "DwgBench.dll"
+    res = run(["dotnet", str(dll), "dxf", str(twin), str(out_dxf), str(out_json)])
+    info = {"exit": res["code"], "ms": res["ms"]}
+    if out_json.exists():
+        data = json.loads(out_json.read_text(encoding="utf-8"))
+        for key in ("read_exception", "dxf_exception"):
+            if key in data:
+                info[key] = data[key]
+    return out_dxf, info
+
+
 def read_libredwg(ctx, dwg: Path, work: Path):
     out_dxf = work / "out.dxf"
     out_json = work / "out.json"
@@ -185,7 +204,19 @@ def read_libredwg(ctx, dwg: Path, work: Path):
     return out_dxf, info, objects, log
 
 
+def control_libredwg(ctx, twin: Path, ver: str, work: Path):
+    out_dxf = work / "control.dxf"
+    bin_dir = Path(ctx["tools"]) / "libredwg" / "bin"
+    res = run([str(bin_dir / "dxfwrite"), "-y", "-I", "DXF", "--as", f"r{ver}",
+               "-o", str(out_dxf), str(twin)])
+    info = {"exit": res["code"], "ms": res["ms"]}
+    lines = [normalize(x) for x in res["stderr"].splitlines() if x.strip()]
+    info["messages"] = dict(Counter(lines).most_common(10))
+    return out_dxf, info
+
+
 READERS = {"acadsharp": read_acadsharp, "libredwg": read_libredwg}
+CONTROLS = {"acadsharp": control_acadsharp, "libredwg": control_libredwg}
 
 
 def read_task(ctx, lib, case, ver):
@@ -210,8 +241,14 @@ def read_task(ctx, lib, case, ver):
         if out_dxf.exists() and out_dxf.stat().st_size > 0:
             result["dxf_bytes"] = out_dxf.stat().st_size
             cand = dxfcmp.Dxf(out_dxf)
-            result["compare"], statuses = dxfcmp.compare(ref, cand)
+            result["compare"], details = dxfcmp.compare(ref, cand)
             result["ezdxf"] = ezdxf_check(out_dxf)
+            control_dxf, result["control_run"] = CONTROLS[lib](ctx, twin, ver, work)
+            control = None
+            if control_dxf.exists() and control_dxf.stat().st_size > 0:
+                control_summary, control = dxfcmp.compare(ref, dxfcmp.Dxf(control_dxf))
+                result["control"] = {"totals": control_summary["totals"]}
+            result["dwg"], statuses = dxfcmp.attribute(ref, cand, details, control)
         else:
             result["compare"] = None
     except Exception as ex:  # noqa: BLE001 - a broken case must not stop the bench
