@@ -4,10 +4,10 @@
  "version": "2018",
  "run": {
   "exit": 0,
-  "ms": 762,
+  "ms": 447,
   "version": "AC1032",
-  "read_ms": 497,
-  "dxf_ms": 143,
+  "read_ms": 264,
+  "dxf_ms": 88,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "read Warning: Unlisted object with DXF name ACDB_TEXTOBJECTCONTEXTDATA_CLASS has been read as an UnknownNonGraphicalObject": 2,
@@ -73,8 +73,9 @@
   "totals": {
    "autocad": 201,
    "decoded": 191,
-   "absent": 6,
-   "unknown": 4
+   "absent": 0,
+   "unknown": 4,
+   "not_in_dwg": 6
   },
   "by_type": {
    "3DFACE": {
@@ -119,7 +120,8 @@
    },
    "CELLSTYLEMAP": {
     "autocad": 1,
-    "absent": 1
+    "absent": 0,
+    "not_in_dwg": 1
    },
    "CIRCLE": {
     "autocad": 3,
@@ -128,7 +130,8 @@
    "DICTIONARY": {
     "autocad": 29,
     "decoded": 28,
-    "absent": 1
+    "absent": 0,
+    "not_in_dwg": 1
    },
    "DICTIONARYVAR": {
     "autocad": 7,
@@ -224,11 +227,13 @@
    },
    "TABLECONTENT": {
     "autocad": 1,
-    "absent": 1
+    "absent": 0,
+    "not_in_dwg": 1
    },
    "TABLEGEOMETRY": {
     "autocad": 1,
-    "absent": 1
+    "absent": 0,
+    "not_in_dwg": 1
    },
    "TABLESTYLE": {
     "autocad": 1,
@@ -261,16 +266,33 @@
    "XRECORD": {
     "autocad": 21,
     "decoded": 19,
-    "absent": 2
+    "absent": 0,
+    "not_in_dwg": 2
    }
   },
   "extra": {
    "XRECORD": 2,
    "DICTIONARY": 3,
    "DIMSTYLE": 1
-  }
+  },
+  "absent_handles": [
+   "1B9",
+   "1BA",
+   "1BB",
+   "1BC",
+   "1BD",
+   "1BE"
+  ],
+  "not_in_dwg_handles": [
+   "1B9",
+   "1BA",
+   "1BB",
+   "1BC",
+   "1BD",
+   "1BE"
+  ]
  },
- "dxf_bytes": 35000,
+ "dxf_bytes": 34998,
  "compare": {
   "loader": [
    "ezdxf",
@@ -3036,7 +3058,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.2630495024"
+     "2461377.265777083"
     ]
    ],
    "$TDUPDATE": [
@@ -3052,7 +3074,7 @@
      40,
      "close",
      "2461374.832847222",
-     "2461377.2630495024"
+     "2461377.265777083"
     ]
    ],
    "$HANDSEED": [
@@ -3107,7 +3129,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 720
+  "ms": 521
  },
  "control": {
   "totals": {
@@ -3125,9 +3147,10 @@
   "control": true,
   "totals": {
    "autocad": 201,
-   "ok": 187,
+   "ok": 184,
    "dwg": 11,
-   "missing": 3
+   "missing": 0,
+   "not_in_dwg": 6
   },
   "by_type": {
    "3DFACE": {
@@ -3187,12 +3210,12 @@
      }
     ],
     "codes": {
-     "360:different": 1,
-     "173:different": 1,
      "175:different": 1,
      "176:different": 1,
      "171:different": 1,
-     "90:different": 1
+     "90:different": 1,
+     "360:different": 1,
+     "173:different": 1
     }
    },
    "ACDBDETAILVIEWSTYLE": {
@@ -3322,11 +3345,12 @@
    },
    "CELLSTYLEMAP": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 1
    },
    "CIRCLE": {
     "autocad": 3,
@@ -3340,9 +3364,10 @@
     "autocad": 29,
     "ok": 28,
     "dwg": 0,
-    "missing": 1,
+    "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 1
    },
    "DICTIONARYVAR": {
     "autocad": 7,
@@ -3587,19 +3612,21 @@
    },
    "TABLECONTENT": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 1
    },
    "TABLEGEOMETRY": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 1
    },
    "TABLESTYLE": {
     "autocad": 1,
@@ -3632,9 +3659,9 @@
      }
     ],
     "codes": {
-     "91:different": 1,
      "40:different": 1,
-     "41:different": 1
+     "41:different": 1,
+     "91:different": 1
     }
    },
    "TEXT": {
@@ -3689,9 +3716,10 @@
     "autocad": 21,
     "ok": 19,
     "dwg": 0,
-    "missing": 2,
+    "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 2
    }
   }
  }

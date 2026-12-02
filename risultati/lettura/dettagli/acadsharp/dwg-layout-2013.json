@@ -4,10 +4,10 @@
  "version": "2013",
  "run": {
   "exit": 0,
-  "ms": 708,
+  "ms": 468,
   "version": "AC1027",
-  "read_ms": 392,
-  "dxf_ms": 179,
+  "read_ms": 267,
+  "dxf_ms": 89,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1,
@@ -55,8 +55,9 @@
   "totals": {
    "autocad": 188,
    "decoded": 172,
-   "absent": 14,
-   "unknown": 2
+   "absent": 0,
+   "unknown": 2,
+   "not_in_dwg": 14
   },
   "by_type": {
    "ACDBDETAILVIEWSTYLE": {
@@ -89,7 +90,8 @@
    },
    "CELLSTYLEMAP": {
     "autocad": 1,
-    "absent": 1
+    "absent": 0,
+    "not_in_dwg": 1
    },
    "CIRCLE": {
     "autocad": 4,
@@ -98,7 +100,8 @@
    "DICTIONARY": {
     "autocad": 34,
     "decoded": 29,
-    "absent": 5
+    "absent": 0,
+    "not_in_dwg": 5
    },
    "DICTIONARYVAR": {
     "autocad": 7,
@@ -179,13 +182,46 @@
    "XRECORD": {
     "autocad": 36,
     "decoded": 28,
-    "absent": 8
+    "absent": 0,
+    "not_in_dwg": 8
    }
   },
   "extra": {
    "DICTIONARY": 7,
    "XRECORD": 7
-  }
+  },
+  "absent_handles": [
+   "190",
+   "191",
+   "192",
+   "193",
+   "194",
+   "195",
+   "196",
+   "197",
+   "198",
+   "199",
+   "19A",
+   "19B",
+   "19C",
+   "19D"
+  ],
+  "not_in_dwg_handles": [
+   "190",
+   "191",
+   "192",
+   "193",
+   "194",
+   "195",
+   "196",
+   "197",
+   "198",
+   "199",
+   "19A",
+   "19B",
+   "19C",
+   "19D"
+  ]
  },
  "dxf_bytes": 28937,
  "compare": {
@@ -2505,7 +2541,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.2630984145"
+     "2461377.2658075346"
     ]
    ],
    "$TDUPDATE": [
@@ -2521,7 +2557,7 @@
      40,
      "close",
      "2461374.820405093",
-     "2461377.2630984145"
+     "2461377.2658075346"
     ]
    ],
    "$HANDSEED": [
@@ -2576,7 +2612,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 620
+  "ms": 402
  },
  "control": {
   "totals": {
@@ -2594,9 +2630,10 @@
   "control": true,
   "totals": {
    "autocad": 188,
-   "ok": 170,
+   "ok": 164,
    "dwg": 10,
-   "missing": 8
+   "missing": 0,
+   "not_in_dwg": 14
   },
   "by_type": {
    "ACDBDETAILVIEWSTYLE": {
@@ -2718,11 +2755,12 @@
    },
    "CELLSTYLEMAP": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 1
    },
    "CIRCLE": {
     "autocad": 4,
@@ -2734,11 +2772,12 @@
    },
    "DICTIONARY": {
     "autocad": 34,
-    "ok": 32,
+    "ok": 29,
     "dwg": 0,
-    "missing": 2,
+    "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 5
    },
    "DICTIONARYVAR": {
     "autocad": 7,
@@ -2930,9 +2969,9 @@
      }
     ],
     "codes": {
-     "91:different": 1,
      "40:different": 1,
-     "41:different": 1
+     "41:different": 1,
+     "91:different": 1
     }
    },
    "TEXT": {
@@ -2969,11 +3008,12 @@
    },
    "XRECORD": {
     "autocad": 36,
-    "ok": 30,
+    "ok": 28,
     "dwg": 0,
-    "missing": 6,
+    "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 8
    }
   }
  }

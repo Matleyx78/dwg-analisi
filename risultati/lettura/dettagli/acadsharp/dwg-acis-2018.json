@@ -4,10 +4,10 @@
  "version": "2018",
  "run": {
   "exit": 0,
-  "ms": 739,
+  "ms": 429,
   "version": "AC1032",
-  "read_ms": 461,
-  "dxf_ms": 154,
+  "read_ms": 228,
+  "dxf_ms": 90,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "read Warning: Unlisted object with DXF name ACDBASSOCPERSSUBENTMANAGER has been read as an UnknownNonGraphicalObject": 1,
@@ -64,8 +64,9 @@
   "totals": {
    "autocad": 169,
    "decoded": 141,
-   "absent": 24,
-   "unknown": 4
+   "absent": 22,
+   "unknown": 4,
+   "not_in_dwg": 2
   },
   "by_type": {
    "3DSOLID": {
@@ -142,7 +143,8 @@
    },
    "CELLSTYLEMAP": {
     "autocad": 1,
-    "absent": 1
+    "absent": 0,
+    "not_in_dwg": 1
    },
    "DICTIONARY": {
     "autocad": 20,
@@ -215,12 +217,43 @@
    "XRECORD": {
     "autocad": 20,
     "decoded": 19,
-    "absent": 1
+    "absent": 0,
+    "not_in_dwg": 1
    }
   },
   "extra": {
    "DICTIONARY": 2
-  }
+  },
+  "absent_handles": [
+   "195",
+   "196",
+   "99",
+   "9A",
+   "9B",
+   "9D",
+   "9E",
+   "9F",
+   "A1",
+   "A2",
+   "A3",
+   "A5",
+   "A6",
+   "A7",
+   "AA",
+   "AB",
+   "AC",
+   "AF",
+   "B0",
+   "B1",
+   "B4",
+   "B5",
+   "BC",
+   "BD"
+  ],
+  "not_in_dwg_handles": [
+   "195",
+   "196"
+  ]
  },
  "dxf_bytes": 134921,
  "compare": {
@@ -1774,7 +1807,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.2630089466"
+     "2461377.2657508333"
     ]
    ],
    "$TDUPDATE": [
@@ -1790,7 +1823,7 @@
      40,
      "close",
      "2461374.851990741",
-     "2461377.2630089466"
+     "2461377.2657508333"
     ]
    ],
    "$TDINDWG": [
@@ -1863,7 +1896,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 786
+  "ms": 435
  },
  "control": {
   "totals": {
@@ -1881,9 +1914,10 @@
   "control": true,
   "totals": {
    "autocad": 169,
-   "ok": 160,
+   "ok": 159,
    "dwg": 8,
-   "missing": 1
+   "missing": 0,
+   "not_in_dwg": 2
   },
   "by_type": {
    "3DSOLID": {
@@ -2082,11 +2116,12 @@
    },
    "CELLSTYLEMAP": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 1
    },
    "DICTIONARY": {
     "autocad": 20,
@@ -2267,9 +2302,9 @@
      }
     ],
     "codes": {
-     "91:different": 1,
      "40:different": 1,
-     "41:different": 1
+     "41:different": 1,
+     "91:different": 1
     }
    },
    "VISUALSTYLE": {
@@ -2292,9 +2327,10 @@
     "autocad": 20,
     "ok": 19,
     "dwg": 0,
-    "missing": 1,
+    "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 1
    }
   }
  }

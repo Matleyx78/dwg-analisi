@@ -4,7 +4,7 @@
  "version": "2013",
  "run": {
   "exit": 0,
-  "ms": 8,
+  "ms": 6,
   "messages": {
    "Warning: AcDs _data_ segment yet unhandled": 1,
    "Warning: AcDs schdat segment yet unhandled": 1
@@ -50,8 +50,9 @@
   "totals": {
    "autocad": 183,
    "decoded": 162,
-   "absent": 20,
-   "partial": 1
+   "absent": 0,
+   "partial": 1,
+   "not_in_dwg": 20
   },
   "by_type": {
    "ACDBDETAILVIEWSTYLE": {
@@ -84,12 +85,14 @@
    },
    "CELLSTYLEMAP": {
     "autocad": 1,
-    "absent": 1
+    "absent": 0,
+    "not_in_dwg": 1
    },
    "DICTIONARY": {
     "autocad": 26,
     "decoded": 20,
-    "absent": 6
+    "absent": 0,
+    "not_in_dwg": 6
    },
    "DICTIONARYVAR": {
     "autocad": 7,
@@ -113,7 +116,8 @@
    },
    "LINE": {
     "autocad": 1,
-    "absent": 1
+    "absent": 0,
+    "not_in_dwg": 1
    },
    "LTYPE": {
     "autocad": 3,
@@ -134,7 +138,8 @@
    "MTEXT": {
     "autocad": 6,
     "decoded": 4,
-    "absent": 2
+    "absent": 0,
+    "not_in_dwg": 2
    },
    "SCALE": {
     "autocad": 17,
@@ -167,7 +172,8 @@
    "XRECORD": {
     "autocad": 29,
     "decoded": 19,
-    "absent": 10
+    "absent": 0,
+    "not_in_dwg": 10
    }
   },
   "extra": {
@@ -175,7 +181,51 @@
    "LINE": 1,
    "XRECORD": 10,
    "MTEXT": 2
-  }
+  },
+  "absent_handles": [
+   "178",
+   "179",
+   "17A",
+   "17B",
+   "17C",
+   "17D",
+   "17E",
+   "17F",
+   "180",
+   "181",
+   "182",
+   "183",
+   "184",
+   "185",
+   "186",
+   "187",
+   "188",
+   "189",
+   "18A",
+   "18B"
+  ],
+  "not_in_dwg_handles": [
+   "178",
+   "179",
+   "17A",
+   "17B",
+   "17C",
+   "17D",
+   "17E",
+   "17F",
+   "180",
+   "181",
+   "182",
+   "183",
+   "184",
+   "185",
+   "186",
+   "187",
+   "188",
+   "189",
+   "18A",
+   "18B"
+  ]
  },
  "dxf_bytes": 99864,
  "compare": {
@@ -1748,7 +1798,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 16,
+  "ms": 9,
   "messages": {
    "Warning: Object handle not found #/# in # objects of max # handles": 2,
    "SUCCESS": 1
@@ -1772,7 +1822,8 @@
    "autocad": 183,
    "ok": 128,
    "dwg": 35,
-   "missing": 20
+   "missing": 0,
+   "not_in_dwg": 20
   },
   "by_type": {
    "ACDBDETAILVIEWSTYLE": {
@@ -1863,15 +1914,16 @@
     "autocad": 1,
     "ok": 0,
     "dwg": 0,
-    "missing": 1,
+    "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 1
    },
    "DICTIONARY": {
     "autocad": 26,
     "ok": 18,
     "dwg": 2,
-    "missing": 6,
+    "missing": 0,
     "examples": [
      {
       "handle": "C",
@@ -1906,7 +1958,8 @@
      "350:different": 1,
      "3:missing": 1,
      "360:missing": 1
-    }
+    },
+    "not_in_dwg": 6
    },
    "DICTIONARYVAR": {
     "autocad": 7,
@@ -2024,14 +2077,14 @@
      }
     ],
     "codes": {
-     "49:extra": 2,
      "289:extra": 2,
+     "49:extra": 2,
      "70:count": 2,
-     "141:extra": 1,
-     "147:extra": 1,
-     "278:extra": 1,
-     "143:extra": 1,
-     "41:extra": 1
+     "42:extra": 1,
+     "274:extra": 1,
+     "44:extra": 1,
+     "272:extra": 1,
+     "50:extra": 1
     }
    },
    "ENDBLK": {
@@ -2076,9 +2129,10 @@
     "autocad": 1,
     "ok": 0,
     "dwg": 0,
-    "missing": 1,
+    "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 1
    },
    "LTYPE": {
     "autocad": 3,
@@ -2116,7 +2170,7 @@
     "autocad": 6,
     "ok": 2,
     "dwg": 2,
-    "missing": 2,
+    "missing": 0,
     "examples": [
      {
       "handle": "B2",
@@ -2148,10 +2202,11 @@
      }
     ],
     "codes": {
-     "360:different": 1,
      "1:different": 1,
+     "360:different": 1,
      "1005:different": 1
-    }
+    },
+    "not_in_dwg": 2
    },
    "SCALE": {
     "autocad": 17,
@@ -2262,14 +2317,14 @@
      }
     ],
     "codes": {
+     "40:count": 1,
      "140:different": 1,
-     "93:extra": 1,
-     "91:different": 1,
-     "40:different": 1,
-     "62:different": 1,
+     "62:count": 1,
+     "300:extra": 1,
      "92:extra": 1,
-     "340:extra": 1,
-     "171:extra": 1
+     "301:extra": 1,
+     "140:count": 1,
+     "340:extra": 1
     }
    },
    "TEXT": {
@@ -2372,9 +2427,10 @@
     "autocad": 29,
     "ok": 19,
     "dwg": 0,
-    "missing": 10,
+    "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 10
    }
   }
  }

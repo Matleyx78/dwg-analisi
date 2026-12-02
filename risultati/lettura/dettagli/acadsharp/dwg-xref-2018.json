@@ -4,10 +4,10 @@
  "version": "2018",
  "run": {
   "exit": 0,
-  "ms": 628,
+  "ms": 396,
   "version": "AC1032",
-  "read_ms": 351,
-  "dxf_ms": 129,
+  "read_ms": 216,
+  "dxf_ms": 79,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "dxf Warning: ACadSharp.Tables.LineType with name dwg-xref-parte-#|CENTER is not valid for version #.": 2,
@@ -56,8 +56,9 @@
   "totals": {
    "autocad": 152,
    "decoded": 148,
-   "absent": 2,
-   "unknown": 2
+   "absent": 0,
+   "unknown": 2,
+   "not_in_dwg": 2
   },
   "by_type": {
    "ACDBDETAILVIEWSTYLE": {
@@ -90,7 +91,8 @@
    },
    "CELLSTYLEMAP": {
     "autocad": 1,
-    "absent": 1
+    "absent": 0,
+    "not_in_dwg": 1
    },
    "DICTIONARY": {
     "autocad": 20,
@@ -171,12 +173,21 @@
    "XRECORD": {
     "autocad": 20,
     "decoded": 19,
-    "absent": 1
+    "absent": 0,
+    "not_in_dwg": 1
    }
   },
   "extra": {
    "DICTIONARY": 2
-  }
+  },
+  "absent_handles": [
+   "174",
+   "175"
+  ],
+  "not_in_dwg_handles": [
+   "174",
+   "175"
+  ]
  },
  "dxf_bytes": 20891,
  "compare": {
@@ -1920,7 +1931,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.263199294"
+     "2461377.265865567"
     ]
    ],
    "$TDUPDATE": [
@@ -1936,7 +1947,7 @@
      40,
      "close",
      "2461375.182256944",
-     "2461377.263199294"
+     "2461377.265865567"
     ]
    ],
    "$TDINDWG": [
@@ -2007,7 +2018,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 731
+  "ms": 381
  },
  "control": {
   "totals": {
@@ -2025,9 +2036,10 @@
   "control": true,
   "totals": {
    "autocad": 152,
-   "ok": 141,
+   "ok": 140,
    "dwg": 10,
-   "missing": 1
+   "missing": 0,
+   "not_in_dwg": 2
   },
   "by_type": {
    "ACDBDETAILVIEWSTYLE": {
@@ -2173,11 +2185,12 @@
    },
    "CELLSTYLEMAP": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 1
    },
    "DICTIONARY": {
     "autocad": 20,
@@ -2366,9 +2379,9 @@
      }
     ],
     "codes": {
-     "91:different": 1,
      "40:different": 1,
-     "41:different": 1
+     "41:different": 1,
+     "91:different": 1
     }
    },
    "TEXT": {
@@ -2399,9 +2412,10 @@
     "autocad": 20,
     "ok": 19,
     "dwg": 0,
-    "missing": 1,
+    "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 1
    }
   }
  }

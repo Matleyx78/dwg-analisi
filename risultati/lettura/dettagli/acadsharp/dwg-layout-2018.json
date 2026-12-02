@@ -4,10 +4,10 @@
  "version": "2018",
  "run": {
   "exit": 0,
-  "ms": 667,
+  "ms": 440,
   "version": "AC1032",
-  "read_ms": 408,
-  "dxf_ms": 110,
+  "read_ms": 283,
+  "dxf_ms": 77,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1,
@@ -55,8 +55,9 @@
   "totals": {
    "autocad": 176,
    "decoded": 172,
-   "absent": 2,
-   "unknown": 2
+   "absent": 0,
+   "unknown": 2,
+   "not_in_dwg": 2
   },
   "by_type": {
    "ACDBDETAILVIEWSTYLE": {
@@ -89,7 +90,8 @@
    },
    "CELLSTYLEMAP": {
     "autocad": 1,
-    "absent": 1
+    "absent": 0,
+    "not_in_dwg": 1
    },
    "CIRCLE": {
     "autocad": 4,
@@ -178,14 +180,23 @@
    "XRECORD": {
     "autocad": 29,
     "decoded": 28,
-    "absent": 1
+    "absent": 0,
+    "not_in_dwg": 1
    }
   },
   "extra": {
    "DICTIONARY": 2
-  }
+  },
+  "absent_handles": [
+   "1B8",
+   "1B9"
+  ],
+  "not_in_dwg_handles": [
+   "1B8",
+   "1B9"
+  ]
  },
- "dxf_bytes": 27460,
+ "dxf_bytes": 27458,
  "compare": {
   "loader": [
    "ezdxf",
@@ -2500,7 +2511,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.2631266317"
+     "2461377.265820081"
     ]
    ],
    "$TDUPDATE": [
@@ -2516,7 +2527,7 @@
      40,
      "close",
      "2461374.820405093",
-     "2461377.2631266317"
+     "2461377.265820081"
     ]
    ],
    "$HANDSEED": [
@@ -2571,7 +2582,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 585
+  "ms": 429
  },
  "control": {
   "totals": {
@@ -2589,9 +2600,10 @@
   "control": true,
   "totals": {
    "autocad": 176,
-   "ok": 165,
+   "ok": 164,
    "dwg": 10,
-   "missing": 1
+   "missing": 0,
+   "not_in_dwg": 2
   },
   "by_type": {
    "ACDBDETAILVIEWSTYLE": {
@@ -2713,11 +2725,12 @@
    },
    "CELLSTYLEMAP": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 1
    },
    "CIRCLE": {
     "autocad": 4,
@@ -2925,9 +2938,9 @@
      }
     ],
     "codes": {
-     "91:different": 1,
      "40:different": 1,
-     "41:different": 1
+     "41:different": 1,
+     "91:different": 1
     }
    },
    "TEXT": {
@@ -2966,9 +2979,10 @@
     "autocad": 29,
     "ok": 28,
     "dwg": 0,
-    "missing": 1,
+    "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 1
    }
   }
  }

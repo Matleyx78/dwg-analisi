@@ -4,10 +4,10 @@
  "version": "2013",
  "run": {
   "exit": 0,
-  "ms": 788,
+  "ms": 475,
   "version": "AC1027",
-  "read_ms": 510,
-  "dxf_ms": 137,
+  "read_ms": 314,
+  "dxf_ms": 76,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "read Warning: Unlisted object with DXF name ACDB_TEXTOBJECTCONTEXTDATA_CLASS has been read as an UnknownNonGraphicalObject": 2,
@@ -73,8 +73,9 @@
   "totals": {
    "autocad": 213,
    "decoded": 191,
-   "absent": 18,
-   "unknown": 4
+   "absent": 0,
+   "unknown": 4,
+   "not_in_dwg": 18
   },
   "by_type": {
    "3DFACE": {
@@ -119,7 +120,8 @@
    },
    "CELLSTYLEMAP": {
     "autocad": 1,
-    "absent": 1
+    "absent": 0,
+    "not_in_dwg": 1
    },
    "CIRCLE": {
     "autocad": 3,
@@ -128,7 +130,8 @@
    "DICTIONARY": {
     "autocad": 34,
     "decoded": 28,
-    "absent": 6
+    "absent": 0,
+    "not_in_dwg": 6
    },
    "DICTIONARYVAR": {
     "autocad": 7,
@@ -224,11 +227,13 @@
    },
    "TABLECONTENT": {
     "autocad": 1,
-    "absent": 1
+    "absent": 0,
+    "not_in_dwg": 1
    },
    "TABLEGEOMETRY": {
     "autocad": 1,
-    "absent": 1
+    "absent": 0,
+    "not_in_dwg": 1
    },
    "TABLESTYLE": {
     "autocad": 1,
@@ -261,16 +266,57 @@
    "XRECORD": {
     "autocad": 28,
     "decoded": 19,
-    "absent": 9
+    "absent": 0,
+    "not_in_dwg": 9
    }
   },
   "extra": {
    "XRECORD": 9,
    "DICTIONARY": 8,
    "DIMSTYLE": 1
-  }
+  },
+  "absent_handles": [
+   "188",
+   "189",
+   "18A",
+   "18B",
+   "18C",
+   "18D",
+   "18E",
+   "18F",
+   "190",
+   "191",
+   "192",
+   "193",
+   "194",
+   "195",
+   "196",
+   "197",
+   "198",
+   "199"
+  ],
+  "not_in_dwg_handles": [
+   "188",
+   "189",
+   "18A",
+   "18B",
+   "18C",
+   "18D",
+   "18E",
+   "18F",
+   "190",
+   "191",
+   "192",
+   "193",
+   "194",
+   "195",
+   "196",
+   "197",
+   "198",
+   "199"
+  ]
  },
- "dxf_bytes": 36477,
+ "dxf_bytes": 36475,
  "compare": {
   "loader": [
    "ezdxf",
@@ -3036,7 +3082,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.2630400117"
+     "2461377.265769074"
     ]
    ],
    "$TDUPDATE": [
@@ -3052,7 +3098,7 @@
      40,
      "close",
      "2461374.832847222",
-     "2461377.2630400117"
+     "2461377.265769074"
     ]
    ],
    "$HANDSEED": [
@@ -3107,7 +3153,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 682
+  "ms": 456
  },
  "control": {
   "totals": {
@@ -3125,9 +3171,10 @@
   "control": true,
   "totals": {
    "autocad": 213,
-   "ok": 192,
+   "ok": 184,
    "dwg": 11,
-   "missing": 10
+   "missing": 0,
+   "not_in_dwg": 18
   },
   "by_type": {
    "3DFACE": {
@@ -3187,12 +3234,12 @@
      }
     ],
     "codes": {
-     "360:different": 1,
-     "173:different": 1,
      "175:different": 1,
      "176:different": 1,
      "171:different": 1,
-     "90:different": 1
+     "90:different": 1,
+     "360:different": 1,
+     "173:different": 1
     }
    },
    "ACDBDETAILVIEWSTYLE": {
@@ -3322,11 +3369,12 @@
    },
    "CELLSTYLEMAP": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 1
    },
    "CIRCLE": {
     "autocad": 3,
@@ -3338,11 +3386,12 @@
    },
    "DICTIONARY": {
     "autocad": 34,
-    "ok": 31,
+    "ok": 28,
     "dwg": 0,
-    "missing": 3,
+    "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 6
    },
    "DICTIONARYVAR": {
     "autocad": 7,
@@ -3587,19 +3636,21 @@
    },
    "TABLECONTENT": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 1
    },
    "TABLEGEOMETRY": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 1
    },
    "TABLESTYLE": {
     "autocad": 1,
@@ -3632,9 +3683,9 @@
      }
     ],
     "codes": {
-     "91:different": 1,
      "40:different": 1,
-     "41:different": 1
+     "41:different": 1,
+     "91:different": 1
     }
    },
    "TEXT": {
@@ -3687,11 +3738,12 @@
    },
    "XRECORD": {
     "autocad": 28,
-    "ok": 21,
+    "ok": 19,
     "dwg": 0,
-    "missing": 7,
+    "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 9
    }
   }
  }

@@ -4,10 +4,10 @@
  "version": "2018",
  "run": {
   "exit": 0,
-  "ms": 4895,
+  "ms": 3653,
   "version": "AC1032",
-  "read_ms": 2401,
-  "dxf_ms": 1848,
+  "read_ms": 1577,
+  "dxf_ms": 1755,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1,
@@ -51,8 +51,9 @@
   "totals": {
    "autocad": 100132,
    "decoded": 100128,
-   "absent": 2,
-   "unknown": 2
+   "absent": 0,
+   "unknown": 2,
+   "not_in_dwg": 2
   },
   "by_type": {
    "ACDBDETAILVIEWSTYLE": {
@@ -85,7 +86,8 @@
    },
    "CELLSTYLEMAP": {
     "autocad": 1,
-    "absent": 1
+    "absent": 0,
+    "not_in_dwg": 1
    },
    "DICTIONARY": {
     "autocad": 20,
@@ -158,12 +160,21 @@
    "XRECORD": {
     "autocad": 20,
     "decoded": 19,
-    "absent": 1
+    "absent": 0,
+    "not_in_dwg": 1
    }
   },
   "extra": {
    "DICTIONARY": 2
-  }
+  },
+  "absent_handles": [
+   "187F9",
+   "187FA"
+  ],
+  "not_in_dwg_handles": [
+   "187F9",
+   "187FA"
+  ]
  },
  "dxf_bytes": 14965779,
  "compare": {
@@ -1600,7 +1611,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.262648808"
+     "2461377.265469421"
     ]
    ],
    "$TDUPDATE": [
@@ -1616,7 +1627,7 @@
      40,
      "close",
      "2461374.861990741",
-     "2461377.262648808"
+     "2461377.265469421"
     ]
    ],
    "$TDINDWG": [
@@ -1687,7 +1698,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 5360
+  "ms": 4522
  },
  "control": {
   "totals": {
@@ -1705,9 +1716,10 @@
   "control": true,
   "totals": {
    "autocad": 100132,
-   "ok": 100123,
+   "ok": 100122,
    "dwg": 8,
-   "missing": 1
+   "missing": 0,
+   "not_in_dwg": 2
   },
   "by_type": {
    "ACDBDETAILVIEWSTYLE": {
@@ -1818,11 +1830,12 @@
    },
    "CELLSTYLEMAP": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 1
    },
    "DICTIONARY": {
     "autocad": 20,
@@ -2003,9 +2016,9 @@
      }
     ],
     "codes": {
-     "91:different": 1,
      "40:different": 1,
-     "41:different": 1
+     "41:different": 1,
+     "91:different": 1
     }
    },
    "VISUALSTYLE": {
@@ -2028,9 +2041,10 @@
     "autocad": 20,
     "ok": 19,
     "dwg": 0,
-    "missing": 1,
+    "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 1
    }
   }
  }

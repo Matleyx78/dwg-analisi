@@ -4,10 +4,10 @@
  "version": "2018",
  "run": {
   "exit": 0,
-  "ms": 593,
+  "ms": 486,
   "version": "AC1032",
-  "read_ms": 345,
-  "dxf_ms": 115,
+  "read_ms": 267,
+  "dxf_ms": 87,
   "notifications": {
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.DimensionAssociation": 13,
@@ -65,7 +65,8 @@
    "autocad": 536,
    "decoded": 531,
    "unknown": 3,
-   "absent": 2
+   "absent": 0,
+   "not_in_dwg": 2
   },
   "by_type": {
    "ACDBDETAILVIEWSTYLE": {
@@ -106,7 +107,8 @@
    },
    "CELLSTYLEMAP": {
     "autocad": 1,
-    "absent": 1
+    "absent": 0,
+    "not_in_dwg": 1
    },
    "CIRCLE": {
     "autocad": 3,
@@ -215,15 +217,24 @@
    "XRECORD": {
     "autocad": 20,
     "decoded": 19,
-    "absent": 1
+    "absent": 0,
+    "not_in_dwg": 1
    }
   },
   "extra": {
    "DICTIONARY": 2,
    "DIMSTYLE": 1
-  }
+  },
+  "absent_handles": [
+   "38B",
+   "38C"
+  ],
+  "not_in_dwg_handles": [
+   "38B",
+   "38C"
+  ]
  },
- "dxf_bytes": 93698,
+ "dxf_bytes": 93700,
  "compare": {
   "loader": [
    "ezdxf",
@@ -3729,7 +3740,7 @@
      40,
      "different",
      "2461357.738472222",
-     "2461377.263018924"
+     "2461377.2657552315"
     ]
    ],
    "$TDUPDATE": [
@@ -3745,7 +3756,7 @@
      40,
      "different",
      "2461374.765254630",
-     "2461377.263018924"
+     "2461377.2657552315"
     ]
    ],
    "$HANDSEED": [
@@ -3800,7 +3811,7 @@
  },
  "control_run": {
   "exit": 0,
-  "ms": 689
+  "ms": 446
  },
  "control": {
   "totals": {
@@ -3818,9 +3829,10 @@
   "control": true,
   "totals": {
    "autocad": 536,
-   "ok": 495,
+   "ok": 494,
    "dwg": 40,
-   "missing": 1
+   "missing": 0,
+   "not_in_dwg": 2
   },
   "by_type": {
    "ACDBDETAILVIEWSTYLE": {
@@ -3969,11 +3981,12 @@
    },
    "CELLSTYLEMAP": {
     "autocad": 1,
-    "ok": 1,
+    "ok": 0,
     "dwg": 0,
     "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 1
    },
    "CIRCLE": {
     "autocad": 3,
@@ -4265,9 +4278,9 @@
      }
     ],
     "codes": {
-     "91:different": 1,
      "40:different": 1,
-     "41:different": 1
+     "41:different": 1,
+     "91:different": 1
     }
    },
    "VISUALSTYLE": {
@@ -4290,9 +4303,10 @@
     "autocad": 20,
     "ok": 19,
     "dwg": 0,
-    "missing": 1,
+    "missing": 0,
     "examples": [],
-    "codes": {}
+    "codes": {},
+    "not_in_dwg": 1
    }
   }
  }
