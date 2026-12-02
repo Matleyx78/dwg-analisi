@@ -310,8 +310,7 @@ passo 5: [DXF di AutoCAD](../risultati/per-tipo/autocad.md),
   #1075 prevede AutoCAD 2021: questo giro non la sostituisce.
 - Superato = aperto, nessun recupero, zero errori di `AUDIT`. La console o apre
   un file o si ferma con `ErrorStatus=53` e non tenta mai il recupero: per i
-  95 file non aperti **non sappiamo** se l'interfaccia di AutoCAD li
-  recupererebbe.
+  95 file non aperti il recupero si è provato dopo, su un campione (§ 4.3).
 - Nel passo 5 la CI ha aggiunto tre confronti su ciò che il passo 4 ha
   lasciato:
   - il DXF 2018 che AutoCAD ha salvato da ogni riscritto contro quello che ha
@@ -349,53 +348,67 @@ passo 5: [DXF di AutoCAD](../risultati/per-tipo/autocad.md),
   flag 70). `dwg-grande` si apre intero.
 - **Dal DXF nessuna delle due dà un file che passa.**
 
-### 4.3 File non aperti o con errori: cause probabili
+### 4.3 Il secondo giro: varianti e recupero
 
-**ACadSharp da DXF, 52 su 52 non aperti** (la console si ferma prima di
-rigenerare il modello). In tutti i 52 file **tutte le classi hanno versione 0**
-(`dwg_version` e `maint_version`), mentre da DWG ACadSharp copia le versioni
-dell'originale e lascia a 0 solo le due classi che aggiunge, `LAYOUT` e
-`ACDBPLACEHOLDER`: quei file si aprono. Il DXF non porta le versioni delle
-classi (la sezione `CLASSES` ha nome, nome C++, applicazione, flag di proxy e
-numero di istanze), quindi `DxfReader` non ha da dove prenderle. Da DXF
-mancano anche il dizionario degli stili di stampa (`ACDBDICTIONARYWDFLT`) e
-il suo segnaposto (`ACDBPLACEHOLDER`), che da DWG restano. Ipotesi: **le
-versioni delle classi a 0** fanno rifiutare il file; il dizionario e il
-segnaposto mancanti sono la seconda candidata. Non è provato: serve un giro con AutoCAD su file che cambiano una
-cosa sola (vedi la pull request).
+Dopo il primo giro tre cause erano ipotesi. La CI ha scritto 39 varianti dei
+file di ACadSharp che cambiano una cosa sola
+([`risultati/esperimenti/`](../risultati/esperimenti/elenco.md)), e Claude
+Code le ha aperte con lo stesso script e la stessa postazione del passo 4.
+Ha anche provato il **recupero** su sei file che la console non apre, con
+AutoCAD LT 2026 avviato da riga di comando con uno script (`_.RECOVER`,
+nessun clic). Esiti in
+[`risultati/autocad-esperimenti/esiti.md`](../risultati/autocad-esperimenti/esiti.md).
 
-**LibreDWG da DXF: nessun 2010 e 2013 aperto, 15 dei 18 2018 aperti.** Anche
-qui le classi cambiano in tutti i file: `dxf2dwg` dà a tutte le classi la
-stessa versione, (29, 226) nei 2010 e 2013 e (33, 174) nei 2018, dove gli
-originali hanno una versione per classe; nei 2018 il valore torna giusto per
-una parte delle classi (3 su 10 nel disegno vuoto), nei 2010 e 2013 per
-nessuna. Ipotesi: come sopra, le versioni
-delle classi. I 15 file aperti hanno tutti 4 errori di `AUDIT` nelle
-variabili `UXAREA`, `UXDWG`, `UXLENI`, `UXLENO` a 0: sono variabili che il DXF
-non ha, e `dxf2dwg` non le inventa. `AUDIT` si ferma dopo le tabelle in 14
-file su 15, quindi gli errori delle entità non sono contati.
-`dwg-versioni-rifiutate` ha in più 4 errori in `DIMSTYLE` «Annotative»
-(`DIMTXT` e `DIMALTF` a 0): nel passo 3 `dxf2dwg` perdeva i codici 41, 42, 49 e
-289 di `DIMSTYLE`. I tre 2018 non aperti:
+| Variante | 2010 | 2013 | 2018 |
+|---|---|---|---|
+| `classi-zero`: ACadSharp da DWG, tutte le classi a versione 0 (4 disegni) | 4/4 aperti | 4/4 aperti | 4/4 aperti |
+| `dxf-classi-originali`: ACadSharp da DXF, classi con le versioni dell'originale (4 disegni) | 0/4 | 0/4 | 0/4 |
+| `dwg-blocchi` di ACadSharp da DWG, senza modifiche (controllo) | no | no | no |
+| … senza il `MINSERT` | **sì** | **sì** | **sì** |
+| … senza attributi su più righe | no | no | no |
+| … senza `ATTRIB` | no | no | no |
+| … senza inserimenti annidati | no | no | no |
 
-- `dwg-grande`: il limite di LibreDWG sui file grandi (sotto);
-- `dwg-blocchi` e `dwg-acis` arrivano a rigenerare il modello e poi si
-  fermano, quindi il database si carica e si rompe un'entità. Ipotesi dal
-  passo 3: in `dwg-blocchi` `dxf2dwg` perde tutti gli `ATTRIB` e i `SEQEND` e
-  il codice 66 degli `INSERT` («seguono attributi»); in `dwg-acis` perde i
-  `3DSOLID`, le `REGION` e due oggetti della cronologia dei solidi.
+Tutti i file aperti hanno `AUDIT` completo a 0 errori.
 
-**ACadSharp da DWG, `dwg-blocchi` non aperto in 2010, 2013 e 2018** (nel 2018
-dopo la rigenerazione del modello). Le classi sono come negli altri file
-che si aprono, e non ci sono riferimenti pendenti. Il passo 3 per questo
-disegno dà, oltre a ciò che hanno anche gli altri file: in `BLOCK_RECORD` la
-lista degli inserimenti (331) con un elemento in meno e handle diversi e il
-gruppo `{BLKREFS` (102) mancante; in un `BLOCK` il flag 70 «ha attributi» a
-0; un `INSERT` con il colore 62 a 0; nel 2018 la larghezza e l'altezza (42 e
-43) degli attributi su più righe. Ipotesi: la lista degli inserimenti del
-blocco o il flag degli attributi. Il disegno mette insieme molte cose (blocchi
-annidati, `MINSERT`, attributi su più righe, un blocco ridefinito): serve un
-giro con AutoCAD per isolarla.
+| File che la console non apre | Recuperato | Errori trovati e corretti dal recupero | Che cosa scarta il recupero |
+|---|---|---|---|
+| ACadSharp da DXF, `dwg-vuoto` 2018 | sì | 13 | il dizionario `ACAD_PLOTSTYLENAME` (handle E, «eUnknownHandle») |
+| ACadSharp da DXF, `dwg-vuoto` 2010 | sì | 14 | lo stesso, più uno `VISUALSTYLE` («eDwgObjectImproperlyRead») |
+| ACadSharp da DWG, `dwg-blocchi` 2018 | sì | 5 | il `MINSERT` (handle DE, «eDwgObjectImproperlyRead») |
+| LibreDWG da DXF, `dwg-vuoto` 2010 | sì | 7 | niente: corregge `UXAREA`, `UXDWG`, `UXLENI`, `UXLENO`, `DIMTXT`, `DIMALTF` |
+| LibreDWG da DXF, `dwg-blocchi` 2018 | sì | 11 | due `ATTDEF`, due `INSERT`, tutti gli `ATTRIB` e i `SEQEND` |
+| LibreDWG da DWG, `dwg-grande` 2018 | sì | 1 | il record del blocco dello spazio modello; le 100.000 linee restano |
+
+Tutti e sei si recuperano, e dopo il recupero `AUDIT` dà 0 errori: i 95 file
+che la console non apre sono **danneggiati ma recuperabili**, almeno in questo
+campione.
+
+### 4.4 Cause, file per file
+
+**ACadSharp da DXF, 52 su 52 non aperti.** Le versioni delle classi, che
+dopo il primo giro erano l'ipotesi principale, **non sono la causa**: con
+tutte le classi a 0 i file da DWG si aprono, e con le versioni giuste i file
+da DXF continuano a non aprirsi. La causa è la seconda candidata: il
+dizionario degli stili di stampa (`ACAD_PLOTSTYLENAME`, un
+`ACDBDICTIONARYWDFLT`) arriva dal DXF con il suo valore predefinito che punta
+al segnaposto `ACDBPLACEHOLDER`, che `DxfReader` non legge e `DwgWriter`
+quindi non scrive. AutoCAD legge un riferimento a un handle che non esiste
+(«eUnknownHandle») e rifiuta il file; il recupero scarta il dizionario e ne
+crea uno nuovo. Nel 2010 si aggiunge uno `VISUALSTYLE` scritto male. Il
+controllo dei riferimenti pendenti del passo 5 non l'aveva visto, perché
+LibreDWG non riesce a leggere quel dizionario e lo lascia fuori dal suo DXF:
+è un limite del controllo.
+
+**ACadSharp da DWG, `dwg-blocchi` non aperto in 2010, 2013 e 2018.** Causa
+provata: **il `MINSERT`**. Senza di esso il file si apre nelle tre versioni,
+senza attributi o senza blocchi annidati no; il recupero scarta proprio il
+`MINSERT` («eDwgObjectImproperlyRead»). Nel passo 3 il `MINSERT` non
+risultava diverso perché nel DXF è un `INSERT` con righe e colonne, e le due
+librerie lo rileggevano uguale: l'errore è nella codifica che solo AutoCAD
+controlla. Le differenze di `BLOCK_RECORD` (lista degli inserimenti) e del
+flag 70 di `BLOCK`, candidate dopo il primo giro, non bastano a far
+rifiutare il file.
 
 **ACadSharp da DWG, `dwg-non-gestiti`: 2 errori di `AUDIT`** in tutte e tre
 le versioni, `AcDbLeader(93) annotation id Bad mtext id`. Causa chiara: già
@@ -403,10 +416,34 @@ nel passo 2 ACadSharp leggeva il `LEADER` con l'altezza e la larghezza del
 testo a 0, e il DXF di AutoCAD del riscritto non ha più il riferimento (340)
 all'`MTEXT` dell'annotazione.
 
+**LibreDWG da DXF: nessun 2010 e 2013 aperto, 15 dei 18 2018 aperti.** Le
+classi cambiano in tutti i file (`dxf2dwg` dà a tutte la stessa versione), ma
+dopo l'esperimento su ACadSharp non sono una causa credibile. I 15 file aperti
+hanno 4 errori di `AUDIT` nelle variabili `UXAREA`, `UXDWG`, `UXLENI`, `UXLENO`
+a 0, che il DXF non ha e `dxf2dwg` non inventa; `AUDIT` si ferma dopo le
+tabelle in 14 file su 15. Il recupero di `dwg-vuoto` 2010 trova solo queste
+variabili e `DIMTXT` e `DIMALTF` a 0 nello stile `ISO-25`, e non scarta
+niente: **perché la console non apra i 2010 e i 2013 resta aperto**. È
+un'ipotesi che lo stile di quota con valori a 0 basti (nei 2018 lo stesso
+errore c'è solo in `dwg-versioni-rifiutate`, che si apre), e non vale la pena
+inseguirla: è un difetto di `in_dxf.c`, che Tecnigrafo non userebbe. I tre
+2018 non aperti:
+
+- `dwg-blocchi`: il recupero scarta due `ATTDEF` («eWrongObjectType»,
+  «eUnsupportedFileFormat»), due `INSERT` e tutti gli `ATTRIB`, e trova le
+  liste delle entità degli spazi con elementi del tipo sbagliato. Causa
+  chiara: `dxf2dwg` codifica male attributi e inserimenti con attributi (nel
+  passo 3 perdeva già `ATTRIB`, `SEQEND` e il codice 66 degli `INSERT`);
+- `dwg-acis`: non recuperato nel campione. Ipotesi dal passo 3: `dxf2dwg`
+  perde i `3DSOLID`, le `REGION` e due oggetti della cronologia dei solidi;
+- `dwg-grande`: come da DWG (sotto).
+
 **LibreDWG da DWG, `dwg-grande` non aperto in 2010, 2013 e 2018.** Causa
-chiara, dal passo 3: tutti gli oggetti ci sono, ma la lista delle entità del
-blocco dello spazio modello si rompe («Invalid entities size 100000», «Too
-many sections»), e le due librerie rileggono il file senza le linee.
+chiara: la lista delle entità del blocco dello spazio modello. Il recupero non
+riesce a leggerne nessun elemento («Failed to read id … of 100000»), scarta
+il record del blocco e salva il disegno con tutte le 100.000 linee: gli
+oggetti sono scritti bene, la lista che li lega al blocco no («Invalid
+entities size 100000» nel passo 3).
 
 **LibreDWG da DWG, `dwg-quote` 2010: 2 errori di `AUDIT`**,
 `Dim Block eNotThatKindOfClass`. Causa chiara: nel DXF di AutoCAD
@@ -415,25 +452,32 @@ blocco anonimo `*D7`, e il blocco `*D7` con le sue entità sparisce. Solo nel
 2010: già nel passo 2 LibreDWG leggeva l'`ARC_DIMENSION` del 2010 con
 differenze, nel 2013 e 2018 no.
 
-Riferimenti pendenti nuovi: solo in `dwg-quote` da ACadSharp, da DWG e da DXF
-(28 reattori di quote e geometrie verso i `DIMASSOC` che ACadSharp scarta; da
-DWG quei file si aprono senza errori), e in `dwg-non-gestiti` da LibreDWG dal
-DXF (3 verso `FIELD`).
+Riferimenti pendenti nuovi, oltre al dizionario sopra: solo in `dwg-quote` da
+ACadSharp, da DWG e da DXF (28 reattori di quote e geometrie verso i
+`DIMASSOC` che ACadSharp scarta; da DWG quei file si aprono senza errori), e
+in `dwg-non-gestiti` da LibreDWG dal DXF (3 verso `FIELD`).
 
-### 4.4 Che cosa vuol dire per Tecnigrafo
+### 4.5 Che cosa vuol dire per Tecnigrafo
 
-- Un DWG scritto dai gruppi DXF ha bisogno di dati che il DXF non porta: le
-  versioni delle classi e le variabili d'intestazione che esistono solo nel
-  DWG (`UXAREA` e le altre). Le due librerie riempiono questi vuoti in modi
-  diversi, e nessuno dei due va bene ad AutoCAD. Tecnigrafo li dovrà avere da
-  sé: dal DWG letto quando il disegno viene da un DWG, da una tabella per
-  classe quando no.
+- La console di AutoCAD rifiuta un file appena legge **un solo oggetto
+  sbagliato** (un `MINSERT` codificato male, un riferimento a un handle che
+  non esiste) e il recupero lo ripara scartandolo. Il controllo della 0.8.4
+  quindi distingue già bene: un file che la console apre senza errori di
+  `AUDIT` è sano, uno che non apre ha almeno un oggetto rotto, e il recupero
+  dice quale.
+- I riferimenti fra oggetti contano più dei campi: AutoCAD sopporta classi a
+  versione 0, `LAYER` senza stile di stampa e reattori verso oggetti scartati,
+  ma non un riferimento a un handle che non c'è in un oggetto che lo usa
+  davvero. Un DWG scritto dai gruppi DXF deve portare con sé gli oggetti
+  puntati, compresi quelli che il DXF di AutoCAD scrive e i lettori DXF
+  trascurano (`ACDBPLACEHOLDER`).
+- Le variabili d'intestazione che esistono solo nel DWG (`UXAREA` e le altre)
+  vanno scritte con valori validi anche quando il disegno viene da un DXF:
+  altrimenti `AUDIT` le segnala.
 - La riscrittura fedele di ciò che si è letto (LibreDWG da DWG) è la sola che
-  AutoCAD accetta senza riserve, file grandi a parte: è il comportamento che
-  la 0.8.3 chiede ai grezzi (D2).
-- Gli esiti valgono per AutoCAD LT 2026 e per la sua console. Mancano due cose
-  per chiudere il passo con la D7: AutoCAD 2021 sugli stessi file e
-  l'interfaccia (il recupero) sui 95 file che la console non apre.
+  AutoCAD accetta quasi senza riserve, file grandi a parte: è il comportamento
+  che la 0.8.3 chiede ai grezzi (D2).
+- Gli esiti valgono per AutoCAD LT 2026. Resta AutoCAD 2021, come vuole la D7.
 
 ## 5. Passo 5: tabella per tipo e confronto fra i due impianti
 
@@ -539,4 +583,5 @@ Due tipi di esempio:
 - **DXF verso DWG.** In LibreDWG la strada passa da `in_dxf.c` (18.938 righe),
   un lettore DXF a sé, ed è quella che perde di più; in ACadSharp da
   `DxfReader`. In tutte e due il DWG che ne esce non porta le versioni delle
-  classi (§ 4.3).
+  classi, che però AutoCAD tollera (§ 4.4); ACadSharp vi perde il segnaposto
+  dello stile di stampa, ed è quello che fa rifiutare i suoi file.
