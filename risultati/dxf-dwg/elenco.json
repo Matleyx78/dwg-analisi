@@ -1,0 +1,1584 @@
+[
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-acis-2010.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-acis",
+  "version": "2010",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "APPID": 1,
+    "DICTIONARY": 33,
+    "XRECORD": 34
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "APPID": 1,
+    "DICTIONARY": 33,
+    "XRECORD": 34
+   }
+  },
+  "notifications": 786,
+  "bytes": 33647,
+  "sha256": "f93a824c04b5e1a0713a2301d4a30eba4d09fbb80e4bdf6c7cf89aa578bcf7a9"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-acis-2013.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-acis",
+  "version": "2013",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 7,
+    "XRECORD": 8
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 7,
+    "XRECORD": 8
+   }
+  },
+  "notifications": 791,
+  "bytes": 28736,
+  "sha256": "ada4e48a07a69a63b2667eeea981aadcfbaf7f05eb2e4ae894a6eec9ebe214b2"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-acis-2018.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-acis",
+  "version": "2018",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 2
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 2
+   }
+  },
+  "notifications": 795,
+  "bytes": 27805,
+  "sha256": "30e5c9503ab2905629d63f9748db772b6915639132da187b90832891afa74f03"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-entita-base-2010.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-entita-base",
+  "version": "2010",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 33,
+    "XRECORD": 33
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 33,
+    "XRECORD": 33
+   }
+  },
+  "notifications": 416,
+  "bytes": 18114,
+  "sha256": "76f5d010c24ecf33f849a6d0e7258fd961b81f3d82dfdce807d424c49073ba1e"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-entita-base-2013.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-entita-base",
+  "version": "2013",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 7,
+    "XRECORD": 7
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 7,
+    "XRECORD": 7
+   }
+  },
+  "notifications": 414,
+  "bytes": 13614,
+  "sha256": "31d61022c6b03d38f9a0d189aa53d0e73e37105ee450653e297dce59660d2f35"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-entita-base-2018.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-entita-base",
+  "version": "2018",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 2
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 2
+   }
+  },
+  "notifications": 418,
+  "bytes": 12846,
+  "sha256": "bfc656636b8d826b2bc3ceedc2db83b1d3e51abcf9bba912cd754bf832d94aac"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-grande-2010.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-grande",
+  "version": "2010",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 33,
+    "XRECORD": 33
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 33,
+    "XRECORD": 33
+   }
+  },
+  "notifications": 416,
+  "bytes": 2247974,
+  "sha256": "4556c3ddee6c5569787dba56be9b125f25f1652ccdb563c6b66fa815e46d1172"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-grande-2013.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-grande",
+  "version": "2013",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 7,
+    "XRECORD": 7
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 7,
+    "XRECORD": 7
+   }
+  },
+  "notifications": 414,
+  "bytes": 2268813,
+  "sha256": "b7141b140de350990d03136b87270d2444d31f220f8ae5182c704008636cb5fd"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-grande-2018.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-grande",
+  "version": "2018",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 2
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 2
+   }
+  },
+  "notifications": 418,
+  "bytes": 2267985,
+  "sha256": "8523e175c5773b349f74a9f98fc5090d125e1e7fbb8e9fd82acfd0e4d9ed64c4"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-layout-2010.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-layout",
+  "version": "2010",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 35,
+    "XRECORD": 35
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 35,
+    "XRECORD": 35
+   }
+  },
+  "notifications": 418,
+  "bytes": 19653,
+  "sha256": "c09eb8b7ef0e1d5ebd48a5132ab0aca8589ec8757e4ec32bd4a4edab7a00686a"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-layout-2013.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-layout",
+  "version": "2013",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 7,
+    "XRECORD": 7
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 7,
+    "XRECORD": 7
+   }
+  },
+  "notifications": 416,
+  "bytes": 14702,
+  "sha256": "c1ac3d8fb4d0fa245d7bdc8c3f77569d8158e3e7a6be7522e8429f5f41b71728"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-layout-2018.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-layout",
+  "version": "2018",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 2
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 2
+   }
+  },
+  "notifications": 420,
+  "bytes": 13870,
+  "sha256": "e8373fab63dc7dcd032ca68163fbe5e44c0904e0b4d9ad461da113866fae140d"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-non-gestiti-2010.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-non-gestiti",
+  "version": "2010",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 35,
+    "DIMSTYLE": 1,
+    "XRECORD": 36
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 35,
+    "DIMSTYLE": 1,
+    "XRECORD": 36
+   }
+  },
+  "notifications": 629,
+  "bytes": 22024,
+  "sha256": "2bb66009d9d9a9743561dc0fafef90a4e01bee80b3a353b2f0c7b0df190d3fd8"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-non-gestiti-2013.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-non-gestiti",
+  "version": "2013",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 8,
+    "DIMSTYLE": 1,
+    "XRECORD": 9
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 8,
+    "DIMSTYLE": 1,
+    "XRECORD": 9
+   }
+  },
+  "notifications": 627,
+  "bytes": 17135,
+  "sha256": "2b1a3c60b595df7ed7a1b4e2271a450c7ec76312b742ca4ee2cbcf3b8c4b1d8f"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-non-gestiti-2018.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-non-gestiti",
+  "version": "2018",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 3,
+    "DIMSTYLE": 1,
+    "XRECORD": 2
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 3,
+    "DIMSTYLE": 1,
+    "XRECORD": 2
+   }
+  },
+  "notifications": 631,
+  "bytes": 16496,
+  "sha256": "1ff35f7dd131f94e2e22aa1c875f8841e628b717c484ee50f4eb1e556f212967"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-quote-2010.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-quote",
+  "version": "2010",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 33,
+    "DIMSTYLE": 1,
+    "XRECORD": 33
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 33,
+    "DIMSTYLE": 1,
+    "XRECORD": 33
+   }
+  },
+  "notifications": 444,
+  "bytes": 32716,
+  "sha256": "8e871fb70adcf45ee4c34983d30541d9a096115194b402ae352d98d42fa4ed9e"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-quote-2013.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-quote",
+  "version": "2013",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 7,
+    "DIMSTYLE": 1,
+    "XRECORD": 7
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 7,
+    "DIMSTYLE": 1,
+    "XRECORD": 7
+   }
+  },
+  "notifications": 442,
+  "bytes": 28444,
+  "sha256": "5e48644ed6ab33c3d46bdee33188a69901ac90d1e3764301004f17634a6c0cdc"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-quote-2018.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-quote",
+  "version": "2018",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 2,
+    "DIMSTYLE": 1
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 2,
+    "DIMSTYLE": 1
+   }
+  },
+  "notifications": 446,
+  "bytes": 28153,
+  "sha256": "ebad66146804618b10bfeedcdab2279f80358d43543f139cb4fb14422ae1321e"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-quote-z-2010.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-quote-z",
+  "version": "2010",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 33,
+    "XRECORD": 33
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 33,
+    "XRECORD": 33
+   }
+  },
+  "notifications": 416,
+  "bytes": 17670,
+  "sha256": "a80a7dfba61e8c203b57a2081568ca608e078785419eaaf95642a647e830f254"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-quote-z-2013.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-quote-z",
+  "version": "2013",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 7,
+    "XRECORD": 7
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 7,
+    "XRECORD": 7
+   }
+  },
+  "notifications": 414,
+  "bytes": 13198,
+  "sha256": "083b2f1aad10761062857bd2efea7f4abaf0bb0c3d1441d959efb8db8eafc08d"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-quote-z-2018.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-quote-z",
+  "version": "2018",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 2
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 2
+   }
+  },
+  "notifications": 418,
+  "bytes": 12430,
+  "sha256": "758d98e176ffaea40bd64716869fd0fe58f26a38eea0431ea19914710d666420"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-retini-2010.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-retini",
+  "version": "2010",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 33,
+    "XRECORD": 33
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 33,
+    "XRECORD": 33
+   }
+  },
+  "notifications": 416,
+  "bytes": 20830,
+  "sha256": "7ff703ed9712b44d3be7332de008a85520ca794802c2b4bc3900255ba0dc9050"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-retini-2013.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-retini",
+  "version": "2013",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 7,
+    "XRECORD": 7
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 7,
+    "XRECORD": 7
+   }
+  },
+  "notifications": 414,
+  "bytes": 16015,
+  "sha256": "964f31ec4cf1fe6216b3fcbd3a39a4443fb94bff1a8ca9e0974cdc948e0bda29"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-retini-2018.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-retini",
+  "version": "2018",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 2
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 2
+   }
+  },
+  "notifications": 418,
+  "bytes": 15215,
+  "sha256": "1e8e475e6a74d3affdac0243803fa1cefe608e315c3fea3132408d07c3477525"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-simbolo-2010.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-simbolo",
+  "version": "2010",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 33,
+    "SEQEND": 3,
+    "XRECORD": 33
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 33,
+    "SEQEND": 3,
+    "XRECORD": 33
+   }
+  },
+  "notifications": 416,
+  "bytes": 18438,
+  "sha256": "f510f423ea75373f17c0bb8d1aa9a259efc09578e34dbf8dca306bb951df0778"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-simbolo-2013.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-simbolo",
+  "version": "2013",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 7,
+    "SEQEND": 3,
+    "XRECORD": 7
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 7,
+    "SEQEND": 3,
+    "XRECORD": 7
+   }
+  },
+  "notifications": 414,
+  "bytes": 13711,
+  "sha256": "c0d1bd3b7a3b3ae15105f86ba1e6667bfc3dcece58922dafae206b98a054bc61"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-simbolo-2018.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-simbolo",
+  "version": "2018",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 2,
+    "SEQEND": 3
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 2,
+    "SEQEND": 3
+   }
+  },
+  "notifications": 418,
+  "bytes": 12911,
+  "sha256": "f447fafa5c33d8ab78f10f862fef3fd991959417e7194e8ea67387addcb8e61d"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-simbolo-contatto-2010.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-simbolo-contatto",
+  "version": "2010",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 33,
+    "XRECORD": 33
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 33,
+    "XRECORD": 33
+   }
+  },
+  "notifications": 416,
+  "bytes": 17510,
+  "sha256": "dd6bd7badec1aafdc4f871fb1c275bacf37e3c48d66698ce8bece0d9cd4b095e"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-simbolo-contatto-2013.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-simbolo-contatto",
+  "version": "2013",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 7,
+    "XRECORD": 7
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 7,
+    "XRECORD": 7
+   }
+  },
+  "notifications": 414,
+  "bytes": 12974,
+  "sha256": "07eac223f9cc951f8de0df588f5d7c36a88e376c328da0bab4037824191e1e85"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-simbolo-contatto-2018.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-simbolo-contatto",
+  "version": "2018",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 2
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 2
+   }
+  },
+  "notifications": 418,
+  "bytes": 12174,
+  "sha256": "4c678d46b5bd42f65b19d1b3297f9e4f9f48627dd9edb1d43e0ddd603165e25d"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-solid-2010.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-solid",
+  "version": "2010",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 33,
+    "XRECORD": 33
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 33,
+    "XRECORD": 33
+   }
+  },
+  "notifications": 416,
+  "bytes": 17574,
+  "sha256": "fbc6fcc85f1ad2a8c1137385de7cb9dab903264d0ce182a3b187d98d7f7ce74d"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-solid-2013.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-solid",
+  "version": "2013",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 7,
+    "XRECORD": 7
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 7,
+    "XRECORD": 7
+   }
+  },
+  "notifications": 414,
+  "bytes": 13135,
+  "sha256": "a9f29632dd27aae07938c477080a23b0862304f773d73fa5e0a99166a0148331"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-solid-2018.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-solid",
+  "version": "2018",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 2
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 2
+   }
+  },
+  "notifications": 418,
+  "bytes": 12332,
+  "sha256": "82b5695fdb45758edced27ac1e4304116a2c45ef96754fd91245af6d36b88b82"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-specchiati-2010.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-specchiati",
+  "version": "2010",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 33,
+    "XRECORD": 33
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 33,
+    "XRECORD": 33
+   }
+  },
+  "notifications": 416,
+  "bytes": 18021,
+  "sha256": "734d07b5ba5714b632524bfc9ea39b0a537c35db765146265e2a5c91bda7b152"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-specchiati-2013.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-specchiati",
+  "version": "2013",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 7,
+    "XRECORD": 7
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 7,
+    "XRECORD": 7
+   }
+  },
+  "notifications": 414,
+  "bytes": 13614,
+  "sha256": "339e2f519b375a4755890ad410c188bb4b4bccc46ec39b07ad2ccc434d5c8d12"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-specchiati-2018.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-specchiati",
+  "version": "2018",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 2
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 2
+   }
+  },
+  "notifications": 418,
+  "bytes": 12814,
+  "sha256": "9e33476bb8975c034733f3edef1a1c9360d2d8e547483562fc5b423e4d453adc"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-testi-2010.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-testi",
+  "version": "2010",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 34,
+    "LINE": 1,
+    "MTEXT": 2,
+    "XRECORD": 36
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 34,
+    "LINE": 1,
+    "MTEXT": 2,
+    "XRECORD": 36
+   }
+  },
+  "notifications": 416,
+  "bytes": 21415,
+  "sha256": "33cfda51ce65cfd932f106a04205413bda082bd0ac656c6375f30e0674c91285"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-testi-2013.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-testi",
+  "version": "2013",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 8,
+    "LINE": 1,
+    "MTEXT": 2,
+    "XRECORD": 10
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 8,
+    "LINE": 1,
+    "MTEXT": 2,
+    "XRECORD": 10
+   }
+  },
+  "notifications": 414,
+  "bytes": 16462,
+  "sha256": "09efd268bffe0db11ebac2cbba0d4d479a116e83bae68fc2e2f8d1967a313627"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-testi-2018.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-testi",
+  "version": "2018",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 2
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 2
+   }
+  },
+  "notifications": 418,
+  "bytes": 14926,
+  "sha256": "77bb6f8083dac8c8b31074ea86aef05e080dee7740f22cf6a49c06aeaddc16bd"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-vuoto-2010.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-vuoto",
+  "version": "2010",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 33,
+    "XRECORD": 33
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 33,
+    "XRECORD": 33
+   }
+  },
+  "notifications": 416,
+  "bytes": 16542,
+  "sha256": "7c48d4870be4734d05ecfb15932796c1cbe9118b71b6fe17c64f4ee318a20dbc"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-vuoto-2013.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-vuoto",
+  "version": "2013",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 7,
+    "XRECORD": 7
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 7,
+    "XRECORD": 7
+   }
+  },
+  "notifications": 414,
+  "bytes": 12331,
+  "sha256": "e11cc26c0ad7270f37fd293f6081a553d4efa59fa51b242fecbeffc601b570bc"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-vuoto-2018.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-vuoto",
+  "version": "2018",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 2
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 2
+   }
+  },
+  "notifications": 418,
+  "bytes": 11534,
+  "sha256": "7d5769ca84b1d5dfc7cdf9c13155044cea3115d8ae0e0452d0d127557815a640"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-xref-2010.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-xref",
+  "version": "2010",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 33,
+    "XRECORD": 33
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 33,
+    "XRECORD": 33
+   }
+  },
+  "notifications": 416,
+  "bytes": 18021,
+  "sha256": "f5a07928133b12c53d9dd0e254dbd54c32911b5043355b8178dbbbec290a5cdc"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-xref-2013.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-xref",
+  "version": "2013",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 7,
+    "XRECORD": 7
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 7,
+    "XRECORD": 7
+   }
+  },
+  "notifications": 414,
+  "bytes": 13358,
+  "sha256": "ab38c40124aff56df145c3d346b9a003af8643cd559cb9c271baedfd688bb6d4"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-xref-2018.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-xref",
+  "version": "2018",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 2
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 2
+   }
+  },
+  "notifications": 418,
+  "bytes": 12590,
+  "sha256": "97f031830cbf00e6c5f7f092b5d389a5de4faa87eed1e04e1cff98c72b5ee038"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-xref-parte-2010.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-xref-parte",
+  "version": "2010",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 33,
+    "XRECORD": 33
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 33,
+    "XRECORD": 33
+   }
+  },
+  "notifications": 416,
+  "bytes": 17604,
+  "sha256": "22c6ebe2db51360476586b5405c822727ca40c2805f9dfe4a0e952a5620a7bec"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-xref-parte-2013.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-xref-parte",
+  "version": "2013",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 7,
+    "XRECORD": 7
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 7,
+    "XRECORD": 7
+   }
+  },
+  "notifications": 414,
+  "bytes": 13006,
+  "sha256": "2621a9029c77a576f500f5e1747e4bdd27b5d6530b95476d347a220b1a6961eb"
+ },
+ {
+  "file": "dxf-dwg/dwg/segnaposto/dwg-xref-parte-2018.dwg",
+  "variant": "segnaposto",
+  "case": "dwg-xref-parte",
+  "version": "2018",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 2
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "missing_after": {
+    "DICTIONARY": 2
+   }
+  },
+  "notifications": 418,
+  "bytes": 12238,
+  "sha256": "4ab592b105d3c61c301ce947195ed704139af703ff755432da919c8a76a198ad"
+ }
+]
