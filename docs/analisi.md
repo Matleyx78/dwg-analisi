@@ -456,7 +456,7 @@ Sui 22 tipi gestiti, nel 2018:
 |---|---|---|
 | Legge ACadSharp | 20 | `BLOCK` (flag 70, 7 su 99), `HATCH` (gradiente, 2 su 10) |
 | Legge LibreDWG | 13 | `DIMSTYLE`, `VPORT`, `MTEXT` (tutti), `LAYER` (colore vero), `LTYPE`, `ATTDEF`, `ATTRIB`, `DIMENSION`, `HATCH` |
-| Scrive ACadSharp da DWG | 7 | `LAYER`, `DIMSTYLE`, `VPORT`, `MTEXT`, `DIMENSION` (tutti) e pochi `BLOCK_RECORD`, `ARC`, `CIRCLE`, `LINE`, `INSERT`, `SOLID`, `HATCH`, `ATTDEF`, `ATTRIB` |
+| Scrive ACadSharp da DWG | 7 | `LAYER`, `DIMSTYLE`, `VPORT`, `MTEXT`, `DIMENSION` (tutti o quasi) e pochi `BLOCK_RECORD`, `ARC`, `CIRCLE`, `LINE`, `INSERT`, `SOLID`, `HATCH`, `ATTDEF`, `ATTRIB` |
 | Scrive LibreDWG da DWG | 18 | `LINE`, `BLOCK`, `ENDBLK`, `BLOCK_RECORD`: tutti per `dwg-grande` |
 | AutoCAD, ACadSharp da DWG | 11 | `DIMENSION`, `DIMSTYLE` (tutti), qualche `LINE`, `ARC`, `CIRCLE` (reattori), un blocco, un `MTEXT`, un `SOLID` |
 | AutoCAD, LibreDWG da DWG | 21 | un `BLOCK_RECORD` (lista degli inserimenti) |
