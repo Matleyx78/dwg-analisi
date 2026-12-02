@@ -40,10 +40,17 @@ contraddice, fermati e segnalalo.
   (`.github/workflows/bench.yml`), e la CI **scrive i risultati in
   `risultati/` con un commit sul ramo**. Dopo ogni push aspetta la CI e fai
   `git pull` prima di continuare.
-- La CI rifà il banco solo se cambia la firma (`bench/signature.sh`: il codice
-  del banco, le versioni e il workflow). Con la firma uguale a
-  `risultati/firma.txt` controlla soltanto che i risultati ci siano, ed è
-  verde. Su `main` non scrive mai.
+- Il banco ha due parti, ognuna con la sua firma (`bench/signature.sh`). Il
+  **nucleo** (passi 2 e 3: `bench/run.py`, `dxfcmp.py`, `report.py`,
+  `build.sh`, `versions.env`, `acadsharp/`) ha la firma in
+  `risultati/firma.txt`; l'**analisi** (passo 5: `bench/analysis/`) in
+  `risultati/firma-analisi.txt`. La CI rifà solo la parte la cui firma è
+  cambiata (il nucleo rifà anche l'analisi). Con le firme uguali controlla
+  soltanto che i risultati ci siano, ed è verde. Su `main` non scrive mai.
+- **Toccare il nucleo rifà i DWG riscritti**, e ACadSharp scrive byte diversi
+  a ogni giro: gli esiti di AutoCAD in `risultati/autocad/` non varrebbero
+  più (l'analisi lo segnala controllando gli SHA-256) e il passo 4 andrebbe
+  rifatto. Prima di cambiarlo, chiedi al responsabile.
 - Se un passo del banco fallisce, la CI scrive comunque i log ripuliti in
   `risultati/` e mette le righe d'errore nelle annotazioni del controllo, che
   si leggono con l'API REST (`gh api .../check-runs/<id>/annotations`).
