@@ -52,13 +52,17 @@ jobs:
           if [[ ! -f risultati/firma-esperimenti.txt || $(cat risultati/firma-esperimenti.txt) != "$experiments" ]]; then
             stages="${stages:+$stages }experiments"
           fi
+          dxfdwg=$(bench/signature.sh dxfdwg)
+          if [[ ! -f risultati/firma-dxf-dwg.txt || $(cat risultati/firma-dxf-dwg.txt) != "$dxfdwg" ]]; then
+            stages="${stages:+$stages }dxfdwg"
+          fi
           additions=$(bench/signature.sh additions)
           run_additions=false
           if [[ ! -f risultati/aggiunte/firma.txt || $(cat risultati/aggiunte/firma.txt) != "$additions" ]]; then
             run_additions=true
           fi
           if [[ -z $stages && $run_additions == false ]]; then
-            echo "Results are up to date (core $core, analysis $analysis, experiments $experiments, additions $additions)."
+            echo "Results are up to date (core $core, analysis $analysis, experiments $experiments, dxfdwg $dxfdwg, additions $additions)."
             echo "run=false" >> "$GITHUB_OUTPUT"
           elif [[ $GITHUB_REF == refs/heads/main ]]; then
             echo "::error::risultati/ does not match the bench (stages: $stages, additions: $run_additions): run it on a branch."
@@ -78,6 +82,7 @@ jobs:
                    risultati/scrittura/riepilogo.md risultati/scrittura/elenco.json \
                    risultati/per-tipo/tabella.md risultati/codice/righe.md \
                    risultati/esperimenti/elenco.json \
+                   risultati/dxf-dwg/elenco.json \
                    risultati/aggiunte/lettura/riepilogo.md \
                    risultati/aggiunte/scrittura/riepilogo.md; do
             test -s "$f" || { echo "::error::$f is missing"; exit 1; }
@@ -168,7 +173,7 @@ jobs:
               msg="chore(results): logs of an incomplete bench run"
             fi
             git commit -q -m "$msg" \
-              -m "Signatures: core $(bench/signature.sh core), analysis $(bench/signature.sh analysis), experiments $(bench/signature.sh experiments), additions $(bench/signature.sh additions)"
+              -m "Signatures: core $(bench/signature.sh core), analysis $(bench/signature.sh analysis), experiments $(bench/signature.sh experiments), dxfdwg $(bench/signature.sh dxfdwg), additions $(bench/signature.sh additions)"
             git push origin "HEAD:refs/heads/${GITHUB_REF_NAME}"
             if [[ $OUTCOME == success ]]; then
               gh workflow run bench.yml --ref "$GITHUB_REF_NAME"

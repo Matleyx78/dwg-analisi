@@ -1,0 +1,94 @@
+# Lavoro per Claude Code sul PC
+
+Le cose che solo il PC del responsabile può fare, cioè quelle che hanno
+bisogno di AutoCAD. Le scrive la chat che lavora a questo repository; le fa
+Claude Code sul PC, una voce alla volta, quando il responsabile lo chiede.
+Gli script e le ricette restano sul PC, in `C:\TecnigrafoBuild`, mai qui (vedi
+[`AGENTS.md`](../AGENTS.md)).
+
+Per ogni voce:
+
+1. `git pull` di `main` e controllo che i file elencati ci siano.
+2. Il lavoro, con la skill `file-di-prova-autocad`.
+3. Una pull request in `Matleyx78/dwg-analisi` con gli esiti ripuliti (niente
+   nomi, percorsi o utenti), dove dice la voce. Nella stessa pull request si
+   aggiorna lo **stato** della voce qui sotto: «fatto», con il numero della
+   pull request. Se qualcosa non si è potuto fare, si scrive che cosa e
+   perché, senza inventare l'esito.
+4. Un file di prova nuovo non va qui: va in `Matleyx78/dxf-test-file`, con una
+   pull request là, e qui si scrive solo il suo numero.
+
+Il merge è del responsabile. La lettura degli esiti la fa poi la chat, nel
+documento di analisi.
+
+## 1. Seduta con AutoCAD: DXF → DWG con il segnaposto, e polilinee riscritte
+
+**Stato:** da fare, dopo l'unione della pull request che porta
+`risultati/dxf-dwg/`.
+
+**Perché.** Nessun DXF salvato in DWG dalle due librerie è stato accettato da
+AutoCAD (§ 4 di [`analisi.md`](analisi.md)). Per ACadSharp l'unica causa
+trovata era il segnaposto `ACDBPLACEHOLDER` del dizionario degli stili di
+stampa. Questi file la tolgono. Se AutoCAD li apre con zero errori, era
+l'unica causa; se no, il recupero dice che cos'altro manca. In più, i DWG
+riscritti di `dwg-polilinee` non li ha ancora aperti nessuno.
+
+**File** (48 + 12 + 3):
+
+- i DWG di `risultati/dxf-dwg/dwg/segnaposto/`, elencati con SHA-256 in
+  [`risultati/dxf-dwg/elenco.json`](../risultati/dxf-dwg/elenco.json) (campo
+  `file`, relativo a `risultati/`);
+- i 12 DWG di `risultati/aggiunte/scrittura/dwg/`, elencati in
+  [`risultati/aggiunte/scrittura/elenco.json`](../risultati/aggiunte/scrittura/elenco.json)
+  (campo `file`, relativo a `risultati/aggiunte/`);
+- per controllo, i tre originali `dwg/dwg-polilinee-2010.dwg`, `-2013` e
+  `-2018` di dxf-test-file al commit `ecc948b`.
+
+**Come.** Lo stesso script dei passi 4 e del secondo giro
+([`passo-4-autocad.md`](passo-4-autocad.md)): controllo dello SHA-256,
+apertura con la console, `AUDIT` senza correggere, DXF 2018 con 16 decimali
+(per `dwg-grande` solo l'esito, non il DXF). Per i file che la console non
+apre, il recupero senza mani come nel secondo giro, con `AUDIT` dopo. Va bene
+AutoCAD LT 2026; l'esito scrive il prodotto e la versione.
+
+**Esiti** in `risultati/autocad-dxf-dwg/`, nello stesso formato di
+`risultati/autocad-esperimenti/`: `esiti.json`, `esiti.md`, `log/`, `dxf/`,
+`recupero/`.
+
+## 2. Il primo buco: `TABLESTYLE`
+
+**Stato:** facoltativo, prima che parta la 0.8.3.
+
+**Perché.** Nessuna delle due librerie legge bene `TABLESTYLE`, che sta in
+ogni disegno. Nel DXF AutoCAD ne ricava anche `CELLSTYLEMAP`, che nel DWG non
+c'è (§ 6.3 di [`analisi.md`](analisi.md)). Con il metodo dei buchi della
+tecnigrafo#1075 servono coppie di DWG e DXF che cambiano **un parametro alla
+volta**: dal confronto dei bit si capisce dove sta ogni campo.
+
+**File** in `dxf-test-file/dwg/`, gruppo `dwg-stile-tabella`, con la skill e
+il modello di sempre:
+
+- `dwg-stile-tabella-base`: uno stile di tabella `PROVA` copiato da
+  `Standard` senza cambiare niente, in 2010, 2013 e 2018;
+- una variante per parametro, **solo in 2018**, ognuna uguale alla base
+  salvo un valore riconoscibile (mai un predefinito):
+  - direzione della tabella verso l'alto;
+  - titolo soppresso;
+  - intestazione soppressa;
+  - margine orizzontale e margine verticale delle celle dei dati;
+  - stile di testo, altezza e colore del testo dei dati;
+  - colore di riempimento delle celle dei dati;
+  - allineamento delle celle dei dati;
+  - spessore e colore dei bordi esterni dei dati;
+  - bordi interni invisibili;
+  - formato dei dati (per esempio decimale con 3 cifre);
+  - uno stile di cella nuovo, `CELLA-PROVA`, aggiunto allo stile.
+
+Ogni file nel suo DWG e nel DXF gemello della stessa versione, con il
+rapporto `.txt` di sempre. Nel `.txt`, l'handle dello stile `PROVA` e quello
+del suo `CELLSTYLEMAP` nel DXF. Se un parametro non si riesce a cambiare
+dalla ricetta, né con i comandi né con AutoLISP, si salta e si scrive nel
+`.txt`.
+
+**Esiti:** una pull request in dxf-test-file; qui solo il suo numero nello
+stato.
