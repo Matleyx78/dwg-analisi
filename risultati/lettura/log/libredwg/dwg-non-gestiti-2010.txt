@@ -1,0 +1,8 @@
+--- dwg2dxf stderr
+Warning: Unknown Class object 518 TABLECONTENT (0x480)
+Warning: Downconverting TABLE with losing information
+Warning: Unknown object, skipping eed/reactors/xdic
+
+--- dwgread stderr
+
+SUCCESS

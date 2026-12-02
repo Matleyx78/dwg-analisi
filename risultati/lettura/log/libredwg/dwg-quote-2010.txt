@@ -1,0 +1,7 @@
+--- dwg2dxf stderr
+Warning: Unstable Class entity 511 LARGE_RADIAL_DIMENSION (0x401) 246/0
+Warning: Unstable Class entity 511 LARGE_RADIAL_DIMENSION (0x401) 246/141
+
+--- dwgread stderr
+
+SUCCESS
