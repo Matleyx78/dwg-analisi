@@ -78,7 +78,7 @@ def _dwg_cell(r) -> str:
     if not t:
         return "—"
     return (f"{t.get('ok', 0)} / {t.get('extra', 0)} / {t.get('dwg', 0)} / "
-            f"{t.get('missing', 0)}")
+            f"{t.get('unknown', 0)} / {t.get('missing', 0)}")
 
 
 def _header_cell(r) -> str:
@@ -154,19 +154,21 @@ def _write_summary(target, results):
         "- **Controllo DXF→DXF:** la stessa libreria legge il gemello di "
         "AutoCAD e lo riscrive in DXF (ACadSharp `DxfReader` + `DxfWriter`, "
         "LibreDWG `dxfwrite`); stesse colonne, senza gli oggetti in più.",
-        "- **Dal DWG: ok / solo in più / con differenze / persi:** per ogni "
-        "oggetto del gemello, le differenze del DXF che il controllo non ha "
-        "(codice di gruppo e genere): quelle sono della lettura del DWG, le "
-        "altre della via DXF. «Solo in più» = dal DWG arrivano solo codici "
-        "che AutoCAD non scrive (o numeri entro 1e-6); «persi» = l'oggetto "
-        "manca solo nella via DWG.",
+        "- **Dal DWG: ok / solo in più / con differenze / sconosciuti / "
+        "persi:** per ogni oggetto del gemello, le differenze del DXF che il "
+        "controllo non ha (codice di gruppo e genere): quelle sono della "
+        "lettura del DWG, le altre della via DXF. «Solo in più» = dal DWG "
+        "arrivano solo codici che AutoCAD non scrive (o numeri entro 1e-6); "
+        "«sconosciuti» e «persi» = l'oggetto non è decodificato o non c'è nel "
+        "documento letto (esclusi quelli non nel DWG).",
         "- **HEADER:** variabili uguali / diverse / assenti.",
         "- **ezdxf:** il DXF della libreria aperto con `ezdxf.recover`: errori "
         "e correzioni dell'auditor.\n",
         _table(["File", "Versione", "Oggetti AutoCAD", "Libreria", "Esito", "ms",
                 "Letti / sconosciuti / persi / non nel DWG",
                 "DXF: uguali / quasi / codici in più / diversi / assenti / oggetti in più",
-                "Controllo DXF→DXF", "Dal DWG: ok / solo in più / con differenze / persi",
+                "Controllo DXF→DXF",
+                "Dal DWG: ok / solo in più / con differenze / sconosciuti / persi",
                 "HEADER", "ezdxf"], rows),
     ]
     (target / "riepilogo.md").write_text("\n".join(text), encoding="utf-8")
@@ -193,7 +195,7 @@ def _write_types(target, results, versions):
             codes[lib][otype].update(row.get("codes", {}))
         dwg = r.get("dwg") or {}
         for otype, row in (dwg.get("by_type") or {}).items():
-            for k in ("ok", "extra", "dwg", "missing"):
+            for k in ("ok", "extra", "dwg", "unknown", "missing"):
                 agg[lib][otype]["dwg_" + k] += row.get(k, 0)
             dwg_codes[lib][otype].update(row.get("codes", {}))
         h = comp.get("header") or {}
@@ -222,12 +224,12 @@ def _write_types(target, results, versions):
                      f"{a['cov_decoded']}/{a['cov_unknown']}/{a['cov_absent']}",
                      f"{l['cov_decoded'] + l['cov_partial']}/{l['cov_unknown']}/{l['cov_absent']}",
                      a["cov_not_in_dwg"] or l["cov_not_in_dwg"],
-                     f"{a['dwg_ok']}/{a['dwg_extra']}/{a['dwg_dwg']}/{a['dwg_missing']}",
-                     f"{l['dwg_ok']}/{l['dwg_extra']}/{l['dwg_dwg']}/{l['dwg_missing']}"])
+                     f"{a['dwg_ok']}/{a['dwg_extra']}/{a['dwg_dwg']}",
+                     f"{l['dwg_ok']}/{l['dwg_extra']}/{l['dwg_dwg']}"])
     text.append(_table(["Tipo", "AutoCAD", "ACadSharp letti/sconosc./persi",
                         "LibreDWG letti/sconosc./persi", "non nel DWG",
-                        "ACadSharp dal DWG ok/in più/diff./persi",
-                        "LibreDWG dal DWG ok/in più/diff./persi"], rows))
+                        "ACadSharp dal DWG ok/in più/diff.",
+                        "LibreDWG dal DWG ok/in più/diff."], rows))
     for lib in ("acadsharp", "libredwg"):
         text.append(f"## {NAMES[lib]}\n")
         rows = []
@@ -239,13 +241,12 @@ def _write_types(target, results, versions):
                          c["equal"], c["close"], c["superset"],
                          c["different"] + c["type"],
                          c["missing"], _codes(codes[lib][t]),
-                         c["dwg_ok"], c["dwg_extra"], c["dwg_dwg"], c["dwg_missing"],
+                         c["dwg_ok"], c["dwg_extra"], c["dwg_dwg"],
                          _codes(dwg_codes[lib][t])])
         text.append(_table(["Tipo", "AutoCAD", "letti", "parziali", "sconosciuti",
                             "persi", "non nel DWG", "DXF uguali", "quasi", "codici in più", "diversi",
                             "assenti", "codici", "dal DWG ok", "dal DWG solo in più",
-                            "dal DWG diff.",
-                            "dal DWG persi", "codici dal DWG"], rows))
+                            "dal DWG diff.", "codici dal DWG"], rows))
         if header_bad[lib]:
             text.append(f"Variabili HEADER che più spesso non tornano "
                         f"(numero di file): "

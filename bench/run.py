@@ -221,6 +221,24 @@ READERS = {"acadsharp": read_acadsharp, "libredwg": read_libredwg}
 CONTROLS = {"acadsharp": control_acadsharp, "libredwg": control_libredwg}
 
 
+def downgrade(ref, objects, dwg, statuses):
+    """An object the library did not decode is not "ok" even when both paths
+    agree (both leave it out): its verdict becomes 'unknown' (kept as an
+    unknown object) or 'missing' (not in the document)."""
+    for handle, (otype, _section, _tags) in ref.objects.items():
+        entry = objects.get(handle)
+        new = "missing" if entry is None else ("unknown" if entry[1] == "unknown" else None)
+        old = statuses.get(handle)
+        if new is None or old == new:
+            continue
+        statuses[handle] = new
+        row = dwg["by_type"][otype]
+        row[old] -= 1
+        row[new] = row.get(new, 0) + 1
+        dwg["totals"][old] -= 1
+        dwg["totals"][new] = dwg["totals"].get(new, 0) + 1
+
+
 def read_task(ctx, lib, case, ver):
     data = Path(ctx["data"])
     dwg = data / f"{case}-{ver}.dwg"
@@ -253,6 +271,8 @@ def read_task(ctx, lib, case, ver):
                 control_summary, control = dxfcmp.compare(ref, dxfcmp.Dxf(control_dxf))
                 result["control"] = {"totals": control_summary["totals"]}
             result["dwg"], statuses = dxfcmp.attribute(ref, cand, details, control)
+            if objects is not None:
+                downgrade(ref, objects, result["dwg"], statuses)
         else:
             result["compare"] = None
     except Exception as ex:  # noqa: BLE001 - a broken case must not stop the bench
@@ -306,7 +326,7 @@ def mark_not_in_dwg(results, statuses):
                 cov["totals"]["not_in_dwg"] = cov["totals"].get("not_in_dwg", 0) + 1
                 st = statuses.get((r["library"], case, ver), {})
                 dwg = r.get("dwg")
-                if dwg and st.get(h) in ("missing", "ok", "extra"):
+                if dwg and st.get(h) == "missing":
                     old = st[h]
                     st[h] = "not_in_dwg"
                     row = dwg["by_type"].setdefault(t, {})
