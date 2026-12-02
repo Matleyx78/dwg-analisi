@@ -698,8 +698,8 @@ cambiamenti (solo `$ACADMAINTVER` nel 2018). La licenza è GPL-3.0-or-later come
 - come fonte dei campi, non come codice da portare: le sue macro C non si
   traducono riga per riga, e le sue letture sbagliate (`LAYER`, `MTEXT`,
   `VPORT`, `DIMSTYLE`) non si copiano;
-- come oracolo, solo filtrato: `dwg2dxf` «legge senza errori» vale per tutti i
-  file, «uguale» solo sui tipi che la tabella del § 5.1 dà per buoni.
+- come oracolo, solo per «legge senza errori»: l'uguaglianza non vale,
+  perché sbaglia tipi che leggiamo giusti (§ 6.7).
 
 ### 6.5 D6: rappresentazione intermedia e formato neutro
 
@@ -736,11 +736,12 @@ modificati (bozza dell'ADR, punti 4 e 7). Due regole dai dati:
   `CELLSTYLEMAP`; i due stili di vista hanno già una fonte (§ 6.3).
 - **Criteri della 0.8.3:** «uguale al gemello di AutoCAD e a quello di
   `dwg2dxf`» non si può soddisfare, perché LibreDWG sbaglia 9 tipi gestiti.
-  Proposta: uguale al gemello; LibreDWG legge senza errori ed è uguale sui
-  tipi buoni. «Lo stesso disegno nelle tre versioni dà lo stesso documento»
+  Proposta: uguale al gemello; LibreDWG legge senza errori. Il responsabile
+  ha deciso di togliere del tutto l'uguaglianza con LibreDWG (#1082,
+  2026-12-02). «Lo stesso disegno nelle tre versioni dà lo stesso documento»
   vale sugli oggetti del disegno, non sugli oggetti di round-trip.
 - **Criteri della 0.8.4:** lo stesso per «LibreDWG lo legge senza errori e
-  uguale».
+  uguale»: resta «senza errori».
 - **Riferimenti a oggetti cancellati** (#1075, D2 e ADR 0018, punto 4): nel
   DWG un riferimento a un handle che non c'è fa rifiutare il file. Proposta:
   negli oggetti decodificati il riferimento si toglie; i bit grezzi restano

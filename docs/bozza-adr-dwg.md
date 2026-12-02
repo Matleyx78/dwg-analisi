@@ -124,9 +124,8 @@ I fatti che decidono questo ADR:
       2018; il 2010 e il 2013 si confrontano senza gli oggetti di round-trip.
       La coerenza fra le tre versioni si misura sugli oggetti del disegno, non
       su tutti gli handle;
-    - **LibreDWG** (`dwg2dxf`) è una seconda fonte, non un oracolo: legge senza
-      errori, e il confronto vale solo sui tipi in cui l'analisi lo trova
-      giusto;
+    - **LibreDWG** (`dwg2dxf`, `dwgread`) legge senza errori i nostri DWG; non
+      si confronta per uguaglianza, perché sbaglia tipi che noi leggiamo giusti;
     - **ricodifica, in CI:** ogni oggetto di un tipo decodificato, nei DWG di
       AutoCAD dei casi di prova, ricodificato dalla descrizione dà gli stessi
       bit dell'originale; le eccezioni sono elencate e motivate;
