@@ -20,7 +20,8 @@ bozza dell'ADR «DWG: lettura e scrittura» e i pacchetti dimensionati.
 
 | Percorso | Contenuto |
 |---|---|
-| `docs/analisi.md` | il documento di analisi, passo per passo |
+| `docs/analisi.md` | il documento di analisi, passo per passo; il § 6 ha le proposte e i pacchetti |
+| `docs/bozza-adr-dwg.md` | la bozza dell'ADR «DWG: lettura e scrittura» |
 | `bench/` | il banco: versioni fissate, programma su ACadSharp, confronto dei DXF per handle con ezdxf |
 | `.github/workflows/bench.yml` | la CI su Linux che costruisce le librerie e fa girare il banco |
 | `risultati/` | ciò che scrive la CI: tabelle, dettagli per file, log ripuliti, DWG riscritti |
