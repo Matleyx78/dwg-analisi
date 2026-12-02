@@ -1,0 +1,284 @@
+{
+    "passo":  5,
+    "issue":  "Matleyx78/tecnigrafo#1082",
+    "data":  "2026-12-02",
+    "postazione":  "lavoro",
+    "prodotto":  "AutoCAD LT 2026 (acadlt.exe R25.1.164.0.0), interfaccia avviata da riga di comando con uno script, nessun clic",
+    "lingua":  "en-US",
+    "avvio":  "acadlt.exe /nologo /t acadiso-Tecnigrafo.dwt /b \u003cscript\u003e /language en-US, un avvio per file",
+    "ricetta":  [
+                    "FILEDIA a 0 (era già 0)",
+                    "_.RECOVER",
+                    "\u003cdwg\u003e",
+                    "DWGNAME",
+                    "_.AUDIT",
+                    "_N",
+                    "_.SAVEAS",
+                    "_DXF",
+                    "_V",
+                    "_2018",
+                    "16",
+                    "\u003cdxf\u003e",
+                    "_.SAVEAS",
+                    "2018",
+                    "\u003cdwg di scarto\u003e",
+                    "FILEDIA com\u0027era",
+                    "_.COPYHIST",
+                    "_.QUIT"
+                ],
+    "criteri":  {
+                    "recupero_tentato":  "RECOVER ha chiesto e preso il nome del file (\u0027Enter name of drawing file to recover\u0027)",
+                    "recuperato":  "dopo RECOVER il disegno attivo è il file (DWGNAME stampato dallo script); se no lo script prosegue nel disegno di partenza, e AUDIT e DXF non contano",
+                    "recupero_errori":  "\u0027Total errors found N fixed M\u0027 del controllo che RECOVER fa da solo (corregge sempre)",
+                    "recupero_righe":  "le righe fra il nome del file e il primo Command:, senza quelle di avanzamento",
+                    "audit":  "\u0027_.AUDIT _N\u0027 sul disegno recuperato: totale, righe d\u0027errore, audit_completo = \u0027Auditing Blocks\u0027 raggiunto",
+                    "log":  "cronologia del disegno attivo copiata da COPYHIST negli appunti (nessun file di log letto dal profilo di Windows), più le finestre di AutoCAD viste con UI Automation"
+                },
+    "esiti":  [
+                  {
+                      "file":  "scrittura/dwg/acadsharp/da-dxf/dwg-vuoto-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "dxf",
+                      "disegno":  "dwg-vuoto",
+                      "versione":  "2018",
+                      "sha256":  "ccdc604ba1a6258cd5d90f7a98d852f3000964e97e705155682b4a86f998b11d",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  13,
+                      "recupero_corretti":  13,
+                      "recupero_righe":  [
+                                             "Valid objects 130    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-esperimenti/recupero/dxf/acadsharp/da-dxf/dwg-vuoto-2018.dxf",
+                      "log":  "autocad-esperimenti/recupero/log/acadsharp/da-dxf/dwg-vuoto-2018.txt",
+                      "secondi":  28,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "scrittura/dwg/acadsharp/da-dxf/dwg-vuoto-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "dxf",
+                      "disegno":  "dwg-vuoto",
+                      "versione":  "2010",
+                      "sha256":  "ff6260dc91e8d838b88f110b29760f9c76ef63d09324faed7686b58768e34a0f",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  14,
+                      "recupero_corretti":  14,
+                      "recupero_righe":  [
+                                             "Valid objects 188    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 34 object type AcDbVisualStyle",
+                                             "Error 67 (eDwgObjectImproperlyRead)                       Object discarded",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-esperimenti/recupero/dxf/acadsharp/da-dxf/dwg-vuoto-2010.dxf",
+                      "log":  "autocad-esperimenti/recupero/log/acadsharp/da-dxf/dwg-vuoto-2010.txt",
+                      "secondi":  15.6,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "scrittura/dwg/acadsharp/da-dwg/dwg-blocchi-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "dwg",
+                      "disegno":  "dwg-blocchi",
+                      "versione":  "2018",
+                      "sha256":  "cf44d57cec6ae9f011b9424458098f7710938ff4a1b897638d5ab05330e4cb7e",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  5,
+                      "recupero_corretti":  5,
+                      "recupero_righe":  [
+                                             "Valid objects 206    Invalid objects 0",
+                                             "Setting hdr ACAD_PLOTSTYLENAME dict id.",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle DE object type AcDbMInsertBlock",
+                                             "Error 67 (eDwgObjectImproperlyRead)                       Object discarded",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-esperimenti/recupero/dxf/acadsharp/da-dwg/dwg-blocchi-2018.dxf",
+                      "log":  "autocad-esperimenti/recupero/log/acadsharp/da-dwg/dwg-blocchi-2018.txt",
+                      "secondi":  14,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "scrittura/dwg/libredwg/da-dxf/dwg-vuoto-2010.dwg",
+                      "scrittore":  "libredwg",
+                      "fonte":  "dxf",
+                      "disegno":  "dwg-vuoto",
+                      "versione":  "2010",
+                      "sha256":  "4b9901eea6cf19d9824cf58d4b56e1a95645c718eb7f58c552be18082934fc15",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  7,
+                      "recupero_corretti":  7,
+                      "recupero_righe":  [
+                                             "Valid objects 194    Invalid objects 0",
+                                             "Salvaged database from drawing.",
+                                             "UXAREA      0.00                 0.00                    1.00",
+                                             "UXDWG       0.00                 0.00                   4.121486E+011",
+                                             "UXLENI      0.00                 0.00                    1.00",
+                                             "UXLENO      0.00                 0.00                    1.00",
+                                             "Error found in auditing header variables",
+                                             "DIMTXT       0.0000               invalid               0.1800",
+                                             "DIMALTF      0.0000               invalid               25.4000",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-esperimenti/recupero/dxf/libredwg/da-dxf/dwg-vuoto-2010.dxf",
+                      "log":  "autocad-esperimenti/recupero/log/libredwg/da-dxf/dwg-vuoto-2010.txt",
+                      "secondi":  15.9,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "scrittura/dwg/libredwg/da-dxf/dwg-blocchi-2018.dwg",
+                      "scrittore":  "libredwg",
+                      "fonte":  "dxf",
+                      "disegno":  "dwg-blocchi",
+                      "versione":  "2018",
+                      "sha256":  "381d11482aa37e151e26af3ff0d2cf02ab96c081af1bcc665b10eabb36204bf4",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  11,
+                      "recupero_corretti":  11,
+                      "recupero_righe":  [
+                                             "Valid objects 208    Invalid objects 0",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle C9 object type AcDbAttributeDefinition",
+                                             "Error 34 (eWrongObjectType)                       Object discarded (×5)",
+                                             "Reading handle CA object type AcDbAttributeDefinition",
+                                             "Error 434 (eUnsupportedFileFormat)                       Object discarded",
+                                             "AcDbSpace (×12)",
+                                             "Failed to read id #… of 6. Error 34 (eWrongObjectType). Ignored (×12)",
+                                             "Reading handle DF object type AcDbBlockReference",
+                                             "Reading handle E1 object type AcDbAttribute",
+                                             "Reading handle E7 object type AcDbBlockReference",
+                                             "Reading handle E9 object type AcDbAttribute",
+                                             "UXAREA      0.00                 0.00                    1.00",
+                                             "UXDWG       0.00                 0.00                   4.121486E+011",
+                                             "UXLENI      0.00                 0.00                    1.00",
+                                             "UXLENO      0.00                 0.00                    1.00",
+                                             "Error found in auditing header variables",
+                                             "AcDbViewportTable(8)    Regapp ID Missing or bad ID: $AUDIT_BAD_APPID1   Replaced Record.",
+                                             "DIMTXT       0.0000               invalid               0.1800",
+                                             "DIMALTF      0.0000               invalid               25.4000",
+                                             "Regapp ID Missing or bad ID: $AUDIT_BAD_APPID1   Replaced Record.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added",
+                                             "Invalid BlockReference id (×2)",
+                                             "AcDbBlockTableRecord: \"BK-ATTRIBUTI\""
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-esperimenti/recupero/dxf/libredwg/da-dxf/dwg-blocchi-2018.dxf",
+                      "log":  "autocad-esperimenti/recupero/log/libredwg/da-dxf/dwg-blocchi-2018.txt",
+                      "secondi":  15.2,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "scrittura/dwg/libredwg/da-dwg/dwg-grande-2018.dwg",
+                      "scrittore":  "libredwg",
+                      "fonte":  "dwg",
+                      "disegno":  "dwg-grande",
+                      "versione":  "2018",
+                      "sha256":  "6af22fbc7d2c57e0be0f2df1c4ef7a9497dcc7c952b6b2d5300acca676dfdcc8",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  1,
+                      "recupero_corretti":  1,
+                      "recupero_righe":  [
+                                             "Failed to read id #… of 100000. Error 34 (eWrongObjectType). Ignored (×146)",
+                                             "AcDbSpace (×145)",
+                                             "Reading handle 70 object type AcDbBlockTableRecord",
+                                             "Error 34 (eWrongObjectType)                       Object discarded",
+                                             "Salvaged database from drawing.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-esperimenti/recupero/log/libredwg/da-dwg/dwg-grande-2018.txt",
+                      "secondi":  24.3,
+                      "note":  [
+                         "DXF 2018 scritto (14.6 MB, 100000 LINE), non nel repository come nel passo 4",
+                                   "cronologia troncata da COPYHIST (solo le ultime righe, CMDHISTLINES): manca l\u0027inizio dei messaggi del recupero, il totale c\u0027è",
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  false
+                  }
+              ]
+}
