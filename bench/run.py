@@ -444,10 +444,11 @@ def write_task(ctx, writer, source, case, ver, dst: Path):
         res = run(["dotnet", str(dll), "write", str(src), str(dst), str(report_json)])
         if report_json.exists():
             data = json.loads(report_json.read_text(encoding="utf-8"))
-            for key in ("read_exception", "write_exception", "version",
-                        "read_ms", "write_ms"):
+            for key in ("read_exception", "write_exception", "read_ms", "write_ms"):
                 if key in data:
                     info[key] = data[key]
+            if "version" in data:
+                info["doc_version"] = data["version"]
             notes = data.get("notifications", [])
             info["messages"] = dict(Counter(
                 f"{n['Stage']} {n['Type']}: {normalize(n['Message'])}"
