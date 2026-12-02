@@ -1,0 +1,110 @@
+[
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-polilinee-2010.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-polilinee",
+  "version": "2010",
+  "bytes": 27313,
+  "sha256": "00f4d28f44950c58145cca318a1ec0f32076adbb20347d6353b94cb6ab574745"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-polilinee-2010.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-polilinee",
+  "version": "2010",
+  "bytes": 22661,
+  "sha256": "f7df328c0f0dedbfe427280d17602bc398d903799f4189a7559585f575cd0489"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-polilinee-2010.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-polilinee",
+  "version": "2010",
+  "bytes": 66697,
+  "sha256": "1a101d890e523113e6a343ba3cb3aabcef9e895543471b68ca3bdcf0902286df"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-polilinee-2010.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-polilinee",
+  "version": "2010",
+  "bytes": 21633,
+  "sha256": "b19d1bd5c469fd7fe78856a3ee92fc62fcbd526a8fc2f1c5a299e7f18ad7eff5"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-polilinee-2013.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-polilinee",
+  "version": "2013",
+  "bytes": 18515,
+  "sha256": "bda9d947d19985d162fc0e3b50e647b2c5f85c25459e004c57bfdad13a588037"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-polilinee-2013.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-polilinee",
+  "version": "2013",
+  "bytes": 17646,
+  "sha256": "c5b49af1111d63af500cf3e744ed5a27bc4df85d674c75050eb4791ed97c0eb2"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-polilinee-2013.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-polilinee",
+  "version": "2013",
+  "bytes": 24753,
+  "sha256": "81c75b52b28537d5a5545e95bad4f426657b5b382e4ec25b76563d5ec8bb357d"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-polilinee-2013.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-polilinee",
+  "version": "2013",
+  "bytes": 20017,
+  "sha256": "1266e552610b42bf3e466f4881ef619ce57ae5344d76b0866af6dab7a61f8ba0"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-polilinee-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-polilinee",
+  "version": "2018",
+  "bytes": 17679,
+  "sha256": "8cfa1f4901c1ff298f6b4d3771205443457096571c46c68f58a7a9932be2c850"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-polilinee-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-polilinee",
+  "version": "2018",
+  "bytes": 16878,
+  "sha256": "bf9ecf9346c281ec0d9a5361b4f927bf7aa82def7de22602e8649b423545d883"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-polilinee-2018.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-polilinee",
+  "version": "2018",
+  "bytes": 23857,
+  "sha256": "74af718edd7525d7a7897115664dcd70211fcfb58dd39c3af3d07a6d4496eda3"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-polilinee-2018.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-polilinee",
+  "version": "2018",
+  "bytes": 19121,
+  "sha256": "8ee57e88250001be0184f1b0b67a7ab1df473b8f9217bc99d3da267a550b39df"
+ }
+]

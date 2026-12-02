@@ -1,0 +1,36 @@
+write libredwg  da-dxf dwg-polilinee-2010: exit 0, 21633 bytes
+write libredwg  da-dwg dwg-polilinee-2010: exit 0, 66697 bytes
+write acadsharp da-dxf dwg-polilinee-2010: exit 0, 22661 bytes
+write libredwg  da-dwg dwg-polilinee-2013: exit 0, 24753 bytes
+write acadsharp da-dwg dwg-polilinee-2010: exit 0, 27313 bytes
+write libredwg  da-dxf dwg-polilinee-2013: exit 0, 20017 bytes
+write acadsharp da-dwg dwg-polilinee-2013: exit 0, 18515 bytes
+write libredwg  da-dwg dwg-polilinee-2018: exit 0, 23857 bytes
+write libredwg  da-dxf dwg-polilinee-2018: exit 0, 19121 bytes
+write acadsharp da-dxf dwg-polilinee-2013: exit 0, 17646 bytes
+write acadsharp da-dwg dwg-polilinee-2018: exit 0, 17679 bytes
+write acadsharp da-dxf dwg-polilinee-2018: exit 0, 16878 bytes
+reread ('libredwg', 'dxf', 'dwg-polilinee', '2010', 'libredwg'): {'autocad': 371, 'equal': 154, 'close': 0, 'superset': 1, 'different': 152, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 64, 'from_source': 64}
+reread ('libredwg', 'dwg', 'dwg-polilinee', '2010', 'libredwg'): {'autocad': 371, 'equal': 355, 'close': 0, 'superset': 0, 'different': 16, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-polilinee', '2010', 'libredwg'): {'autocad': 371, 'equal': 132, 'close': 0, 'superset': 0, 'different': 172, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 64, 'from_source': 59}
+reread ('libredwg', 'dwg', 'dwg-polilinee', '2010', 'acadsharp'): {'autocad': 263, 'equal': 263, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-polilinee', '2010', 'acadsharp'): {'autocad': 263, 'equal': 142, 'close': 0, 'superset': 0, 'different': 109, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 11, 'from_source': 10}
+reread ('libredwg', 'dwg', 'dwg-polilinee', '2013', 'libredwg'): {'autocad': 319, 'equal': 319, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-polilinee', '2010', 'acadsharp'): {'autocad': 263, 'equal': 138, 'close': 0, 'superset': 0, 'different': 110, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 11, 'from_source': 10}
+reread ('acadsharp', 'dwg', 'dwg-polilinee', '2010', 'libredwg'): {'autocad': 371, 'equal': 311, 'close': 0, 'superset': 0, 'different': 54, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dwg', 'dwg-polilinee', '2013', 'acadsharp'): {'autocad': 259, 'equal': 259, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-polilinee', '2013', 'libredwg'): {'autocad': 319, 'equal': 172, 'close': 0, 'superset': 1, 'different': 134, 'missing': 0, 'type': 0, 'extra': 0, 'not_in_source': 12, 'from_source': 14}
+reread ('acadsharp', 'dwg', 'dwg-polilinee', '2013', 'libredwg'): {'autocad': 319, 'equal': 257, 'close': 0, 'superset': 0, 'different': 56, 'missing': 6, 'type': 0, 'extra': 2}
+reread ('acadsharp', 'dwg', 'dwg-polilinee', '2010', 'acadsharp'): {'autocad': 263, 'equal': 251, 'close': 0, 'superset': 0, 'different': 10, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dwg', 'dwg-polilinee', '2018', 'libredwg'): {'autocad': 307, 'equal': 307, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dwg', 'dwg-polilinee', '2013', 'acadsharp'): {'autocad': 259, 'equal': 247, 'close': 0, 'superset': 0, 'different': 10, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('libredwg', 'dxf', 'dwg-polilinee', '2013', 'acadsharp'): {'autocad': 259, 'equal': 144, 'close': 0, 'superset': 0, 'different': 107, 'missing': 1, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('libredwg', 'dxf', 'dwg-polilinee', '2018', 'libredwg'): {'autocad': 307, 'equal': 172, 'close': 0, 'superset': 1, 'different': 134, 'missing': 0, 'type': 0, 'extra': 0, 'from_source': 2}
+reread ('libredwg', 'dwg', 'dwg-polilinee', '2018', 'acadsharp'): {'autocad': 252, 'equal': 252, 'close': 0, 'superset': 0, 'different': 0, 'missing': 0, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-polilinee', '2013', 'libredwg'): {'autocad': 319, 'equal': 147, 'close': 0, 'superset': 0, 'different': 157, 'missing': 3, 'type': 0, 'extra': 2, 'not_in_source': 12, 'from_source': 9}
+reread ('acadsharp', 'dwg', 'dwg-polilinee', '2018', 'libredwg'): {'autocad': 307, 'equal': 250, 'close': 0, 'superset': 0, 'different': 55, 'missing': 2, 'type': 0, 'extra': 2}
+reread ('libredwg', 'dxf', 'dwg-polilinee', '2018', 'acadsharp'): {'autocad': 252, 'equal': 144, 'close': 0, 'superset': 0, 'different': 107, 'missing': 1, 'type': 0, 'extra': 0, 'from_source': 1}
+reread ('acadsharp', 'dxf', 'dwg-polilinee', '2013', 'acadsharp'): {'autocad': 259, 'equal': 139, 'close': 0, 'superset': 0, 'different': 109, 'missing': 4, 'type': 0, 'extra': 0, 'not_in_source': 7, 'from_source': 8}
+reread ('acadsharp', 'dxf', 'dwg-polilinee', '2018', 'libredwg'): {'autocad': 307, 'equal': 148, 'close': 0, 'superset': 0, 'different': 156, 'missing': 3, 'type': 0, 'extra': 2, 'from_source': 1}
+reread ('acadsharp', 'dwg', 'dwg-polilinee', '2018', 'acadsharp'): {'autocad': 252, 'equal': 241, 'close': 0, 'superset': 0, 'different': 9, 'missing': 2, 'type': 0, 'extra': 0}
+reread ('acadsharp', 'dxf', 'dwg-polilinee', '2018', 'acadsharp'): {'autocad': 252, 'equal': 140, 'close': 0, 'superset': 0, 'different': 108, 'missing': 4, 'type': 0, 'extra': 0, 'from_source': 1}
