@@ -1,0 +1,393 @@
+acadlt.exe /nologo /t <build>\file_cad\acadiso-Tecnigrafo.dwt /b <script> /language en-US
+script: (progn (vl-bb-set 'tgfd (getvar "FILEDIA")) (if (/= 0 (getvar "FILEDIA")) (setvar "FILEDIA" 0)) (princ)) | _.RECOVER | <build>\file_cad\lavoro\recupero\in\libredwg\da-dwg\dwg-grande-2018.dwg | (progn (princ (strcat "\nTG-DWGNAME " (getvar "DWGNAME"))) (princ)) | _.AUDIT | _N | _.SAVEAS | _DXF | _V | _2018 | 16 | <build>\file_cad\lavoro\recupero\run\libredwg\da-dwg\dwg-grande-2018\dwg-grande-2018.dxf | _.SAVEAS | 2018 | <build>\file_cad\lavoro\recupero\run\libredwg\da-dwg\dwg-grande-2018\dwg-grande-2018-scarto.dwg | (progn (setvar "FILEDIA" (vl-bb-ref 'tgfd)) (princ (strcat "\nTG-FILEDIA " (itoa (getvar "FILEDIA")))) (princ)) | _.COPYHIST | _.QUIT
+
+=== finestre di AutoCAD (UI Automation, ogni 2 s) ===
+   4 s: finestra 'Autodesk AutoCAD LT 2026' (AfxMDIFrame140u)
+  10 s: finestra 'Autodesk AutoCAD LT 2026 - [Drawing1.dwg]' (AfxMDIFrame140u)
+  16 s: finestra 'Autodesk AutoCAD LT 2026 - [dwg-grande-2018.dwg]' (AfxMDIFrame140u)
+  18 s: finestra 'Autodesk AutoCAD LT 2026 - [dwg-grande-2018.dxf]' (AfxMDIFrame140u)
+  20 s: finestra 'Autodesk AutoCAD LT 2026 - [Start]' (AfxMDIFrame140u)
+
+=== cronologia dei comandi (COPYHIST) ===
+Failed to read id #99854 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99855 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99856 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99857 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99858 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99859 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99860 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99861 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99862 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99863 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99864 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99865 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99866 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99867 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99868 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99869 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99870 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99871 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99872 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99873 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99874 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99875 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99876 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99877 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99878 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99879 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99880 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99881 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99882 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99883 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99884 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99885 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99886 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99887 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99888 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99889 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99890 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99891 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99892 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99893 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99894 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99895 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99896 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99897 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99898 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99899 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99900 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99901 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99902 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99903 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99904 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99905 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99906 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99907 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99908 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99909 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99910 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99911 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99912 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99913 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99914 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99915 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99916 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99917 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99918 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99919 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99920 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99921 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99922 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99923 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99924 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99925 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99926 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99927 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99928 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99929 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99930 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99931 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99932 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99933 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99934 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99935 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99936 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99937 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99938 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99939 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99940 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99941 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99942 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99943 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99944 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99945 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99946 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99947 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99948 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99949 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99950 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99951 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99952 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99953 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99954 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99955 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99956 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99957 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99958 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99959 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99960 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99961 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99962 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99963 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99964 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99965 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99966 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99967 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99968 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99969 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99970 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99971 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99972 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99973 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99974 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99975 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99976 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99977 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99978 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99979 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99980 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99981 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99982 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99983 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99984 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99985 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99986 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99987 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99988 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99989 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99990 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99991 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99992 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99993 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99994 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99995 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99996 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99997 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99998 of 100000. Error 34 (eWrongObjectType). Ignored
+AcDbSpace
+Failed to read id #99999 of 100000. Error 34 (eWrongObjectType). Ignored
+Reading handle 70 object type AcDbBlockTableRecord
+      Error 34 (eWrongObjectType)                       Object discarded
+
+    Salvaged database from drawing.
+
+Auditing Header
+
+Auditing Tables
+
+Auditing Entities Pass 1
+
+Pass 1 100100  objects audited
+Auditing Entities Pass 2
+
+AcDbDimStyleTableRecord: "ISO-25"
+                                  Not in Table          Added
+Pass 2 100100  objects audited
+Auditing Blocks
+
+ 1       Blocks audited
+
+Auditing AcDsRecords
+
+Total errors found 1 fixed 1
+
+Erased 1 objects
+
+Opening an AutoCAD LT 2018/AutoCAD 2018 format file.
+Regenerating model.
+
+AutoCAD menu utilities loaded.
+Command:
+
+Autodesk DWG.  This file is a TrustedDWG last saved by an Autodesk application or Autodesk licensed application.
+
+Command:
+
+Command:
+Command: (progn (princ (strcat "\nTG-DWGNAME " (getvar "DWGNAME"))) (princ))
+
+TG-DWGNAME dwg-grande-2018.dwg
+
+Command: _.AUDIT
+
+Fix any errors detected? [Yes/No] <N>: _N
+
+Auditing Header
+
+Auditing Tables
+
+Auditing Entities Pass 1
+
+Pass 1 100100  objects audited
+Auditing Entities Pass 2
+
+Pass 2 100100  objects audited
+Auditing Blocks
+
+ 1       Blocks audited
+
+Auditing AcDsRecords
+
+Total errors found 0 fixed 0
+
+Erased 0 objects
+
+Command: _.SAVEAS
+
+Current file format: AutoCAD LT 2018 Drawing
+Enter file format [R14(LT98&LT97)/2000(LT2000)/2004(LT2004)/2007(LT2007)/2010(LT2010)/2013(LT2013)/2018(LT2018)/DXF/Template] <2018>: _DXF
+
+Current DXF settings: Precision= 16 Format= ASCII Preview= No Version= 2018
+
+Enter decimal places of accuracy (0 to 16) or [Binary/select Objects/Preview/Version] <16>: _V
+
+Enter version [R12(LT2)/2000(LT2000)/2004(LT2004)/2007(LT2007)/2010(LT2010)/2013(LT2013)/2018(LT2018)] <2018>: _2018
+
+Enter decimal places of accuracy (0 to 16) or [Binary/select Objects/Preview/Version] <16>: 16
+Save drawing as <<build>\file_cad\lavoro\recupero\in\libredwg\da-dwg\dwg-grande-2018.dxf>: <build>\file_cad\lavoro\recupero\run\libredwg\da-dwg\dwg-grande-2018\dwg-grande-2018.dxf
+
+Command: _.SAVEAS
+
+Current file format: AutoCAD LT 2018 DXF Format
+Enter file format [R14(LT98&LT97)/2000(LT2000)/2004(LT2004)/2007(LT2007)/2010(LT2010)/2013(LT2013)/2018(LT2018)/DXF/Template] <2018 DXF>: 2018
+Save drawing as <<build>\file_cad\lavoro\recupero\run\libredwg\da-dwg\dwg-grande-2018\dwg-grande-2018.dwg>: <build>\file_cad\lavoro\recupero\run\libredwg\da-dwg\dwg-grande-2018\dwg-grande-2018-scarto.dwg
+
+Command: (progn (setvar "FILEDIA" (vl-bb-ref 'tgfd)) (princ (strcat "\nTG-FILEDIA " (itoa (getvar "FILEDIA")))) (princ))
+
+TG-FILEDIA 0
+
+Command: _.COPYHIST
