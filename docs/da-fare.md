@@ -23,7 +23,7 @@ documento di analisi.
 
 ## 1. Seduta con AutoCAD: DXF → DWG con il segnaposto, e polilinee riscritte
 
-**Stato:** fatto in parte, pull request #PR, esiti in
+**Stato:** fatto in parte, pull request #9, esiti in
 [`risultati/autocad-dxf-dwg/`](../risultati/autocad-dxf-dwg/esiti.md).
 Fatta la console sui 63 DWG (02/12/2026, AutoCAD LT 2026). **Non fatto** il
 recupero senza mani dei 23 file che la console non apre: il PC era bloccato
