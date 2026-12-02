@@ -10,7 +10,8 @@
 #     bench/ci.sh <tools dir> <data dir> <stage>...
 #
 # Stages: read and write (bench/run.py, the core), analysis
-# (bench/analysis/run.py), experiments (bench/experiments/run.py). Exit status 0 only when every stage ran to the
+# (bench/analysis/run.py), experiments (bench/experiments/run.py), dxfdwg
+# (bench/dxfdwg/run.py). Exit status 0 only when every stage ran to the
 # end; then risultati/firma.txt holds the signature of the core, if it ran,
 # and risultati/firma-analisi.txt that of the analysis, if it ran.
 set -uo pipefail
@@ -26,16 +27,19 @@ mkdir -p "$logs"
 core=0
 analysis=0
 experiments=0
+dxfdwg=0
 for stage in "$@"; do
     case $stage in
         read|write) core=1 ;;
         analysis) analysis=1 ;;
         experiments) experiments=1 ;;
+        dxfdwg) dxfdwg=1 ;;
     esac
 done
 (( core )) && rm -f "$out/firma.txt"
 (( analysis )) && rm -f "$out/firma-analisi.txt"
 (( experiments )) && rm -f "$out/firma-esperimenti.txt"
+(( dxfdwg )) && rm -f "$out/firma-dxf-dwg.txt"
 
 clean() {
     sed -e "s#$root#<repo>#g" -e "s#$HOME#<home>#g" \
@@ -63,7 +67,7 @@ ok=1
 step build "$here/build.sh" "$tools" || ok=0
 if (( ok )); then
     for stage in "$@"; do
-        if [[ $stage == analysis || $stage == experiments ]]; then
+        if [[ $stage == analysis || $stage == experiments || $stage == dxfdwg ]]; then
             step "run-$stage" python3 "$here/$stage/run.py" --tools "$tools" \
                 --data "$data" --out "$out" || ok=0
         else
@@ -96,6 +100,7 @@ if (( ok )); then
     (( core )) && "$here/signature.sh" core > "$out/firma.txt"
     (( analysis )) && "$here/signature.sh" analysis > "$out/firma-analisi.txt"
     (( experiments )) && "$here/signature.sh" experiments > "$out/firma-esperimenti.txt"
+    (( dxfdwg )) && "$here/signature.sh" dxfdwg > "$out/firma-dxf-dwg.txt"
     echo "Bench complete."
     exit 0
 fi

@@ -66,4 +66,10 @@ contraddice, fermati e segnalalo.
   [#1075](https://github.com/Matleyx78/tecnigrafo/issues/1075) di Tecnigrafo.
 - Gli script della seduta con AutoCAD (passo 4) stanno sul PC del
   responsabile, mai qui; qui entrano solo gli esiti ripuliti, in
-  `risultati/autocad/`.
+  `risultati/autocad/` e nelle cartelle `risultati/autocad-*/` dei giri dopo.
+- Il lavoro che solo il PC può fare (sedute con AutoCAD, file di prova nuovi)
+  è in [`docs/da-fare.md`](docs/da-fare.md), con lo stato di ogni voce: la
+  chat lo scrive, Claude Code sul PC lo fa e aggiorna lo stato.
+- La **prova DXF → DWG** (`bench/dxfdwg/`, firma in
+  `risultati/firma-dxf-dwg.txt`, risultati in `risultati/dxf-dwg/`) si
+  comporta come gli esperimenti: non si rifà dopo che AutoCAD l'ha aperta.
