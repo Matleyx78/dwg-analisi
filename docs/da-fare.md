@@ -119,7 +119,16 @@ stato.
 - console sui 48 DWG il 03/12/2026, con AutoCAD LT 2026: 44 superati;
 - recupero senza mani dei 4 file che la console non apre: `dwg-acis-2010`
   recuperato; su `dwg-non-gestiti` 2010, 2013 e 2018 AutoCAD si blocca e
-  viene fermato dopo 300 s, quindi non c'è esito.
+  viene fermato dopo 300 s, quindi non c'è esito;
+- diagnosi del blocco il 03/12/2026, sezione in fondo a `esiti.md`, dati in
+  `recupero/diagnosi/`. Il recupero è rifatto con `PROXYNOTICE` 0, `CMDDIA`
+  0, tempo massimo 900 s, finestre lette ogni 2 s e CPU ogni 10 s:
+  - nessuna finestra di dialogo;
+  - l'originale di AutoCAD si recupera sempre;
+  - `stili` 2010 e 2013 e `segnaposto` 2013 non rispondono per 900 s, con
+    la CPU intorno al 100% di un core;
+  - `stili` 2018 si recupera (15,5 s in un giro, 295 s nell'altro), e
+    `segnaposto` 2010 in 22 s.
 
 **Perché.** Nella voce 1 il segnaposto ha fatto aprire quasi tutti i file del
 2013 e del 2018, ma con 18 errori di `AUDIT` sulla `TABLESTYLE`. Nel 2010 il

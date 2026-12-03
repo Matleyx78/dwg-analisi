@@ -1,0 +1,176 @@
+acadlt.exe /nologo /t <build>\file_cad\acadiso-Tecnigrafo.dwt /b <script> /language en-US
+script: (progn (vl-bb-set 'tgfd (getvar "FILEDIA")) (if (/= 0 (getvar "FILEDIA")) (setvar "FILEDIA" 0)) (princ)) | (progn (vl-bb-set (quote tgsv) (list (cons "PROXYNOTICE" (getvar "PROXYNOTICE")) (cons "CMDDIA" (getvar "CMDDIA")))) (setvar "PROXYNOTICE" 0) (setvar "CMDDIA" 0) (princ (strcat "\nTG-SETVARS" " PROXYNOTICE=" (itoa (getvar "PROXYNOTICE")) " CMDDIA=" (itoa (getvar "CMDDIA")))) (princ)) | _.RECOVER | <build>\file_cad\lavoro\diagnosi\2-stili\in\stili\dwg-non-gestiti-2018.dwg | (progn (princ (strcat "\nTG-DWGNAME " (getvar "DWGNAME"))) (princ)) | (progn (princ (strcat "\nTG-SETVARS" " PROXYNOTICE=" (itoa (getvar "PROXYNOTICE")) " CMDDIA=" (itoa (getvar "CMDDIA")))) (princ)) | _.AUDIT | _N | _.SAVEAS | _DXF | _V | _2018 | 16 | <build>\file_cad\lavoro\diagnosi\2-stili\run\stili\dwg-non-gestiti-2018\dwg-non-gestiti-2018.dxf | _.SAVEAS | 2018 | <build>\file_cad\lavoro\diagnosi\2-stili\run\stili\dwg-non-gestiti-2018\dwg-non-gestiti-2018-scarto.dwg | (progn (foreach x (vl-bb-ref (quote tgsv)) (setvar (car x) (cdr x))) (princ "\nTG-RESTORED") (princ)) | (progn (setvar "FILEDIA" (vl-bb-ref 'tgfd)) (princ (strcat "\nTG-FILEDIA " (itoa (getvar "FILEDIA")))) (princ)) | _.COPYHIST | _.QUIT
+
+=== finestre del processo di AutoCAD (Win32 ogni 2 s, scritte quando cambiano; testi delle etichette e dei pulsanti; UIA solo se AutoCAD risponde) ===
+   2 s: risponde
+   2 s: finestre nascoste: AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, IME x2, OleDdeWndClass x1
+   4 s: risponde
+       finestra '' (HwndWrapper[DefaultDomain;;<guid>])
+         (UIA) [Text] Type a command
+         (UIA) [Button] M0,4L4,0 8,4z
+         (UIA) [Button] M0,0L4,4 8,0z
+       finestra 'Autodesk AutoCAD LT 2026 - [Drawing1.dwg]' (AfxMDIFrame140u)
+   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;<guid>] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1
+  17 s: non risponde
+       finestra '' (HwndWrapper[DefaultDomain;;<guid>]) [non risponde]
+       finestra '' (HwndWrapper[DefaultDomain;;<guid>]) [non risponde]
+       finestra 'Autodesk AutoCAD LT 2026 - [dwg-non-gestiti-2018.dwg]' (AfxMDIFrame140u) [non risponde]
+  17 s: finestre nascoste: AdApplicationButton x3, adpsdknotification x1, AdUiTaskbarProxy x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;<guid>] x6, IME x4, MSCTFIME UI x1, OleDdeWndClass x1
+ 290 s: risponde
+       finestra '' (HwndWrapper[DefaultDomain;;<guid>])
+         (UIA) [Text] Type a command
+         (UIA) [Button] M0,4L4,0 8,4z
+         (UIA) [Button] M0,0L4,4 8,0z
+       finestra 'Autodesk AutoCAD LT 2026 - [dwg-non-gestiti-2018.dwg]' (AfxMDIFrame140u)
+ 290 s: finestre nascoste: AdApplicationButton x3, adpsdknotification x1, AdUiTaskbarProxy x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;<guid>] x7, IME x4, MSCTFIME UI x1, OleDdeWndClass x1
+ 293 s: risponde
+       finestra 'Autodesk AutoCAD LT 2026 - [Start]' (AfxMDIFrame140u)
+ 293 s: finestre nascoste: AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HH_API x1, HwndWrapper[DefaultDomain;;<guid>] x6, IME x5, MSCTFIME UI x1, OleDdeWndClass x1
+
+=== CPU e memoria del processo (ogni 10 s) ===
+  17 s: CPU 119.2% di un core (14.9% della macchina, 8 core), memoria 3264 MB, non risponde
+  27 s: CPU 104.3% di un core (13.0% della macchina, 8 core), memoria 4423 MB, non risponde
+  37 s: CPU 100.3% di un core (12.5% della macchina, 8 core), memoria 5226 MB, non risponde
+  47 s: CPU  99.8% di un core (12.5% della macchina, 8 core), memoria 5552 MB, non risponde
+  57 s: CPU 103.4% di un core (12.9% della macchina, 8 core), memoria 6153 MB, non risponde
+  67 s: CPU 106.6% di un core (13.3% della macchina, 8 core), memoria 6556 MB, non risponde
+  78 s: CPU 102.0% di un core (12.7% della macchina, 8 core), memoria 6987 MB, non risponde
+  88 s: CPU 106.3% di un core (13.3% della macchina, 8 core), memoria 4420 MB, non risponde
+  98 s: CPU 103.1% di un core (12.9% della macchina, 8 core), memoria 4815 MB, non risponde
+ 108 s: CPU 103.2% di un core (12.9% della macchina, 8 core), memoria 5325 MB, non risponde
+ 118 s: CPU 100.4% di un core (12.6% della macchina, 8 core), memoria 5372 MB, non risponde
+ 128 s: CPU 102.2% di un core (12.8% della macchina, 8 core), memoria 5792 MB, non risponde
+ 138 s: CPU 100.4% di un core (12.6% della macchina, 8 core), memoria 5892 MB, non risponde
+ 149 s: CPU 103.5% di un core (12.9% della macchina, 8 core), memoria 5222 MB, non risponde
+ 159 s: CPU 101.2% di un core (12.6% della macchina, 8 core), memoria 5427 MB, non risponde
+ 169 s: CPU 101.4% di un core (12.7% della macchina, 8 core), memoria 5145 MB, non risponde
+ 179 s: CPU 100.6% di un core (12.6% della macchina, 8 core), memoria 5545 MB, non risponde
+ 189 s: CPU 100.9% di un core (12.6% della macchina, 8 core), memoria 5289 MB, non risponde
+ 199 s: CPU 101.6% di un core (12.7% della macchina, 8 core), memoria 5510 MB, non risponde
+ 209 s: CPU 101.9% di un core (12.7% della macchina, 8 core), memoria 6124 MB, non risponde
+ 219 s: CPU 101.4% di un core (12.7% della macchina, 8 core), memoria 5915 MB, non risponde
+ 230 s: CPU 102.2% di un core (12.8% della macchina, 8 core), memoria 5782 MB, non risponde
+ 240 s: CPU 100.9% di un core (12.6% della macchina, 8 core), memoria 6145 MB, non risponde
+ 250 s: CPU 101.0% di un core (12.6% della macchina, 8 core), memoria 6009 MB, non risponde
+ 260 s: CPU 103.3% di un core (12.9% della macchina, 8 core), memoria 6598 MB, non risponde
+ 270 s: CPU 102.1% di un core (12.8% della macchina, 8 core), memoria 7000 MB, non risponde
+ 280 s: CPU  76.3% di un core (9.5% della macchina, 8 core), memoria 5909 MB, non risponde
+ 290 s: CPU  89.8% di un core (11.2% della macchina, 8 core), memoria 238 MB, risponde
+
+fine: AutoCAD uscito da solo dopo 295.2 s, codice d'uscita 0
+
+=== cronologia dei comandi (COPYHIST) ===
+Enter name of drawing file to recover <.>: <build>\file_cad\lavoro\diagnosi\2-stili\in\stili\dwg-non-gestiti-2018.dwg
+Drawing recovery.
+Drawing recovery log.
+
+Validating objects in the handle table.
+Valid objects 197    Invalid objects 0
+Validating objects completed.
+Setting hdr ACAD_PLOTSTYLENAME dict id.
+Setting hdr ACAD_PLOTSETTINGS dict id.
+Setting hdr ACAD_VISUALSTYLE dict id.
+
+    Salvaged database from drawing.
+
+Reading handle B7 object type AcDbTable
+      Error 34 (eWrongObjectType)                       Object discarded
+
+Auditing Header
+
+Auditing Tables
+
+Auditing Entities Pass 1
+
+Pass 1 100     objects auditedAcDbLeader(93)      annotation id Bad mtext id          Disable annotation
+Pass 1 200     objects audited
+Pass 1 200     objects audited
+
+Auditing Entities Pass 2
+
+Pass 2 100     objects auditedAcDbBlockTableRecord: "*T1"       Invalid BlockReference id
+Pass 2 200     objects audited
+Pass 2 200     objects audited
+
+Auditing Blocks
+
+ 2       Blocks audited
+
+Auditing AcDsRecords
+
+Total errors found 5 fixed 5
+
+Erased 1 objects
+
+Opening an AutoCAD LT 2018/AutoCAD 2018 format file.
+Regenerating model.
+
+AutoCAD menu utilities loaded.
+Command:
+
+Autodesk DWG.  This file is a TrustedDWG last saved by an Autodesk application or Autodesk licensed application.
+
+Command:
+
+Command:
+Command: (progn (princ (strcat "\nTG-DWGNAME " (getvar "DWGNAME"))) (princ))
+
+TG-DWGNAME dwg-non-gestiti-2018.dwg
+
+Command: (progn (princ (strcat "\nTG-SETVARS" " PROXYNOTICE=" (itoa (getvar "PROXYNOTICE")) " CMDDIA=" (itoa (getvar "CMDDIA")))) (princ))
+
+TG-SETVARS PROXYNOTICE=0 CMDDIA=0
+
+Command: _.AUDIT
+
+Fix any errors detected? [Yes/No] <N>: _N
+
+Auditing Header
+
+Auditing Tables
+
+Auditing Entities Pass 1
+
+Pass 1 200     objects audited
+Auditing Entities Pass 2
+
+Pass 2 200     objects audited
+Auditing Blocks
+
+ 2       Blocks audited
+
+Auditing AcDsRecords
+
+Total errors found 0 fixed 0
+
+Erased 0 objects
+
+Command: _.SAVEAS
+
+Current file format: AutoCAD LT 2018 Drawing
+Enter file format [R14(LT98&LT97)/2000(LT2000)/2004(LT2004)/2007(LT2007)/2010(LT2010)/2013(LT2013)/2018(LT2018)/DXF/Template] <2018>: _DXF
+
+Current DXF settings: Precision= 16 Format= ASCII Preview= No Version= 2018
+
+Enter decimal places of accuracy (0 to 16) or [Binary/select Objects/Preview/Version] <16>: _V
+
+Enter version [R12(LT2)/2000(LT2000)/2004(LT2004)/2007(LT2007)/2010(LT2010)/2013(LT2013)/2018(LT2018)] <2018>: _2018
+
+Enter decimal places of accuracy (0 to 16) or [Binary/select Objects/Preview/Version] <16>: 16
+Save drawing as <<build>\file_cad\lavoro\diagnosi\2-stili\in\stili\dwg-non-gestiti-2018.dxf>: <build>\file_cad\lavoro\diagnosi\2-stili\run\stili\dwg-non-gestiti-2018\dwg-non-gestiti-2018.dxf
+
+Command: _.SAVEAS
+
+Current file format: AutoCAD LT 2018 DXF Format
+Enter file format [R14(LT98&LT97)/2000(LT2000)/2004(LT2004)/2007(LT2007)/2010(LT2010)/2013(LT2013)/2018(LT2018)/DXF/Template] <2018 DXF>: 2018
+Save drawing as <<build>\file_cad\lavoro\diagnosi\2-stili\run\stili\dwg-non-gestiti-2018\dwg-non-gestiti-2018.dwg>: <build>\file_cad\lavoro\diagnosi\2-stili\run\stili\dwg-non-gestiti-2018\dwg-non-gestiti-2018-scarto.dwg
+
+Command: (progn (foreach x (vl-bb-ref (quote tgsv)) (setvar (car x) (cdr x))) (princ "\nTG-RESTORED") (princ))
+
+TG-RESTORED
+
+Command: (progn (setvar "FILEDIA" (vl-bb-ref 'tgfd)) (princ (strcat "\nTG-FILEDIA " (itoa (getvar "FILEDIA")))) (princ))
+
+TG-FILEDIA 0
+
+Command: _.COPYHIST

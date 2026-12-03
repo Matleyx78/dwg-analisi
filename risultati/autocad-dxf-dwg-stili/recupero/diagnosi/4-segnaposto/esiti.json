@@ -1,0 +1,326 @@
+{
+    "passo":  "da-fare 3, diagnosi 4",
+    "issue":  "Matleyx78/tecnigrafo#1082",
+    "data":  "2026-12-03",
+    "postazione":  "lavoro",
+    "prodotto":  "AutoCAD LT 2026 (acadlt.exe R25.1.164.0.0), interfaccia avviata da riga di comando con uno script, nessun clic",
+    "lingua":  "en-US",
+    "avvio":  "acadlt.exe /nologo /t acadiso-Tecnigrafo.dwt /b \u003cscript\u003e /language en-US, un avvio per file",
+    "tempo_massimo_secondi":  900,
+    "variabili":  {
+                      "impostate_prima_di_recover":  [
+                                                         "PROXYNOTICE=0",
+                                                         "CMDDIA=0"
+                                                     ],
+                      "valori_prima":  {
+                                           "PROXYNOTICE":  1,
+                                           "CMDDIA":  1
+                                       },
+                      "valori_dopo_il_ripristino":  {
+                                                        "PROXYNOTICE":  1,
+                                                        "CMDDIA":  1
+                                                    }
+                  },
+    "diagnosi":  "ogni 2 s tutte le finestre del processo con chiamate Win32 che non aspettano una finestra bloccata (titolo, classe, visibile, IsHungAppWindow; per ogni finestra visibile diversa da quella principale i testi delle finestre figlie, cioè etichette e pulsanti; UI Automation solo se AutoCAD risponde), scritte quando cambiano; ogni 10 s tempo di CPU del processo diviso il tempo trascorso (100% = un core intero) e memoria; nessun clic",
+    "ricetta":  [
+                    "FILEDIA a 0 (era già 0)",
+                    "PROXYNOTICE=0 (prima di RECOVER, rimesso alla fine)",
+                    "CMDDIA=0 (prima di RECOVER, rimesso alla fine)",
+                    "_.RECOVER",
+                    "\u003cdwg\u003e",
+                    "DWGNAME",
+                    "_.AUDIT",
+                    "_N",
+                    "_.SAVEAS",
+                    "_DXF",
+                    "_V",
+                    "_2018",
+                    "16",
+                    "\u003cdxf\u003e",
+                    "_.SAVEAS",
+                    "2018",
+                    "\u003cdwg di scarto\u003e",
+                    "FILEDIA com\u0027era",
+                    "_.COPYHIST",
+                    "_.QUIT"
+                ],
+    "criteri":  {
+                    "recupero_tentato":  "RECOVER ha chiesto e preso il nome del file (\u0027Enter name of drawing file to recover\u0027)",
+                    "recuperato":  "dopo RECOVER il disegno attivo è il file (DWGNAME stampato dallo script); se no lo script prosegue nel disegno di partenza, e AUDIT e DXF non contano",
+                    "recupero_errori":  "\u0027Total errors found N fixed M\u0027 del controllo che RECOVER fa da solo (corregge sempre)",
+                    "recupero_righe":  "le righe fra il nome del file e il primo Command:, senza quelle di avanzamento",
+                    "audit":  "\u0027_.AUDIT _N\u0027 sul disegno recuperato: totale, righe d\u0027errore, audit_completo = \u0027Auditing Blocks\u0027 raggiunto",
+                    "log":  "cronologia del disegno attivo copiata da COPYHIST negli appunti (nessun file di log letto dal profilo di Windows), più le finestre di AutoCAD viste con UI Automation"
+                },
+    "esiti":  [
+                  {
+                      "file":  "dxf-test-file:dwg/dwg-non-gestiti-2018.dwg",
+                      "scrittore":  "autocad",
+                      "fonte":  "originale",
+                      "disegno":  "dwg-non-gestiti",
+                      "versione":  "2018",
+                      "sha256":  "34ba7b73624f0c9630c4afadc1c33c5a909ca829d71d4f0f29d87cf84a145363",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  1,
+                      "recupero_corretti":  1,
+                      "recupero_righe":  [
+                                             "Valid objects 200    Invalid objects 0",
+                                             "Salvaged database from drawing.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/recupero/diagnosi/4-segnaposto/dxf/originale/dwg-non-gestiti-2018.dxf",
+                      "log":  "autocad-dxf-dwg-stili/recupero/diagnosi/4-segnaposto/log/originale/dwg-non-gestiti-2018.txt",
+                      "secondi":  22.1,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste: AdApplicationButton x3, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "   7 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   7 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  14 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "         (UIA) errore",
+                                                        "  14 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  14 s: CPU 154.8% di un core (19.3% della macchina, 8 core), memoria 0 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 22.1 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-non-gestiti-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-non-gestiti",
+                      "versione":  "2010",
+                      "sha256":  "2bb66009d9d9a9743561dc0fafef90a4e01bee80b3a353b2f0c7b0df190d3fd8",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  15,
+                      "recupero_corretti":  15,
+                      "recupero_righe":  [
+                                             "Valid objects 257    Invalid objects 0",
+                                             "Setting hdr ACAD_PLOTSTYLENAME dict id.",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 34 object type AcDbVisualStyle",
+                                             "Error 67 (eDwgObjectImproperlyRead)                       Object discarded",
+                                             "Reading handle B7 object type AcDbTable",
+                                             "Error 34 (eWrongObjectType)                       Object discarded",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/recupero/diagnosi/4-segnaposto/dxf/segnaposto/dwg-non-gestiti-2010.dxf",
+                      "log":  "autocad-dxf-dwg-stili/recupero/diagnosi/4-segnaposto/log/segnaposto/dwg-non-gestiti-2010.txt",
+                      "secondi":  22,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, IME x2",
+                                                        "   4 s: finestre nascoste: AdApplicationButton x3, AfxFrameOrView140u x1, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   6 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "         (UIA) [Text] Type a command",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   6 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  15 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "         (UIA) errore",
+                                                        "  15 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  15 s: CPU 142.8% di un core (17.8% della macchina, 8 core), memoria 59 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 22 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-non-gestiti-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-non-gestiti",
+                      "versione":  "2013",
+                      "sha256":  "2b1a3c60b595df7ed7a1b4e2271a450c7ec76312b742ca4ee2cbcf3b8c4b1d8f",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  false,
+                      "recuperato":  false,
+                      "recupero_salvato":  null,
+                      "recupero_errori":  null,
+                      "recupero_corretti":  null,
+                      "recupero_righe":  [
+
+                                         ],
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg-stili/recupero/diagnosi/4-segnaposto/log/segnaposto/dwg-non-gestiti-2013.txt",
+                      "secondi":  907.1,
+                      "note":  [
+                                   "cronologia non copiata (lo script non è arrivato a COPYHIST)",
+                                   "AutoCAD fermato dopo 900 s"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "         (UIA) [Text] Type a command",
+                                                        "         (UIA) [Button] M0,4L4,0 8,4z",
+                                                        "         (UIA) [Button] M0,0L4,4 8,0z",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  18 s: non risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e]) [non risponde]",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e]) [non risponde]",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [dwg-non-gestiti-2013.dwg]\u0027 (AfxMDIFrame140u) [non risponde]",
+                                                        "  18 s: finestre nascoste: AdApplicationButton x3, adpsdknotification x1, AdUiTaskbarProxy x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x6, IME x4, MSCTFIME UI x1, OleDdeWndClass x1"
+                                                    ],
+                                       "cpu":  [
+                                                   "  18 s: CPU 127.5% di un core (15.9% della macchina, 8 core), memoria 3041 MB, non risponde",
+                                                   "  28 s: CPU 100.3% di un core (12.5% della macchina, 8 core), memoria 3974 MB, non risponde",
+                                                   "  38 s: CPU 103.2% di un core (12.9% della macchina, 8 core), memoria 4935 MB, non risponde",
+                                                   "  48 s: CPU 101.6% di un core (12.7% della macchina, 8 core), memoria 5270 MB, non risponde",
+                                                   "  58 s: CPU 102.1% di un core (12.8% della macchina, 8 core), memoria 6018 MB, non risponde",
+                                                   "  68 s: CPU 100.3% di un core (12.5% della macchina, 8 core), memoria 6262 MB, non risponde",
+                                                   "  79 s: CPU 102.4% di un core (12.8% della macchina, 8 core), memoria 7291 MB, non risponde",
+                                                   "  89 s: CPU 103.4% di un core (12.9% della macchina, 8 core), memoria 7226 MB, non risponde",
+                                                   "  99 s: CPU 100.8% di un core (12.6% della macchina, 8 core), memoria 7728 MB, non risponde",
+                                                   " 109 s: CPU 102.4% di un core (12.8% della macchina, 8 core), memoria 6699 MB, non risponde",
+                                                   " 119 s: CPU 103.1% di un core (12.9% della macchina, 8 core), memoria 5887 MB, non risponde",
+                                                   " 129 s: CPU 102.8% di un core (12.8% della macchina, 8 core), memoria 6512 MB, non risponde",
+                                                   " 139 s: CPU 100.9% di un core (12.6% della macchina, 8 core), memoria 6034 MB, non risponde",
+                                                   " 149 s: CPU 103.9% di un core (13.0% della macchina, 8 core), memoria 6185 MB, non risponde",
+                                                   " 160 s: CPU 101.9% di un core (12.7% della macchina, 8 core), memoria 6040 MB, non risponde",
+                                                   " 170 s: CPU 100.6% di un core (12.6% della macchina, 8 core), memoria 6520 MB, non risponde",
+                                                   " 180 s: CPU 102.1% di un core (12.8% della macchina, 8 core), memoria 6180 MB, non risponde",
+                                                   " 190 s: CPU 101.1% di un core (12.6% della macchina, 8 core), memoria 5772 MB, non risponde",
+                                                   " 200 s: CPU 105.0% di un core (13.1% della macchina, 8 core), memoria 6205 MB, non risponde",
+                                                   " 210 s: CPU 104.6% di un core (13.1% della macchina, 8 core), memoria 5727 MB, non risponde",
+                                                   " 221 s: CPU 101.6% di un core (12.7% della macchina, 8 core), memoria 5790 MB, non risponde",
+                                                   " 231 s: CPU  99.9% di un core (12.5% della macchina, 8 core), memoria 6026 MB, non risponde",
+                                                   " 241 s: CPU 101.5% di un core (12.7% della macchina, 8 core), memoria 6717 MB, non risponde",
+                                                   " 251 s: CPU 101.2% di un core (12.6% della macchina, 8 core), memoria 6464 MB, non risponde",
+                                                   " 261 s: CPU 102.2% di un core (12.8% della macchina, 8 core), memoria 5908 MB, non risponde",
+                                                   " 271 s: CPU 100.2% di un core (12.5% della macchina, 8 core), memoria 5947 MB, non risponde",
+                                                   " 281 s: CPU 101.0% di un core (12.6% della macchina, 8 core), memoria 6327 MB, non risponde",
+                                                   " 291 s: CPU 103.0% di un core (12.9% della macchina, 8 core), memoria 5440 MB, non risponde",
+                                                   " 302 s: CPU 100.1% di un core (12.5% della macchina, 8 core), memoria 6508 MB, non risponde",
+                                                   " 312 s: CPU 100.8% di un core (12.6% della macchina, 8 core), memoria 6101 MB, non risponde",
+                                                   " 322 s: CPU 100.9% di un core (12.6% della macchina, 8 core), memoria 5620 MB, non risponde",
+                                                   " 332 s: CPU 101.7% di un core (12.7% della macchina, 8 core), memoria 5171 MB, non risponde",
+                                                   " 342 s: CPU 101.9% di un core (12.7% della macchina, 8 core), memoria 5680 MB, non risponde",
+                                                   " 352 s: CPU 100.1% di un core (12.5% della macchina, 8 core), memoria 6251 MB, non risponde",
+                                                   " 363 s: CPU 104.8% di un core (13.1% della macchina, 8 core), memoria 6159 MB, non risponde",
+                                                   " 373 s: CPU 101.3% di un core (12.7% della macchina, 8 core), memoria 5684 MB, non risponde",
+                                                   " 383 s: CPU 100.8% di un core (12.6% della macchina, 8 core), memoria 6622 MB, non risponde",
+                                                   " 393 s: CPU 101.8% di un core (12.7% della macchina, 8 core), memoria 6163 MB, non risponde",
+                                                   " 403 s: CPU 102.7% di un core (12.8% della macchina, 8 core), memoria 6333 MB, non risponde",
+                                                   " 413 s: CPU 103.6% di un core (12.9% della macchina, 8 core), memoria 5971 MB, non risponde",
+                                                   " 423 s: CPU 104.2% di un core (13.0% della macchina, 8 core), memoria 6240 MB, non risponde",
+                                                   " 433 s: CPU 101.9% di un core (12.7% della macchina, 8 core), memoria 6632 MB, non risponde",
+                                                   " 444 s: CPU  99.7% di un core (12.5% della macchina, 8 core), memoria 6833 MB, non risponde",
+                                                   " 454 s: CPU 102.4% di un core (12.8% della macchina, 8 core), memoria 5615 MB, non risponde",
+                                                   " 464 s: CPU 100.5% di un core (12.6% della macchina, 8 core), memoria 5535 MB, non risponde",
+                                                   " 474 s: CPU 101.6% di un core (12.7% della macchina, 8 core), memoria 5637 MB, non risponde",
+                                                   " 484 s: CPU 101.7% di un core (12.7% della macchina, 8 core), memoria 5708 MB, non risponde",
+                                                   " 494 s: CPU 100.2% di un core (12.5% della macchina, 8 core), memoria 5936 MB, non risponde",
+                                                   " 504 s: CPU 101.1% di un core (12.6% della macchina, 8 core), memoria 6194 MB, non risponde",
+                                                   " 515 s: CPU 103.3% di un core (12.9% della macchina, 8 core), memoria 5567 MB, non risponde",
+                                                   " 525 s: CPU 101.9% di un core (12.7% della macchina, 8 core), memoria 5340 MB, non risponde",
+                                                   " 535 s: CPU 102.6% di un core (12.8% della macchina, 8 core), memoria 5487 MB, non risponde",
+                                                   " 545 s: CPU 101.0% di un core (12.6% della macchina, 8 core), memoria 6136 MB, non risponde",
+                                                   " 555 s: CPU 102.5% di un core (12.8% della macchina, 8 core), memoria 6250 MB, non risponde",
+                                                   " 565 s: CPU 103.2% di un core (12.9% della macchina, 8 core), memoria 5873 MB, non risponde",
+                                                   " 575 s: CPU 105.8% di un core (13.2% della macchina, 8 core), memoria 5253 MB, non risponde",
+                                                   " 586 s: CPU 101.4% di un core (12.7% della macchina, 8 core), memoria 5110 MB, non risponde",
+                                                   " 596 s: CPU 102.3% di un core (12.8% della macchina, 8 core), memoria 5113 MB, non risponde",
+                                                   " 606 s: CPU 101.0% di un core (12.6% della macchina, 8 core), memoria 6130 MB, non risponde",
+                                                   " 616 s: CPU 103.8% di un core (13.0% della macchina, 8 core), memoria 6266 MB, non risponde",
+                                                   " 626 s: CPU 104.7% di un core (13.1% della macchina, 8 core), memoria 5315 MB, non risponde",
+                                                   " 636 s: CPU 101.7% di un core (12.7% della macchina, 8 core), memoria 4975 MB, non risponde",
+                                                   " 646 s: CPU 102.5% di un core (12.8% della macchina, 8 core), memoria 5509 MB, non risponde",
+                                                   " 656 s: CPU 101.0% di un core (12.6% della macchina, 8 core), memoria 5397 MB, non risponde",
+                                                   " 667 s: CPU 101.9% di un core (12.7% della macchina, 8 core), memoria 4719 MB, non risponde",
+                                                   " 677 s: CPU  98.5% di un core (12.3% della macchina, 8 core), memoria 4845 MB, non risponde",
+                                                   " 687 s: CPU 101.9% di un core (12.7% della macchina, 8 core), memoria 4463 MB, non risponde",
+                                                   " 697 s: CPU 101.1% di un core (12.6% della macchina, 8 core), memoria 4789 MB, non risponde",
+                                                   " 707 s: CPU 104.1% di un core (13.0% della macchina, 8 core), memoria 4778 MB, non risponde",
+                                                   " 717 s: CPU 100.5% di un core (12.6% della macchina, 8 core), memoria 4675 MB, non risponde",
+                                                   " 727 s: CPU 102.8% di un core (12.9% della macchina, 8 core), memoria 5241 MB, non risponde",
+                                                   " 738 s: CPU 101.9% di un core (12.7% della macchina, 8 core), memoria 6840 MB, non risponde",
+                                                   " 748 s: CPU 100.1% di un core (12.5% della macchina, 8 core), memoria 6104 MB, non risponde",
+                                                   " 758 s: CPU 100.9% di un core (12.6% della macchina, 8 core), memoria 5326 MB, non risponde",
+                                                   " 768 s: CPU 100.1% di un core (12.5% della macchina, 8 core), memoria 6252 MB, non risponde",
+                                                   " 778 s: CPU 101.1% di un core (12.6% della macchina, 8 core), memoria 4813 MB, non risponde",
+                                                   " 788 s: CPU 102.3% di un core (12.8% della macchina, 8 core), memoria 5213 MB, non risponde",
+                                                   " 798 s: CPU 100.5% di un core (12.6% della macchina, 8 core), memoria 5698 MB, non risponde",
+                                                   " 808 s: CPU 101.1% di un core (12.6% della macchina, 8 core), memoria 4950 MB, non risponde",
+                                                   " 819 s: CPU 102.2% di un core (12.8% della macchina, 8 core), memoria 5472 MB, non risponde",
+                                                   " 829 s: CPU 103.9% di un core (13.0% della macchina, 8 core), memoria 5355 MB, non risponde",
+                                                   " 839 s: CPU 102.5% di un core (12.8% della macchina, 8 core), memoria 4620 MB, non risponde",
+                                                   " 849 s: CPU 101.3% di un core (12.7% della macchina, 8 core), memoria 4721 MB, non risponde",
+                                                   " 859 s: CPU 102.2% di un core (12.8% della macchina, 8 core), memoria 4906 MB, non risponde",
+                                                   " 869 s: CPU 102.5% di un core (12.8% della macchina, 8 core), memoria 4927 MB, non risponde",
+                                                   " 879 s: CPU 102.6% di un core (12.8% della macchina, 8 core), memoria 4760 MB, non risponde",
+                                                   " 890 s: CPU 102.5% di un core (12.8% della macchina, 8 core), memoria 5352 MB, non risponde",
+                                                   " 900 s: CPU 103.1% di un core (12.9% della macchina, 8 core), memoria 4501 MB, non risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+                                                                  "non risponde",
+                                                                  "finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e]) [non risponde]",
+                                                                  "finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e]) [non risponde]",
+                                                                  "finestra \u0027Autodesk AutoCAD LT 2026 - [dwg-non-gestiti-2013.dwg]\u0027 (AfxMDIFrame140u) [non risponde]",
+                                                                  "finestre nascoste: AdApplicationButton x3, adpsdknotification x1, AdUiTaskbarProxy x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x6, IME x4, MSCTFIME UI x1, OleDdeWndClass x1"
+                                                              ],
+                                       "fine":  "fermato dopo 900 s; all\u0027ultimo controllo AutoCAD non risponde"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  false
+                  }
+              ]
+}
