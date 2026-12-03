@@ -154,8 +154,17 @@ così com'è.
 
 ## 4. Seduta con AutoCAD: DXF → DWG senza i grezzi
 
-**Stato:** da fare, dopo l'unione della pull request che porta
-`risultati/dxf-dwg/dwg/senza-grezzi/`.
+**Stato:** fatto, pull request #PR, esiti in
+[`risultati/autocad-dxf-dwg-grezzi/`](../risultati/autocad-dxf-dwg-grezzi/esiti.md):
+
+- console sui 9 DWG il 03/12/2026, con AutoCAD LT 2026: tutti e 9 aperti,
+  6 superati;
+- `senza-grezzi`: `dwg-acis` 2010, 2013 e 2018 superati; `dwg-non-gestiti`
+  2010, 2013 e 2018 aperti con 2 errori di `AUDIT` (`AcDbLeader`, «Bad mtext
+  id», non corretti con `AUDIT _N`);
+- `senza-annotazioni`: `dwg-non-gestiti` 2010, 2013 e 2018 superati;
+- recupero non fatto: la console ha aperto tutti i file, quindi non c'era un
+  file da recuperare.
 
 **Perché.** Con la variante `stili` passano 44 file su 48. Non passano
 `dwg-acis-2010`, dove il recupero scarta i solidi ACIS, e `dwg-non-gestiti`,
