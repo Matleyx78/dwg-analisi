@@ -1019,3 +1019,52 @@ per i disegni che hanno quei tipi
 - **`senza-annotazioni`**: in più, senza `LEADER`, `MULTILEADER`, `MLINE` e
   `WIPEOUT`. Serve solo per `dwg-non-gestiti`, se `senza-grezzi` si blocca
   ancora.
+
+### 8.5 Senza i grezzi
+
+Le due varianti `senza-grezzi` e `senza-annotazioni` (voce 4 di
+[`da-fare.md`](da-fare.md), esiti in
+[`risultati/autocad-dxf-dwg-grezzi/`](../risultati/autocad-dxf-dwg-grezzi/esiti.md)):
+
+| DWG | 2010 | 2013 | 2018 |
+|---|---|---|---|
+| `senza-grezzi/dwg-acis` | superato | superato | superato |
+| `senza-grezzi/dwg-non-gestiti` | aperto, `AUDIT` 2 | aperto, `AUDIT` 2 | aperto, `AUDIT` 2 |
+| `senza-annotazioni/dwg-non-gestiti` | superato | superato | superato |
+
+- **I solidi ACIS omessi:** `dwg-acis` passa in tutte e tre le versioni.
+- **La `ACAD_TABLE` era ciò che bloccava AutoCAD.** Senza di lei
+  `dwg-non-gestiti` si apre subito in tutte e tre le versioni, mentre con lei
+  la console non lo apriva e il recupero girava a vuoto fino a 8 GB di
+  memoria (§ 8.4). Una `ACAD_TABLE` scritta male non fa solo rifiutare il file:
+  blocca AutoCAD.
+- **L'ultimo errore è del `LEADER`.** I 2 errori di `AUDIT` sono lo stesso:
+  `AcDbLeader(93) annotation id Bad mtext id`, nelle tre versioni. È il guasto
+  di ACadSharp che perde il riferimento all'annotazione `MTEXT`, già visto da
+  DWG (§ 4.4). `MULTILEADER`, `MLINE` e `WIPEOUT`, che in questa variante ci
+  sono, non danno errori. Senza il `LEADER` (variante `senza-annotazioni`) il
+  file passa.
+- I tre `dwg-acis` di `senza-annotazioni` hanno lo stesso contenuto di quelli
+  di `senza-grezzi`, ma non gli stessi byte (13 o 14 byte diversi): ACadSharp
+  non scrive due volte gli stessi byte. Non si sono aperti.
+
+### 8.6 Che cosa ne viene
+
+Il DXF → DWG, che all'inizio non riusciva su nessun file (0 su 104), con
+ACadSharp passa su tutti i 48 disegni provati, purché:
+
+1. nessun riferimento punti a un handle che non c'è: il segnaposto dello
+   stile di stampa (§ 8.2);
+2. la `TABLESTYLE` sia scritta dai suoi dati veri, cioè dagli stili di cella
+   che il DXF tiene nel `CELLSTYLEMAP` (§ 8.4);
+3. i `VISUALSTYLE` siano codificati bene, il 2010 compreso (§ 8.4);
+4. i tipi grezzi senza codificatore, `ACAD_TABLE` e i solidi ACIS, siano
+   omessi insieme ai loro riferimenti (§ 8.5);
+5. il `LEADER` tenga il riferimento giusto alla sua annotazione (§ 8.5).
+
+Sono i punti 8, 9 e 10 della [bozza dell'ADR](bozza-adr-dwg.md), e la
+descrizione unica dei tipi del § 6.2: nessuno chiede altro. Per la 0.8.4 vuol
+dire che il rischio più grosso, il DXF → DWG, ha una lista chiusa di
+condizioni, verificata con AutoCAD LT 2026 sui file di prova. Restano da
+provare l'intestazione scritta da un DXF che non ha le variabili solo-DWG (la
+prova è partita dai valori che ACadSharp ricava) e il disegno nato da zero.
