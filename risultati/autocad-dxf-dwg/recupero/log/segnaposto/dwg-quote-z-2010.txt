@@ -1,0 +1,112 @@
+acadlt.exe /nologo /t <build>\file_cad\acadiso-Tecnigrafo.dwt /b <script> /language en-US
+script: (progn (vl-bb-set 'tgfd (getvar "FILEDIA")) (if (/= 0 (getvar "FILEDIA")) (setvar "FILEDIA" 0)) (princ)) | _.RECOVER | <build>\file_cad\lavoro\dxf-dwg-recupero\in\segnaposto\dwg-quote-z-2010.dwg | (progn (princ (strcat "\nTG-DWGNAME " (getvar "DWGNAME"))) (princ)) | _.AUDIT | _N | _.SAVEAS | _DXF | _V | _2018 | 16 | <build>\file_cad\lavoro\dxf-dwg-recupero\run\segnaposto\dwg-quote-z-2010\dwg-quote-z-2010.dxf | _.SAVEAS | 2018 | <build>\file_cad\lavoro\dxf-dwg-recupero\run\segnaposto\dwg-quote-z-2010\dwg-quote-z-2010-scarto.dwg | (progn (setvar "FILEDIA" (vl-bb-ref 'tgfd)) (princ (strcat "\nTG-FILEDIA " (itoa (getvar "FILEDIA")))) (princ)) | _.COPYHIST | _.QUIT
+
+=== finestre di AutoCAD (UI Automation, ogni 2 s) ===
+   5 s: finestra 'Autodesk AutoCAD LT 2026 - [Drawing1.dwg]' (AfxMDIFrame140u)
+  11 s: finestra 'Autodesk AutoCAD LT 2026 - [dwg-quote-z-2010-scarto.dwg]' (AfxMDIFrame140u)
+
+=== cronologia dei comandi (COPYHIST) ===
+Enter name of drawing file to recover <.>: <build>\file_cad\lavoro\dxf-dwg-recupero\in\segnaposto\dwg-quote-z-2010.dwg
+Drawing recovery.
+Drawing recovery log.
+
+Validating objects in the handle table.
+Valid objects 203    Invalid objects 0
+Validating objects completed.
+Setting hdr ACAD_PLOTSTYLENAME dict id.
+Setting hdr ACAD_PLOTSETTINGS dict id.
+Setting hdr ACAD_VISUALSTYLE dict id.
+
+    Salvaged database from drawing.
+
+Reading handle 34 object type AcDbVisualStyle
+Error 67 (eDwgObjectImproperlyRead)                       Object discarded
+
+Auditing Header
+
+Auditing Tables
+
+Auditing Entities Pass 1
+
+AcDbTableStyle(65)                was repaired.
+Pass 1 100     objects audited
+Auditing Entities Pass 2
+
+AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry
+AcDbDimStyleTableRecord: "ISO-25"
+                                  Not in Table          Added
+Pass 2 100     objects audited
+Auditing Blocks
+
+ 1       Blocks audited
+
+Auditing AcDsRecords
+
+Total errors found 14 fixed 14
+
+Erased 1 objects
+
+Opening an AutoCAD 2010 format file.
+Regenerating model.
+
+AutoCAD menu utilities loaded.
+Command:
+
+Autodesk DWG.  This file is a TrustedDWG last saved by an Autodesk application or Autodesk licensed application.
+
+Command:
+
+Command:
+Command: (progn (princ (strcat "\nTG-DWGNAME " (getvar "DWGNAME"))) (princ))
+
+TG-DWGNAME dwg-quote-z-2010.dwg
+
+Command: _.AUDIT
+
+Fix any errors detected? [Yes/No] <N>: _N
+
+Auditing Header
+
+Auditing Tables
+
+Auditing Entities Pass 1
+
+Pass 1 100     objects audited
+Auditing Entities Pass 2
+
+Pass 2 100     objects audited
+Auditing Blocks
+
+ 1       Blocks audited
+
+Auditing AcDsRecords
+
+Total errors found 0 fixed 0
+
+Erased 0 objects
+
+Command: _.SAVEAS
+
+Current file format: AutoCAD LT 2018 Drawing
+Enter file format [R14(LT98&LT97)/2000(LT2000)/2004(LT2004)/2007(LT2007)/2010(LT2010)/2013(LT2013)/2018(LT2018)/DXF/Template] <2018>: _DXF
+
+Current DXF settings: Precision= 16 Format= ASCII Preview= No Version= 2018
+
+Enter decimal places of accuracy (0 to 16) or [Binary/select Objects/Preview/Version] <16>: _V
+
+Enter version [R12(LT2)/2000(LT2000)/2004(LT2004)/2007(LT2007)/2010(LT2010)/2013(LT2013)/2018(LT2018)] <2018>: _2018
+
+Enter decimal places of accuracy (0 to 16) or [Binary/select Objects/Preview/Version] <16>: 16
+Save drawing as <<build>\file_cad\lavoro\dxf-dwg-recupero\in\segnaposto\dwg-quote-z-2010.dxf>: <build>\file_cad\lavoro\dxf-dwg-recupero\run\segnaposto\dwg-quote-z-2010\dwg-quote-z-2010.dxf
+
+Command: _.SAVEAS
+
+Current file format: AutoCAD LT 2018 DXF Format
+Enter file format [R14(LT98&LT97)/2000(LT2000)/2004(LT2004)/2007(LT2007)/2010(LT2010)/2013(LT2013)/2018(LT2018)/DXF/Template] <2018 DXF>: 2018
+Save drawing as <<build>\file_cad\lavoro\dxf-dwg-recupero\run\segnaposto\dwg-quote-z-2010\dwg-quote-z-2010.dwg>: <build>\file_cad\lavoro\dxf-dwg-recupero\run\segnaposto\dwg-quote-z-2010\dwg-quote-z-2010-scarto.dwg
+
+Command: (progn (setvar "FILEDIA" (vl-bb-ref 'tgfd)) (princ (strcat "\nTG-FILEDIA " (itoa (getvar "FILEDIA")))) (princ))
+
+TG-FILEDIA 0
+
+Command: _.COPYHIST

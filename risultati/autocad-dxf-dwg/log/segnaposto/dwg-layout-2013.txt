@@ -1,0 +1,67 @@
+Redirect stdout (file: <profilo>).
+AcCoreConsole: StdOutConsoleMode: processed-output: disabled,auto
+AutoCAD Core Engine Console - Copyright 2025 Autodesk, Inc.  All rights reserved. (W.164.0.0)
+
+Execution Path:
+<autocad>\accoreconsole.exe
+Current Directory: <build>\file_cad\lavoro\dxf-dwg\run\segnaposto\dwg-layout-2013
+
+Version Number: W.164.0.0 (UNICODE)
+LogFilePath has been set to the working folder.
+CoreHeartBeat
+Regenerating layout.
+Regenerating model.
+
+**** System Variable Changed ****
+1 of the monitored system variables has changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+AutoCAD menu utilities loaded.
+Command:
+Command:
+
+Command:
+Command: _.AUDIT
+
+Fix any errors detected? [Yes/No] <N>: _N
+
+Auditing Header
+
+Auditing Tables
+
+Auditing Entities Pass 1
+
+AcDbTableStyle(65)                was not repaired.
+Pass 1 100     objects audited
+Auditing Entities Pass 2
+
+AcDbTableStyle(65)                was not repaired.
+Pass 2 100     objects audited
+Auditing Blocks
+
+ 2       Blocks audited
+
+Auditing AcDsRecords
+
+Total errors found 18 fixed 0
+
+Erased 0 objects
+
+Command: _.SAVEAS
+
+Current file format: AutoCAD LT 2018 Drawing
+Enter file format [R14(LT98&LT97)/2000(LT2000)/2004(LT2004)/2007(LT2007)/2010(LT2010)/2013(LT2013)/2018(LT2018)/DXF/Template] <2018>: _DXF
+
+Current DXF settings: Precision= 16 Format= ASCII Preview= No Version= 2018
+
+Enter decimal places of accuracy (0 to 16) or [Binary/select Objects/Preview/Version] <16>: _V
+
+Enter version [R12(LT2)/2000(LT2000)/2004(LT2004)/2007(LT2007)/2010(LT2010)/2013(LT2013)/2018(LT2018)] <2018>: _2018
+
+Enter decimal places of accuracy (0 to 16) or [Binary/select Objects/Preview/Version] <16>: 16
+Save drawing as <<build>\file_cad\lavoro\dxf-dwg\in\segnaposto\dwg-layout-2013.dxf>: <build>\file_cad\lavoro\dxf-dwg\run\segnaposto\dwg-layout-2013\dwg-layout-2013.dxf
+
+Command: _.SAVEAS
+
+Current file format: AutoCAD LT 2018 DXF Format
+Enter file format [R14(LT98&LT97)/2000(LT2000)/2004(LT2004)/2007(LT2007)/2010(LT2010)/2013(LT2013)/2018(LT2018)/DXF/Template] <2018 DXF>: 2018
+Save drawing as <<build>\file_cad\lavoro\dxf-dwg\run\segnaposto\dwg-layout-2013\dwg-layout-2013.dwg>: <build>\file_cad\lavoro\dxf-dwg\run\segnaposto\dwg-layout-2013\dwg-layout-2013-scarto.dwg
