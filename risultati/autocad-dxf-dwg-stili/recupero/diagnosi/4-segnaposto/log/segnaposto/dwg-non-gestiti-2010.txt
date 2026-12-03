@@ -1,0 +1,137 @@
+acadlt.exe /nologo /t <build>\file_cad\acadiso-Tecnigrafo.dwt /b <script> /language en-US
+script: (progn (vl-bb-set 'tgfd (getvar "FILEDIA")) (if (/= 0 (getvar "FILEDIA")) (setvar "FILEDIA" 0)) (princ)) | (progn (vl-bb-set (quote tgsv) (list (cons "PROXYNOTICE" (getvar "PROXYNOTICE")) (cons "CMDDIA" (getvar "CMDDIA")))) (setvar "PROXYNOTICE" 0) (setvar "CMDDIA" 0) (princ (strcat "\nTG-SETVARS" " PROXYNOTICE=" (itoa (getvar "PROXYNOTICE")) " CMDDIA=" (itoa (getvar "CMDDIA")))) (princ)) | _.RECOVER | <build>\file_cad\lavoro\diagnosi\4-segnaposto\in\segnaposto\dwg-non-gestiti-2010.dwg | (progn (princ (strcat "\nTG-DWGNAME " (getvar "DWGNAME"))) (princ)) | (progn (princ (strcat "\nTG-SETVARS" " PROXYNOTICE=" (itoa (getvar "PROXYNOTICE")) " CMDDIA=" (itoa (getvar "CMDDIA")))) (princ)) | _.AUDIT | _N | _.SAVEAS | _DXF | _V | _2018 | 16 | <build>\file_cad\lavoro\diagnosi\4-segnaposto\run\segnaposto\dwg-non-gestiti-2010\dwg-non-gestiti-2010.dxf | _.SAVEAS | 2018 | <build>\file_cad\lavoro\diagnosi\4-segnaposto\run\segnaposto\dwg-non-gestiti-2010\dwg-non-gestiti-2010-scarto.dwg | (progn (foreach x (vl-bb-ref (quote tgsv)) (setvar (car x) (cdr x))) (princ "\nTG-RESTORED") (princ)) | (progn (setvar "FILEDIA" (vl-bb-ref 'tgfd)) (princ (strcat "\nTG-FILEDIA " (itoa (getvar "FILEDIA")))) (princ)) | _.COPYHIST | _.QUIT
+
+=== finestre del processo di AutoCAD (Win32 ogni 2 s, scritte quando cambiano; testi delle etichette e dei pulsanti; UIA solo se AutoCAD risponde) ===
+   2 s: risponde
+   2 s: finestre nascoste: DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, IME x2
+   4 s: finestre nascoste: AdApplicationButton x3, AfxFrameOrView140u x1, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;<guid>] x3, IME x2, OleDdeWndClass x1
+   6 s: risponde
+       finestra '' (HwndWrapper[DefaultDomain;;<guid>])
+         (UIA) [Text] Type a command
+       finestra 'Autodesk AutoCAD LT 2026 - [Drawing1.dwg]' (AfxMDIFrame140u)
+   6 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;<guid>] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1
+  15 s: risponde
+       finestra '' (HwndWrapper[DefaultDomain;;<guid>])
+         (UIA) errore
+  15 s: finestre nascoste:  x24
+
+=== CPU e memoria del processo (ogni 10 s) ===
+  15 s: CPU 142.8% di un core (17.8% della macchina, 8 core), memoria 59 MB, risponde
+
+fine: AutoCAD uscito da solo dopo 22 s, codice d'uscita 0
+
+=== cronologia dei comandi (COPYHIST) ===
+Enter name of drawing file to recover <.>: <build>\file_cad\lavoro\diagnosi\4-segnaposto\in\segnaposto\dwg-non-gestiti-2010.dwg
+Drawing recovery.
+Drawing recovery log.
+
+Validating objects in the handle table.
+Valid objects 257    Invalid objects 0
+Validating objects completed.
+Setting hdr ACAD_PLOTSTYLENAME dict id.
+Setting hdr ACAD_PLOTSETTINGS dict id.
+Setting hdr ACAD_VISUALSTYLE dict id.
+
+    Salvaged database from drawing.
+
+Reading handle 34 object type AcDbVisualStyle
+Error 67 (eDwgObjectImproperlyRead)                       Object discarded
+Reading handle B7 object type AcDbTable
+      Error 34 (eWrongObjectType)                       Object discarded
+
+Auditing Header
+
+Auditing Tables
+
+Auditing Entities Pass 1
+
+AcDbTableStyle(65)                was repaired.
+Pass 1 100     objects auditedAcDbLeader(93)      annotation id Bad mtext id          Disable annotation
+Pass 1 200     objects audited
+Auditing Entities Pass 2
+
+AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry
+Pass 2 100     objects auditedAcDbBlockTableRecord: "*T1"       Invalid BlockReference id
+Pass 2 200     objects audited
+Auditing Blocks
+
+ 2       Blocks audited
+
+Auditing AcDsRecords
+
+Total errors found 15 fixed 15
+
+Erased 2 objects
+
+Opening an AutoCAD 2010 format file.
+Regenerating model.
+
+AutoCAD menu utilities loaded.
+Command:
+
+Autodesk DWG.  This file is a TrustedDWG last saved by an Autodesk application or Autodesk licensed application.
+
+Command:
+
+Command:
+Command: (progn (princ (strcat "\nTG-DWGNAME " (getvar "DWGNAME"))) (princ))
+
+TG-DWGNAME dwg-non-gestiti-2010.dwg
+
+Command: (progn (princ (strcat "\nTG-SETVARS" " PROXYNOTICE=" (itoa (getvar "PROXYNOTICE")) " CMDDIA=" (itoa (getvar "CMDDIA")))) (princ))
+
+TG-SETVARS PROXYNOTICE=0 CMDDIA=0
+
+Command: _.AUDIT
+
+Fix any errors detected? [Yes/No] <N>: _N
+
+Auditing Header
+
+Auditing Tables
+
+Auditing Entities Pass 1
+
+Pass 1 200     objects audited
+Auditing Entities Pass 2
+
+Pass 2 200     objects audited
+Auditing Blocks
+
+ 2       Blocks audited
+
+Auditing AcDsRecords
+
+Total errors found 0 fixed 0
+
+Erased 0 objects
+
+Command: _.SAVEAS
+
+Current file format: AutoCAD LT 2018 Drawing
+Enter file format [R14(LT98&LT97)/2000(LT2000)/2004(LT2004)/2007(LT2007)/2010(LT2010)/2013(LT2013)/2018(LT2018)/DXF/Template] <2018>: _DXF
+
+Current DXF settings: Precision= 16 Format= ASCII Preview= No Version= 2018
+
+Enter decimal places of accuracy (0 to 16) or [Binary/select Objects/Preview/Version] <16>: _V
+
+Enter version [R12(LT2)/2000(LT2000)/2004(LT2004)/2007(LT2007)/2010(LT2010)/2013(LT2013)/2018(LT2018)] <2018>: _2018
+
+Enter decimal places of accuracy (0 to 16) or [Binary/select Objects/Preview/Version] <16>: 16
+Save drawing as <<build>\file_cad\lavoro\diagnosi\4-segnaposto\in\segnaposto\dwg-non-gestiti-2010.dxf>: <build>\file_cad\lavoro\diagnosi\4-segnaposto\run\segnaposto\dwg-non-gestiti-2010\dwg-non-gestiti-2010.dxf
+
+Command: _.SAVEAS
+
+Current file format: AutoCAD LT 2018 DXF Format
+Enter file format [R14(LT98&LT97)/2000(LT2000)/2004(LT2004)/2007(LT2007)/2010(LT2010)/2013(LT2013)/2018(LT2018)/DXF/Template] <2018 DXF>: 2018
+Save drawing as <<build>\file_cad\lavoro\diagnosi\4-segnaposto\run\segnaposto\dwg-non-gestiti-2010\dwg-non-gestiti-2010.dwg>: <build>\file_cad\lavoro\diagnosi\4-segnaposto\run\segnaposto\dwg-non-gestiti-2010\dwg-non-gestiti-2010-scarto.dwg
+
+Command: (progn (foreach x (vl-bb-ref (quote tgsv)) (setvar (car x) (cdr x))) (princ "\nTG-RESTORED") (princ))
+
+TG-RESTORED
+
+Command: (progn (setvar "FILEDIA" (vl-bb-ref 'tgfd)) (princ (strcat "\nTG-FILEDIA " (itoa (getvar "FILEDIA")))) (princ))
+
+TG-FILEDIA 0
+
+Command: _.COPYHIST

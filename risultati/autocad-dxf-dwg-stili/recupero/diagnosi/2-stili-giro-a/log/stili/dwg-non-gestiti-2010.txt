@@ -1,0 +1,119 @@
+acadlt.exe /nologo /t <build>\file_cad\acadiso-Tecnigrafo.dwt /b <script> /language en-US
+script: (progn (vl-bb-set 'tgfd (getvar "FILEDIA")) (if (/= 0 (getvar "FILEDIA")) (setvar "FILEDIA" 0)) (princ)) | (progn (vl-bb-set (quote tgsv) (list (cons "PROXYNOTICE" (getvar "PROXYNOTICE")) (cons "CMDDIA" (getvar "CMDDIA")))) (setvar "PROXYNOTICE" 0) (setvar "CMDDIA" 0) (princ (strcat "\nTG-SETVARS" " PROXYNOTICE=" (itoa (getvar "PROXYNOTICE")) " CMDDIA=" (itoa (getvar "CMDDIA")))) (princ)) | _.RECOVER | <build>\file_cad\lavoro\diagnosi\2-stili\in\stili\dwg-non-gestiti-2010.dwg | (progn (princ (strcat "\nTG-DWGNAME " (getvar "DWGNAME"))) (princ)) | _.AUDIT | _N | _.SAVEAS | _DXF | _V | _2018 | 16 | <build>\file_cad\lavoro\diagnosi\2-stili\run\stili\dwg-non-gestiti-2010\dwg-non-gestiti-2010.dxf | _.SAVEAS | 2018 | <build>\file_cad\lavoro\diagnosi\2-stili\run\stili\dwg-non-gestiti-2010\dwg-non-gestiti-2010-scarto.dwg | (progn (foreach x (vl-bb-ref (quote tgsv)) (setvar (car x) (cdr x))) (princ "\nTG-RESTORED") (princ)) | (progn (setvar "FILEDIA" (vl-bb-ref 'tgfd)) (princ (strcat "\nTG-FILEDIA " (itoa (getvar "FILEDIA")))) (princ)) | _.COPYHIST | _.QUIT
+
+=== finestre del processo di AutoCAD (Win32 ogni 2 s, scritte quando cambiano; testi delle etichette e dei pulsanti; UIA solo se AutoCAD risponde) ===
+   2 s: risponde
+   2 s: finestre nascoste: AdApplicationButton x3, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;<guid>] x3, IME x2, OleDdeWndClass x1
+   4 s: risponde
+       finestra '' (HwndWrapper[DefaultDomain;;<guid>])
+         (UIA) [Text] Type a command
+         (UIA) [Button] M0,4L4,0 8,4z
+         (UIA) [Button] M0,0L4,4 8,0z
+       finestra 'Autodesk AutoCAD LT 2026 - [Drawing1.dwg]' (AfxMDIFrame140u)
+   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;<guid>] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1
+  16 s: non risponde
+       finestra '' (HwndWrapper[DefaultDomain;;<guid>]) [non risponde]
+       finestra '' (HwndWrapper[DefaultDomain;;<guid>]) [non risponde]
+       finestra 'Autodesk AutoCAD LT 2026 - [dwg-non-gestiti-2010.dwg]' (AfxMDIFrame140u) [non risponde]
+  16 s: finestre nascoste: AdApplicationButton x3, adpsdknotification x1, AdUiTaskbarProxy x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;<guid>] x6, IME x4, MSCTFIME UI x1, OleDdeWndClass x1
+
+=== CPU e memoria del processo (ogni 10 s) ===
+  16 s: CPU 123.3% di un core (15.4% della macchina, 8 core), memoria 3,075 MB, non risponde
+  26 s: CPU 103.9% di un core (13.0% della macchina, 8 core), memoria 3,977 MB, non risponde
+  36 s: CPU 101.1% di un core (12.6% della macchina, 8 core), memoria 4,989 MB, non risponde
+  47 s: CPU 100.8% di un core (12.6% della macchina, 8 core), memoria 4,188 MB, non risponde
+  57 s: CPU 102.3% di un core (12.8% della macchina, 8 core), memoria 3,921 MB, non risponde
+  67 s: CPU 102.1% di un core (12.8% della macchina, 8 core), memoria 4,267 MB, non risponde
+  77 s: CPU 105.7% di un core (13.2% della macchina, 8 core), memoria 4,397 MB, non risponde
+  87 s: CPU 103.7% di un core (13.0% della macchina, 8 core), memoria 4,178 MB, non risponde
+  97 s: CPU 102.7% di un core (12.8% della macchina, 8 core), memoria 4,684 MB, non risponde
+ 107 s: CPU 101.2% di un core (12.7% della macchina, 8 core), memoria 4,790 MB, non risponde
+ 118 s: CPU 100.2% di un core (12.5% della macchina, 8 core), memoria 5,275 MB, non risponde
+ 128 s: CPU 101.6% di un core (12.7% della macchina, 8 core), memoria 5,314 MB, non risponde
+ 138 s: CPU 102.0% di un core (12.7% della macchina, 8 core), memoria 5,786 MB, non risponde
+ 148 s: CPU 100.2% di un core (12.5% della macchina, 8 core), memoria 5,592 MB, non risponde
+ 158 s: CPU 102.4% di un core (12.8% della macchina, 8 core), memoria 5,658 MB, non risponde
+ 168 s: CPU 100.6% di un core (12.6% della macchina, 8 core), memoria 5,566 MB, non risponde
+ 178 s: CPU 101.5% di un core (12.7% della macchina, 8 core), memoria 5,871 MB, non risponde
+ 188 s: CPU 103.3% di un core (12.9% della macchina, 8 core), memoria 5,360 MB, non risponde
+ 199 s: CPU 101.9% di un core (12.7% della macchina, 8 core), memoria 5,654 MB, non risponde
+ 209 s: CPU 101.1% di un core (12.6% della macchina, 8 core), memoria 5,346 MB, non risponde
+ 219 s: CPU 101.4% di un core (12.7% della macchina, 8 core), memoria 5,817 MB, non risponde
+ 229 s: CPU 103.3% di un core (12.9% della macchina, 8 core), memoria 4,743 MB, non risponde
+ 239 s: CPU 101.7% di un core (12.7% della macchina, 8 core), memoria 5,629 MB, non risponde
+ 249 s: CPU 101.3% di un core (12.7% della macchina, 8 core), memoria 5,180 MB, non risponde
+ 259 s: CPU 100.4% di un core (12.6% della macchina, 8 core), memoria 6,244 MB, non risponde
+ 270 s: CPU 103.4% di un core (12.9% della macchina, 8 core), memoria 5,690 MB, non risponde
+ 280 s: CPU 101.7% di un core (12.7% della macchina, 8 core), memoria 5,942 MB, non risponde
+ 290 s: CPU 102.4% di un core (12.8% della macchina, 8 core), memoria 6,931 MB, non risponde
+ 300 s: CPU 102.2% di un core (12.8% della macchina, 8 core), memoria 6,655 MB, non risponde
+ 310 s: CPU 101.8% di un core (12.7% della macchina, 8 core), memoria 6,592 MB, non risponde
+ 320 s: CPU 101.5% di un core (12.7% della macchina, 8 core), memoria 7,103 MB, non risponde
+ 330 s: CPU 102.0% di un core (12.7% della macchina, 8 core), memoria 6,224 MB, non risponde
+ 340 s: CPU 100.7% di un core (12.6% della macchina, 8 core), memoria 7,059 MB, non risponde
+ 351 s: CPU 102.2% di un core (12.8% della macchina, 8 core), memoria 5,796 MB, non risponde
+ 361 s: CPU 101.9% di un core (12.7% della macchina, 8 core), memoria 5,460 MB, non risponde
+ 371 s: CPU 102.5% di un core (12.8% della macchina, 8 core), memoria 6,934 MB, non risponde
+ 381 s: CPU 103.4% di un core (12.9% della macchina, 8 core), memoria 6,260 MB, non risponde
+ 391 s: CPU 101.3% di un core (12.7% della macchina, 8 core), memoria 5,742 MB, non risponde
+ 401 s: CPU 103.1% di un core (12.9% della macchina, 8 core), memoria 5,795 MB, non risponde
+ 411 s: CPU 101.7% di un core (12.7% della macchina, 8 core), memoria 6,025 MB, non risponde
+ 422 s: CPU 100.7% di un core (12.6% della macchina, 8 core), memoria 7,173 MB, non risponde
+ 432 s: CPU 100.7% di un core (12.6% della macchina, 8 core), memoria 6,085 MB, non risponde
+ 442 s: CPU 101.9% di un core (12.7% della macchina, 8 core), memoria 6,872 MB, non risponde
+ 452 s: CPU 101.8% di un core (12.7% della macchina, 8 core), memoria 5,756 MB, non risponde
+ 462 s: CPU 102.2% di un core (12.8% della macchina, 8 core), memoria 6,740 MB, non risponde
+ 472 s: CPU 103.1% di un core (12.9% della macchina, 8 core), memoria 6,235 MB, non risponde
+ 482 s: CPU  99.8% di un core (12.5% della macchina, 8 core), memoria 6,381 MB, non risponde
+ 493 s: CPU 103.9% di un core (13.0% della macchina, 8 core), memoria 5,990 MB, non risponde
+ 503 s: CPU 104.7% di un core (13.1% della macchina, 8 core), memoria 7,165 MB, non risponde
+ 513 s: CPU  99.9% di un core (12.5% della macchina, 8 core), memoria 6,355 MB, non risponde
+ 523 s: CPU 104.4% di un core (13.0% della macchina, 8 core), memoria 7,164 MB, non risponde
+ 533 s: CPU 103.0% di un core (12.9% della macchina, 8 core), memoria 6,282 MB, non risponde
+ 543 s: CPU 102.2% di un core (12.8% della macchina, 8 core), memoria 6,208 MB, non risponde
+ 553 s: CPU 101.6% di un core (12.7% della macchina, 8 core), memoria 5,471 MB, non risponde
+ 563 s: CPU 102.0% di un core (12.7% della macchina, 8 core), memoria 6,288 MB, non risponde
+ 574 s: CPU 102.6% di un core (12.8% della macchina, 8 core), memoria 6,134 MB, non risponde
+ 584 s: CPU 101.5% di un core (12.7% della macchina, 8 core), memoria 5,859 MB, non risponde
+ 594 s: CPU 101.9% di un core (12.7% della macchina, 8 core), memoria 4,638 MB, non risponde
+ 604 s: CPU 102.2% di un core (12.8% della macchina, 8 core), memoria 6,127 MB, non risponde
+ 614 s: CPU 103.3% di un core (12.9% della macchina, 8 core), memoria 6,878 MB, non risponde
+ 624 s: CPU 100.7% di un core (12.6% della macchina, 8 core), memoria 4,828 MB, non risponde
+ 634 s: CPU 101.6% di un core (12.7% della macchina, 8 core), memoria 5,637 MB, non risponde
+ 645 s: CPU 100.9% di un core (12.6% della macchina, 8 core), memoria 4,626 MB, non risponde
+ 655 s: CPU 100.5% di un core (12.6% della macchina, 8 core), memoria 4,697 MB, non risponde
+ 665 s: CPU 101.1% di un core (12.6% della macchina, 8 core), memoria 6,384 MB, non risponde
+ 675 s: CPU 100.8% di un core (12.6% della macchina, 8 core), memoria 5,995 MB, non risponde
+ 685 s: CPU 103.2% di un core (12.9% della macchina, 8 core), memoria 4,774 MB, non risponde
+ 695 s: CPU 100.7% di un core (12.6% della macchina, 8 core), memoria 6,014 MB, non risponde
+ 705 s: CPU 102.3% di un core (12.8% della macchina, 8 core), memoria 5,508 MB, non risponde
+ 715 s: CPU 102.8% di un core (12.9% della macchina, 8 core), memoria 5,821 MB, non risponde
+ 726 s: CPU 102.8% di un core (12.8% della macchina, 8 core), memoria 4,724 MB, non risponde
+ 736 s: CPU 100.9% di un core (12.6% della macchina, 8 core), memoria 5,972 MB, non risponde
+ 746 s: CPU 101.9% di un core (12.7% della macchina, 8 core), memoria 5,424 MB, non risponde
+ 756 s: CPU 101.3% di un core (12.7% della macchina, 8 core), memoria 6,736 MB, non risponde
+ 766 s: CPU 102.9% di un core (12.9% della macchina, 8 core), memoria 6,849 MB, non risponde
+ 776 s: CPU 101.7% di un core (12.7% della macchina, 8 core), memoria 5,232 MB, non risponde
+ 786 s: CPU 100.8% di un core (12.6% della macchina, 8 core), memoria 4,892 MB, non risponde
+ 796 s: CPU 104.1% di un core (13.0% della macchina, 8 core), memoria 6,256 MB, non risponde
+ 807 s: CPU 103.6% di un core (13.0% della macchina, 8 core), memoria 6,692 MB, non risponde
+ 817 s: CPU 101.7% di un core (12.7% della macchina, 8 core), memoria 5,413 MB, non risponde
+ 827 s: CPU 101.5% di un core (12.7% della macchina, 8 core), memoria 5,832 MB, non risponde
+ 837 s: CPU 103.3% di un core (12.9% della macchina, 8 core), memoria 4,858 MB, non risponde
+ 847 s: CPU 101.9% di un core (12.7% della macchina, 8 core), memoria 6,243 MB, non risponde
+ 857 s: CPU 101.6% di un core (12.7% della macchina, 8 core), memoria 5,428 MB, non risponde
+ 867 s: CPU 101.4% di un core (12.7% della macchina, 8 core), memoria 4,218 MB, non risponde
+ 878 s: CPU 105.1% di un core (13.1% della macchina, 8 core), memoria 5,817 MB, non risponde
+ 888 s: CPU 101.2% di un core (12.6% della macchina, 8 core), memoria 6,116 MB, non risponde
+ 898 s: CPU 103.2% di un core (12.9% della macchina, 8 core), memoria 6,522 MB, non risponde
+
+fine: fermato dopo 900 s; all'ultimo controllo AutoCAD non risponde
+
+=== finestre dopo 900 s ===
+non risponde
+finestra '' (HwndWrapper[DefaultDomain;;<guid>]) [non risponde]
+finestra '' (HwndWrapper[DefaultDomain;;<guid>]) [non risponde]
+finestra 'Autodesk AutoCAD LT 2026 - [dwg-non-gestiti-2010.dwg]' (AfxMDIFrame140u) [non risponde]
+finestre nascoste: AdApplicationButton x3, adpsdknotification x1, AdUiTaskbarProxy x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;<guid>] x6, IME x4, MSCTFIME UI x1, OleDdeWndClass x1
+
+=== cronologia dei comandi (COPYHIST) ===

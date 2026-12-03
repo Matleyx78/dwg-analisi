@@ -1,0 +1,97 @@
+{
+    "passo":  "da-fare 3, diagnosi 1",
+    "issue":  "Matleyx78/tecnigrafo#1082",
+    "data":  "2026-12-03",
+    "postazione":  "lavoro",
+    "prodotto":  "AutoCAD LT 2026 (acadlt.exe R25.1.164.0.0), interfaccia avviata da riga di comando con uno script, nessun clic",
+    "lingua":  "en-US",
+    "avvio":  "acadlt.exe /nologo /t acadiso-Tecnigrafo.dwt /b \u003cscript\u003e /language en-US, un avvio per file",
+    "tempo_massimo_secondi":  300,
+    "variabili":  null,
+    "diagnosi":  "ogni 2 s tutte le finestre del processo con chiamate Win32 che non aspettano una finestra bloccata (titolo, classe, visibile, IsHungAppWindow; per ogni finestra visibile diversa da quella principale i testi delle finestre figlie, cioè etichette e pulsanti; UI Automation solo se AutoCAD risponde), scritte quando cambiano; ogni 10 s tempo di CPU del processo diviso il tempo trascorso (100% = un core intero) e memoria; nessun clic",
+    "ricetta":  [
+                    "FILEDIA a 0 (era già 0)",
+                    "_.RECOVER",
+                    "\u003cdwg\u003e",
+                    "DWGNAME",
+                    "_.AUDIT",
+                    "_N",
+                    "_.SAVEAS",
+                    "_DXF",
+                    "_V",
+                    "_2018",
+                    "16",
+                    "\u003cdxf\u003e",
+                    "_.SAVEAS",
+                    "2018",
+                    "\u003cdwg di scarto\u003e",
+                    "FILEDIA com\u0027era",
+                    "_.COPYHIST",
+                    "_.QUIT"
+                ],
+    "criteri":  {
+                    "recupero_tentato":  "RECOVER ha chiesto e preso il nome del file (\u0027Enter name of drawing file to recover\u0027)",
+                    "recuperato":  "dopo RECOVER il disegno attivo è il file (DWGNAME stampato dallo script); se no lo script prosegue nel disegno di partenza, e AUDIT e DXF non contano",
+                    "recupero_errori":  "\u0027Total errors found N fixed M\u0027 del controllo che RECOVER fa da solo (corregge sempre)",
+                    "recupero_righe":  "le righe fra il nome del file e il primo Command:, senza quelle di avanzamento",
+                    "audit":  "\u0027_.AUDIT _N\u0027 sul disegno recuperato: totale, righe d\u0027errore, audit_completo = \u0027Auditing Blocks\u0027 raggiunto",
+                    "log":  "cronologia del disegno attivo copiata da COPYHIST negli appunti (nessun file di log letto dal profilo di Windows), più le finestre di AutoCAD viste con UI Automation"
+                },
+    "esiti":  [
+                  {
+                      "file":  "dxf-test-file:dwg/dwg-non-gestiti-2018.dwg",
+                      "scrittore":  "autocad",
+                      "fonte":  "originale",
+                      "disegno":  "dwg-non-gestiti",
+                      "versione":  "2018",
+                      "sha256":  "34ba7b73624f0c9630c4afadc1c33c5a909ca829d71d4f0f29d87cf84a145363",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  1,
+                      "recupero_corretti":  1,
+                      "recupero_righe":  [
+                                             "Valid objects 200    Invalid objects 0",
+                                             "Salvaged database from drawing.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/recupero/diagnosi/1-originale/dxf/originale/dwg-non-gestiti-2018.dxf",
+                      "log":  "autocad-dxf-dwg-stili/recupero/diagnosi/1-originale/log/originale/dwg-non-gestiti-2018.txt",
+                      "secondi":  14.6,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AdApplicationButton x3, AfxFrameOrView140u x1, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "         (UIA) [Text] Type a command",
+                                                        "         (UIA) [Button] M0,4L4,0 8,4z",
+                                                        "         (UIA) [Button] M0,0L4,4 8,0z",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [dwg-non-gestiti-2018.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  13 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  13 s: finestre nascoste:  x22"
+                                                    ],
+                                       "cpu":  [
+                                                   "  13 s: CPU 118.3% di un core (14.8% della macchina, 8 core), memoria 0 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 14.6 s, codice d\u0027uscita 0"
+                                   },
+                      "cronologia_completa":  true
+                  }
+              ]
+}
