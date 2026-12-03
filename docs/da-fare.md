@@ -62,7 +62,20 @@ AutoCAD LT 2026; l'esito scrive il prodotto e la versione.
 
 ## 2. Il primo buco: `TABLESTYLE`
 
-**Stato:** facoltativo, prima che parta la 0.8.3.
+**Stato:** fatto il 03/12/2026 con AutoCAD LT 2026, tranne lo stile di
+cella: file in dxf-test-file, pull request
+[Matleyx78/dxf-test-file#35](https://github.com/Matleyx78/dxf-test-file/pull/35)
+(base e 10 varianti, tutte `RESULT: PASS`):
+
+- **saltato** `CELLA-PROVA`: la console non ha la finestra di `TABLESTYLE`
+  né ActiveX, e i codici DXF vecchi non hanno stili di cella; si può fare
+  solo a mano con l'interfaccia (scritto nel `.txt` della base);
+- `PROVA` è copiato da `Standard` con `entmakex` + `dictadd` e le varianti
+  cambiano i codici DXF con `entmod`. La copia ha la stessa `TABLESTYLE` di
+  `Standard`, ma nel suo `CELLSTYLEMAP` 18 valori sono 0,045 invece di 1,125;
+  ogni variante differisce dalla base solo nel suo parametro;
+- i margini (`40`, `41`) valgono per tutti e tre gli stili di cella, non solo
+  per i dati (scritto nel `.txt` della variante).
 
 **Perché.** Nessuna delle due librerie legge bene `TABLESTYLE`, che sta in
 ogni disegno. Nel DXF AutoCAD ne ricava anche `CELLSTYLEMAP`, che nel DWG non
@@ -100,8 +113,13 @@ stato.
 
 ## 3. Seduta con AutoCAD: DXF → DWG con gli stili
 
-**Stato:** da fare, dopo l'unione della pull request che porta
-`risultati/dxf-dwg/dwg/stili/`.
+**Stato:** fatto, pull request #11, esiti in
+[`risultati/autocad-dxf-dwg-stili/`](../risultati/autocad-dxf-dwg-stili/esiti.md):
+
+- console sui 48 DWG il 03/12/2026, con AutoCAD LT 2026: 44 superati;
+- recupero senza mani dei 4 file che la console non apre: `dwg-acis-2010`
+  recuperato; su `dwg-non-gestiti` 2010, 2013 e 2018 AutoCAD si blocca e
+  viene fermato dopo 300 s, quindi non c'è esito.
 
 **Perché.** Nella voce 1 il segnaposto ha fatto aprire quasi tutti i file del
 2013 e del 2018, ma con 18 errori di `AUDIT` sulla `TABLESTYLE`. Nel 2010 il
