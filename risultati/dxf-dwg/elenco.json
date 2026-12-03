@@ -4936,5 +4936,1001 @@
   "notifications": 418,
   "bytes": 12814,
   "sha256": "6010a5a74b0a902fc86821b66be22017e6e331da8185209331641c361666dd1a"
+ },
+ {
+  "file": "dxf-dwg/dwg/senza-grezzi/dwg-acis-2010.dwg",
+  "variant": "senza-grezzi",
+  "case": "dwg-acis",
+  "version": "2010",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "APPID": 1,
+    "DICTIONARY": 33,
+    "XRECORD": 34
+   },
+   "omitted": {
+    "entities": 11,
+    "by_type": {
+     "3DSOLID": 8,
+     "REGION": 3
+    },
+    "from_groups": 0,
+    "from_sortents": 0
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "styles": {
+    "ACAD_TABLESTYLE": {
+     "replaced": [
+      "Standard=65"
+     ],
+     "notes": []
+    },
+    "ACAD_VISUALSTYLE": {
+     "replaced": [
+      "2dWireframe=2F",
+      "Basic=2E",
+      "Brighten=35",
+      "ColorChange=39",
+      "Conceptual=32",
+      "Dim=34",
+      "EdgeColorOff=41",
+      "Facepattern=38",
+      "Flat=2A",
+      "FlatWithEdges=2B",
+      "Gouraud=2C",
+      "GouraudWithEdges=2D",
+      "Hidden=31",
+      "JitterOff=3F",
+      "Linepattern=37",
+      "OverhangOff=40",
+      "Realistic=33",
+      "Shaded=3E",
+      "Shaded with edges=3D",
+      "Shades of Gray=3A",
+      "Sketchy=3B",
+      "Thicken=36",
+      "Wireframe=30",
+      "X-Ray=3C"
+     ],
+     "notes": []
+    }
+   },
+   "missing_after": {
+    "3DSOLID": 8,
+    "APPID": 1,
+    "DICTIONARY": 13,
+    "REGION": 3,
+    "XRECORD": 11
+   }
+  },
+  "notifications": 786,
+  "bytes": 17283,
+  "sha256": "121d2309d505777cb24bd0919a44c94e2f47d5c31d2368108982bce0631a6a8d"
+ },
+ {
+  "file": "dxf-dwg/dwg/senza-grezzi/dwg-acis-2013.dwg",
+  "variant": "senza-grezzi",
+  "case": "dwg-acis",
+  "version": "2013",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 7,
+    "XRECORD": 8
+   },
+   "omitted": {
+    "entities": 11,
+    "by_type": {
+     "3DSOLID": 8,
+     "REGION": 3
+    },
+    "from_groups": 0,
+    "from_sortents": 0
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "styles": {
+    "ACAD_TABLESTYLE": {
+     "replaced": [
+      "Standard=65"
+     ],
+     "notes": []
+    },
+    "ACAD_VISUALSTYLE": {
+     "replaced": [
+      "2dWireframe=2F",
+      "Basic=2E",
+      "Brighten=35",
+      "ColorChange=39",
+      "Conceptual=32",
+      "Dim=34",
+      "EdgeColorOff=41",
+      "Facepattern=38",
+      "Flat=2A",
+      "FlatWithEdges=2B",
+      "Gouraud=2C",
+      "GouraudWithEdges=2D",
+      "Hidden=31",
+      "JitterOff=3F",
+      "Linepattern=37",
+      "OverhangOff=40",
+      "Realistic=33",
+      "Shaded=3E",
+      "Shaded with edges=3D",
+      "Shades of Gray=3A",
+      "Sketchy=3B",
+      "Thicken=36",
+      "Wireframe=30",
+      "X-Ray=3C"
+     ],
+     "notes": []
+    }
+   },
+   "missing_after": {
+    "3DSOLID": 8,
+    "DICTIONARY": 8,
+    "REGION": 3,
+    "XRECORD": 8
+   }
+  },
+  "notifications": 791,
+  "bytes": 13777,
+  "sha256": "a76854c0c798e1bc68baad7d99dc900dbaf4b87de3cb03ad24c64ef73109735a"
+ },
+ {
+  "file": "dxf-dwg/dwg/senza-grezzi/dwg-acis-2018.dwg",
+  "variant": "senza-grezzi",
+  "case": "dwg-acis",
+  "version": "2018",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 2
+   },
+   "omitted": {
+    "entities": 11,
+    "by_type": {
+     "3DSOLID": 8,
+     "REGION": 3
+    },
+    "from_groups": 0,
+    "from_sortents": 0
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "styles": {
+    "ACAD_TABLESTYLE": {
+     "replaced": [
+      "Standard=65"
+     ],
+     "notes": []
+    },
+    "ACAD_VISUALSTYLE": {
+     "replaced": [
+      "2dWireframe=2F",
+      "Basic=2E",
+      "Brighten=35",
+      "ColorChange=39",
+      "Conceptual=32",
+      "Dim=34",
+      "EdgeColorOff=41",
+      "Facepattern=38",
+      "Flat=2A",
+      "FlatWithEdges=2B",
+      "Gouraud=2C",
+      "GouraudWithEdges=2D",
+      "Hidden=31",
+      "JitterOff=3F",
+      "Linepattern=37",
+      "OverhangOff=40",
+      "Realistic=33",
+      "Shaded=3E",
+      "Shaded with edges=3D",
+      "Shades of Gray=3A",
+      "Sketchy=3B",
+      "Thicken=36",
+      "Wireframe=30",
+      "X-Ray=3C"
+     ],
+     "notes": []
+    }
+   },
+   "missing_after": {
+    "3DSOLID": 8,
+    "DICTIONARY": 3,
+    "REGION": 3
+   }
+  },
+  "notifications": 795,
+  "bytes": 12942,
+  "sha256": "19c1585031e5eec55c6f299015a1ba7589691254d4e9cd3d516a8bd75689f9ac"
+ },
+ {
+  "file": "dxf-dwg/dwg/senza-grezzi/dwg-non-gestiti-2010.dwg",
+  "variant": "senza-grezzi",
+  "case": "dwg-non-gestiti",
+  "version": "2010",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 35,
+    "DIMSTYLE": 1,
+    "XRECORD": 36
+   },
+   "omitted": {
+    "entities": 1,
+    "by_type": {
+     "ACAD_TABLE": 1
+    },
+    "from_groups": 0,
+    "from_sortents": 0
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "styles": {
+    "ACAD_TABLESTYLE": {
+     "replaced": [
+      "Standard=65"
+     ],
+     "notes": []
+    },
+    "ACAD_VISUALSTYLE": {
+     "replaced": [
+      "2dWireframe=2F",
+      "Basic=2E",
+      "Brighten=35",
+      "ColorChange=39",
+      "Conceptual=32",
+      "Dim=34",
+      "EdgeColorOff=41",
+      "Facepattern=38",
+      "Flat=2A",
+      "FlatWithEdges=2B",
+      "Gouraud=2C",
+      "GouraudWithEdges=2D",
+      "Hidden=31",
+      "JitterOff=3F",
+      "Linepattern=37",
+      "OverhangOff=40",
+      "Realistic=33",
+      "Shaded=3E",
+      "Shaded with edges=3D",
+      "Shades of Gray=3A",
+      "Sketchy=3B",
+      "Thicken=36",
+      "Wireframe=30",
+      "X-Ray=3C"
+     ],
+     "notes": []
+    }
+   },
+   "missing_after": {
+    "ACAD_TABLE": 1,
+    "DICTIONARY": 16,
+    "DIMSTYLE": 1,
+    "XRECORD": 13
+   }
+  },
+  "notifications": 629,
+  "bytes": 21542,
+  "sha256": "84fefce44df0f964960e6fa556d498d328c9f80aabd89b72e52eba35a4495df9"
+ },
+ {
+  "file": "dxf-dwg/dwg/senza-grezzi/dwg-non-gestiti-2013.dwg",
+  "variant": "senza-grezzi",
+  "case": "dwg-non-gestiti",
+  "version": "2013",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 8,
+    "DIMSTYLE": 1,
+    "XRECORD": 9
+   },
+   "omitted": {
+    "entities": 1,
+    "by_type": {
+     "ACAD_TABLE": 1
+    },
+    "from_groups": 0,
+    "from_sortents": 0
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "styles": {
+    "ACAD_TABLESTYLE": {
+     "replaced": [
+      "Standard=65"
+     ],
+     "notes": []
+    },
+    "ACAD_VISUALSTYLE": {
+     "replaced": [
+      "2dWireframe=2F",
+      "Basic=2E",
+      "Brighten=35",
+      "ColorChange=39",
+      "Conceptual=32",
+      "Dim=34",
+      "EdgeColorOff=41",
+      "Facepattern=38",
+      "Flat=2A",
+      "FlatWithEdges=2B",
+      "Gouraud=2C",
+      "GouraudWithEdges=2D",
+      "Hidden=31",
+      "JitterOff=3F",
+      "Linepattern=37",
+      "OverhangOff=40",
+      "Realistic=33",
+      "Shaded=3E",
+      "Shaded with edges=3D",
+      "Shades of Gray=3A",
+      "Sketchy=3B",
+      "Thicken=36",
+      "Wireframe=30",
+      "X-Ray=3C"
+     ],
+     "notes": []
+    }
+   },
+   "missing_after": {
+    "ACAD_TABLE": 1,
+    "DICTIONARY": 9,
+    "DIMSTYLE": 1,
+    "XRECORD": 9
+   }
+  },
+  "notifications": 627,
+  "bytes": 17359,
+  "sha256": "92a440ee89d8e558628b77058f3ab7974dc7272f256f5c3a22322d2b4c27ebf9"
+ },
+ {
+  "file": "dxf-dwg/dwg/senza-grezzi/dwg-non-gestiti-2018.dwg",
+  "variant": "senza-grezzi",
+  "case": "dwg-non-gestiti",
+  "version": "2018",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 3,
+    "DIMSTYLE": 1,
+    "XRECORD": 2
+   },
+   "omitted": {
+    "entities": 1,
+    "by_type": {
+     "ACAD_TABLE": 1
+    },
+    "from_groups": 0,
+    "from_sortents": 0
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "styles": {
+    "ACAD_TABLESTYLE": {
+     "replaced": [
+      "Standard=65"
+     ],
+     "notes": []
+    },
+    "ACAD_VISUALSTYLE": {
+     "replaced": [
+      "2dWireframe=2F",
+      "Basic=2E",
+      "Brighten=35",
+      "ColorChange=39",
+      "Conceptual=32",
+      "Dim=34",
+      "EdgeColorOff=41",
+      "Facepattern=38",
+      "Flat=2A",
+      "FlatWithEdges=2B",
+      "Gouraud=2C",
+      "GouraudWithEdges=2D",
+      "Hidden=31",
+      "JitterOff=3F",
+      "Linepattern=37",
+      "OverhangOff=40",
+      "Realistic=33",
+      "Shaded=3E",
+      "Shaded with edges=3D",
+      "Shades of Gray=3A",
+      "Sketchy=3B",
+      "Thicken=36",
+      "Wireframe=30",
+      "X-Ray=3C"
+     ],
+     "notes": []
+    }
+   },
+   "missing_after": {
+    "ACAD_TABLE": 1,
+    "DICTIONARY": 4,
+    "DIMSTYLE": 1,
+    "XRECORD": 2
+   }
+  },
+  "notifications": 631,
+  "bytes": 16784,
+  "sha256": "8eebbadee33b51ffbac0c2e2699100e6c99f7eac5b8ce9f30276c9a32cbbc966"
+ },
+ {
+  "file": "dxf-dwg/dwg/senza-annotazioni/dwg-acis-2010.dwg",
+  "variant": "senza-annotazioni",
+  "case": "dwg-acis",
+  "version": "2010",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "APPID": 1,
+    "DICTIONARY": 33,
+    "XRECORD": 34
+   },
+   "omitted": {
+    "entities": 11,
+    "by_type": {
+     "3DSOLID": 8,
+     "REGION": 3
+    },
+    "from_groups": 0,
+    "from_sortents": 0
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "styles": {
+    "ACAD_TABLESTYLE": {
+     "replaced": [
+      "Standard=65"
+     ],
+     "notes": []
+    },
+    "ACAD_VISUALSTYLE": {
+     "replaced": [
+      "2dWireframe=2F",
+      "Basic=2E",
+      "Brighten=35",
+      "ColorChange=39",
+      "Conceptual=32",
+      "Dim=34",
+      "EdgeColorOff=41",
+      "Facepattern=38",
+      "Flat=2A",
+      "FlatWithEdges=2B",
+      "Gouraud=2C",
+      "GouraudWithEdges=2D",
+      "Hidden=31",
+      "JitterOff=3F",
+      "Linepattern=37",
+      "OverhangOff=40",
+      "Realistic=33",
+      "Shaded=3E",
+      "Shaded with edges=3D",
+      "Shades of Gray=3A",
+      "Sketchy=3B",
+      "Thicken=36",
+      "Wireframe=30",
+      "X-Ray=3C"
+     ],
+     "notes": []
+    }
+   },
+   "missing_after": {
+    "3DSOLID": 8,
+    "APPID": 1,
+    "DICTIONARY": 13,
+    "REGION": 3,
+    "XRECORD": 11
+   }
+  },
+  "notifications": 786,
+  "bytes": 17283,
+  "sha256": "019154a06ada31a099bed52088c464d801bafac61945351d38440a5a10c08caa"
+ },
+ {
+  "file": "dxf-dwg/dwg/senza-annotazioni/dwg-acis-2013.dwg",
+  "variant": "senza-annotazioni",
+  "case": "dwg-acis",
+  "version": "2013",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 7,
+    "XRECORD": 8
+   },
+   "omitted": {
+    "entities": 11,
+    "by_type": {
+     "3DSOLID": 8,
+     "REGION": 3
+    },
+    "from_groups": 0,
+    "from_sortents": 0
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "styles": {
+    "ACAD_TABLESTYLE": {
+     "replaced": [
+      "Standard=65"
+     ],
+     "notes": []
+    },
+    "ACAD_VISUALSTYLE": {
+     "replaced": [
+      "2dWireframe=2F",
+      "Basic=2E",
+      "Brighten=35",
+      "ColorChange=39",
+      "Conceptual=32",
+      "Dim=34",
+      "EdgeColorOff=41",
+      "Facepattern=38",
+      "Flat=2A",
+      "FlatWithEdges=2B",
+      "Gouraud=2C",
+      "GouraudWithEdges=2D",
+      "Hidden=31",
+      "JitterOff=3F",
+      "Linepattern=37",
+      "OverhangOff=40",
+      "Realistic=33",
+      "Shaded=3E",
+      "Shaded with edges=3D",
+      "Shades of Gray=3A",
+      "Sketchy=3B",
+      "Thicken=36",
+      "Wireframe=30",
+      "X-Ray=3C"
+     ],
+     "notes": []
+    }
+   },
+   "missing_after": {
+    "3DSOLID": 8,
+    "DICTIONARY": 8,
+    "REGION": 3,
+    "XRECORD": 8
+   }
+  },
+  "notifications": 791,
+  "bytes": 13777,
+  "sha256": "c72e9ecadf266508a2faa40d9d22b92005304251fe249e3b94bc7125d49930f4"
+ },
+ {
+  "file": "dxf-dwg/dwg/senza-annotazioni/dwg-acis-2018.dwg",
+  "variant": "senza-annotazioni",
+  "case": "dwg-acis",
+  "version": "2018",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 2
+   },
+   "omitted": {
+    "entities": 11,
+    "by_type": {
+     "3DSOLID": 8,
+     "REGION": 3
+    },
+    "from_groups": 0,
+    "from_sortents": 0
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "styles": {
+    "ACAD_TABLESTYLE": {
+     "replaced": [
+      "Standard=65"
+     ],
+     "notes": []
+    },
+    "ACAD_VISUALSTYLE": {
+     "replaced": [
+      "2dWireframe=2F",
+      "Basic=2E",
+      "Brighten=35",
+      "ColorChange=39",
+      "Conceptual=32",
+      "Dim=34",
+      "EdgeColorOff=41",
+      "Facepattern=38",
+      "Flat=2A",
+      "FlatWithEdges=2B",
+      "Gouraud=2C",
+      "GouraudWithEdges=2D",
+      "Hidden=31",
+      "JitterOff=3F",
+      "Linepattern=37",
+      "OverhangOff=40",
+      "Realistic=33",
+      "Shaded=3E",
+      "Shaded with edges=3D",
+      "Shades of Gray=3A",
+      "Sketchy=3B",
+      "Thicken=36",
+      "Wireframe=30",
+      "X-Ray=3C"
+     ],
+     "notes": []
+    }
+   },
+   "missing_after": {
+    "3DSOLID": 8,
+    "DICTIONARY": 3,
+    "REGION": 3
+   }
+  },
+  "notifications": 795,
+  "bytes": 12942,
+  "sha256": "f318e50f672071f6512d5757887eca6a918380c75dcb9b5b89fec7459a6f3566"
+ },
+ {
+  "file": "dxf-dwg/dwg/senza-annotazioni/dwg-non-gestiti-2010.dwg",
+  "variant": "senza-annotazioni",
+  "case": "dwg-non-gestiti",
+  "version": "2010",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 35,
+    "DIMSTYLE": 1,
+    "XRECORD": 36
+   },
+   "omitted": {
+    "entities": 5,
+    "by_type": {
+     "ACAD_TABLE": 1,
+     "LEADER": 1,
+     "MLINE": 1,
+     "MULTILEADER": 1,
+     "WIPEOUT": 1
+    },
+    "from_groups": 0,
+    "from_sortents": 0
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "styles": {
+    "ACAD_TABLESTYLE": {
+     "replaced": [
+      "Standard=65"
+     ],
+     "notes": []
+    },
+    "ACAD_VISUALSTYLE": {
+     "replaced": [
+      "2dWireframe=2F",
+      "Basic=2E",
+      "Brighten=35",
+      "ColorChange=39",
+      "Conceptual=32",
+      "Dim=34",
+      "EdgeColorOff=41",
+      "Facepattern=38",
+      "Flat=2A",
+      "FlatWithEdges=2B",
+      "Gouraud=2C",
+      "GouraudWithEdges=2D",
+      "Hidden=31",
+      "JitterOff=3F",
+      "Linepattern=37",
+      "OverhangOff=40",
+      "Realistic=33",
+      "Shaded=3E",
+      "Shaded with edges=3D",
+      "Shades of Gray=3A",
+      "Sketchy=3B",
+      "Thicken=36",
+      "Wireframe=30",
+      "X-Ray=3C"
+     ],
+     "notes": []
+    }
+   },
+   "missing_after": {
+    "ACAD_TABLE": 1,
+    "DICTIONARY": 16,
+    "DIMSTYLE": 1,
+    "LEADER": 1,
+    "MLINE": 1,
+    "MULTILEADER": 1,
+    "WIPEOUT": 1,
+    "XRECORD": 13
+   }
+  },
+  "notifications": 629,
+  "bytes": 21029,
+  "sha256": "b6dac569a73fbf74b2cdefe462adec3193c50f91221b61c22ec89d5bde1bb0ef"
+ },
+ {
+  "file": "dxf-dwg/dwg/senza-annotazioni/dwg-non-gestiti-2013.dwg",
+  "variant": "senza-annotazioni",
+  "case": "dwg-non-gestiti",
+  "version": "2013",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 8,
+    "DIMSTYLE": 1,
+    "XRECORD": 9
+   },
+   "omitted": {
+    "entities": 5,
+    "by_type": {
+     "ACAD_TABLE": 1,
+     "LEADER": 1,
+     "MLINE": 1,
+     "MULTILEADER": 1,
+     "WIPEOUT": 1
+    },
+    "from_groups": 0,
+    "from_sortents": 0
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "styles": {
+    "ACAD_TABLESTYLE": {
+     "replaced": [
+      "Standard=65"
+     ],
+     "notes": []
+    },
+    "ACAD_VISUALSTYLE": {
+     "replaced": [
+      "2dWireframe=2F",
+      "Basic=2E",
+      "Brighten=35",
+      "ColorChange=39",
+      "Conceptual=32",
+      "Dim=34",
+      "EdgeColorOff=41",
+      "Facepattern=38",
+      "Flat=2A",
+      "FlatWithEdges=2B",
+      "Gouraud=2C",
+      "GouraudWithEdges=2D",
+      "Hidden=31",
+      "JitterOff=3F",
+      "Linepattern=37",
+      "OverhangOff=40",
+      "Realistic=33",
+      "Shaded=3E",
+      "Shaded with edges=3D",
+      "Shades of Gray=3A",
+      "Sketchy=3B",
+      "Thicken=36",
+      "Wireframe=30",
+      "X-Ray=3C"
+     ],
+     "notes": []
+    }
+   },
+   "missing_after": {
+    "ACAD_TABLE": 1,
+    "DICTIONARY": 9,
+    "DIMSTYLE": 1,
+    "LEADER": 1,
+    "MLINE": 1,
+    "MULTILEADER": 1,
+    "WIPEOUT": 1,
+    "XRECORD": 9
+   }
+  },
+  "notifications": 627,
+  "bytes": 16657,
+  "sha256": "d87068bb16a5f3e06ce099a56c8bfb9c8163ecbf00d74368bf261a2dddb2e10f"
+ },
+ {
+  "file": "dxf-dwg/dwg/senza-annotazioni/dwg-non-gestiti-2018.dwg",
+  "variant": "senza-annotazioni",
+  "case": "dwg-non-gestiti",
+  "version": "2018",
+  "exit": 0,
+  "report": {
+   "missing_before": {
+    "ACDBPLACEHOLDER": 1,
+    "DICTIONARY": 3,
+    "DIMSTYLE": 1,
+    "XRECORD": 2
+   },
+   "omitted": {
+    "entities": 5,
+    "by_type": {
+     "ACAD_TABLE": 1,
+     "LEADER": 1,
+     "MLINE": 1,
+     "MULTILEADER": 1,
+     "WIPEOUT": 1
+    },
+    "from_groups": 0,
+    "from_sortents": 0
+   },
+   "fix": {
+    "added": [
+     "Normal=F"
+    ],
+    "notes": [],
+    "dxf_dictionary_type": "CadDictionaryWithDefault",
+    "dxf_entries_before": [],
+    "dxf_default_before": "F",
+    "dxf_entries_after": [
+     "Normal=F"
+    ]
+   },
+   "styles": {
+    "ACAD_TABLESTYLE": {
+     "replaced": [
+      "Standard=65"
+     ],
+     "notes": []
+    },
+    "ACAD_VISUALSTYLE": {
+     "replaced": [
+      "2dWireframe=2F",
+      "Basic=2E",
+      "Brighten=35",
+      "ColorChange=39",
+      "Conceptual=32",
+      "Dim=34",
+      "EdgeColorOff=41",
+      "Facepattern=38",
+      "Flat=2A",
+      "FlatWithEdges=2B",
+      "Gouraud=2C",
+      "GouraudWithEdges=2D",
+      "Hidden=31",
+      "JitterOff=3F",
+      "Linepattern=37",
+      "OverhangOff=40",
+      "Realistic=33",
+      "Shaded=3E",
+      "Shaded with edges=3D",
+      "Shades of Gray=3A",
+      "Sketchy=3B",
+      "Thicken=36",
+      "Wireframe=30",
+      "X-Ray=3C"
+     ],
+     "notes": []
+    }
+   },
+   "missing_after": {
+    "ACAD_TABLE": 1,
+    "DICTIONARY": 4,
+    "DIMSTYLE": 1,
+    "LEADER": 1,
+    "MLINE": 1,
+    "MULTILEADER": 1,
+    "WIPEOUT": 1,
+    "XRECORD": 2
+   }
+  },
+  "notifications": 631,
+  "bytes": 16176,
+  "sha256": "386059ffc480e2b5366aa642b341f26a426fe066a4f5f5ed7b4fef256f99cf76"
  }
 ]
