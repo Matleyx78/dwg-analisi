@@ -13,6 +13,13 @@
 //         names and handles), and write the DWG. The report lists the types
 //         of the objects of the original DWG that are missing in the
 //         document read from the DXF, before and after the fix.
+//
+//     DxfDwg styles <in.dxf> <original.dwg> <out.dwg> <report.json>
+//         As placeholder, and in addition replace the entries of the
+//         ACAD_TABLESTYLE and ACAD_VISUALSTYLE dictionaries with copies of
+//         the objects read from the original DWG, with the same names and
+//         handles: the other two objects that AutoCAD's recovery repaired
+//         or discarded in the placeholder files (docs/analisi.md § 8).
 
 using System;
 using System.Collections;
@@ -42,12 +49,21 @@ internal static class Program
         int status = 0;
         try
         {
-            if (args.Length == 5 && args[0] == "placeholder")
+            if (args.Length == 5 && (args[0] == "placeholder" || args[0] == "styles"))
             {
                 CadDocument doc = ReadDxf(args[1]);
                 CadDocument original = ReadDwg(args[2]);
                 report["missing_before"] = MissingByType(original, doc);
                 report["fix"] = FixPlotStyles(original, doc);
+                if (args[0] == "styles")
+                {
+                    report["styles"] = new Dictionary<string, object>
+                    {
+                        [CadDictionary.AcadTableStyle] = ReplaceEntries(original, doc, CadDictionary.AcadTableStyle),
+                        [CadDictionary.AcadVisualStyle] = ReplaceEntries(original, doc, CadDictionary.AcadVisualStyle),
+                    };
+                }
+
                 report["missing_after"] = MissingByType(original, doc);
                 DwgWriter.Write(args[3], doc, new DwgWriterConfiguration(), Collect);
             }
@@ -231,5 +247,52 @@ internal static class Program
 
         fix["dxf_entries_after"] = target.EntryNames.Zip(target.EntryHandles, (n, h) => n + "=" + Hex(h)).ToList();
         return fix;
+    }
+
+    // Replace every entry of a root dictionary with a copy of the object of
+    // the original DWG, keeping its name and handle. The copy keeps its
+    // references to the objects of the original document: the writer only
+    // needs their handles, which are the same in the two documents.
+    private static Dictionary<string, object> ReplaceEntries(CadDocument original, CadDocument doc, string dictionaryName)
+    {
+        var result = new Dictionary<string, object>();
+        var replaced = new List<string>();
+        var notes = new List<string>();
+        result["replaced"] = replaced;
+        result["notes"] = notes;
+
+        if (!original.RootDictionary.TryGetEntry(dictionaryName, out CadDictionary source)
+            || !doc.RootDictionary.TryGetEntry(dictionaryName, out CadDictionary target))
+        {
+            notes.Add("dictionary missing in one of the two documents");
+            return result;
+        }
+
+        foreach (string name in source.EntryNames)
+        {
+            if (!source.TryGetEntry(name, out NonGraphicalObject entry))
+            {
+                continue;
+            }
+
+            target.Remove(name);
+            if (Objects(doc).TryGetValue(entry.Handle, out object other))
+            {
+                notes.Add(name + ": handle " + Hex(entry.Handle) + " still used by a " + TypeName(other));
+                continue;
+            }
+
+            var copy = (NonGraphicalObject)entry.Clone();
+            SetHandle(copy, entry.Handle);
+            target.Add(name, copy);
+            if (copy.Handle != entry.Handle)
+            {
+                notes.Add(name + ": written with handle " + Hex(copy.Handle) + " instead of " + Hex(entry.Handle));
+            }
+
+            replaced.Add(name + "=" + Hex(copy.Handle));
+        }
+
+        return result;
     }
 }
