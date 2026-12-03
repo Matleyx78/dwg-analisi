@@ -20,6 +20,14 @@
 //         the objects read from the original DWG, with the same names and
 //         handles: the other two objects that AutoCAD's recovery repaired
 //         or discarded in the placeholder files (docs/analisi.md § 8).
+//
+//     DxfDwg omit <TYPES> <in.dxf> <original.dwg> <out.dwg> <report.json>
+//         As styles, and in addition omit the entities whose DXF type is in
+//         the comma-separated TYPES, in every block, together with their
+//         entries in groups and in the draw order tables, as Tecnigrafo
+//         would omit a raw type without an encoder (draft ADR, points 9 and
+//         10). If the drawing has none of them, nothing is written and the
+//         report says "skipped".
 
 using System;
 using System.Collections;
@@ -49,7 +57,31 @@ internal static class Program
         int status = 0;
         try
         {
-            if (args.Length == 5 && (args[0] == "placeholder" || args[0] == "styles"))
+            if (args.Length == 6 && args[0] == "omit")
+            {
+                var types = new HashSet<string>(args[1].Split(','), StringComparer.Ordinal);
+                CadDocument doc = ReadDxf(args[2]);
+                CadDocument original = ReadDwg(args[3]);
+                report["missing_before"] = MissingByType(original, doc);
+                Dictionary<string, object> omitted = Omit(doc, types);
+                report["omitted"] = omitted;
+                if ((int)omitted["entities"] == 0)
+                {
+                    report["skipped"] = true;
+                }
+                else
+                {
+                    report["fix"] = FixPlotStyles(original, doc);
+                    report["styles"] = new Dictionary<string, object>
+                    {
+                        [CadDictionary.AcadTableStyle] = ReplaceEntries(original, doc, CadDictionary.AcadTableStyle),
+                        [CadDictionary.AcadVisualStyle] = ReplaceEntries(original, doc, CadDictionary.AcadVisualStyle),
+                    };
+                    report["missing_after"] = MissingByType(original, doc);
+                    DwgWriter.Write(args[4], doc, new DwgWriterConfiguration(), Collect);
+                }
+            }
+            else if (args.Length == 5 && (args[0] == "placeholder" || args[0] == "styles"))
             {
                 CadDocument doc = ReadDxf(args[1]);
                 CadDocument original = ReadDwg(args[2]);
@@ -247,6 +279,42 @@ internal static class Program
 
         fix["dxf_entries_after"] = target.EntryNames.Zip(target.EntryHandles, (n, h) => n + "=" + Hex(h)).ToList();
         return fix;
+    }
+
+    private static Dictionary<string, object> Omit(CadDocument doc, HashSet<string> types)
+    {
+        var byType = new SortedDictionary<string, int>(StringComparer.Ordinal);
+        int fromGroups = 0;
+        int fromSortents = 0;
+        foreach (var block in doc.BlockRecords.ToList())
+        {
+            foreach (var entity in block.Entities.Where(e => types.Contains(e.ObjectName)).ToList())
+            {
+                foreach (var group in doc.Groups.ToList())
+                {
+                    if (group.Remove(entity))
+                    {
+                        fromGroups++;
+                    }
+                }
+
+                if (block.SortEntitiesTable != null && block.SortEntitiesTable.Remove(entity))
+                {
+                    fromSortents++;
+                }
+
+                block.Entities.Remove(entity);
+                byType[entity.ObjectName] = byType.TryGetValue(entity.ObjectName, out int n) ? n + 1 : 1;
+            }
+        }
+
+        return new Dictionary<string, object>
+        {
+            ["entities"] = byType.Values.Sum(),
+            ["by_type"] = new Dictionary<string, int>(byType),
+            ["from_groups"] = fromGroups,
+            ["from_sortents"] = fromSortents,
+        };
     }
 
     // Replace every entry of a root dictionary with a copy of the object of
