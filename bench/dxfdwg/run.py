@@ -8,8 +8,13 @@
 ACadSharp reads the DXF twin of every test drawing and writes it as DWG,
 with fixes that differ by variant (Program.cs):
 
-    segnaposto  the placeholders of the plot style dictionary given back
-    stili       the same, plus the table and visual styles read from the DWG
+    segnaposto        the placeholders of the plot style dictionary given back
+    stili             the same, plus the table and visual styles read from
+                      the DWG
+    senza-grezzi      stili, without the raw types that Tecnigrafo would omit
+                      (ACAD_TABLE, ACIS): only drawings that have them
+    senza-annotazioni senza-grezzi, and without LEADER, MULTILEADER, MLINE and
+                      WIPEOUT too: only drawings that have any of them
 
 The files go to risultati/dxf-dwg/dwg/<variant>/ with a list for a session
 with AutoCAD (elenco.json, elenco.md). A variant is written once: ACadSharp
@@ -32,7 +37,10 @@ import tempfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-VARIANTS = {"segnaposto": "placeholder", "stili": "styles"}
+RAW = "ACAD_TABLE,3DSOLID,REGION,BODY"
+VARIANTS = {"segnaposto": ["placeholder"], "stili": ["styles"],
+            "senza-grezzi": ["omit", RAW],
+            "senza-annotazioni": ["omit", RAW + ",LEADER,MULTILEADER,MLINE,WIPEOUT"]}
 VERSIONS = ("2010", "2013", "2018")
 # dwg-blocchi has a MINSERT that ACadSharp writes badly (§ 4.4), and
 # dwg-versioni-rifiutate is only in versions that are not read.
@@ -106,9 +114,11 @@ def main():
         dst.parent.mkdir(parents=True, exist_ok=True)
         report = work / "report.json"
         report.unlink(missing_ok=True)
-        proc = subprocess.run(["dotnet", str(dll), VARIANTS[variant], str(dxf), str(dwg), str(dst),
+        proc = subprocess.run(["dotnet", str(dll), *VARIANTS[variant], str(dxf), str(dwg), str(dst),
                                str(report)], capture_output=True, text=True)
         info = json.loads(report.read_text(encoding="utf-8")) if report.exists() else {}
+        if info.get("skipped") and proc.returncode == 0:
+            continue
         entry = {"file": f"dxf-dwg/dwg/{variant}/{case}-{ver}.dwg", "variant": variant,
                  "case": case, "version": ver, "exit": proc.returncode,
                  "report": {k: v for k, v in info.items() if k != "notifications"},
@@ -138,7 +148,12 @@ def main():
              "(`docs/analisi.md`, § 4.4);",
              "- **stili:** in più, le voci di `ACAD_TABLESTYLE` e `ACAD_VISUALSTYLE` sono "
              "copie degli oggetti letti dal DWG originale, con gli stessi nomi e handle "
-             "(`docs/analisi.md`, § 8).\n",
+             "(`docs/analisi.md`, § 8);",
+             "- **senza-grezzi:** come `stili`, senza le entità dei tipi che Tecnigrafo "
+             "lascerebbe grezzi (`ACAD_TABLE`, `3DSOLID`, `REGION`, `BODY`), tolte anche "
+             "dai gruppi e dagli ordini di disegno; solo i disegni che le hanno;",
+             "- **senza-annotazioni:** come `senza-grezzi`, e senza `LEADER`, `MULTILEADER`, "
+             "`MLINE` e `WIPEOUT`; solo i disegni che le hanno.\n",
              "«Mancanti» sono gli oggetti del DWG originale, letto da ACadSharp, che non "
              "ci sono nel documento letto dal DXF: prima e dopo la correzione.\n",
              "| File | Byte | SHA-256 | Aggiunti | Mancanti prima | Mancanti dopo | Note |",
@@ -153,6 +168,10 @@ def main():
         replaced = sum(len(v.get("replaced", [])) for v in styles.values())
         if styles:
             notes = (f"{replaced} stili sostituiti" + ("; " + notes if notes else ""))
+        omitted = r.get("omitted")
+        if omitted:
+            notes = (f"omessi {counts(omitted.get('by_type', {}))} (gruppi {omitted.get('from_groups')}, "
+                     f"ordini di disegno {omitted.get('from_sortents')})" + ("; " + notes if notes else ""))
         lines.append(f"| `{e['file']}` | {e.get('bytes', '—')} | {e.get('sha256', 'non scritto')} "
                      f"| {', '.join(fix.get('added', [])) or '—'} "
                      f"| {counts(r.get('missing_before', {}))} | {counts(r.get('missing_after', {}))} "
