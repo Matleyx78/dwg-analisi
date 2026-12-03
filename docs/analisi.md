@@ -981,3 +981,41 @@ letti dal DWG originale, con gli stessi nomi e handle. Sono altri 48 file
 (voce 3 di [`da-fare.md`](da-fare.md)). Se si aprono e `AUDIT` dà 0, nei
 disegni comuni non c'è altro. I file che restano fuori (`dwg-acis`,
 `dwg-non-gestiti`) dicono che cosa fare dei grezzi.
+
+### 8.4 Con gli stili
+
+La variante `stili` (voce 3 di [`da-fare.md`](da-fare.md), esiti in
+[`risultati/autocad-dxf-dwg-stili/`](../risultati/autocad-dxf-dwg-stili/esiti.md)):
+
+| Versione | Aperti | Superati | Non aperti |
+|---|---|---|---|
+| 2010 | 14/16 | 14 | `dwg-acis`, `dwg-non-gestiti` |
+| 2013 | 15/16 | 15 | `dwg-non-gestiti` |
+| 2018 | 15/16 | 15 | `dwg-non-gestiti` |
+
+- **Per i disegni comuni la lista del § 8.3 basta.** Con il segnaposto, la
+  `TABLESTYLE` e i `VISUALSTYLE` scritti dai dati del DWG, 44 file su 48 si
+  aprono con `AUDIT` 0, anche nel 2010. Gli altri errori del § 8.2 (lo stile
+  di quota fuori dalla tabella) in questi file non compaiono.
+- **`dwg-acis-2010`:** il recupero scarta i 3 `REGION` e gli 8 `3DSOLID`
+  («`eCannotRestoreFromAcisFile`») e rimette `ISO-25` nella tabella. Nel 2013 e
+  nel 2018 gli stessi solidi passano.
+- **`dwg-non-gestiti`: AutoCAD calcola, non aspetta.** La diagnosi (in fondo
+  agli esiti) non ha visto nessuna finestra di dialogo. AutoCAD resta su un
+  core al 100% e sale a 7–8 GB di memoria, finché lo script lo ferma dopo 900
+  s. Non si comporta sempre allo stesso modo: lo stesso file a volte si
+  recupera. L'originale di AutoCAD invece si recupera sempre. Quando il 2018
+  si recupera, fra i 5 errori c'è la `ACAD_TABLE` scartata.
+
+Che cosa lo blocca non si vede ancora. Lo diranno due varianti, scritte solo
+per i disegni che hanno quei tipi
+([elenco](../risultati/dxf-dwg/elenco.md)):
+
+- **`senza-grezzi`**: come `stili`, senza le entità che Tecnigrafo lascerebbe
+  grezze e ometterebbe dal DXF (`ACAD_TABLE`, `3DSOLID`, `REGION`, `BODY`),
+  tolte anche dai gruppi e dagli ordini di disegno. Sono `dwg-acis` e
+  `dwg-non-gestiti`, nelle tre versioni. Se passano, la regola dei punti 9 e
+  10 della bozza dell'ADR funziona;
+- **`senza-annotazioni`**: in più, senza `LEADER`, `MULTILEADER`, `MLINE` e
+  `WIPEOUT`. Serve solo per `dwg-non-gestiti`, se `senza-grezzi` si blocca
+  ancora.

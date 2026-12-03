@@ -124,3 +124,34 @@ così com'è.
 
 **Esiti** in `risultati/autocad-dxf-dwg-stili/`, nello stesso formato di
 `risultati/autocad-dxf-dwg/`.
+
+## 4. Seduta con AutoCAD: DXF → DWG senza i grezzi
+
+**Stato:** da fare, dopo l'unione della pull request che porta
+`risultati/dxf-dwg/dwg/senza-grezzi/`.
+
+**Perché.** Con la variante `stili` passano 44 file su 48. Non passano
+`dwg-acis-2010`, dove il recupero scarta i solidi ACIS, e `dwg-non-gestiti`,
+dove AutoCAD calcola senza finire (§ 8.4 di [`analisi.md`](analisi.md)).
+Tecnigrafo lascerebbe grezzi la `ACAD_TABLE` e i solidi, e da DXF li
+ometterebbe. Queste varianti fanno lo stesso e dicono se basta, e se no quale
+tipo blocca AutoCAD.
+
+**File** (9), da [`risultati/dxf-dwg/elenco.json`](../risultati/dxf-dwg/elenco.json)
+con i loro SHA-256 (campo `file` relativo a `risultati/`):
+
+- variante `senza-grezzi`: tutti e 6 i file (`dwg-acis` e `dwg-non-gestiti`,
+  2010, 2013 e 2018);
+- variante `senza-annotazioni`: solo i 3 `dwg-non-gestiti`. I 3 `dwg-acis` di
+  questa variante sono uguali a quelli di `senza-grezzi` e non si aprono.
+
+**Come.** Come la voce 3: console con `AUDIT` senza correggere e DXF 2018 a 16
+decimali; per i file che la console non apre, il recupero senza mani con
+`AUDIT` dopo. Per il recupero, la sorveglianza della diagnosi della voce 3
+(finestre ogni 2 s, CPU ogni 10 s, `PROXYNOTICE` 0, `CMDDIA` 0, tempo massimo
+900 s), con la lettura della riga di comando corretta come nel giro B. Va bene
+AutoCAD LT 2026.
+
+**Esiti** in `risultati/autocad-dxf-dwg-grezzi/`, nello stesso formato di
+`risultati/autocad-dxf-dwg-stili/`, e un commento con gli esiti nella
+tecnigrafo#1082.
