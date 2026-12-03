@@ -1,0 +1,12 @@
+acadlt.exe /nologo /t <build>\file_cad\acadiso-Tecnigrafo.dwt /b <script> /language en-US
+script: (progn (vl-bb-set 'tgfd (getvar "FILEDIA")) (if (/= 0 (getvar "FILEDIA")) (setvar "FILEDIA" 0)) (princ)) | _.RECOVER | <build>\file_cad\lavoro\dxf-dwg-recupero\in\segnaposto\dwg-non-gestiti-2010.dwg | (progn (princ (strcat "\nTG-DWGNAME " (getvar "DWGNAME"))) (princ)) | _.AUDIT | _N | _.SAVEAS | _DXF | _V | _2018 | 16 | <build>\file_cad\lavoro\dxf-dwg-recupero\run\segnaposto\dwg-non-gestiti-2010\dwg-non-gestiti-2010.dxf | _.SAVEAS | 2018 | <build>\file_cad\lavoro\dxf-dwg-recupero\run\segnaposto\dwg-non-gestiti-2010\dwg-non-gestiti-2010-scarto.dwg | (progn (setvar "FILEDIA" (vl-bb-ref 'tgfd)) (princ (strcat "\nTG-FILEDIA " (itoa (getvar "FILEDIA")))) (princ)) | _.COPYHIST | _.QUIT
+
+=== finestre di AutoCAD (UI Automation, ogni 2 s) ===
+   4 s: finestra 'Autodesk AutoCAD LT 2026 - [Start]' (AfxMDIFrame140u)
+   8 s: finestra 'Autodesk AutoCAD LT 2026 - [Drawing1.dwg]' (AfxMDIFrame140u)
+  15 s: AutoCAD non risponde
+
+=== testi delle finestre dopo 300 s ===
+AutoCAD non risponde: finestre non lette
+
+=== cronologia dei comandi (COPYHIST) ===

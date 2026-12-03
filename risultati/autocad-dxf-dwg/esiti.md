@@ -25,7 +25,7 @@ Gli esiti, senza interpretarli: la lettura la fa la chat in [`docs/analisi.md`](
   - LibreDWG 2010 e 2013: non aperti.
   - Tutti e cinque danno `ErrorStatus=53` prima di «Regenerating model.».
   - LibreDWG 2018 si apre. `AUDIT` si ferma dopo *Auditing Tables*, con 4 errori nelle variabili d'intestazione `UXAREA`, `UXDWG`, `UXLENI` e `UXLENO`. Il DXF è scritto in un secondo giro, senza `AUDIT`.
-- **Recupero dei 23 file che la console non apre:** **non fatto**: vedi la sezione in fondo.
+- **Recupero dei 23 file che la console non apre** (AutoCAD LT con l'interfaccia, senza mani; sezione in fondo): **21 su 23 recuperati**. `RECOVER` trova e corregge da 7 a 15 errori, poi `AUDIT _N` dà 0 errori su tutti i 21, e il DXF 2018 è scritto. `dwg-non-gestiti` 2010 e 2013: AutoCAD smette di rispondere durante il recupero ed è fermato dopo 300 s, quindi non c'è esito. `dwg-non-gestiti-2018` si recupera in questo giro, ma in un giro precedente si era bloccato allo stesso modo.
 
 ## Criteri
 
@@ -352,12 +352,432 @@ AcDbTableStyle(65)                was not repaired.
 Error found in auditing header variables
 ```
 
-## Recupero con AutoCAD LT (interfaccia, senza mani): non fatto
+## Recupero con AutoCAD LT (interfaccia, senza mani)
 
-La voce 1 di [`docs/da-fare.md`](../../docs/da-fare.md) chiede, per i file che la console non apre, il recupero senza mani del secondo giro ([`autocad-esperimenti/`](../autocad-esperimenti/esiti.md#recupero-con-autocad-lt-interfaccia-senza-mani)). Qui sono **23 file**:
+La console non tenta mai il recupero (passo 4). Qui AutoCAD LT 2026 con l'interfaccia, avviato da riga di comando con uno script, un avvio per file e nessun clic: `acadlt.exe /nologo /t acadiso-Tecnigrafo.dwt /b <script> /language en-US`. Ricetta: `_.RECOVER <dwg>` (con `FILEDIA` a 0, che sul PC di lavoro era già 0), stampa di `DWGNAME`, `_.AUDIT _N`, DXF 2018 a 16 decimali, DWG di scarto, `_.COPYHIST` (la cronologia negli appunti: nessun file di log letto dal profilo), `_.QUIT`. Dati in [`recupero/esiti.json`](recupero/esiti.json), cronologia di ogni file in `recupero/log/`, DXF dopo il recupero in `recupero/dxf/` (ripuliti come sopra e controllati con `dwgscan.py`).
 
-- i 16 col segnaposto del 2010;
-- `dwg-non-gestiti` col segnaposto, 2013 e 2018;
-- delle polilinee riscritte da DXF, ACadSharp 2010, 2013 e 2018 e LibreDWG 2010 e 2013.
+`RECOVER` fa da solo un controllo che **corregge** (non si può dirgli di no): «trovati / corretti» sono suoi. `AUDIT _N` dopo è sul disegno già recuperato.
 
-**Non è stato fatto.** Lo script prende la cronologia dei comandi da `_.COPYHIST` negli Appunti di Windows, così non legge nessun file di log dal profilo. Il 02/12 sera il PC di lavoro era bloccato, e la prima scrittura negli Appunti è fallita al primo file («Operazione richiesta sugli Appunti non riuscita»). Con la sessione di Windows bloccata gli Appunti non sono disponibili. AutoCAD LT non è stato avviato e non ci sono esiti del recupero: va rifatto con il PC sbloccato, con lo stesso script e la stessa ricetta del secondo giro.
+I 23 file sono quelli che la console non apre. Il giro qui sotto è del 03/12/2026, completo, con lo script finale; prima ci sono stati quattro giri, e nessuno dei loro esiti è qui:
+
+1. Il 02/12 sera il PC era bloccato: senza gli Appunti di Windows lo script si è fermato al primo file, prima di avviare AutoCAD.
+2. Il 03/12 mattina il PC si è bloccato da solo durante il giro, al quinto file. Lo script ora tiene acceso lo schermo finché gira.
+3. Nel giro dopo, AutoCAD ha smesso di rispondere su `dwg-non-gestiti-2010` e lo script è rimasto in attesa senza arrivare al tempo massimo. Lo script ora non legge le finestre di un AutoCAD che non risponde e lo ferma dopo 300 s.
+
+Il quarto giro, completo, con lo stesso script salvo il controllo degli Appunti, ha dato gli stessi esiti tranne uno: anche **`dwg-non-gestiti-2018`** non rispondeva ed è stato fermato dopo 300 s. In quel giro nel log di questo file era finito un testo copiato negli Appunti da un'altra parte. Ora lo script prende la cronologia solo se contiene il nome del disegno stampato da AutoCAD, e scarta gli Appunti quando ferma AutoCAD. Il giro è stato rifatto da capo: nel giro qui sotto `dwg-non-gestiti-2018` si recupera. Lo stesso file, con la stessa ricetta, una volta si blocca e una volta no.
+
+| File | Recupero riuscito | Database salvato | Errori trovati / corretti dal recupero | AUDIT dopo | DXF | Secondi | Note |
+|---|---|---|---|---:|---|---:|---|
+| `dxf-dwg/dwg/segnaposto/dwg-acis-2010.dwg` | sì | sì | 14 / 14 | 0 | [dxf](recupero/dxf/segnaposto/dwg-acis-2010.dxf) | 15.3 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
+| `dxf-dwg/dwg/segnaposto/dwg-entita-base-2010.dwg` | sì | sì | 14 / 14 | 0 | [dxf](recupero/dxf/segnaposto/dwg-entita-base-2010.dxf) | 13.7 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
+| `dxf-dwg/dwg/segnaposto/dwg-grande-2010.dwg` | sì | sì | 14 / 14 | 0 | — | 21.1 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto; DXF 2018 scritto, non nel repository (15 MB), come nel passo 4 |
+| `dxf-dwg/dwg/segnaposto/dwg-layout-2010.dwg` | sì | sì | 14 / 14 | 0 | [dxf](recupero/dxf/segnaposto/dwg-layout-2010.dxf) | 15.3 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
+| `dxf-dwg/dwg/segnaposto/dwg-non-gestiti-2010.dwg` | no | ? | — | — | — | 302.7 | cronologia non copiata (lo script non è arrivato a COPYHIST); AutoCAD fermato dopo 300 s; finestra aperta: AutoCAD non risponde: finestre non lette |
+| `dxf-dwg/dwg/segnaposto/dwg-non-gestiti-2013.dwg` | no | ? | — | — | — | 304.2 | cronologia non copiata (lo script non è arrivato a COPYHIST); AutoCAD fermato dopo 300 s; finestra aperta: AutoCAD non risponde: finestre non lette |
+| `dxf-dwg/dwg/segnaposto/dwg-non-gestiti-2018.dwg` | sì | sì | 14 / 14 | 0 | [dxf](recupero/dxf/segnaposto/dwg-non-gestiti-2018.dxf) | 22.6 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
+| `dxf-dwg/dwg/segnaposto/dwg-quote-2010.dwg` | sì | sì | 13 / 13 | 0 | [dxf](recupero/dxf/segnaposto/dwg-quote-2010.dxf) | 15.1 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
+| `dxf-dwg/dwg/segnaposto/dwg-quote-z-2010.dwg` | sì | sì | 14 / 14 | 0 | [dxf](recupero/dxf/segnaposto/dwg-quote-z-2010.dxf) | 12.7 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
+| `dxf-dwg/dwg/segnaposto/dwg-retini-2010.dwg` | sì | sì | 14 / 14 | 0 | [dxf](recupero/dxf/segnaposto/dwg-retini-2010.dxf) | 14.4 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
+| `dxf-dwg/dwg/segnaposto/dwg-simbolo-2010.dwg` | sì | sì | 14 / 14 | 0 | [dxf](recupero/dxf/segnaposto/dwg-simbolo-2010.dxf) | 14 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
+| `dxf-dwg/dwg/segnaposto/dwg-simbolo-contatto-2010.dwg` | sì | sì | 14 / 14 | 0 | [dxf](recupero/dxf/segnaposto/dwg-simbolo-contatto-2010.dxf) | 11.8 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
+| `dxf-dwg/dwg/segnaposto/dwg-solid-2010.dwg` | sì | sì | 15 / 15 | 0 | [dxf](recupero/dxf/segnaposto/dwg-solid-2010.dxf) | 12.4 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
+| `dxf-dwg/dwg/segnaposto/dwg-specchiati-2010.dwg` | sì | sì | 14 / 14 | 0 | [dxf](recupero/dxf/segnaposto/dwg-specchiati-2010.dxf) | 12.4 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
+| `dxf-dwg/dwg/segnaposto/dwg-testi-2010.dwg` | sì | sì | 14 / 14 | 0 | [dxf](recupero/dxf/segnaposto/dwg-testi-2010.dxf) | 14.3 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
+| `dxf-dwg/dwg/segnaposto/dwg-vuoto-2010.dwg` | sì | sì | 14 / 14 | 0 | [dxf](recupero/dxf/segnaposto/dwg-vuoto-2010.dxf) | 11.4 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
+| `dxf-dwg/dwg/segnaposto/dwg-xref-2010.dwg` | sì | sì | 14 / 14 | 0 | [dxf](recupero/dxf/segnaposto/dwg-xref-2010.dxf) | 14 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
+| `dxf-dwg/dwg/segnaposto/dwg-xref-parte-2010.dwg` | sì | sì | 14 / 14 | 0 | [dxf](recupero/dxf/segnaposto/dwg-xref-parte-2010.dxf) | 11.6 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
+| `aggiunte/scrittura/dwg/acadsharp/da-dxf/dwg-polilinee-2010.dwg` | sì | sì | 14 / 14 | 0 | [dxf](recupero/dxf/polilinee/acadsharp/da-dxf/dwg-polilinee-2010.dxf) | 11.8 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
+| `aggiunte/scrittura/dwg/libredwg/da-dxf/dwg-polilinee-2010.dwg` | sì | sì | 7 / 7 | 0 | [dxf](recupero/dxf/polilinee/libredwg/da-dxf/dwg-polilinee-2010.dxf) | 14 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
+| `aggiunte/scrittura/dwg/acadsharp/da-dxf/dwg-polilinee-2013.dwg` | sì | sì | 13 / 13 | 0 | [dxf](recupero/dxf/polilinee/acadsharp/da-dxf/dwg-polilinee-2013.dxf) | 11.3 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
+| `aggiunte/scrittura/dwg/libredwg/da-dxf/dwg-polilinee-2013.dwg` | sì | sì | 8 / 8 | 0 | [dxf](recupero/dxf/polilinee/libredwg/da-dxf/dwg-polilinee-2013.dxf) | 12.2 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
+| `aggiunte/scrittura/dwg/acadsharp/da-dxf/dwg-polilinee-2018.dwg` | sì | sì | 13 / 13 | 0 | [dxf](recupero/dxf/polilinee/acadsharp/da-dxf/dwg-polilinee-2018.dxf) | 12.3 | DXF: ACAD_LAST_SAVED_VERSION_INFO tolto |
+
+### Messaggi del recupero
+
+#### `dxf-dwg/dwg/segnaposto/dwg-acis-2010.dwg`
+
+```text
+Valid objects 204    Invalid objects 0
+Setting hdr ACAD_PLOTSTYLENAME dict id.
+Setting hdr ACAD_PLOTSETTINGS dict id.
+Setting hdr ACAD_VISUALSTYLE dict id.
+Salvaged database from drawing.
+Reading handle 34 object type AcDbVisualStyle
+Error 67 (eDwgObjectImproperlyRead)                       Object discarded
+Loading Modeler DLLs.
+Modeling Operation Error: (×11)
+Error Code Number is 58000 (×11)
+Reading handle 8F object type AcDbRegion
+Error 300 (eCannotRestoreFromAcisFile)                       Object discarded (×11)
+Reading handle 91 object type AcDbRegion
+Reading handle 93 object type AcDbRegion
+Reading handle 98 object type AcDb3dSolid
+Reading handle 9C object type AcDb3dSolid
+Reading handle A0 object type AcDb3dSolid
+Reading handle A4 object type AcDb3dSolid
+Reading handle A9 object type AcDb3dSolid
+Reading handle AE object type AcDb3dSolid
+Reading handle B2 object type AcDb3dSolid
+Reading handle BA object type AcDb3dSolid
+AcDbTableStyle(65)                was repaired.
+AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry
+AcDbDimStyleTableRecord: "ISO-25"
+Not in Table          Added
+Total errors found 14 fixed 14
+```
+
+#### `dxf-dwg/dwg/segnaposto/dwg-entita-base-2010.dwg`
+
+```text
+Valid objects 207    Invalid objects 0
+Setting hdr ACAD_PLOTSTYLENAME dict id.
+Setting hdr ACAD_PLOTSETTINGS dict id.
+Setting hdr ACAD_VISUALSTYLE dict id.
+Salvaged database from drawing.
+Reading handle 34 object type AcDbVisualStyle
+Error 67 (eDwgObjectImproperlyRead)                       Object discarded
+AcDbTableStyle(65)                was repaired.
+AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry
+AcDbDimStyleTableRecord: "ISO-25"
+Not in Table          Added
+Total errors found 14 fixed 14
+```
+
+#### `dxf-dwg/dwg/segnaposto/dwg-grande-2010.dwg`
+
+```text
+Valid objects 100189 Invalid objects 0
+Setting hdr ACAD_PLOTSTYLENAME dict id.
+Setting hdr ACAD_PLOTSETTINGS dict id.
+Setting hdr ACAD_VISUALSTYLE dict id.
+Salvaged database from drawing.
+Reading handle 34 object type AcDbVisualStyle
+Error 67 (eDwgObjectImproperlyRead)                       Object discarded
+AcDbTableStyle(65)                was repaired.
+AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry
+AcDbDimStyleTableRecord: "ISO-25"
+Not in Table          Added
+Total errors found 14 fixed 14
+```
+
+#### `dxf-dwg/dwg/segnaposto/dwg-layout-2010.dwg`
+
+```text
+Valid objects 233    Invalid objects 0
+Setting hdr ACAD_PLOTSTYLENAME dict id.
+Setting hdr ACAD_PLOTSETTINGS dict id.
+Setting hdr ACAD_VISUALSTYLE dict id.
+Salvaged database from drawing.
+Reading handle 34 object type AcDbVisualStyle
+Error 67 (eDwgObjectImproperlyRead)                       Object discarded
+AcDbTableStyle(65)                was repaired.
+AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry
+AcDbDimStyleTableRecord: "ISO-25"
+Not in Table          Added
+Regenerating layout.
+Total errors found 14 fixed 14
+```
+
+#### `dxf-dwg/dwg/segnaposto/dwg-non-gestiti-2010.dwg`
+
+```text
+(nessun messaggio)
+```
+
+#### `dxf-dwg/dwg/segnaposto/dwg-non-gestiti-2013.dwg`
+
+```text
+(nessun messaggio)
+```
+
+#### `dxf-dwg/dwg/segnaposto/dwg-non-gestiti-2018.dwg`
+
+```text
+Valid objects 197    Invalid objects 0
+Setting hdr ACAD_PLOTSTYLENAME dict id.
+Setting hdr ACAD_PLOTSETTINGS dict id.
+Setting hdr ACAD_VISUALSTYLE dict id.
+Salvaged database from drawing.
+Reading handle B7 object type AcDbTable
+Error 34 (eWrongObjectType)                       Object discarded
+AcDbTableStyle(65)                was repaired.
+Total errors found 14 fixed 14
+```
+
+#### `dxf-dwg/dwg/segnaposto/dwg-quote-2010.dwg`
+
+```text
+Valid objects 578    Invalid objects 0
+Setting hdr ACAD_PLOTSTYLENAME dict id.
+Setting hdr ACAD_PLOTSETTINGS dict id.
+Setting hdr ACAD_VISUALSTYLE dict id.
+Salvaged database from drawing.
+Reading handle 34 object type AcDbVisualStyle
+Error 67 (eDwgObjectImproperlyRead)                       Object discarded
+AcDbTableStyle(65)                was repaired.
+AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry
+Total errors found 13 fixed 13
+```
+
+#### `dxf-dwg/dwg/segnaposto/dwg-quote-z-2010.dwg`
+
+```text
+Valid objects 203    Invalid objects 0
+Setting hdr ACAD_PLOTSTYLENAME dict id.
+Setting hdr ACAD_PLOTSETTINGS dict id.
+Setting hdr ACAD_VISUALSTYLE dict id.
+Salvaged database from drawing.
+Reading handle 34 object type AcDbVisualStyle
+Error 67 (eDwgObjectImproperlyRead)                       Object discarded
+AcDbTableStyle(65)                was repaired.
+AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry
+AcDbDimStyleTableRecord: "ISO-25"
+Not in Table          Added
+Total errors found 14 fixed 14
+```
+
+#### `dxf-dwg/dwg/segnaposto/dwg-retini-2010.dwg`
+
+```text
+Valid objects 222    Invalid objects 0
+Setting hdr ACAD_PLOTSTYLENAME dict id.
+Setting hdr ACAD_PLOTSETTINGS dict id.
+Setting hdr ACAD_VISUALSTYLE dict id.
+Salvaged database from drawing.
+Reading handle 34 object type AcDbVisualStyle
+Error 67 (eDwgObjectImproperlyRead)                       Object discarded
+AcDbTableStyle(65)                was repaired.
+AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry
+AcDbDimStyleTableRecord: "ISO-25"
+Not in Table          Added
+Total errors found 14 fixed 14
+```
+
+#### `dxf-dwg/dwg/segnaposto/dwg-simbolo-2010.dwg`
+
+```text
+Valid objects 224    Invalid objects 0
+Setting hdr ACAD_PLOTSTYLENAME dict id.
+Setting hdr ACAD_PLOTSETTINGS dict id.
+Setting hdr ACAD_VISUALSTYLE dict id.
+Salvaged database from drawing.
+Reading handle 34 object type AcDbVisualStyle
+Error 67 (eDwgObjectImproperlyRead)                       Object discarded
+AcDbTableStyle(65)                was repaired.
+AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry
+AcDbDimStyleTableRecord: "ISO-25"
+Not in Table          Added
+Total errors found 14 fixed 14
+```
+
+#### `dxf-dwg/dwg/segnaposto/dwg-simbolo-contatto-2010.dwg`
+
+```text
+Valid objects 202    Invalid objects 0
+Setting hdr ACAD_PLOTSTYLENAME dict id.
+Setting hdr ACAD_PLOTSETTINGS dict id.
+Setting hdr ACAD_VISUALSTYLE dict id.
+Salvaged database from drawing.
+Reading handle 34 object type AcDbVisualStyle
+Error 67 (eDwgObjectImproperlyRead)                       Object discarded
+AcDbTableStyle(65)                was repaired.
+AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry
+AcDbDimStyleTableRecord: "ISO-25"
+Not in Table          Added
+Total errors found 14 fixed 14
+```
+
+#### `dxf-dwg/dwg/segnaposto/dwg-solid-2010.dwg`
+
+```text
+Valid objects 202    Invalid objects 0
+Setting hdr ACAD_PLOTSTYLENAME dict id.
+Setting hdr ACAD_PLOTSETTINGS dict id.
+Setting hdr ACAD_VISUALSTYLE dict id.
+Reading handle 98 object type AcDbUCSTableRecord
+Error 34 (eWrongObjectType)                       Object discarded
+Replacing UCS table record at index 0.
+Salvaged database from drawing.
+Reading handle 34 object type AcDbVisualStyle
+Error 67 (eDwgObjectImproperlyRead)                       Object discarded
+AcDbTableStyle(65)                was repaired.
+AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry
+AcDbDimStyleTableRecord: "ISO-25"
+Not in Table          Added
+Total errors found 15 fixed 15
+```
+
+#### `dxf-dwg/dwg/segnaposto/dwg-specchiati-2010.dwg`
+
+```text
+Valid objects 209    Invalid objects 0
+Setting hdr ACAD_PLOTSTYLENAME dict id.
+Setting hdr ACAD_PLOTSETTINGS dict id.
+Setting hdr ACAD_VISUALSTYLE dict id.
+Salvaged database from drawing.
+Reading handle 34 object type AcDbVisualStyle
+Error 67 (eDwgObjectImproperlyRead)                       Object discarded
+AcDbTableStyle(65)                was repaired.
+AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry
+AcDbDimStyleTableRecord: "ISO-25"
+Not in Table          Added
+Total errors found 14 fixed 14
+```
+
+#### `dxf-dwg/dwg/segnaposto/dwg-testi-2010.dwg`
+
+```text
+Valid objects 228    Invalid objects 0
+Setting hdr ACAD_PLOTSTYLENAME dict id.
+Setting hdr ACAD_PLOTSETTINGS dict id.
+Setting hdr ACAD_VISUALSTYLE dict id.
+Salvaged database from drawing.
+Reading handle 34 object type AcDbVisualStyle
+Error 67 (eDwgObjectImproperlyRead)                       Object discarded
+AcDbTableStyle(65)                was repaired.
+AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry
+AcDbDimStyleTableRecord: "ISO-25"
+Not in Table          Added
+Total errors found 14 fixed 14
+```
+
+#### `dxf-dwg/dwg/segnaposto/dwg-vuoto-2010.dwg`
+
+```text
+Valid objects 189    Invalid objects 0
+Setting hdr ACAD_PLOTSTYLENAME dict id.
+Setting hdr ACAD_PLOTSETTINGS dict id.
+Setting hdr ACAD_VISUALSTYLE dict id.
+Salvaged database from drawing.
+Reading handle 34 object type AcDbVisualStyle
+Error 67 (eDwgObjectImproperlyRead)                       Object discarded
+AcDbTableStyle(65)                was repaired.
+AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry
+AcDbDimStyleTableRecord: "ISO-25"
+Not in Table          Added
+Total errors found 14 fixed 14
+```
+
+#### `dxf-dwg/dwg/segnaposto/dwg-xref-2010.dwg`
+
+```text
+Valid objects 209    Invalid objects 0
+Setting hdr ACAD_PLOTSTYLENAME dict id.
+Setting hdr ACAD_PLOTSETTINGS dict id.
+Setting hdr ACAD_VISUALSTYLE dict id.
+Salvaged database from drawing.
+Reading handle 34 object type AcDbVisualStyle
+Error 67 (eDwgObjectImproperlyRead)                       Object discarded
+AcDbTableStyle(65)                was repaired.
+AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry
+AcDbDimStyleTableRecord: "ISO-25"
+Not in Table          Added
+Resolve Xref "dwg-xref-parte-2018": dwg-xref-parte-2018.dwg
+"dwg-xref-parte-2018.dwg" cannot be found.
+Resolve Xref "dwg-xref-parte-2013": dwg-xref-parte-2013.dwg
+"dwg-xref-parte-2013.dwg" cannot be found.
+Total errors found 14 fixed 14
+```
+
+#### `dxf-dwg/dwg/segnaposto/dwg-xref-parte-2010.dwg`
+
+```text
+Valid objects 202    Invalid objects 0
+Setting hdr ACAD_PLOTSTYLENAME dict id.
+Setting hdr ACAD_PLOTSETTINGS dict id.
+Setting hdr ACAD_VISUALSTYLE dict id.
+Salvaged database from drawing.
+Reading handle 34 object type AcDbVisualStyle
+Error 67 (eDwgObjectImproperlyRead)                       Object discarded
+AcDbTableStyle(65)                was repaired.
+AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry
+AcDbDimStyleTableRecord: "ISO-25"
+Not in Table          Added
+Total errors found 14 fixed 14
+```
+
+#### `aggiunte/scrittura/dwg/acadsharp/da-dxf/dwg-polilinee-2010.dwg`
+
+```text
+Valid objects 365    Invalid objects 0
+Reading handle E object type AcDbDictionaryWithDefault
+Error 13 (eUnknownHandle)                       Object discarded
+Creating new ACAD_PLOTSTYLENAME dictionary
+Setting hdr ACAD_PLOTSETTINGS dict id.
+Setting hdr ACAD_VISUALSTYLE dict id.
+Salvaged database from drawing.
+Reading handle 34 object type AcDbVisualStyle
+Error 67 (eDwgObjectImproperlyRead)                       Object discarded
+AcDbTableStyle(65)                was repaired.
+AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry
+AcDbDimStyleTableRecord: "ISO-25"
+Not in Table          Added
+Total errors found 14 fixed 14
+```
+
+#### `aggiunte/scrittura/dwg/libredwg/da-dxf/dwg-polilinee-2010.dwg`
+
+```text
+Valid objects 371    Invalid objects 0
+Salvaged database from drawing.
+UXAREA      0.00                 0.00                    1.00
+UXDWG       0.00                 0.00                   4.121486E+011
+UXLENI      0.00                 0.00                    1.00
+UXLENO      0.00                 0.00                    1.00
+Error found in auditing header variables
+DIMTXT       0.0000               invalid               0.1800
+DIMALTF      0.0000               invalid               25.4000
+AcDbDimStyleTableRecord: "ISO-25"
+Not in Table          Added
+Total errors found 7 fixed 7
+```
+
+#### `aggiunte/scrittura/dwg/acadsharp/da-dxf/dwg-polilinee-2013.dwg`
+
+```text
+Valid objects 315    Invalid objects 0
+Reading handle E object type AcDbDictionaryWithDefault
+Error 13 (eUnknownHandle)                       Object discarded
+Creating new ACAD_PLOTSTYLENAME dictionary
+Setting hdr ACAD_PLOTSETTINGS dict id.
+Setting hdr ACAD_VISUALSTYLE dict id.
+Salvaged database from drawing.
+AcDbTableStyle(65)                was repaired.
+AcDbDimStyleTableRecord: "ISO-25"
+Not in Table          Added
+Total errors found 13 fixed 13
+```
+
+#### `aggiunte/scrittura/dwg/libredwg/da-dxf/dwg-polilinee-2013.dwg`
+
+```text
+Valid objects 321    Invalid objects 0
+Salvaged database from drawing.
+UXAREA      0.00                 0.00                    1.00
+UXDWG       0.00                 0.00                   4.121486E+011
+UXLENI      0.00                 0.00                    1.00
+UXLENO      0.00                 0.00                    1.00
+Error found in auditing header variables
+AcDbViewportTable(8)    Regapp ID Missing or bad ID: $AUDIT_BAD_APPID1   Replaced Record.
+DIMTXT       0.0000               invalid               0.1800
+DIMALTF      0.0000               invalid               25.4000
+AcDbDimStyleTableRecord: "ISO-25"
+Not in Table          Added
+Total errors found 8 fixed 8
+```
+
+#### `aggiunte/scrittura/dwg/acadsharp/da-dxf/dwg-polilinee-2018.dwg`
+
+```text
+Valid objects 307    Invalid objects 0
+Reading handle E object type AcDbDictionaryWithDefault
+Error 13 (eUnknownHandle)                       Object discarded
+Creating new ACAD_PLOTSTYLENAME dictionary
+Setting hdr ACAD_PLOTSETTINGS dict id.
+Setting hdr ACAD_VISUALSTYLE dict id.
+Salvaged database from drawing.
+AcDbTableStyle(65)                was repaired.
+AcDbDimStyleTableRecord: "ISO-25"
+Not in Table          Added
+Total errors found 13 fixed 13
+```

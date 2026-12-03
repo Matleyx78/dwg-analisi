@@ -1,0 +1,940 @@
+{
+    "passo":  "da-fare 1",
+    "issue":  "Matleyx78/tecnigrafo#1082",
+    "data":  "2026-12-03",
+    "postazione":  "lavoro",
+    "prodotto":  "AutoCAD LT 2026 (acadlt.exe R25.1.164.0.0), interfaccia avviata da riga di comando con uno script, nessun clic",
+    "lingua":  "en-US",
+    "avvio":  "acadlt.exe /nologo /t acadiso-Tecnigrafo.dwt /b \u003cscript\u003e /language en-US, un avvio per file",
+    "ricetta":  [
+                    "FILEDIA a 0 (era già 0)",
+                    "_.RECOVER",
+                    "\u003cdwg\u003e",
+                    "DWGNAME",
+                    "_.AUDIT",
+                    "_N",
+                    "_.SAVEAS",
+                    "_DXF",
+                    "_V",
+                    "_2018",
+                    "16",
+                    "\u003cdxf\u003e",
+                    "_.SAVEAS",
+                    "2018",
+                    "\u003cdwg di scarto\u003e",
+                    "FILEDIA com\u0027era",
+                    "_.COPYHIST",
+                    "_.QUIT"
+                ],
+    "criteri":  {
+                    "recupero_tentato":  "RECOVER ha chiesto e preso il nome del file (\u0027Enter name of drawing file to recover\u0027)",
+                    "recuperato":  "dopo RECOVER il disegno attivo è il file (DWGNAME stampato dallo script); se no lo script prosegue nel disegno di partenza, e AUDIT e DXF non contano",
+                    "recupero_errori":  "\u0027Total errors found N fixed M\u0027 del controllo che RECOVER fa da solo (corregge sempre)",
+                    "recupero_righe":  "le righe fra il nome del file e il primo Command:, senza quelle di avanzamento",
+                    "audit":  "\u0027_.AUDIT _N\u0027 sul disegno recuperato: totale, righe d\u0027errore, audit_completo = \u0027Auditing Blocks\u0027 raggiunto",
+                    "log":  "cronologia del disegno attivo copiata da COPYHIST negli appunti (nessun file di log letto dal profilo di Windows), più le finestre di AutoCAD viste con UI Automation"
+                },
+    "esiti":  [
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-acis-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-acis",
+                      "versione":  "2010",
+                      "sha256":  "f93a824c04b5e1a0713a2301d4a30eba4d09fbb80e4bdf6c7cf89aa578bcf7a9",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  14,
+                      "recupero_corretti":  14,
+                      "recupero_righe":  [
+                                             "Valid objects 204    Invalid objects 0",
+                                             "Setting hdr ACAD_PLOTSTYLENAME dict id.",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 34 object type AcDbVisualStyle",
+                                             "Error 67 (eDwgObjectImproperlyRead)                       Object discarded",
+                                             "Loading Modeler DLLs.",
+                                             "Modeling Operation Error: (×11)",
+                                             "Error Code Number is 58000 (×11)",
+                                             "Reading handle 8F object type AcDbRegion",
+                                             "Error 300 (eCannotRestoreFromAcisFile)                       Object discarded (×11)",
+                                             "Reading handle 91 object type AcDbRegion",
+                                             "Reading handle 93 object type AcDbRegion",
+                                             "Reading handle 98 object type AcDb3dSolid",
+                                             "Reading handle 9C object type AcDb3dSolid",
+                                             "Reading handle A0 object type AcDb3dSolid",
+                                             "Reading handle A4 object type AcDb3dSolid",
+                                             "Reading handle A9 object type AcDb3dSolid",
+                                             "Reading handle AE object type AcDb3dSolid",
+                                             "Reading handle B2 object type AcDb3dSolid",
+                                             "Reading handle BA object type AcDb3dSolid",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/recupero/dxf/segnaposto/dwg-acis-2010.dxf",
+                      "log":  "autocad-dxf-dwg/recupero/log/segnaposto/dwg-acis-2010.txt",
+                      "secondi":  15.3,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-entita-base-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-entita-base",
+                      "versione":  "2010",
+                      "sha256":  "76f5d010c24ecf33f849a6d0e7258fd961b81f3d82dfdce807d424c49073ba1e",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  14,
+                      "recupero_corretti":  14,
+                      "recupero_righe":  [
+                                             "Valid objects 207    Invalid objects 0",
+                                             "Setting hdr ACAD_PLOTSTYLENAME dict id.",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 34 object type AcDbVisualStyle",
+                                             "Error 67 (eDwgObjectImproperlyRead)                       Object discarded",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/recupero/dxf/segnaposto/dwg-entita-base-2010.dxf",
+                      "log":  "autocad-dxf-dwg/recupero/log/segnaposto/dwg-entita-base-2010.txt",
+                      "secondi":  13.7,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-grande-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-grande",
+                      "versione":  "2010",
+                      "sha256":  "4556c3ddee6c5569787dba56be9b125f25f1652ccdb563c6b66fa815e46d1172",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  14,
+                      "recupero_corretti":  14,
+                      "recupero_righe":  [
+                                             "Valid objects 100189 Invalid objects 0",
+                                             "Setting hdr ACAD_PLOTSTYLENAME dict id.",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 34 object type AcDbVisualStyle",
+                                             "Error 67 (eDwgObjectImproperlyRead)                       Object discarded",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/recupero/log/segnaposto/dwg-grande-2010.txt",
+                      "secondi":  21.1,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "DXF 2018 scritto, non nel repository (15 MB), come nel passo 4"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-layout-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-layout",
+                      "versione":  "2010",
+                      "sha256":  "c09eb8b7ef0e1d5ebd48a5132ab0aca8589ec8757e4ec32bd4a4edab7a00686a",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  14,
+                      "recupero_corretti":  14,
+                      "recupero_righe":  [
+                                             "Valid objects 233    Invalid objects 0",
+                                             "Setting hdr ACAD_PLOTSTYLENAME dict id.",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 34 object type AcDbVisualStyle",
+                                             "Error 67 (eDwgObjectImproperlyRead)                       Object discarded",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added",
+                                             "Regenerating layout."
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/recupero/dxf/segnaposto/dwg-layout-2010.dxf",
+                      "log":  "autocad-dxf-dwg/recupero/log/segnaposto/dwg-layout-2010.txt",
+                      "secondi":  15.3,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-non-gestiti-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-non-gestiti",
+                      "versione":  "2010",
+                      "sha256":  "2bb66009d9d9a9743561dc0fafef90a4e01bee80b3a353b2f0c7b0df190d3fd8",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  false,
+                      "recuperato":  false,
+                      "recupero_salvato":  null,
+                      "recupero_errori":  null,
+                      "recupero_corretti":  null,
+                      "recupero_righe":  [
+
+                                         ],
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/recupero/log/segnaposto/dwg-non-gestiti-2010.txt",
+                      "secondi":  302.7,
+                      "note":  [
+                                   "cronologia non copiata (lo script non è arrivato a COPYHIST)",
+                                   "AutoCAD fermato dopo 300 s",
+                                   "finestra aperta: AutoCAD non risponde: finestre non lette"
+                               ],
+                      "cronologia_completa":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-non-gestiti-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-non-gestiti",
+                      "versione":  "2013",
+                      "sha256":  "2b1a3c60b595df7ed7a1b4e2271a450c7ec76312b742ca4ee2cbcf3b8c4b1d8f",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  false,
+                      "recuperato":  false,
+                      "recupero_salvato":  null,
+                      "recupero_errori":  null,
+                      "recupero_corretti":  null,
+                      "recupero_righe":  [
+
+                                         ],
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg/recupero/log/segnaposto/dwg-non-gestiti-2013.txt",
+                      "secondi":  304.2,
+                      "note":  [
+                                   "cronologia non copiata (lo script non è arrivato a COPYHIST)",
+                                   "AutoCAD fermato dopo 300 s",
+                                   "finestra aperta: AutoCAD non risponde: finestre non lette"
+                               ],
+                      "cronologia_completa":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-non-gestiti-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-non-gestiti",
+                      "versione":  "2018",
+                      "sha256":  "1ff35f7dd131f94e2e22aa1c875f8841e628b717c484ee50f4eb1e556f212967",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  14,
+                      "recupero_corretti":  14,
+                      "recupero_righe":  [
+                                             "Valid objects 197    Invalid objects 0",
+                                             "Setting hdr ACAD_PLOTSTYLENAME dict id.",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle B7 object type AcDbTable",
+                                             "Error 34 (eWrongObjectType)                       Object discarded",
+                                             "AcDbTableStyle(65)                was repaired."
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/recupero/dxf/segnaposto/dwg-non-gestiti-2018.dxf",
+                      "log":  "autocad-dxf-dwg/recupero/log/segnaposto/dwg-non-gestiti-2018.txt",
+                      "secondi":  22.6,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-quote-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-quote",
+                      "versione":  "2010",
+                      "sha256":  "8e871fb70adcf45ee4c34983d30541d9a096115194b402ae352d98d42fa4ed9e",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  13,
+                      "recupero_corretti":  13,
+                      "recupero_righe":  [
+                                             "Valid objects 578    Invalid objects 0",
+                                             "Setting hdr ACAD_PLOTSTYLENAME dict id.",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 34 object type AcDbVisualStyle",
+                                             "Error 67 (eDwgObjectImproperlyRead)                       Object discarded",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/recupero/dxf/segnaposto/dwg-quote-2010.dxf",
+                      "log":  "autocad-dxf-dwg/recupero/log/segnaposto/dwg-quote-2010.txt",
+                      "secondi":  15.1,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-quote-z-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-quote-z",
+                      "versione":  "2010",
+                      "sha256":  "a80a7dfba61e8c203b57a2081568ca608e078785419eaaf95642a647e830f254",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  14,
+                      "recupero_corretti":  14,
+                      "recupero_righe":  [
+                                             "Valid objects 203    Invalid objects 0",
+                                             "Setting hdr ACAD_PLOTSTYLENAME dict id.",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 34 object type AcDbVisualStyle",
+                                             "Error 67 (eDwgObjectImproperlyRead)                       Object discarded",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/recupero/dxf/segnaposto/dwg-quote-z-2010.dxf",
+                      "log":  "autocad-dxf-dwg/recupero/log/segnaposto/dwg-quote-z-2010.txt",
+                      "secondi":  12.7,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-retini-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-retini",
+                      "versione":  "2010",
+                      "sha256":  "7ff703ed9712b44d3be7332de008a85520ca794802c2b4bc3900255ba0dc9050",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  14,
+                      "recupero_corretti":  14,
+                      "recupero_righe":  [
+                                             "Valid objects 222    Invalid objects 0",
+                                             "Setting hdr ACAD_PLOTSTYLENAME dict id.",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 34 object type AcDbVisualStyle",
+                                             "Error 67 (eDwgObjectImproperlyRead)                       Object discarded",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/recupero/dxf/segnaposto/dwg-retini-2010.dxf",
+                      "log":  "autocad-dxf-dwg/recupero/log/segnaposto/dwg-retini-2010.txt",
+                      "secondi":  14.4,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-simbolo-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-simbolo",
+                      "versione":  "2010",
+                      "sha256":  "f510f423ea75373f17c0bb8d1aa9a259efc09578e34dbf8dca306bb951df0778",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  14,
+                      "recupero_corretti":  14,
+                      "recupero_righe":  [
+                                             "Valid objects 224    Invalid objects 0",
+                                             "Setting hdr ACAD_PLOTSTYLENAME dict id.",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 34 object type AcDbVisualStyle",
+                                             "Error 67 (eDwgObjectImproperlyRead)                       Object discarded",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/recupero/dxf/segnaposto/dwg-simbolo-2010.dxf",
+                      "log":  "autocad-dxf-dwg/recupero/log/segnaposto/dwg-simbolo-2010.txt",
+                      "secondi":  14,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-simbolo-contatto-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-simbolo-contatto",
+                      "versione":  "2010",
+                      "sha256":  "dd6bd7badec1aafdc4f871fb1c275bacf37e3c48d66698ce8bece0d9cd4b095e",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  14,
+                      "recupero_corretti":  14,
+                      "recupero_righe":  [
+                                             "Valid objects 202    Invalid objects 0",
+                                             "Setting hdr ACAD_PLOTSTYLENAME dict id.",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 34 object type AcDbVisualStyle",
+                                             "Error 67 (eDwgObjectImproperlyRead)                       Object discarded",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/recupero/dxf/segnaposto/dwg-simbolo-contatto-2010.dxf",
+                      "log":  "autocad-dxf-dwg/recupero/log/segnaposto/dwg-simbolo-contatto-2010.txt",
+                      "secondi":  11.8,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-solid-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-solid",
+                      "versione":  "2010",
+                      "sha256":  "fbc6fcc85f1ad2a8c1137385de7cb9dab903264d0ce182a3b187d98d7f7ce74d",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  15,
+                      "recupero_corretti":  15,
+                      "recupero_righe":  [
+                                             "Valid objects 202    Invalid objects 0",
+                                             "Setting hdr ACAD_PLOTSTYLENAME dict id.",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Reading handle 98 object type AcDbUCSTableRecord",
+                                             "Error 34 (eWrongObjectType)                       Object discarded",
+                                             "Replacing UCS table record at index 0.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 34 object type AcDbVisualStyle",
+                                             "Error 67 (eDwgObjectImproperlyRead)                       Object discarded",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/recupero/dxf/segnaposto/dwg-solid-2010.dxf",
+                      "log":  "autocad-dxf-dwg/recupero/log/segnaposto/dwg-solid-2010.txt",
+                      "secondi":  12.4,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-specchiati-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-specchiati",
+                      "versione":  "2010",
+                      "sha256":  "734d07b5ba5714b632524bfc9ea39b0a537c35db765146265e2a5c91bda7b152",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  14,
+                      "recupero_corretti":  14,
+                      "recupero_righe":  [
+                                             "Valid objects 209    Invalid objects 0",
+                                             "Setting hdr ACAD_PLOTSTYLENAME dict id.",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 34 object type AcDbVisualStyle",
+                                             "Error 67 (eDwgObjectImproperlyRead)                       Object discarded",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/recupero/dxf/segnaposto/dwg-specchiati-2010.dxf",
+                      "log":  "autocad-dxf-dwg/recupero/log/segnaposto/dwg-specchiati-2010.txt",
+                      "secondi":  12.4,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-testi-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-testi",
+                      "versione":  "2010",
+                      "sha256":  "33cfda51ce65cfd932f106a04205413bda082bd0ac656c6375f30e0674c91285",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  14,
+                      "recupero_corretti":  14,
+                      "recupero_righe":  [
+                                             "Valid objects 228    Invalid objects 0",
+                                             "Setting hdr ACAD_PLOTSTYLENAME dict id.",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 34 object type AcDbVisualStyle",
+                                             "Error 67 (eDwgObjectImproperlyRead)                       Object discarded",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/recupero/dxf/segnaposto/dwg-testi-2010.dxf",
+                      "log":  "autocad-dxf-dwg/recupero/log/segnaposto/dwg-testi-2010.txt",
+                      "secondi":  14.3,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-vuoto-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-vuoto",
+                      "versione":  "2010",
+                      "sha256":  "7c48d4870be4734d05ecfb15932796c1cbe9118b71b6fe17c64f4ee318a20dbc",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  14,
+                      "recupero_corretti":  14,
+                      "recupero_righe":  [
+                                             "Valid objects 189    Invalid objects 0",
+                                             "Setting hdr ACAD_PLOTSTYLENAME dict id.",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 34 object type AcDbVisualStyle",
+                                             "Error 67 (eDwgObjectImproperlyRead)                       Object discarded",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/recupero/dxf/segnaposto/dwg-vuoto-2010.dxf",
+                      "log":  "autocad-dxf-dwg/recupero/log/segnaposto/dwg-vuoto-2010.txt",
+                      "secondi":  11.4,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-xref-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-xref",
+                      "versione":  "2010",
+                      "sha256":  "f5a07928133b12c53d9dd0e254dbd54c32911b5043355b8178dbbbec290a5cdc",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  14,
+                      "recupero_corretti":  14,
+                      "recupero_righe":  [
+                                             "Valid objects 209    Invalid objects 0",
+                                             "Setting hdr ACAD_PLOTSTYLENAME dict id.",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 34 object type AcDbVisualStyle",
+                                             "Error 67 (eDwgObjectImproperlyRead)                       Object discarded",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added",
+                                             "Resolve Xref \"dwg-xref-parte-2018\": dwg-xref-parte-2018.dwg",
+                                             "\"dwg-xref-parte-2018.dwg\" cannot be found.",
+                                             "Resolve Xref \"dwg-xref-parte-2013\": dwg-xref-parte-2013.dwg",
+                                             "\"dwg-xref-parte-2013.dwg\" cannot be found."
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/recupero/dxf/segnaposto/dwg-xref-2010.dxf",
+                      "log":  "autocad-dxf-dwg/recupero/log/segnaposto/dwg-xref-2010.txt",
+                      "secondi":  14,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/segnaposto/dwg-xref-parte-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-xref-parte",
+                      "versione":  "2010",
+                      "sha256":  "22c6ebe2db51360476586b5405c822727ca40c2805f9dfe4a0e952a5620a7bec",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  14,
+                      "recupero_corretti":  14,
+                      "recupero_righe":  [
+                                             "Valid objects 202    Invalid objects 0",
+                                             "Setting hdr ACAD_PLOTSTYLENAME dict id.",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 34 object type AcDbVisualStyle",
+                                             "Error 67 (eDwgObjectImproperlyRead)                       Object discarded",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/recupero/dxf/segnaposto/dwg-xref-parte-2010.dxf",
+                      "log":  "autocad-dxf-dwg/recupero/log/segnaposto/dwg-xref-parte-2010.txt",
+                      "secondi":  11.6,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte/scrittura/dwg/acadsharp/da-dxf/dwg-polilinee-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-polilinee",
+                      "versione":  "2010",
+                      "sha256":  "f7df328c0f0dedbfe427280d17602bc398d903799f4189a7559585f575cd0489",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  14,
+                      "recupero_corretti":  14,
+                      "recupero_righe":  [
+                                             "Valid objects 365    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 34 object type AcDbVisualStyle",
+                                             "Error 67 (eDwgObjectImproperlyRead)                       Object discarded",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/recupero/dxf/polilinee/acadsharp/da-dxf/dwg-polilinee-2010.dxf",
+                      "log":  "autocad-dxf-dwg/recupero/log/polilinee/acadsharp/da-dxf/dwg-polilinee-2010.txt",
+                      "secondi":  11.8,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte/scrittura/dwg/libredwg/da-dxf/dwg-polilinee-2010.dwg",
+                      "scrittore":  "libredwg",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-polilinee",
+                      "versione":  "2010",
+                      "sha256":  "b19d1bd5c469fd7fe78856a3ee92fc62fcbd526a8fc2f1c5a299e7f18ad7eff5",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  7,
+                      "recupero_corretti":  7,
+                      "recupero_righe":  [
+                                             "Valid objects 371    Invalid objects 0",
+                                             "Salvaged database from drawing.",
+                                             "UXAREA      0.00                 0.00                    1.00",
+                                             "UXDWG       0.00                 0.00                   4.121486E+011",
+                                             "UXLENI      0.00                 0.00                    1.00",
+                                             "UXLENO      0.00                 0.00                    1.00",
+                                             "Error found in auditing header variables",
+                                             "DIMTXT       0.0000               invalid               0.1800",
+                                             "DIMALTF      0.0000               invalid               25.4000",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/recupero/dxf/polilinee/libredwg/da-dxf/dwg-polilinee-2010.dxf",
+                      "log":  "autocad-dxf-dwg/recupero/log/polilinee/libredwg/da-dxf/dwg-polilinee-2010.txt",
+                      "secondi":  14,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte/scrittura/dwg/acadsharp/da-dxf/dwg-polilinee-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-polilinee",
+                      "versione":  "2013",
+                      "sha256":  "c5b49af1111d63af500cf3e744ed5a27bc4df85d674c75050eb4791ed97c0eb2",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  13,
+                      "recupero_corretti":  13,
+                      "recupero_righe":  [
+                                             "Valid objects 315    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/recupero/dxf/polilinee/acadsharp/da-dxf/dwg-polilinee-2013.dxf",
+                      "log":  "autocad-dxf-dwg/recupero/log/polilinee/acadsharp/da-dxf/dwg-polilinee-2013.txt",
+                      "secondi":  11.3,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte/scrittura/dwg/libredwg/da-dxf/dwg-polilinee-2013.dwg",
+                      "scrittore":  "libredwg",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-polilinee",
+                      "versione":  "2013",
+                      "sha256":  "1266e552610b42bf3e466f4881ef619ce57ae5344d76b0866af6dab7a61f8ba0",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  8,
+                      "recupero_corretti":  8,
+                      "recupero_righe":  [
+                                             "Valid objects 321    Invalid objects 0",
+                                             "Salvaged database from drawing.",
+                                             "UXAREA      0.00                 0.00                    1.00",
+                                             "UXDWG       0.00                 0.00                   4.121486E+011",
+                                             "UXLENI      0.00                 0.00                    1.00",
+                                             "UXLENO      0.00                 0.00                    1.00",
+                                             "Error found in auditing header variables",
+                                             "AcDbViewportTable(8)    Regapp ID Missing or bad ID: $AUDIT_BAD_APPID1   Replaced Record.",
+                                             "DIMTXT       0.0000               invalid               0.1800",
+                                             "DIMALTF      0.0000               invalid               25.4000",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/recupero/dxf/polilinee/libredwg/da-dxf/dwg-polilinee-2013.dxf",
+                      "log":  "autocad-dxf-dwg/recupero/log/polilinee/libredwg/da-dxf/dwg-polilinee-2013.txt",
+                      "secondi":  12.2,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte/scrittura/dwg/acadsharp/da-dxf/dwg-polilinee-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-polilinee",
+                      "versione":  "2018",
+                      "sha256":  "bf9ecf9346c281ec0d9a5361b4f927bf7aa82def7de22602e8649b423545d883",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  13,
+                      "recupero_corretti":  13,
+                      "recupero_righe":  [
+                                             "Valid objects 307    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg/recupero/dxf/polilinee/acadsharp/da-dxf/dwg-polilinee-2018.dxf",
+                      "log":  "autocad-dxf-dwg/recupero/log/polilinee/acadsharp/da-dxf/dwg-polilinee-2018.txt",
+                      "secondi":  12.3,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto"
+                               ],
+                      "cronologia_completa":  true
+                  }
+              ]
+}
