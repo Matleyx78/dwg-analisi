@@ -185,6 +185,7 @@ I fatti che decidono questo ADR:
   e della 0.8.4 (criteri di lettura e di LibreDWG); gli avvisi di terzi della
   0.9; la lista di lavoro dei tipi grezzi.
 - **Rischi che restano:** i DXF verso DWG, che nessuna delle due librerie ha
-  saputo scrivere; il disegno nato da zero; l'ordine dei gruppi DXF per tipo;
+  saputo scrivere: con le condizioni del § 8.6 dell'analisi ACadSharp li
+  scrive tutti, ma va provato il nostro scrittore; il disegno nato da zero; l'ordine dei gruppi DXF per tipo;
   il tempo del passaggio attraverso i gruppi, da misurare contro l'obiettivo
   della 1.0; AutoCAD 2021 non provato (solo LT 2026).
