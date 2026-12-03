@@ -92,3 +92,30 @@ dalla ricetta, né con i comandi né con AutoLISP, si salta e si scrive nel
 
 **Esiti:** una pull request in dxf-test-file; qui solo il suo numero nello
 stato.
+
+## 3. Seduta con AutoCAD: DXF → DWG con gli stili
+
+**Stato:** da fare, dopo l'unione della pull request che porta
+`risultati/dxf-dwg/dwg/stili/`.
+
+**Perché.** Nella voce 1 il segnaposto ha fatto aprire quasi tutti i file del
+2013 e del 2018, ma con 18 errori di `AUDIT` sulla `TABLESTYLE`. Nel 2010 il
+recupero scarta un `VISUALSTYLE` (§ 8 di [`analisi.md`](analisi.md)). La
+variante `stili` ha in più queste due cose prese dal DWG originale: dice se
+la lista del § 8.3 basta.
+
+**File** (48): i DWG della variante `stili` in
+`risultati/dxf-dwg/dwg/stili/`, elencati con SHA-256 in
+[`risultati/dxf-dwg/elenco.json`](../risultati/dxf-dwg/elenco.json) (campo
+`variant` = `stili`, campo `file` relativo a `risultati/`). Gli altri file
+dell'elenco, `segnaposto`, sono già stati aperti nella voce 1: non si
+riaprono.
+
+**Come.** Come la voce 1: console con `AUDIT` senza correggere e DXF 2018 a 16
+decimali (per `dwg-grande` solo l'esito); per i file che la console non apre,
+il recupero senza mani con `AUDIT` dopo, tempo massimo 300 s. Va bene AutoCAD
+LT 2026. Se `AUDIT` trova errori ma il log non ne mostra le righe, si scrive
+così com'è.
+
+**Esiti** in `risultati/autocad-dxf-dwg-stili/`, nello stesso formato di
+`risultati/autocad-dxf-dwg/`.

@@ -905,3 +905,77 @@ perde.
   fonte delle due librerie, finché un file fatto con AutoCAD 2021 non le
   controlla.
 - I DWG riscritti di questo gruppo non sono stati aperti con AutoCAD.
+
+## 8. DXF → DWG con il segnaposto
+
+Dopo il passo 6 si è provato se il segnaposto fosse davvero l'unica causa che
+fa rifiutare i DXF → DWG di ACadSharp (§ 4.4). Il banco ha una parte apposta,
+`bench/dxfdwg/`, con la sua firma; ogni variante si scrive una volta sola. La
+variante `segnaposto` prende il DXF gemello di ogni disegno, ridà al dizionario
+`ACAD_PLOTSTYLENAME` i segnaposto e il valore predefinito del DWG originale,
+con gli stessi nomi e handle, e lo scrive in DWG: 48 file, senza `dwg-blocchi`
+(il `MINSERT`) e `dwg-versioni-rifiutate` ([elenco](../risultati/dxf-dwg/elenco.md)).
+La seduta con AutoCAD LT 2026 (voce 1 di [`da-fare.md`](da-fare.md)) li ha
+aperti insieme ai 12 DWG riscritti di `dwg-polilinee`; esiti in
+[`risultati/autocad-dxf-dwg/`](../risultati/autocad-dxf-dwg/esiti.md).
+
+### 8.1 Esiti
+
+| DWG | Console | Recupero |
+|---|---|---|
+| segnaposto 2010 (16) | 0 aperti | 15 recuperati; `dwg-non-gestiti`: AutoCAD si blocca |
+| segnaposto 2013 e 2018 (32) | 30 aperti, tutti con `AUDIT` 18 errori; non si apre `dwg-non-gestiti` | `dwg-non-gestiti`: 2018 recuperato, 2013 si blocca |
+| polilinee riscritte da DWG (6) | 6 superati | — |
+| polilinee da DXF, ACadSharp (3) | 0 aperti | 3 recuperati |
+| polilinee da DXF, LibreDWG (3) | 2018 aperto, `AUDIT` fermo sull'intestazione | 2010 e 2013 recuperati |
+
+Prima, gli stessi DXF → DWG di ACadSharp non si aprivano mai (§ 4.2).
+
+### 8.2 Che cosa dicono
+
+- **Il segnaposto era la causa principale, non l'unica.** Senza di lui nessun
+  file si apriva; con lui si aprono 30 file su 32 nel 2013 e nel 2018. Ma
+  nessuno passa: `AUDIT` trova 18 errori in ognuno, e il log ne mostra solo
+  due, `AcDbTableStyle(65) was not repaired`, uno per *Pass*.
+- **Nel 2010 è il `VISUALSTYLE`.** In ogni file recuperato del 2010 AutoCAD
+  scarta lo stile di visualizzazione `34` («`eDwgObjectImproperlyRead`»),
+  toglie dal dizionario la voce che lo puntava (`AcDbDictionary(29) … Dim …
+  Delete Entry`) e ripara la `TABLESTYLE`. Da DWG lo stesso `VISUALSTYLE` del
+  2010 ACadSharp lo scrive bene (§ 4.2): il difetto è nei valori che il suo
+  lettore DXF gli dà. Il § 4.4 l'aveva già visto in `dwg-vuoto`.
+- **La `TABLESTYLE` scritta dal DXF è sbagliata in tutte le versioni**, mentre
+  da DWG ACadSharp la scrive bene. Nel DXF gli stili di cella stanno nel
+  `CELLSTYLEMAP` (§ 2.4): il buco di `TABLESTYLE` (§ 6.3) è anche sulla
+  strada del DXF → DWG, non solo su quella della lettura.
+- **Gli altri errori del recupero.** `AcDbDimStyleTableRecord "ISO-25" Not in
+  Table` (polilinee 2013 e 2018): uno stile di quota che non è nella sua
+  tabella. `dwg-acis` 2010: AutoCAD non ricostruisce i `REGION` e i `3DSOLID`
+  dai dati ACIS («`eCannotRestoreFromAcisFile`»). `dwg-non-gestiti` 2018: la
+  `ACAD_TABLE` è del tipo sbagliato («`eWrongObjectType`»); nel 2010 e 2013
+  AutoCAD si blocca sullo stesso file.
+- **LibreDWG da DXF** (polilinee): le variabili `UX*` a 0, `DIMTXT` e
+  `DIMALTF` a 0, lo stile di quota fuori dalla tabella e un'applicazione
+  registrata sbagliata. Conferma il § 4.4.
+- **Le polilinee riscritte da DWG passano tutte e sei**, anche quella di
+  ACadSharp che perde la Z dei vertici della 2D chiusa (§ 7.3). AutoCAD accetta
+  un valore sbagliato se è codificato bene: un errore così lo trova solo il
+  confronto con l'originale, come la ricodifica bit per bit del § 6.2.
+
+### 8.3 Che cosa vuol dire per la 0.8.4
+
+Un DXF salvato in DWG, per essere accettato, deve avere almeno:
+
+- nessun riferimento a un handle che non c'è (bozza dell'ADR, punto 9);
+- la `TABLESTYLE` ricostruita dagli stili di cella del `CELLSTYLEMAP`, e il
+  `VISUALSTYLE` codificato bene anche nel 2010 (punto 8);
+- variabili d'intestazione valide, comprese quelle delle quote (punto 8);
+- ogni record di tabella dentro la sua tabella;
+- i tipi grezzi senza codificatore (ACIS, `ACAD_TABLE`) omessi, con la regola
+  dei riferimenti (punti 9 e 10).
+
+Se la lista basta lo dirà la variante `stili`: il segnaposto come prima, e in
+più le voci di `ACAD_TABLESTYLE` e `ACAD_VISUALSTYLE` copiate dagli oggetti
+letti dal DWG originale, con gli stessi nomi e handle. Sono altri 48 file
+(voce 3 di [`da-fare.md`](da-fare.md)). Se si aprono e `AUDIT` dà 0, nei
+disegni comuni non c'è altro. I file che restano fuori (`dwg-acis`,
+`dwg-non-gestiti`) dicono che cosa fare dei grezzi.
