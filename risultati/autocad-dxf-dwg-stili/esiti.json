@@ -1,0 +1,1203 @@
+{
+    "passo":  "da-fare 3",
+    "issue":  "Matleyx78/tecnigrafo#1082",
+    "data":  "2026-12-03",
+    "postazione":  "lavoro",
+    "prodotto":  "AutoCAD LT 2026 (accoreconsole W.164.0.0)",
+    "lingua":  "en-US",
+    "dxf_test_file":  null,
+    "ricetta":  [
+                    "_.AUDIT",
+                    "_N",
+                    "_.SAVEAS",
+                    "_DXF",
+                    "_V",
+                    "_2018",
+                    "16",
+                    "\u003cdxf\u003e",
+                    "_.SAVEAS",
+                    "2018",
+                    "\u003cdwg di scarto\u003e"
+                ],
+    "tempo_massimo_minuti":  10,
+    "criteri":  {
+                    "aperto":  "codice d\u0027uscita 0, nessuna riga \u0027ErrorStatus=\u0027, domanda di AUDIT (\u0027Fix any errors detected?\u0027) raggiunta, console non fermata dal tempo massimo (10 minuti)",
+                    "non_aperto":  "riga \u0027ErrorStatus=(-?\\d+)\u0027 (con /i la console non apre il file e termina con quel codice), oppure console fermata dal tempo massimo",
+                    "recupero":  "una riga del log che corrisponde a \u0027(?i)recover|not valid|damaged|corrupt|needs? recovery|requires? recovery\u0027; null se il file non si apre: con /i la console non chiede e non fa il recupero, e _RECOVER in uno script perde lo script",
+                    "audit":  "riga \u0027Total errors found (\\d+) fixed (\\d+)\u0027 dopo \u0027_.AUDIT _N\u0027; audit_righe = le righe fra la domanda e il totale che non sono di avanzamento (^\\s*Auditing , ^\\s*Pass \\d+ +\\d+ +objects audited$, ^\\s*\\d+ +Blocks audited$, ^\\s*Erased \\d+ objects$); audit_completo = c\u0027è \u0027Auditing Blocks\u0027 prima del totale (se no AUDIT si è fermato prima delle entità e il totale conta solo quello che ha visto)",
+                    "dxf":  "se il file si apre ma la console non arriva al salvataggio (script fermato dopo AUDIT), secondo giro con il solo \u0027_.SAVEAS\u0027, senza AUDIT, scritto nelle note",
+                    "note":  "le altre righe del log che non sono quelle di ogni apertura (riferimenti esterni, font, domande inattese), il tempo massimo, l\u0027ultima riga di una console fermata",
+                    "superato":  "aperto, nessun recupero, zero errori di AUDIT"
+                },
+    "esiti":  [
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-acis-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-acis",
+                      "versione":  "2010",
+                      "sha256":  "1631e945b8dc7a7cfad2fa04f8777122f7823ad3b7a36f62a65137b51ec36527",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-acis-2010.txt",
+                      "secondi":  3.3,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53",
+                                   "Modeling Operation Error:",
+                                   "Error Code Number is 58000"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-acis-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-acis",
+                      "versione":  "2013",
+                      "sha256":  "7f4b06a082120bf6dc7088740b045d449538ea66b8a9904d42472285010b8722",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-acis-2013.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-acis-2013.txt",
+                      "secondi":  1.9,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-acis-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-acis",
+                      "versione":  "2018",
+                      "sha256":  "174527a1d5226e4ea92b392aedfdf6bd3c22ffa3910259969e134a7f4d90a26c",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-acis-2018.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-acis-2018.txt",
+                      "secondi":  1.7,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-entita-base-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-entita-base",
+                      "versione":  "2010",
+                      "sha256":  "758e6664448dbd13a77a362467132c72522f806c0a94ebc0d2248ab722295838",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-entita-base-2010.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-entita-base-2010.txt",
+                      "secondi":  2.6,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-entita-base-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-entita-base",
+                      "versione":  "2013",
+                      "sha256":  "b757b1b6ecb621941050bfe036ec140ba85b718f2234ede5ae4b8e40eafff1a4",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-entita-base-2013.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-entita-base-2013.txt",
+                      "secondi":  2,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-entita-base-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-entita-base",
+                      "versione":  "2018",
+                      "sha256":  "0a3e4b3fb7956ff9f9986cf9c288d2b69561f406cfda3b04b78872defb7f3f32",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-entita-base-2018.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-entita-base-2018.txt",
+                      "secondi":  2.2,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-grande-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-grande",
+                      "versione":  "2010",
+                      "sha256":  "dad8dab99b6e1ad7a9c7e91fe8768d2d435637cbd50b1006fae26dd058e6df64",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-grande-2010.txt",
+                      "secondi":  3.9,
+                      "note":  [
+                                   "DXF 2018 scritto (14.3 MB), non nel repository"
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-grande-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-grande",
+                      "versione":  "2013",
+                      "sha256":  "0528c67f2e7f6573b830c361e50ce1cbfac5f66885bc4ff9e7fffa8e12a6514d",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-grande-2013.txt",
+                      "secondi":  4.2,
+                      "note":  [
+                                   "DXF 2018 scritto (14.3 MB), non nel repository"
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-grande-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-grande",
+                      "versione":  "2018",
+                      "sha256":  "7ad50c173f7bdb4962bab5cf3842c48f11677570bccde378daed3dfde79f5068",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-grande-2018.txt",
+                      "secondi":  3.7,
+                      "note":  [
+                                   "DXF 2018 scritto (14.3 MB), non nel repository"
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-layout-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-layout",
+                      "versione":  "2010",
+                      "sha256":  "0edbae3dba8ab905d670ee4ff43e15f7f2208a76b129a9118f1aa58407e4770a",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-layout-2010.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-layout-2010.txt",
+                      "secondi":  2,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-layout-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-layout",
+                      "versione":  "2013",
+                      "sha256":  "33d10d7750e409a7d876c59061a4e924fead69df8be5e090bd2d68fc8727db57",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-layout-2013.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-layout-2013.txt",
+                      "secondi":  1.7,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-layout-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-layout",
+                      "versione":  "2018",
+                      "sha256":  "83bec5791729ed96c4c730753d3654fbdb5d875d04c826d69852f4fc12eaf965",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-layout-2018.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-layout-2018.txt",
+                      "secondi":  1.8,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-non-gestiti-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-non-gestiti",
+                      "versione":  "2010",
+                      "sha256":  "a7d269ce33d6ad62561309a8933fbf80388cc4932376366ab266732d5a0bd482",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-non-gestiti-2010.txt",
+                      "secondi":  2.7,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-non-gestiti-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-non-gestiti",
+                      "versione":  "2013",
+                      "sha256":  "a1687e7b3ad131dd3220a6701511bee99fc1a0fe99c69043b21f040ab8f93c1a",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-non-gestiti-2013.txt",
+                      "secondi":  2.8,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-non-gestiti-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-non-gestiti",
+                      "versione":  "2018",
+                      "sha256":  "c213e496b2624e69c8c37c5158b681e24146a4896e8cb961d9a2d5b8e01c0a73",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  false,
+                      "recupero":  null,
+                      "audit_errori":  null,
+                      "audit_completo":  null,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  null,
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-non-gestiti-2018.txt",
+                      "secondi":  2.5,
+                      "note":  [
+                                   "non aperto: ErrorStatus=53, codice d\u0027uscita 53"
+                               ],
+                      "superato":  false
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-quote-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-quote",
+                      "versione":  "2010",
+                      "sha256":  "f3e1a2171deb3c11fadc6d69fb45c907b3734ecbbf3306c7bf99838f55f02589",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-quote-2010.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-quote-2010.txt",
+                      "secondi":  2.1,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-quote-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-quote",
+                      "versione":  "2013",
+                      "sha256":  "5879cfd0d3415204da1805670f9623be8eb5194e8fbe3345e30143bad0dbd183",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-quote-2013.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-quote-2013.txt",
+                      "secondi":  2.2,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-quote-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-quote",
+                      "versione":  "2018",
+                      "sha256":  "c26f44aac6d7554f0ad165b780e024885adedd731e382cb7e58f0d6facc452d0",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-quote-2018.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-quote-2018.txt",
+                      "secondi":  2,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-quote-z-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-quote-z",
+                      "versione":  "2010",
+                      "sha256":  "aebd43980042773c071ca5de522551cc4fdb27d13ca947e5d8dd14be4ffa3080",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-quote-z-2010.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-quote-z-2010.txt",
+                      "secondi":  1.7,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-quote-z-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-quote-z",
+                      "versione":  "2013",
+                      "sha256":  "48480f963777f5ee5d81fc950b1f6698fb380105453aad4e118777b80ab34a63",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-quote-z-2013.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-quote-z-2013.txt",
+                      "secondi":  1.7,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-quote-z-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-quote-z",
+                      "versione":  "2018",
+                      "sha256":  "1d57d0993a85146546b5ab1e9fd88590c5e849791ef1a61cc723e000aaa1557d",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-quote-z-2018.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-quote-z-2018.txt",
+                      "secondi":  2.8,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-retini-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-retini",
+                      "versione":  "2010",
+                      "sha256":  "065634df8f36665a0830fdb44d2f4ce21c13b6fa0624dc7e6d5933f87bd0e3bf",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-retini-2010.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-retini-2010.txt",
+                      "secondi":  2.5,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-retini-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-retini",
+                      "versione":  "2013",
+                      "sha256":  "c1b14fcc7277cd05518805c383f9f956bfd4862269faf4d3d8e29ca81e86849b",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-retini-2013.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-retini-2013.txt",
+                      "secondi":  2.5,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-retini-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-retini",
+                      "versione":  "2018",
+                      "sha256":  "9a79f8a077a46195fbc4b83e8ca1de0a6b46f0d0592bf449b034ddbbc9671b55",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-retini-2018.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-retini-2018.txt",
+                      "secondi":  2.6,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-simbolo-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-simbolo",
+                      "versione":  "2010",
+                      "sha256":  "9a620de0f8e6c8872ff5487aeb634d436e8a85782b93a0910e888dc21f7dd907",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-simbolo-2010.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-simbolo-2010.txt",
+                      "secondi":  2.3,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-simbolo-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-simbolo",
+                      "versione":  "2013",
+                      "sha256":  "453636417a0dd5090b688ee2345c78c8de5f451e32acef9788ef9ef038778c91",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-simbolo-2013.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-simbolo-2013.txt",
+                      "secondi":  2.4,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-simbolo-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-simbolo",
+                      "versione":  "2018",
+                      "sha256":  "7d8bde368d7418b98129e181f055ffa816d53fd436e06fa5efee957f75c140e5",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-simbolo-2018.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-simbolo-2018.txt",
+                      "secondi":  2.5,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-simbolo-contatto-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-simbolo-contatto",
+                      "versione":  "2010",
+                      "sha256":  "54a3421a34c54a4b06660f3f03f923731b492d0564330dd49eed11cb16693aa3",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-simbolo-contatto-2010.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-simbolo-contatto-2010.txt",
+                      "secondi":  4.1,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-simbolo-contatto-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-simbolo-contatto",
+                      "versione":  "2013",
+                      "sha256":  "89487eee72a6d1d8116e700b418f88429b797d7854d49017339a21311133a8fc",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-simbolo-contatto-2013.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-simbolo-contatto-2013.txt",
+                      "secondi":  2.2,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-simbolo-contatto-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-simbolo-contatto",
+                      "versione":  "2018",
+                      "sha256":  "5f84a20c84ad0188b6784ef93ecf8922d46cc61734fc1fd954578cf71025e804",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-simbolo-contatto-2018.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-simbolo-contatto-2018.txt",
+                      "secondi":  2.5,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-solid-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-solid",
+                      "versione":  "2010",
+                      "sha256":  "616552037dd64c2858373a7ee85c46504ea8678cff1102a0c1e15a5d053677cc",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-solid-2010.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-solid-2010.txt",
+                      "secondi":  2.2,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-solid-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-solid",
+                      "versione":  "2013",
+                      "sha256":  "b49ab42417f1330d1e00b62244e7f9a82d7d50dd00585700ca5667b52ae164bc",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-solid-2013.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-solid-2013.txt",
+                      "secondi":  2.2,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-solid-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-solid",
+                      "versione":  "2018",
+                      "sha256":  "bfd3f0d349e81f26892916f43dda6f92196e1d49e46d962e03ca583fcf35c421",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-solid-2018.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-solid-2018.txt",
+                      "secondi":  2.5,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-specchiati-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-specchiati",
+                      "versione":  "2010",
+                      "sha256":  "003573e5c3229b18f63b75d1e03dd2f7e83f918e14d9813a2a55f42d02ef3f72",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-specchiati-2010.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-specchiati-2010.txt",
+                      "secondi":  2.7,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-specchiati-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-specchiati",
+                      "versione":  "2013",
+                      "sha256":  "ec172b5f15a3924815d56e8aab816aec9c20d6ccbd8f4bb574b72ae310a3d448",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-specchiati-2013.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-specchiati-2013.txt",
+                      "secondi":  2.9,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-specchiati-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-specchiati",
+                      "versione":  "2018",
+                      "sha256":  "95abb9cfedac02bed47f0bdcefe3a5da758ae8c52f46726b0d3037c088ea9eb1",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-specchiati-2018.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-specchiati-2018.txt",
+                      "secondi":  2.3,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-testi-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-testi",
+                      "versione":  "2010",
+                      "sha256":  "2644a6ed80dde2b04af67c080831fdf74a4f5fb09bdb3c714c23467539141283",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-testi-2010.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-testi-2010.txt",
+                      "secondi":  2.8,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-testi-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-testi",
+                      "versione":  "2013",
+                      "sha256":  "aca2d6a8275a377c297d78ca517a7871090d360d3250d85a44a3fe36ac2da8c6",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-testi-2013.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-testi-2013.txt",
+                      "secondi":  2.9,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-testi-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-testi",
+                      "versione":  "2018",
+                      "sha256":  "ece24f4b1ab7b65be9307fc5f4017bbba6b94e5ee65950b78623bd1c906bd487",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-testi-2018.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-testi-2018.txt",
+                      "secondi":  2.8,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-vuoto-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-vuoto",
+                      "versione":  "2010",
+                      "sha256":  "ef176642117dfb597a80d1dfd3def0ceed1660f31005690cf980fa685c63badc",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-vuoto-2010.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-vuoto-2010.txt",
+                      "secondi":  2.4,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-vuoto-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-vuoto",
+                      "versione":  "2013",
+                      "sha256":  "b2b91aa6e13de2dad499e3bd35fd1b55c1d805127a183da64121de9a51a888ca",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-vuoto-2013.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-vuoto-2013.txt",
+                      "secondi":  2.1,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-vuoto-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-vuoto",
+                      "versione":  "2018",
+                      "sha256":  "21bd2177534350cfa73efa89042c9c5f4adb18d3d10e9f421e7ff049110cf8d6",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-vuoto-2018.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-vuoto-2018.txt",
+                      "secondi":  2.2,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-xref-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-xref",
+                      "versione":  "2010",
+                      "sha256":  "8317b785cda12ab41825992604d51c6c805a194a6807880a93eba78e5b860024",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-xref-2010.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-xref-2010.txt",
+                      "secondi":  2.7,
+                      "note":  [
+                                   "Resolve Xref \"dwg-xref-parte-2018\": dwg-xref-parte-2018.dwg",
+                                   "\"dwg-xref-parte-2018\" loaded: \u003cbuild\u003e\\file_cad\\lavoro\\dxf-dwg-stili\\in\\stili\\dwg-xref-parte-2018.dwg",
+                                   "\"dwg-xref-parte-2018\" reference file may have changed since host drawing was last saved.",
+                                   "Resolve Xref \"dwg-xref-parte-2013\": dwg-xref-parte-2013.dwg",
+                                   "\"dwg-xref-parte-2013\" loaded: \u003cbuild\u003e\\file_cad\\lavoro\\dxf-dwg-stili\\in\\stili\\dwg-xref-parte-2013.dwg",
+                                   "\"dwg-xref-parte-2013\" reference file may have changed since host drawing was last saved."
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-xref-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-xref",
+                      "versione":  "2013",
+                      "sha256":  "c72ffbfed49dda44f629db76a3d350c6c8087744d08f0bb51c29f0a06c536236",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-xref-2013.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-xref-2013.txt",
+                      "secondi":  2.5,
+                      "note":  [
+                                   "Resolve Xref \"dwg-xref-parte-2018\": dwg-xref-parte-2018.dwg",
+                                   "\"dwg-xref-parte-2018\" loaded: \u003cbuild\u003e\\file_cad\\lavoro\\dxf-dwg-stili\\in\\stili\\dwg-xref-parte-2018.dwg",
+                                   "\"dwg-xref-parte-2018\" reference file may have changed since host drawing was last saved.",
+                                   "Resolve Xref \"dwg-xref-parte-2013\": dwg-xref-parte-2013.dwg",
+                                   "\"dwg-xref-parte-2013\" loaded: \u003cbuild\u003e\\file_cad\\lavoro\\dxf-dwg-stili\\in\\stili\\dwg-xref-parte-2013.dwg",
+                                   "\"dwg-xref-parte-2013\" reference file may have changed since host drawing was last saved."
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-xref-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-xref",
+                      "versione":  "2018",
+                      "sha256":  "38eeeccd512767256fda3d6a2cc11415544c0ff6277ecf5ef1d3197937f89b34",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-xref-2018.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-xref-2018.txt",
+                      "secondi":  2.7,
+                      "note":  [
+                                   "Resolve Xref \"dwg-xref-parte-2018\": dwg-xref-parte-2018.dwg",
+                                   "\"dwg-xref-parte-2018\" loaded: \u003cbuild\u003e\\file_cad\\lavoro\\dxf-dwg-stili\\in\\stili\\dwg-xref-parte-2018.dwg",
+                                   "\"dwg-xref-parte-2018\" reference file may have changed since host drawing was last saved.",
+                                   "Resolve Xref \"dwg-xref-parte-2013\": dwg-xref-parte-2013.dwg",
+                                   "\"dwg-xref-parte-2013\" loaded: \u003cbuild\u003e\\file_cad\\lavoro\\dxf-dwg-stili\\in\\stili\\dwg-xref-parte-2013.dwg",
+                                   "\"dwg-xref-parte-2013\" reference file may have changed since host drawing was last saved."
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-xref-parte-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-xref-parte",
+                      "versione":  "2010",
+                      "sha256":  "36b9b67d22054c1e95a9ffbff5430dd97c99a3bd9617c5ff0354f3718bff2159",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-xref-parte-2010.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-xref-parte-2010.txt",
+                      "secondi":  2.5,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-xref-parte-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-xref-parte",
+                      "versione":  "2013",
+                      "sha256":  "0036d90464605a3b1f86ec622c9746a5c6bbd9ac292160fc5d52de5a449891a1",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-xref-parte-2013.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-xref-parte-2013.txt",
+                      "secondi":  2.4,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  },
+                  {
+                      "file":  "dxf-dwg/dwg/stili/dwg-xref-parte-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "variante":  "stili",
+                      "disegno":  "dwg-xref-parte",
+                      "versione":  "2018",
+                      "sha256":  "6010a5a74b0a902fc86821b66be22017e6e331da8185209331641c361666dd1a",
+                      "prodotto":  "AutoCAD LT 2026 (W.164.0.0)",
+                      "aperto":  true,
+                      "recupero":  false,
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-dxf-dwg-stili/dxf/stili/dwg-xref-parte-2018.dxf",
+                      "log":  "autocad-dxf-dwg-stili/log/stili/dwg-xref-parte-2018.txt",
+                      "secondi":  2,
+                      "note":  [
+
+                               ],
+                      "superato":  true
+                  }
+              ]
+}
