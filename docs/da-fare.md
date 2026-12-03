@@ -154,7 +154,7 @@ così com'è.
 
 ## 4. Seduta con AutoCAD: DXF → DWG senza i grezzi
 
-**Stato:** fatto, pull request #PR, esiti in
+**Stato:** fatto, pull request #13, esiti in
 [`risultati/autocad-dxf-dwg-grezzi/`](../risultati/autocad-dxf-dwg-grezzi/esiti.md):
 
 - console sui 9 DWG il 03/12/2026, con AutoCAD LT 2026: tutti e 9 aperti,
