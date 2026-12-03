@@ -936,11 +936,13 @@ Prima, gli stessi DXF → DWG di ACadSharp non si aprivano mai (§ 4.2).
 - **Il segnaposto era la causa principale, non l'unica.** Senza di lui nessun
   file si apriva; con lui si aprono 30 file su 32 nel 2013 e nel 2018. Ma
   nessuno passa: `AUDIT` trova 18 errori in ognuno, e il log ne mostra solo
-  due, `AcDbTableStyle(65) was not repaired`, uno per *Pass*.
+  due, `AcDbTableStyle(65) was not repaired`, uno per *Pass*: è la
+  `TABLESTYLE` `Standard`.
 - **Nel 2010 è il `VISUALSTYLE`.** In ogni file recuperato del 2010 AutoCAD
-  scarta lo stile di visualizzazione `34` («`eDwgObjectImproperlyRead`»),
-  toglie dal dizionario la voce che lo puntava (`AcDbDictionary(29) … Dim …
-  Delete Entry`) e ripara la `TABLESTYLE`. Da DWG lo stesso `VISUALSTYLE` del
+  scarta lo stile di visualizzazione `Dim` (handle 34,
+  «`eDwgObjectImproperlyRead`»), ne toglie la voce dal dizionario
+  `ACAD_VISUALSTYLE` (handle 29) e ripara la `TABLESTYLE` `Standard` (handle
+  65). Da DWG lo stesso `VISUALSTYLE` del
   2010 ACadSharp lo scrive bene (§ 4.2): il difetto è nei valori che il suo
   lettore DXF gli dà. Il § 4.4 l'aveva già visto in `dwg-vuoto`.
 - **La `TABLESTYLE` scritta dal DXF è sbagliata in tutte le versioni**, mentre
