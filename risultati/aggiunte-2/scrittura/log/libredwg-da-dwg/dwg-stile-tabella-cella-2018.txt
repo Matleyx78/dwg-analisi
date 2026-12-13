@@ -1,0 +1,28 @@
+--- stderr
+Warning: AcDs _data_ segment yet unhandled
+Warning: AcDs schdat segment yet unhandled
+
+==========================================
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: Disabling MATERIAL handle
+
+Warning: AcDs schdat segment yet unhandled
+
+==========================================
+Warning: AcDs _data_ segment yet unhandled
+Warning: AcDs schdat segment yet unhandled
+Warning: AcDs schdat segment yet unhandled
+
+--- stdout
+Reading DWG file <dati>/dwg-stile-tabella-cella-2018.dwg
+Writing DWG file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-stile-tabella-cella-2018.dwg
+Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-stile-tabella-cella-2018.dwg

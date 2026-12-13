@@ -7,8 +7,9 @@
 # again only when its signature (bench/signature.sh) differs from the one
 # committed with the results: the core (steps 2 and 3, risultati/firma.txt)
 # or the analysis (step 5, risultati/firma-analisi.txt); the experiments and
-# the additions (test files added later, risultati/aggiunte/) have their own
-# signatures too. After a commit of
+# the additions (test files added later, risultati/aggiunte/) and each batch
+# of test files added after them (bench/batches/<n>.env,
+# risultati/aggiunte-<n>/) have their own signatures too. After a commit of
 # results it starts itself again on the new commit, which then only checks
 # that the results are there.
 name: bench
@@ -61,17 +62,27 @@ jobs:
           if [[ ! -f risultati/aggiunte/firma.txt || $(cat risultati/aggiunte/firma.txt) != "$additions" ]]; then
             run_additions=true
           fi
-          if [[ -z $stages && $run_additions == false ]]; then
-            echo "Results are up to date (core $core, analysis $analysis, experiments $experiments, dxfdwg $dxfdwg, additions $additions)."
+          batches=""
+          for env in bench/batches/*.env; do
+            [[ -e $env ]] || continue
+            n=$(basename "$env" .env)
+            batch=$(bench/signature.sh batch "$n")
+            if [[ ! -f risultati/aggiunte-$n/firma.txt || $(cat "risultati/aggiunte-$n/firma.txt") != "$batch" ]]; then
+              batches="${batches:+$batches }$n"
+            fi
+          done
+          if [[ -z $stages && $run_additions == false && -z $batches ]]; then
+            echo "Results are up to date (core $core, analysis $analysis, experiments $experiments, dxfdwg $dxfdwg, additions $additions; batches up to date)."
             echo "run=false" >> "$GITHUB_OUTPUT"
           elif [[ $GITHUB_REF == refs/heads/main ]]; then
-            echo "::error::risultati/ does not match the bench (stages: $stages, additions: $run_additions): run it on a branch."
+            echo "::error::risultati/ does not match the bench (stages: $stages, additions: $run_additions, batches: $batches): run it on a branch."
             exit 1
           else
-            echo "Running the stages: ${stages:-none}; additions: $run_additions."
+            echo "Running the stages: ${stages:-none}; additions: $run_additions; batches: ${batches:-none}."
             echo "run=true" >> "$GITHUB_OUTPUT"
             echo "stages=$stages" >> "$GITHUB_OUTPUT"
             echo "additions=$run_additions" >> "$GITHUB_OUTPUT"
+            echo "batches=$batches" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Committed results
@@ -86,6 +97,14 @@ jobs:
                    risultati/aggiunte/lettura/riepilogo.md \
                    risultati/aggiunte/scrittura/riepilogo.md; do
             test -s "$f" || { echo "::error::$f is missing"; exit 1; }
+          done
+          for env in bench/batches/*.env; do
+            [[ -e $env ]] || continue
+            n=$(basename "$env" .env)
+            for f in "risultati/aggiunte-$n/lettura/riepilogo.md" \
+                     "risultati/aggiunte-$n/scrittura/riepilogo.md"; do
+              test -s "$f" || { echo "::error::$f is missing"; exit 1; }
+            done
           done
 
       - name: Pinned versions
@@ -149,21 +168,41 @@ jobs:
         continue-on-error: true
         run: bench/additions/ci.sh "$TOOLS" data/dxf-test-file-additions/dwg
 
+      - name: Batches of added test files
+        id: batches
+        if: steps.sig.outputs.batches != ''
+        continue-on-error: true
+        env:
+          BATCHES: ${{ steps.sig.outputs.batches }}
+        run: |
+          status=0
+          for n in $BATCHES; do
+            bench/batches/ci.sh "$n" "$TOOLS" "data/dxf-test-file-batch-$n" || status=1
+          done
+          exit $status
+
       - name: Commit the results
         if: steps.sig.outputs.run == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           BENCH: ${{ steps.bench.outcome }}
           ADDITIONS: ${{ steps.additions.outcome }}
+          BATCHES: ${{ steps.batches.outcome }}
         run: |
           OUTCOME=success
-          for o in "$BENCH" "$ADDITIONS"; do
+          for o in "$BENCH" "$ADDITIONS" "$BATCHES"; do
             [[ $o == failure || $o == cancelled ]] && OUTCOME=failure
           done
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           mkdir -p risultati
           git add -A risultati
+          batches=""
+          for env in bench/batches/*.env; do
+            [[ -e $env ]] || continue
+            n=$(basename "$env" .env)
+            batches="$batches, batch $n $(bench/signature.sh batch "$n")"
+          done
           if git diff --cached --quiet; then
             echo "Nothing to commit."
           else
@@ -173,7 +212,7 @@ jobs:
               msg="chore(results): logs of an incomplete bench run"
             fi
             git commit -q -m "$msg" \
-              -m "Signatures: core $(bench/signature.sh core), analysis $(bench/signature.sh analysis), experiments $(bench/signature.sh experiments), dxfdwg $(bench/signature.sh dxfdwg), additions $(bench/signature.sh additions)"
+              -m "Signatures: core $(bench/signature.sh core), analysis $(bench/signature.sh analysis), experiments $(bench/signature.sh experiments), dxfdwg $(bench/signature.sh dxfdwg), additions $(bench/signature.sh additions)$batches"
             git push origin "HEAD:refs/heads/${GITHUB_REF_NAME}"
             if [[ $OUTCOME == success ]]; then
               gh workflow run bench.yml --ref "$GITHUB_REF_NAME"

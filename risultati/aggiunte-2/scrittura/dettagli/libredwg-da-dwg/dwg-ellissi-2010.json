@@ -1,0 +1,809 @@
+{
+ "writer": "libredwg",
+ "source": "dwg",
+ "case": "dwg-ellissi",
+ "version": "2010",
+ "messages": {
+  "Warning: Disabling MATERIAL handle": 28,
+  "Re-reading created file <home>/work/dwg-analisi/dwg-analisi/risultati/aggiunte-#/scrittura/dwg/libredwg/da-dwg/dwg-ellissi-#.dwg": 1
+ },
+ "exit": 0,
+ "ms": 24,
+ "bytes": 63241,
+ "sha256": "b7145332c28b44716859fdf044e30fa6914607b725ad8ed8ba0c821e26431596",
+ "magic": "AC1024",
+ "path": "scrittura/dwg/libredwg/da-dwg/dwg-ellissi-2010.dwg",
+ "reread": {
+  "acadsharp": {
+   "reader": "acadsharp",
+   "run": {
+    "exit": 0,
+    "ms": 391,
+    "version": "AC1024",
+    "read_ms": 216,
+    "dxf_ms": 80
+   },
+   "messages": {
+    "dxf NotImplemented: Object not implemented : ACadSharp.Objects.VisualStyle": 24,
+    "read Warning: Unlisted object with DXF name ACDBDETAILVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1,
+    "read Warning: Unlisted object with DXF name ACDBSECTIONVIEWSTYLE has been read as an UnknownNonGraphicalObject": 1
+   },
+   "objects": 232,
+   "compare": {
+    "totals": {
+     "autocad": 122,
+     "equal": 122,
+     "close": 0,
+     "superset": 0,
+     "different": 0,
+     "missing": 0,
+     "type": 0,
+     "extra": 0
+    },
+    "by_type": {
+     "ACDBDICTIONARYWDFLT": {
+      "autocad": 1,
+      "equal": 1,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "ACDBPLACEHOLDER": {
+      "autocad": 1,
+      "equal": 1,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "APPID": {
+      "autocad": 4,
+      "equal": 4,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "BLOCK": {
+      "autocad": 5,
+      "equal": 5,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "BLOCK_RECORD": {
+      "autocad": 5,
+      "equal": 5,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "DICTIONARY": {
+      "autocad": 16,
+      "equal": 16,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "DICTIONARYVAR": {
+      "autocad": 7,
+      "equal": 7,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "DIMSTYLE": {
+      "autocad": 2,
+      "equal": 2,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "ELLIPSE": {
+      "autocad": 17,
+      "equal": 17,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "ENDBLK": {
+      "autocad": 5,
+      "equal": 5,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "INSERT": {
+      "autocad": 1,
+      "equal": 1,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "LAYER": {
+      "autocad": 10,
+      "equal": 10,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "LAYOUT": {
+      "autocad": 3,
+      "equal": 3,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "LTYPE": {
+      "autocad": 5,
+      "equal": 5,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "MLEADERSTYLE": {
+      "autocad": 1,
+      "equal": 1,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "MLINESTYLE": {
+      "autocad": 1,
+      "equal": 1,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "SCALE": {
+      "autocad": 17,
+      "equal": 17,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "STYLE": {
+      "autocad": 2,
+      "equal": 2,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "TABLE": {
+      "autocad": 9,
+      "equal": 9,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "TABLESTYLE": {
+      "autocad": 1,
+      "equal": 1,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "VPORT": {
+      "autocad": 1,
+      "equal": 1,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "XRECORD": {
+      "autocad": 8,
+      "equal": 8,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     }
+    },
+    "extra_by_type": {},
+    "header": {
+     "equal": 241,
+     "close": [
+      "$TDUCREATE",
+      "$TDUUPDATE"
+     ],
+     "superset": [],
+     "different": [],
+     "missing": [],
+     "extra": []
+    }
+   }
+  },
+  "libredwg": {
+   "reader": "libredwg",
+   "run": {
+    "exit": 0,
+    "ms": 9,
+    "dwgread_exit": 0
+   },
+   "messages": {},
+   "objects": 230,
+   "compare": {
+    "totals": {
+     "autocad": 230,
+     "equal": 202,
+     "close": 0,
+     "superset": 0,
+     "different": 28,
+     "missing": 0,
+     "type": 0,
+     "extra": 0
+    },
+    "by_type": {
+     "ACDBDETAILVIEWSTYLE": {
+      "autocad": 1,
+      "equal": 1,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "ACDBDICTIONARYWDFLT": {
+      "autocad": 1,
+      "equal": 1,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "ACDBPLACEHOLDER": {
+      "autocad": 1,
+      "equal": 1,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "ACDBSECTIONVIEWSTYLE": {
+      "autocad": 1,
+      "equal": 1,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "APPID": {
+      "autocad": 4,
+      "equal": 4,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "BLOCK": {
+      "autocad": 5,
+      "equal": 0,
+      "close": 0,
+      "superset": 0,
+      "different": 5,
+      "missing": 0,
+      "type": 0,
+      "examples": [
+       {
+        "handle": "6D",
+        "issues": [
+         [
+          347,
+          "missing",
+          "11",
+          null
+         ]
+        ]
+       },
+       {
+        "handle": "71",
+        "issues": [
+         [
+          347,
+          "missing",
+          "11",
+          null
+         ]
+        ]
+       },
+       {
+        "handle": "75",
+        "issues": [
+         [
+          347,
+          "missing",
+          "11",
+          null
+         ]
+        ]
+       },
+       {
+        "handle": "A6",
+        "issues": [
+         [
+          347,
+          "missing",
+          "11",
+          null
+         ]
+        ]
+       },
+       {
+        "handle": "AD",
+        "issues": [
+         [
+          347,
+          "missing",
+          "11",
+          null
+         ]
+        ]
+       }
+      ],
+      "codes": {
+       "347:missing": 5
+      }
+     },
+     "BLOCK_RECORD": {
+      "autocad": 5,
+      "equal": 5,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "DICTIONARY": {
+      "autocad": 51,
+      "equal": 51,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "DICTIONARYVAR": {
+      "autocad": 7,
+      "equal": 7,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "DIMSTYLE": {
+      "autocad": 2,
+      "equal": 2,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "ELLIPSE": {
+      "autocad": 17,
+      "equal": 0,
+      "close": 0,
+      "superset": 0,
+      "different": 17,
+      "missing": 0,
+      "type": 0,
+      "examples": [
+       {
+        "handle": "A7",
+        "issues": [
+         [
+          347,
+          "missing",
+          "11",
+          null
+         ]
+        ]
+       },
+       {
+        "handle": "AE",
+        "issues": [
+         [
+          347,
+          "missing",
+          "11",
+          null
+         ]
+        ]
+       },
+       {
+        "handle": "98",
+        "issues": [
+         [
+          347,
+          "missing",
+          "11",
+          null
+         ]
+        ]
+       },
+       {
+        "handle": "99",
+        "issues": [
+         [
+          347,
+          "missing",
+          "11",
+          null
+         ]
+        ]
+       },
+       {
+        "handle": "9A",
+        "issues": [
+         [
+          347,
+          "missing",
+          "11",
+          null
+         ]
+        ]
+       }
+      ],
+      "codes": {
+       "347:missing": 17
+      }
+     },
+     "ENDBLK": {
+      "autocad": 5,
+      "equal": 0,
+      "close": 0,
+      "superset": 0,
+      "different": 5,
+      "missing": 0,
+      "type": 0,
+      "examples": [
+       {
+        "handle": "6E",
+        "issues": [
+         [
+          347,
+          "missing",
+          "11",
+          null
+         ]
+        ]
+       },
+       {
+        "handle": "72",
+        "issues": [
+         [
+          347,
+          "missing",
+          "11",
+          null
+         ]
+        ]
+       },
+       {
+        "handle": "76",
+        "issues": [
+         [
+          347,
+          "missing",
+          "11",
+          null
+         ]
+        ]
+       },
+       {
+        "handle": "A8",
+        "issues": [
+         [
+          347,
+          "missing",
+          "11",
+          null
+         ]
+        ]
+       },
+       {
+        "handle": "AF",
+        "issues": [
+         [
+          347,
+          "missing",
+          "11",
+          null
+         ]
+        ]
+       }
+      ],
+      "codes": {
+       "347:missing": 5
+      }
+     },
+     "INSERT": {
+      "autocad": 1,
+      "equal": 0,
+      "close": 0,
+      "superset": 0,
+      "different": 1,
+      "missing": 0,
+      "type": 0,
+      "examples": [
+       {
+        "handle": "B0",
+        "issues": [
+         [
+          347,
+          "missing",
+          "11",
+          null
+         ]
+        ]
+       }
+      ],
+      "codes": {
+       "347:missing": 1
+      }
+     },
+     "LAYER": {
+      "autocad": 10,
+      "equal": 10,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "LAYOUT": {
+      "autocad": 3,
+      "equal": 3,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "LTYPE": {
+      "autocad": 5,
+      "equal": 5,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "MATERIAL": {
+      "autocad": 3,
+      "equal": 3,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "MLEADERSTYLE": {
+      "autocad": 1,
+      "equal": 1,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "MLINESTYLE": {
+      "autocad": 1,
+      "equal": 1,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "SCALE": {
+      "autocad": 17,
+      "equal": 17,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "STYLE": {
+      "autocad": 2,
+      "equal": 2,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "TABLE": {
+      "autocad": 9,
+      "equal": 9,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "TABLESTYLE": {
+      "autocad": 1,
+      "equal": 1,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "VISUALSTYLE": {
+      "autocad": 24,
+      "equal": 24,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "VPORT": {
+      "autocad": 1,
+      "equal": 1,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     },
+     "XRECORD": {
+      "autocad": 52,
+      "equal": 52,
+      "close": 0,
+      "superset": 0,
+      "different": 0,
+      "missing": 0,
+      "type": 0,
+      "examples": [],
+      "codes": {}
+     }
+    },
+    "extra_by_type": {},
+    "header": {
+     "equal": 252,
+     "close": [],
+     "superset": [],
+     "different": [],
+     "missing": [],
+     "extra": []
+    }
+   }
+  }
+ }
+}

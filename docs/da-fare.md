@@ -62,14 +62,24 @@ AutoCAD LT 2026; l'esito scrive il prodotto e la versione.
 
 ## 2. Il primo buco: `TABLESTYLE`
 
-**Stato:** fatto il 03/12/2026 con AutoCAD LT 2026, tranne lo stile di
-cella: file in dxf-test-file, pull request
-[Matleyx78/dxf-test-file#35](https://github.com/Matleyx78/dxf-test-file/pull/35)
-(base e 10 varianti, tutte `RESULT: PASS`):
+**Stato:** fatto. File in dxf-test-file, tutti `RESULT: PASS`:
 
-- **saltato** `CELLA-PROVA`: la console non ha la finestra di `TABLESTYLE`
-  né ActiveX, e i codici DXF vecchi non hanno stili di cella; si può fare
-  solo a mano con l'interfaccia (scritto nel `.txt` della base);
+- base e 10 varianti il 03/12/2026 con AutoCAD LT 2026, pull request
+  [Matleyx78/dxf-test-file#35](https://github.com/Matleyx78/dxf-test-file/pull/35);
+- lo stile di cella `CELLA-PROVA` il 13/12/2026, a mano con la finestra di
+  `TABLESTYLE` di AutoCAD 2021 (la console non ha la finestra né ActiveX, e i
+  codici DXF vecchi non hanno stili di cella), pull request
+  [Matleyx78/dxf-test-file#39](https://github.com/Matleyx78/dxf-test-file/pull/39):
+  variante `dwg-stile-tabella-cella`, solo 2018. Il disegno di partenza è
+  fatto dalla ricetta della base, quindi `PROVA` è la stessa copia; nel
+  `CELLSTYLEMAP` di `PROVA` (8D) `CELLA-PROVA` è il quarto stile, id 101;
+- nel confronto di `dwg-stile-tabella-cella` con la base (LT 2026 contro
+  AutoCAD 2021), fuori dalla tabella cambiano anche `$ACADMAINTVER`, il
+  contatore della tabella `VIEW`, l'XDATA `DbSaveVer` della tabella `VPORT`
+  (la scrive solo LT) e la vista attiva `*Active`, oltre agli oggetti che
+  AutoCAD rifà a ogni salvataggio con handle nuovi. L'interfaccia aveva
+  aggiunto un `FBXASSET` al materiale `Global`, che la ricetta toglie. Tutto
+  scritto nel `.txt` e nella pull request;
 - `PROVA` è copiato da `Standard` con `entmakex` + `dictadd` e le varianti
   cambiano i codici DXF con `entmod`. La copia ha la stessa `TABLESTYLE` di
   `Standard`, ma nel suo `CELLSTYLEMAP` 18 valori sono 0,045 invece di 1,125;
@@ -191,3 +201,37 @@ AutoCAD LT 2026.
 **Esiti** in `risultati/autocad-dxf-dwg-grezzi/`, nello stesso formato di
 `risultati/autocad-dxf-dwg-stili/`, e un commento con gli esiti nella
 tecnigrafo#1082.
+
+## 5. Seduta con AutoCAD: DWG riscritti del secondo lotto delle aggiunte
+
+**Stato:** da fare.
+
+**Perché.** Il secondo lotto delle aggiunte (`bench/batches/2.env`,
+dxf-test-file a `7cd064d`) ha riscritto con le due librerie i gruppi arrivati
+dopo `dwg-polilinee`. Sono `dwg-ellissi`, `dwg-spline`, `dwg-polilinee-reti`
+(`PFACE` e `3DMESH`) e i 12 `dwg-stile-tabella-*`, cioè la base in 2010, 2013
+e 2018 e le 11 varianti solo in 2018. Questi DWG riscritti non li ha ancora
+aperti nessuno. Come per le polilinee della voce 1, la seduta dice se AutoCAD
+li accetta, e per gli stili di tabella se un parametro alla volta fa la
+differenza.
+
+**File** (92 + 23):
+
+- i 92 DWG di `risultati/aggiunte-2/scrittura/dwg/`, elencati con SHA-256 in
+  [`risultati/aggiunte-2/scrittura/elenco.json`](../risultati/aggiunte-2/scrittura/elenco.json)
+  (campo `file`, relativo a `risultati/aggiunte-2/`): ACadSharp e LibreDWG, da
+  DWG e da DXF;
+- per controllo, i 23 originali dei gruppi del lotto, `dwg/<gruppo>-<versione>.dwg`
+  di dxf-test-file al commit `7cd064d`, con lo SHA-256 del loro `.txt`.
+
+**Come.** Come la voce 1: controllo dello SHA-256, apertura con la console,
+`AUDIT` senza correggere, DXF 2018 con 16 decimali. Per i file che la console
+non apre, il recupero senza mani con `AUDIT` dopo, con la sorveglianza della
+voce 3 (finestre ogni 2 s, CPU ogni 10 s, `PROXYNOTICE` 0, `CMDDIA` 0, tempo
+massimo 900 s). Vanno bene AutoCAD 2021 a casa o AutoCAD LT 2026 al lavoro.
+L'esito scrive il prodotto e la versione. Le reti `PFACE` e `3DMESH` LT non le
+crea, ma le apre.
+
+**Esiti** in `risultati/autocad-aggiunte-2/`, nello stesso formato di
+`risultati/autocad-dxf-dwg/`: `esiti.json`, `esiti.md`, `log/`, `dxf/`,
+`recupero/`, con le varianti `riscritti` e `originale`.
