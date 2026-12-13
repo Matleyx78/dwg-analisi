@@ -305,3 +305,176 @@ Nella `dwg-stile-tabella-base-2018`, i campi di `Standard` (65) diversi da quell
 
 - `dwg-stile-tabella-senza-intestazione-2018`, PROVA (8D), `TABLESTYLE`: posizione 7: atteso (281, 0), gemello (281, '     1').
 - `dwg-stile-tabella-senza-titolo-2018`, PROVA (8D), `TABLESTYLE`: posizione 6: atteso (280, 0), gemello (280, '     1').
+
+## Riscritti dalle librerie
+
+Le `TABLESTYLE` dei DWG riscritti (`risultati/aggiunte-2/scrittura/dwg/`), decodificate con la stessa disposizione e confrontate campo per campo con quelle dell'originale di AutoCAD. Per ogni scrittore: in quanti oggetti cambia ogni campo (indici tolti), con un esempio. Gli handle che cambiano solo perché lo scrittore rinumera gli oggetti (`owner`, `reactor`, `xdic`) sono contati a parte.
+
+### `acadsharp/da-dwg`
+
+28 oggetti, 28 con campi diversi dall'originale; bit avanzati nei dati e nei testi: 0/0.
+
+| Campo | Oggetti | Esempio (originale → riscritto) |
+|---|---:|---|
+| `style[].border[].color.rgb` | 500 | -1056964608 (0xC1000000) → -1023410176 (0xC3000000) |
+| `style[].content.color.rgb` | 83 | -1056964608 (0xC1000000) → -1023410176 (0xC3000000) |
+| `style[].fill.rgb` | 83 | -939524096 (0xC8000000) → -1040187392 (0xC2000000) |
+| `table.content.color.rgb` | 28 | -1056964608 (0xC1000000) → -1023410176 (0xC3000000) |
+| `table.fill.rgb` | 28 | -939524096 (0xC8000000) → -1040187392 (0xC2000000) |
+| `unknown_bl2` | 28 | 101 → 0 |
+
+### `acadsharp/da-dxf`
+
+28 oggetti, 28 con campi diversi dall'originale; bit avanzati nei dati e nei testi: 0/0.
+
+| Campo | Oggetti | Esempio (originale → riscritto) |
+|---|---:|---|
+| `style[].border[].color.flag` | 510 | 0 →  |
+| `style[].border[].color.index` | 510 | 0 →  |
+| `style[].border[].color.rgb` | 510 | -1056964608 (0xC1000000) →  |
+| `style[].border[].double_spacing` | 510 | 1.125 →  |
+| `style[].border[].edge` | 510 | 1 →  |
+| `style[].border[].invisible` | 510 | 0 →  |
+| `style[].border[].linetype` | 510 | 5.0 →  |
+| `style[].border[].lineweight` | 510 | -2 →  |
+| `style[].border[].override` | 510 | 0 →  |
+| `style[].border[].type` | 510 | 1 →  |
+| `style[].type` | 168 | 5 → 0 |
+| `style[].borders` | 85 | 6 → 0 |
+| `style[].content.alignment` | 85 | 5 → 0 |
+| `style[].content.block_scale` | 85 | 1.0 → 0.0 |
+| `style[].content.color.rgb` | 85 | -1056964608 (0xC1000000) → -1023410176 (0xC3000000) |
+| `style[].content.data_type` | 85 | 512 → 0 |
+| `style[].content.text_height` | 85 | 6.0 → 0.0 |
+| `style[].content.text_style` | 85 | 5.55 → 5.0 |
+| `style[].fill.rgb` | 85 | -939524096 (0xC8000000) → -1023410176 (0xC3000000) |
+| `style[].layout` | 85 | 1 → 0 |
+| `style[].margin.bottom` | 85 | 1.5 →  |
+| `style[].margin.horizontal` | 85 | 1.5 →  |
+| `style[].margin.horizontal_spacing` | 85 | 0.18 →  |
+| `style[].margin.right` | 85 | 1.5 →  |
+| `style[].margin.vertical` | 85 | 1.5 →  |
+| `style[].margin.vertical_spacing` | 85 | 0.18 →  |
+| `style[].margins` | 85 | 1 → 0 |
+| `style[].class` | 84 |  → 0 |
+| `style[].data` | 84 |  → 0 |
+| `style[].id` | 84 |  → 0 |
+| `style[].name` | 84 |  →  |
+| `style[].index` | 83 |  → 101 |
+| `style[].merge` | 29 | 32768 → 0 |
+| `styles` | 28 | 3 → 6 |
+| `table.content.alignment` | 28 | 1 → 0 |
+| `table.content.block_scale` | 28 | 1.0 → 0.0 |
+| `table.content.color.rgb` | 28 | -1056964608 (0xC1000000) → -1023410176 (0xC3000000) |
+| `table.content.data_type` | 28 | 512 → 0 |
+| `table.content.text_height` | 28 | 0.18 → 0.0 |
+| `table.fill.rgb` | 28 | -939524096 (0xC8000000) → -1023410176 (0xC3000000) |
+| `table.layout` | 28 | 1 → 0 |
+| `table.margin.bottom` | 28 | 1.5 →  |
+| `table.margin.horizontal` | 28 | 1.5 →  |
+| `table.margin.horizontal_spacing` | 28 | 0.18 →  |
+| `table.margin.right` | 28 | 1.5 →  |
+| `table.margin.vertical` | 28 | 1.5 →  |
+| `table.margin.vertical_spacing` | 28 | 0.18 →  |
+| `table.margins` | 28 | 1 → 0 |
+| `table.type` | 28 | 5 → 0 |
+| `unknown_bl2` | 28 | 101 → 0 |
+| `style[].content.format` | 2 |  →  |
+| `style[].content.color.flag` | 1 | 0 →  |
+| `style[].content.color.index` | 1 | 0 →  |
+| `style[].content.flags` | 1 | 0 →  |
+| `style[].content.override` | 1 | 0 →  |
+| `style[].content.rotation` | 1 | 0.0 →  |
+| `style[].content.unit_type` | 1 | 0 →  |
+| `style[].fill.flag` | 1 | 0 →  |
+| `style[].fill.index` | 1 | 0 →  |
+| `style[].override` | 1 | 0 →  |
+| `table.merge` | 1 | 65536 (0x00010000) → 0 |
+
+### `libredwg/da-dwg`
+
+28 oggetti, 0 con campi diversi dall'originale; bit avanzati nei dati e nei testi: 0/0.
+
+### `libredwg/da-dxf`
+
+28 oggetti, 28 con campi diversi dall'originale; bit avanzati nei dati e nei testi: 0/0.
+
+| Campo | Oggetti | Esempio (originale → riscritto) |
+|---|---:|---|
+| `style[].border[].color.flag` | 510 | 0 →  |
+| `style[].border[].color.index` | 510 | 0 →  |
+| `style[].border[].color.rgb` | 510 | -1056964608 (0xC1000000) →  |
+| `style[].border[].double_spacing` | 510 | 1.125 →  |
+| `style[].border[].edge` | 510 | 1 →  |
+| `style[].border[].invisible` | 510 | 0 →  |
+| `style[].border[].linetype` | 510 | 5.0 →  |
+| `style[].border[].lineweight` | 510 | -2 →  |
+| `style[].border[].override` | 510 | 0 →  |
+| `style[].border[].type` | 510 | 1 →  |
+| `style[].borders` | 85 | 6 →  |
+| `style[].class` | 85 | 1 →  |
+| `style[].content.alignment` | 85 | 5 →  |
+| `style[].content.block_scale` | 85 | 1.0 →  |
+| `style[].content.color.flag` | 85 | 0 →  |
+| `style[].content.color.index` | 85 | 0 →  |
+| `style[].content.color.rgb` | 85 | -1056964608 (0xC1000000) →  |
+| `style[].content.data_type` | 85 | 512 →  |
+| `style[].content.flags` | 85 | 0 →  |
+| `style[].content.format` | 85 |  →  |
+| `style[].content.override` | 85 | 0 →  |
+| `style[].content.rotation` | 85 | 0.0 →  |
+| `style[].content.text_height` | 85 | 6.0 →  |
+| `style[].content.text_style` | 85 | 5.55 →  |
+| `style[].content.unit_type` | 85 | 0 →  |
+| `style[].data` | 85 | 1 →  |
+| `style[].fill.flag` | 85 | 0 →  |
+| `style[].fill.index` | 85 | 0 →  |
+| `style[].fill.rgb` | 85 | -939524096 (0xC8000000) →  |
+| `style[].id` | 85 | 1 →  |
+| `style[].index` | 85 | 1 →  |
+| `style[].layout` | 85 | 1 →  |
+| `style[].margin.bottom` | 85 | 1.5 →  |
+| `style[].margin.horizontal` | 85 | 1.5 →  |
+| `style[].margin.horizontal_spacing` | 85 | 0.18 →  |
+| `style[].margin.right` | 85 | 1.5 →  |
+| `style[].margin.vertical` | 85 | 1.5 →  |
+| `style[].margin.vertical_spacing` | 85 | 0.18 →  |
+| `style[].margins` | 85 | 1 →  |
+| `style[].merge` | 85 | 32768 →  |
+| `style[].name` | 85 | _TITLE →  |
+| `style[].override` | 85 | 0 →  |
+| `style[].type` | 85 | 5 →  |
+| `styles` | 28 | 3 → 0 |
+| `table.borders` | 28 | 0 →  |
+| `table.class` | 28 | 2 → 0 |
+| `table.content.alignment` | 28 | 1 →  |
+| `table.content.block_scale` | 28 | 1.0 →  |
+| `table.content.color.flag` | 28 | 0 →  |
+| `table.content.color.index` | 28 | 0 →  |
+| `table.content.color.rgb` | 28 | -1056964608 (0xC1000000) →  |
+| `table.content.data_type` | 28 | 512 →  |
+| `table.content.flags` | 28 | 0 →  |
+| `table.content.format` | 28 |  →  |
+| `table.content.override` | 28 | 0 →  |
+| `table.content.rotation` | 28 | 0.0 →  |
+| `table.content.text_height` | 28 | 0.18 →  |
+| `table.content.text_style` | 28 | 5.0 →  |
+| `table.content.unit_type` | 28 | 0 →  |
+| `table.data` | 28 | 1 → 0 |
+| `table.fill.flag` | 28 | 0 →  |
+| `table.fill.index` | 28 | 0 →  |
+| `table.fill.rgb` | 28 | -939524096 (0xC8000000) →  |
+| `table.id` | 28 | 4 → 0 |
+| `table.layout` | 28 | 1 →  |
+| `table.margin.bottom` | 28 | 1.5 →  |
+| `table.margin.horizontal` | 28 | 1.5 →  |
+| `table.margin.horizontal_spacing` | 28 | 0.18 →  |
+| `table.margin.right` | 28 | 1.5 →  |
+| `table.margin.vertical` | 28 | 1.5 →  |
+| `table.margin.vertical_spacing` | 28 | 0.18 →  |
+| `table.margins` | 28 | 1 →  |
+| `table.merge` | 28 | 0 →  |
+| `table.name` | 28 | Table →  |
+| `table.override` | 28 | 0 →  |
+| `table.type` | 28 | 5 → 0 |
+| `unknown_bl2` | 28 | 101 → 0 |
