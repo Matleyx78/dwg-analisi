@@ -1,0 +1,2084 @@
+{
+    "passo":  "da-fare 5",
+    "issue":  "Matleyx78/tecnigrafo#1082",
+    "data":  "2026-12-13",
+    "postazione":  "lavoro",
+    "prodotto":  "AutoCAD LT 2026 (acadlt.exe R25.1.164.0.0), interfaccia avviata da riga di comando con uno script, nessun clic",
+    "lingua":  "en-US",
+    "avvio":  "acadlt.exe /nologo /t acadiso-Tecnigrafo.dwt /b \u003cscript\u003e /language en-US, un avvio per file",
+    "tempo_massimo_secondi":  900,
+    "variabili":  {
+                      "impostate_prima_di_recover":  [
+                                                         "PROXYNOTICE=0",
+                                                         "CMDDIA=0"
+                                                     ],
+                      "valori_prima":  {
+                                           "PROXYNOTICE":  1,
+                                           "CMDDIA":  1
+                                       },
+                      "valori_dopo_il_ripristino":  {
+                                                        "PROXYNOTICE":  1,
+                                                        "CMDDIA":  1
+                                                    }
+                  },
+    "diagnosi":  "ogni 2 s tutte le finestre del processo con chiamate Win32 che non aspettano una finestra bloccata (titolo, classe, visibile, IsHungAppWindow; per ogni finestra visibile diversa da quella principale i testi delle finestre figlie, cioè etichette e pulsanti; UI Automation solo se AutoCAD risponde), scritte quando cambiano; ogni 10 s tempo di CPU del processo diviso il tempo trascorso (100% = un core intero) e memoria; nessun clic",
+    "ricetta":  [
+                    "FILEDIA a 0 (era già 0)",
+                    "PROXYNOTICE=0 (prima di RECOVER, rimesso alla fine)",
+                    "CMDDIA=0 (prima di RECOVER, rimesso alla fine)",
+                    "_.RECOVER",
+                    "\u003cdwg\u003e",
+                    "DWGNAME",
+                    "_.AUDIT",
+                    "_N",
+                    "_.SAVEAS",
+                    "_DXF",
+                    "_V",
+                    "_2018",
+                    "16",
+                    "\u003cdxf\u003e",
+                    "_.SAVEAS",
+                    "2018",
+                    "\u003cdwg di scarto\u003e",
+                    "FILEDIA com\u0027era",
+                    "_.COPYHIST",
+                    "_.QUIT"
+                ],
+    "criteri":  {
+                    "recupero_tentato":  "RECOVER ha chiesto e preso il nome del file (\u0027Enter name of drawing file to recover\u0027)",
+                    "recuperato":  "dopo RECOVER il disegno attivo è il file (DWGNAME stampato dallo script); se no lo script prosegue nel disegno di partenza, e AUDIT e DXF non contano",
+                    "recupero_errori":  "\u0027Total errors found N fixed M\u0027 del controllo che RECOVER fa da solo (corregge sempre)",
+                    "recupero_righe":  "le righe fra il nome del file e il primo Command:, senza quelle di avanzamento",
+                    "audit":  "\u0027_.AUDIT _N\u0027 sul disegno recuperato: totale, righe d\u0027errore, audit_completo = \u0027Auditing Blocks\u0027 raggiunto",
+                    "log":  "cronologia del disegno attivo copiata da COPYHIST negli appunti (nessun file di log letto dal profilo di Windows), più le finestre di AutoCAD viste con UI Automation"
+                },
+    "esiti":  [
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/acadsharp/da-dxf/dwg-ellissi-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-ellissi",
+                      "versione":  "2010",
+                      "sha256":  "1317b8e1bf231e87bebf940107acdf6c4d95f7d5d71f4c7545171ac084a8e5db",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  14,
+                      "recupero_corretti":  14,
+                      "recupero_righe":  [
+                                             "Valid objects 224    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 34 object type AcDbVisualStyle",
+                                             "Error 67 (eDwgObjectImproperlyRead)                       Object discarded",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/acadsharp/da-dxf/dwg-ellissi-2010.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/acadsharp/da-dxf/dwg-ellissi-2010.txt",
+                      "secondi":  20.8,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, IME x2",
+                                                        "   4 s: finestre nascoste: AdApplicationButton x3, AfxFrameOrView140u x1, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   6 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "         (UIA) [Text] Type a command",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   6 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  14 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "         (UIA) errore",
+                                                        "  14 s: finestre nascoste:  x23"
+                                                    ],
+                                       "cpu":  [
+                                                   "  14 s: CPU 146.3% di un core (18.3% della macchina, 8 core), memoria 258 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 20.8 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/libredwg/da-dxf/dwg-ellissi-2010.dwg",
+                      "scrittore":  "libredwg",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-ellissi",
+                      "versione":  "2010",
+                      "sha256":  "110494ad60fc06c9a4aa32b8b7d8f019eadc6b991cc044ea7770c3571b30496b",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  7,
+                      "recupero_corretti":  7,
+                      "recupero_righe":  [
+                                             "Valid objects 230    Invalid objects 0",
+                                             "Salvaged database from drawing.",
+                                             "UXAREA      0.00                 0.00                    1.00",
+                                             "UXDWG       0.00                 0.00                   4.121486E+011",
+                                             "UXLENI      0.00                 0.00                    1.00",
+                                             "UXLENO      0.00                 0.00                    1.00",
+                                             "Error found in auditing header variables",
+                                             "DIMTXT       0.0000               invalid               0.1800",
+                                             "DIMALTF      0.0000               invalid               25.4000",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/libredwg/da-dxf/dwg-ellissi-2010.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/libredwg/da-dxf/dwg-ellissi-2010.txt",
+                      "secondi":  14.7,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  13 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  13 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  13 s: CPU 117.0% di un core (14.6% della macchina, 8 core), memoria 266 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 14.7 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/acadsharp/da-dxf/dwg-ellissi-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-ellissi",
+                      "versione":  "2013",
+                      "sha256":  "7412d9d1819494433ff80516f956a9cd00165f759d997fa9359689e31f046ce6",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  13,
+                      "recupero_corretti":  13,
+                      "recupero_righe":  [
+                                             "Valid objects 174    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/acadsharp/da-dxf/dwg-ellissi-2013.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/acadsharp/da-dxf/dwg-ellissi-2013.txt",
+                      "secondi":  14.1,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AdApplicationButton x3, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  12 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  12 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  12 s: CPU 121.7% di un core (15.2% della macchina, 8 core), memoria 379 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 14.1 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/libredwg/da-dxf/dwg-ellissi-2013.dwg",
+                      "scrittore":  "libredwg",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-ellissi",
+                      "versione":  "2013",
+                      "sha256":  "e56b305b3dcd03dbef13ec6fbd04e784e39c94ff926ee74b316f5e2b33347c17",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  8,
+                      "recupero_corretti":  8,
+                      "recupero_righe":  [
+                                             "Valid objects 180    Invalid objects 0",
+                                             "Salvaged database from drawing.",
+                                             "UXAREA      0.00                 0.00                    1.00",
+                                             "UXDWG       0.00                 0.00                   4.121486E+011",
+                                             "UXLENI      0.00                 0.00                    1.00",
+                                             "UXLENO      0.00                 0.00                    1.00",
+                                             "Error found in auditing header variables",
+                                             "AcDbViewportTable(8)    Regapp ID Missing or bad ID: $AUDIT_BAD_APPID1   Replaced Record.",
+                                             "DIMTXT       0.0000               invalid               0.1800",
+                                             "DIMALTF      0.0000               invalid               25.4000",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/libredwg/da-dxf/dwg-ellissi-2013.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/libredwg/da-dxf/dwg-ellissi-2013.txt",
+                      "secondi":  13.5,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AdApplicationButton x3, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "         (UIA) [Text] Type a command",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  12 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  12 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  12 s: CPU 120.7% di un core (15.1% della macchina, 8 core), memoria 388 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 13.5 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/acadsharp/da-dxf/dwg-ellissi-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-ellissi",
+                      "versione":  "2018",
+                      "sha256":  "b8796eea4d399ca67c70152a3c54c1b46acbb001f76cc17ba6886e4be091ec91",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  13,
+                      "recupero_corretti":  13,
+                      "recupero_righe":  [
+                                             "Valid objects 166    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/acadsharp/da-dxf/dwg-ellissi-2018.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/acadsharp/da-dxf/dwg-ellissi-2018.txt",
+                      "secondi":  13.8,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AdApplicationButton x3, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "         (UIA) [Text] Type a command",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  12 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  12 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  12 s: CPU 121.4% di un core (15.2% della macchina, 8 core), memoria 371 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 13.8 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/acadsharp/da-dxf/dwg-polilinee-reti-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-polilinee-reti",
+                      "versione":  "2010",
+                      "sha256":  "8335794b86c513f57e12dfc8506c8cba046a10c3a35cb70d863cb62bc9994116",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  14,
+                      "recupero_corretti":  14,
+                      "recupero_righe":  [
+                                             "Valid objects 523    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 34 object type AcDbVisualStyle",
+                                             "Error 67 (eDwgObjectImproperlyRead)                       Object discarded",
+                                             "AcDbSpace (×17)",
+                                             "Failed to read id #… of 10. Error 34 (eWrongObjectType). Ignored (×10)",
+                                             "Reading handle 93 object type AcDbPolyFaceMesh",
+                                             "Error 34 (eWrongObjectType)                       Object discarded (×2)",
+                                             "Failed to read id #… of 7. Error 34 (eWrongObjectType). Ignored (×7)",
+                                             "Reading handle 9F object type AcDbPolyFaceMesh",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/acadsharp/da-dxf/dwg-polilinee-reti-2010.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/acadsharp/da-dxf/dwg-polilinee-reti-2010.txt",
+                      "secondi":  13.9,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AdApplicationButton x3, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  12 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  12 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  12 s: CPU 117.4% di un core (14.7% della macchina, 8 core), memoria 393 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 13.9 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/libredwg/da-dxf/dwg-polilinee-reti-2010.dwg",
+                      "scrittore":  "libredwg",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-polilinee-reti",
+                      "versione":  "2010",
+                      "sha256":  "91e0a2c014353ea2c8e5f685d588d0b692a0ff9146a7c8a811341cbd3a7dec9e",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  11,
+                      "recupero_corretti":  11,
+                      "recupero_righe":  [
+                                             "Valid objects 230    Invalid objects 0",
+                                             "Salvaged database from drawing.",
+                                             "AcDbSpace (×17)",
+                                             "Failed to read id #… of 10. Error 34 (eWrongObjectType). Ignored (×10)",
+                                             "Reading handle 93 object type AcDbPolyFaceMesh",
+                                             "Error 34 (eWrongObjectType)                       Object discarded (×2)",
+                                             "Failed to read id #… of 7. Error 34 (eWrongObjectType). Ignored (×7)",
+                                             "Reading handle 9F object type AcDbPolyFaceMesh",
+                                             "UXAREA      0.00                 0.00                    1.00",
+                                             "UXDWG       0.00                 0.00                   4.121486E+011",
+                                             "UXLENI      0.00                 0.00                    1.00",
+                                             "UXLENO      0.00                 0.00                    1.00",
+                                             "Error found in auditing header variables",
+                                             "DIMTXT       0.0000               invalid               0.1800",
+                                             "DIMALTF      0.0000               invalid               25.4000",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added",
+                                             "AcDbPolygonMesh(B6)               could not be repaired.  It will be Erased.",
+                                             "AcDbPolygonMesh(114)              could not be repaired.  It will be Erased.",
+                                             "AcDbPolygonMesh(162)              could not be repaired.  It will be Erased."
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/libredwg/da-dxf/dwg-polilinee-reti-2010.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/libredwg/da-dxf/dwg-polilinee-reti-2010.txt",
+                      "secondi":  13.7,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AdApplicationButton x3, AfxFrameOrView140u x1, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  12 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  12 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  12 s: CPU 119.1% di un core (14.9% della macchina, 8 core), memoria 374 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 13.7 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/acadsharp/da-dxf/dwg-polilinee-reti-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-polilinee-reti",
+                      "versione":  "2013",
+                      "sha256":  "272a790ec6adf0ddf4b8dcfa062dcb0f20b439266251832e93a289ffbd322cba",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  13,
+                      "recupero_corretti":  13,
+                      "recupero_righe":  [
+                                             "Valid objects 473    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "AcDbSpace (×17)",
+                                             "Failed to read id #… of 10. Error 34 (eWrongObjectType). Ignored (×10)",
+                                             "Reading handle 93 object type AcDbPolyFaceMesh",
+                                             "Error 34 (eWrongObjectType)                       Object discarded (×2)",
+                                             "Failed to read id #… of 7. Error 34 (eWrongObjectType). Ignored (×7)",
+                                             "Reading handle 9F object type AcDbPolyFaceMesh",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/acadsharp/da-dxf/dwg-polilinee-reti-2013.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/acadsharp/da-dxf/dwg-polilinee-reti-2013.txt",
+                      "secondi":  13.2,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AdApplicationButton x3, AfxFrameOrView140u x1, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  11 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  11 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  11 s: CPU 117.5% di un core (14.7% della macchina, 8 core), memoria 381 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 13.2 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/libredwg/da-dxf/dwg-polilinee-reti-2013.dwg",
+                      "scrittore":  "libredwg",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-polilinee-reti",
+                      "versione":  "2013",
+                      "sha256":  "0d4949e1c3f7381cfc8bcfe3dcd64aacc31ad149562f24cf252cd5d2aa3cbd90",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  12,
+                      "recupero_corretti":  12,
+                      "recupero_righe":  [
+                                             "Valid objects 180    Invalid objects 0",
+                                             "Salvaged database from drawing.",
+                                             "AcDbSpace (×17)",
+                                             "Failed to read id #… of 10. Error 34 (eWrongObjectType). Ignored (×10)",
+                                             "Reading handle 93 object type AcDbPolyFaceMesh",
+                                             "Error 34 (eWrongObjectType)                       Object discarded (×2)",
+                                             "Failed to read id #… of 7. Error 34 (eWrongObjectType). Ignored (×7)",
+                                             "Reading handle 9F object type AcDbPolyFaceMesh",
+                                             "UXAREA      0.00                 0.00                    1.00",
+                                             "UXDWG       0.00                 0.00                   4.121486E+011",
+                                             "UXLENI      0.00                 0.00                    1.00",
+                                             "UXLENO      0.00                 0.00                    1.00",
+                                             "Error found in auditing header variables",
+                                             "AcDbViewportTable(8)    Regapp ID Missing or bad ID: $AUDIT_BAD_APPID1   Replaced Record.",
+                                             "DIMTXT       0.0000               invalid               0.1800",
+                                             "DIMALTF      0.0000               invalid               25.4000",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added",
+                                             "AcDbPolygonMesh(B6)               could not be repaired.  It will be Erased.",
+                                             "AcDbPolygonMesh(114)              could not be repaired.  It will be Erased.",
+                                             "AcDbPolygonMesh(162)              could not be repaired.  It will be Erased."
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/libredwg/da-dxf/dwg-polilinee-reti-2013.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/libredwg/da-dxf/dwg-polilinee-reti-2013.txt",
+                      "secondi":  12.9,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AdApplicationButton x3, AfxFrameOrView140u x1, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  11 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  11 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  11 s: CPU 117.1% di un core (14.6% della macchina, 8 core), memoria 336 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 12.9 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/acadsharp/da-dxf/dwg-polilinee-reti-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-polilinee-reti",
+                      "versione":  "2018",
+                      "sha256":  "51e016e727c23fbefc271497080356b1c87c39858cf82ec0d7cdcb5b2f9daeb7",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  13,
+                      "recupero_corretti":  13,
+                      "recupero_righe":  [
+                                             "Valid objects 465    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "AcDbSpace (×17)",
+                                             "Failed to read id #… of 10. Error 34 (eWrongObjectType). Ignored (×10)",
+                                             "Reading handle 93 object type AcDbPolyFaceMesh",
+                                             "Error 34 (eWrongObjectType)                       Object discarded (×2)",
+                                             "Failed to read id #… of 7. Error 34 (eWrongObjectType). Ignored (×7)",
+                                             "Reading handle 9F object type AcDbPolyFaceMesh",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/acadsharp/da-dxf/dwg-polilinee-reti-2018.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/acadsharp/da-dxf/dwg-polilinee-reti-2018.txt",
+                      "secondi":  13.2,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AdApplicationButton x3, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  12 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  12 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  12 s: CPU 116.8% di un core (14.6% della macchina, 8 core), memoria 378 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 13.2 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/acadsharp/da-dxf/dwg-spline-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-spline",
+                      "versione":  "2010",
+                      "sha256":  "c70fa2b616b28d6adda38f8534e2d6f2aa00c1bad65d572d81327c3c4e79265a",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  14,
+                      "recupero_corretti":  14,
+                      "recupero_righe":  [
+                                             "Valid objects 223    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 34 object type AcDbVisualStyle",
+                                             "Error 67 (eDwgObjectImproperlyRead)                       Object discarded",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/acadsharp/da-dxf/dwg-spline-2010.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/acadsharp/da-dxf/dwg-spline-2010.txt",
+                      "secondi":  12.8,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AdApplicationButton x3, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "         (UIA) [Text] Type a command",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  11 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  11 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  11 s: CPU 122.9% di un core (15.4% della macchina, 8 core), memoria 381 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 12.8 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/libredwg/da-dxf/dwg-spline-2010.dwg",
+                      "scrittore":  "libredwg",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-spline",
+                      "versione":  "2010",
+                      "sha256":  "c546cdfb87a744d69db2d27ff0de51044145514abd9941ccd81a5862995a64a5",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  7,
+                      "recupero_corretti":  7,
+                      "recupero_righe":  [
+                                             "Valid objects 229    Invalid objects 0",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 91 object type AcDbSpline",
+                                             "Error 34 (eWrongObjectType)                       Object discarded",
+                                             "Reading handle 178 object type AcDbSpline",
+                                             "Error 150 (eGeneralModelingFailure)                       Object discarded (×2)",
+                                             "Reading handle 1A8 object type AcDbSpline",
+                                             "UXAREA      0.00                 0.00                    1.00",
+                                             "UXDWG       0.00                 0.00                   4.121486E+011",
+                                             "UXLENI      0.00                 0.00                    1.00",
+                                             "UXLENO      0.00                 0.00                    1.00",
+                                             "Error found in auditing header variables",
+                                             "DIMTXT       0.0000               invalid               0.1800",
+                                             "DIMALTF      0.0000               invalid               25.4000",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/libredwg/da-dxf/dwg-spline-2010.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/libredwg/da-dxf/dwg-spline-2010.txt",
+                      "secondi":  13.3,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AdApplicationButton x3, AfxFrameOrView140u x1, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  12 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  12 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  12 s: CPU 117.1% di un core (14.6% della macchina, 8 core), memoria 378 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 13.3 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/acadsharp/da-dxf/dwg-spline-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-spline",
+                      "versione":  "2013",
+                      "sha256":  "a1916c837a687e96307a64047b17acef707dff1f66420ecfc7c6f98ea44e43c4",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  13,
+                      "recupero_corretti":  13,
+                      "recupero_righe":  [
+                                             "Valid objects 173    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/acadsharp/da-dxf/dwg-spline-2013.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/acadsharp/da-dxf/dwg-spline-2013.txt",
+                      "secondi":  13.1,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AdApplicationButton x3, AfxFrameOrView140u x1, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "         (UIA) [Text] Type a command",
+                                                        "         (UIA) [Button] M0,4L4,0 8,4z",
+                                                        "         (UIA) [Button] M0,0L4,4 8,0z",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  11 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Start]\u0027 (AfxMDIFrame140u)",
+                                                        "  11 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HH_API x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x6, IME x5, MSCTFIME UI x1, OleDdeWndClass x1"
+                                                    ],
+                                       "cpu":  [
+                                                   "  11 s: CPU 102.5% di un core (12.8% della macchina, 8 core), memoria 579 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 13.1 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/libredwg/da-dxf/dwg-spline-2013.dwg",
+                      "scrittore":  "libredwg",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-spline",
+                      "versione":  "2013",
+                      "sha256":  "6dc1197e060155a2fa5da108cbb6ce6b37a7e077abbf3cf36526af8fc8c28d9b",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  8,
+                      "recupero_corretti":  8,
+                      "recupero_righe":  [
+                                             "Valid objects 179    Invalid objects 0",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 91 object type AcDbSpline",
+                                             "Error 34 (eWrongObjectType)                       Object discarded",
+                                             "Reading handle A5 object type AcDbSpline",
+                                             "Error 150 (eGeneralModelingFailure)                       Object discarded (×6)",
+                                             "Reading handle A6 object type AcDbSpline",
+                                             "Reading handle A7 object type AcDbSpline",
+                                             "Reading handle A8 object type AcDbSpline",
+                                             "Reading handle 178 object type AcDbSpline",
+                                             "Reading handle 1A8 object type AcDbSpline",
+                                             "UXAREA      0.00                 0.00                    1.00",
+                                             "UXDWG       0.00                 0.00                   4.121486E+011",
+                                             "UXLENI      0.00                 0.00                    1.00",
+                                             "UXLENO      0.00                 0.00                    1.00",
+                                             "Error found in auditing header variables",
+                                             "AcDbViewportTable(8)    Regapp ID Missing or bad ID: $AUDIT_BAD_APPID1   Replaced Record.",
+                                             "DIMTXT       0.0000               invalid               0.1800",
+                                             "DIMALTF      0.0000               invalid               25.4000",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/libredwg/da-dxf/dwg-spline-2013.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/libredwg/da-dxf/dwg-spline-2013.txt",
+                      "secondi":  12.7,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AdApplicationButton x3, AfxFrameOrView140u x1, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  11 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  11 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  11 s: CPU 113.7% di un core (14.2% della macchina, 8 core), memoria 375 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 12.7 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/acadsharp/da-dxf/dwg-spline-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-spline",
+                      "versione":  "2018",
+                      "sha256":  "70217c7232de881684fd64b90ff1a80db3df67e2c179a7d8c97b9fc0ad65f5d0",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  13,
+                      "recupero_corretti":  13,
+                      "recupero_righe":  [
+                                             "Valid objects 165    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/acadsharp/da-dxf/dwg-spline-2018.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/acadsharp/da-dxf/dwg-spline-2018.txt",
+                      "secondi":  13.2,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AdApplicationButton x3, AfxFrameOrView140u x1, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  11 s: risponde",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Start]\u0027 (AfxMDIFrame140u)",
+                                                        "  11 s: finestre nascoste: AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HH_API x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x5, IME x5, MSCTFIME UI x1, OleDdeWndClass x1"
+                                                    ],
+                                       "cpu":  [
+                                                   "  11 s: CPU 107.0% di un core (13.4% della macchina, 8 core), memoria 577 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 13.2 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/libredwg/da-dxf/dwg-spline-2018.dwg",
+                      "scrittore":  "libredwg",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-spline",
+                      "versione":  "2018",
+                      "sha256":  "5f8a971c3188e7f55afc5546d7c7c54661c1c8ebfb5b7b2ac350d5e5327c6980",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  8,
+                      "recupero_corretti":  8,
+                      "recupero_righe":  [
+                                             "Valid objects 167    Invalid objects 0",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 91 object type AcDbSpline",
+                                             "Error 34 (eWrongObjectType)                       Object discarded",
+                                             "Reading handle A5 object type AcDbSpline",
+                                             "Error 150 (eGeneralModelingFailure)                       Object discarded (×6)",
+                                             "Reading handle A6 object type AcDbSpline",
+                                             "Reading handle A7 object type AcDbSpline",
+                                             "Reading handle A8 object type AcDbSpline",
+                                             "Reading handle 178 object type AcDbSpline",
+                                             "Reading handle 1A8 object type AcDbSpline",
+                                             "UXAREA      0.00                 0.00                    1.00",
+                                             "UXDWG       0.00                 0.00                   4.121486E+011",
+                                             "UXLENI      0.00                 0.00                    1.00",
+                                             "UXLENO      0.00                 0.00                    1.00",
+                                             "Error found in auditing header variables",
+                                             "AcDbViewportTable(8)    Regapp ID Missing or bad ID: $AUDIT_BAD_APPID1   Replaced Record.",
+                                             "DIMTXT       0.0000               invalid               0.1800",
+                                             "DIMALTF      0.0000               invalid               25.4000",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/libredwg/da-dxf/dwg-spline-2018.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/libredwg/da-dxf/dwg-spline-2018.txt",
+                      "secondi":  12.7,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AdApplicationButton x3, AfxFrameOrView140u x1, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "         (UIA) [Button] M0,4L4,0 8,4z",
+                                                        "         (UIA) [Button] M0,0L4,4 8,0z",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  11 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  11 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  11 s: CPU 114.1% di un core (14.3% della macchina, 8 core), memoria 378 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 12.7 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-allineamento-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-stile-tabella-allineamento",
+                      "versione":  "2018",
+                      "sha256":  "9b60ea56cb194489109ea727fc927d6f8659d63affe24cdd39173d1acb4fa09f",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  22,
+                      "recupero_corretti":  22,
+                      "recupero_righe":  [
+                                             "Valid objects 133    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/acadsharp/da-dxf/dwg-stile-tabella-allineamento-2018.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/acadsharp/da-dxf/dwg-stile-tabella-allineamento-2018.txt",
+                      "secondi":  12.9,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AdApplicationButton x3, AfxFrameOrView140u x1, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "         (UIA) [Text] Type a command",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  11 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  11 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  11 s: CPU 114.5% di un core (14.3% della macchina, 8 core), memoria 378 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 12.9 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-base-2010.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-stile-tabella-base",
+                      "versione":  "2010",
+                      "sha256":  "1be1b09f285ce0fded6f2dacd80cbb275cb9a510e48c0f1adf85cf9e8c39ce3a",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  23,
+                      "recupero_corretti":  23,
+                      "recupero_righe":  [
+                                             "Valid objects 191    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "Reading handle 34 object type AcDbVisualStyle",
+                                             "Error 67 (eDwgObjectImproperlyRead)                       Object discarded",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDictionary(29)            Dim ePermanentlyErased    Delete Entry",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/acadsharp/da-dxf/dwg-stile-tabella-base-2010.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/acadsharp/da-dxf/dwg-stile-tabella-base-2010.txt",
+                      "secondi":  12.7,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AdApplicationButton x3, AfxFrameOrView140u x1, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "         (UIA) [Text] Type a command",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  11 s: risponde",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [dwg-stile-tabella-base-2010-scarto.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  11 s: finestre nascoste:  x19, AdApplicationButton x3, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x1"
+                                                    ],
+                                       "cpu":  [
+                                                   "  11 s: CPU 112.0% di un core (14.0% della macchina, 8 core), memoria 375 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 12.7 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/libredwg/da-dxf/dwg-stile-tabella-base-2010.dwg",
+                      "scrittore":  "libredwg",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-stile-tabella-base",
+                      "versione":  "2010",
+                      "sha256":  "2fdcceca30b88cdb057273c4199921b417fdf02e19a04dc63a333e50b860d419",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  7,
+                      "recupero_corretti":  7,
+                      "recupero_righe":  [
+                                             "Valid objects 198    Invalid objects 0",
+                                             "Salvaged database from drawing.",
+                                             "UXAREA      0.00                 0.00                    1.00",
+                                             "UXDWG       0.00                 0.00                   4.121486E+011",
+                                             "UXLENI      0.00                 0.00                    1.00",
+                                             "UXLENO      0.00                 0.00                    1.00",
+                                             "Error found in auditing header variables",
+                                             "DIMTXT       0.0000               invalid               0.1800",
+                                             "DIMALTF      0.0000               invalid               25.4000",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/libredwg/da-dxf/dwg-stile-tabella-base-2010.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/libredwg/da-dxf/dwg-stile-tabella-base-2010.txt",
+                      "secondi":  12.6,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AdApplicationButton x3, AfxFrameOrView140u x1, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  11 s: risponde",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Start]\u0027 (AfxMDIFrame140u)",
+                                                        "  11 s: finestre nascoste: AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HH_API x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x5, IME x5, MSCTFIME UI x1, OleDdeWndClass x1"
+                                                    ],
+                                       "cpu":  [
+                                                   "  11 s: CPU  99.1% di un core (12.4% della macchina, 8 core), memoria 581 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 12.6 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-base-2013.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-stile-tabella-base",
+                      "versione":  "2013",
+                      "sha256":  "f61859561fa784b951a8c420b1c5eb85b78d5f64c59a429a52e18e23333fc3b7",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  22,
+                      "recupero_corretti":  22,
+                      "recupero_righe":  [
+                                             "Valid objects 141    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/acadsharp/da-dxf/dwg-stile-tabella-base-2013.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/acadsharp/da-dxf/dwg-stile-tabella-base-2013.txt",
+                      "secondi":  12.4,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AdApplicationButton x3, AfxFrameOrView140u x1, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  11 s: risponde",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [dwg-stile-tabella-base-2013-scarto.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  11 s: finestre nascoste:  x19, AdApplicationButton x3, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x1"
+                                                    ],
+                                       "cpu":  [
+                                                   "  11 s: CPU 115.0% di un core (14.4% della macchina, 8 core), memoria 362 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 12.4 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/libredwg/da-dxf/dwg-stile-tabella-base-2013.dwg",
+                      "scrittore":  "libredwg",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-stile-tabella-base",
+                      "versione":  "2013",
+                      "sha256":  "0be13cebb79e1175a7974ed8a64bbabd883e07416377d5e862e7432bf6bc309c",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  8,
+                      "recupero_corretti":  8,
+                      "recupero_righe":  [
+                                             "Valid objects 148    Invalid objects 0",
+                                             "Salvaged database from drawing.",
+                                             "UXAREA      0.00                 0.00                    1.00",
+                                             "UXDWG       0.00                 0.00                   4.121486E+011",
+                                             "UXLENI      0.00                 0.00                    1.00",
+                                             "UXLENO      0.00                 0.00                    1.00",
+                                             "Error found in auditing header variables",
+                                             "AcDbViewportTable(8)    Regapp ID Missing or bad ID: $AUDIT_BAD_APPID1   Replaced Record.",
+                                             "DIMTXT       0.0000               invalid               0.1800",
+                                             "DIMALTF      0.0000               invalid               25.4000",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/libredwg/da-dxf/dwg-stile-tabella-base-2013.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/libredwg/da-dxf/dwg-stile-tabella-base-2013.txt",
+                      "secondi":  12.4,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AdApplicationButton x3, AfxFrameOrView140u x1, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "         (UIA) [Text] Type a command",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  11 s: risponde",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Start]\u0027 (AfxMDIFrame140u)",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  11 s: finestre nascoste:  x18, AdApplicationButton x3"
+                                                    ],
+                                       "cpu":  [
+                                                   "  11 s: CPU 112.5% di un core (14.1% della macchina, 8 core), memoria 377 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 12.4 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-base-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-stile-tabella-base",
+                      "versione":  "2018",
+                      "sha256":  "25ad910eea1268060dc41fe6786169f481f76bcde672969d572aa3245a5829b7",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  22,
+                      "recupero_corretti":  22,
+                      "recupero_righe":  [
+                                             "Valid objects 133    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/acadsharp/da-dxf/dwg-stile-tabella-base-2018.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/acadsharp/da-dxf/dwg-stile-tabella-base-2018.txt",
+                      "secondi":  21.1,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AdApplicationButton x3, AfxFrameOrView140u x1, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  13 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "         (UIA) errore",
+                                                        "  13 s: finestre nascoste:  x23"
+                                                    ],
+                                       "cpu":  [
+                                                   "  13 s: CPU 157.4% di un core (19.7% della macchina, 8 core), memoria 339 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 21.1 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-bordi-esterni-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-stile-tabella-bordi-esterni",
+                      "versione":  "2018",
+                      "sha256":  "3112c23b83918a6d96c6e0e68afe048b3b8704909183de55cff89f71fb330f28",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  22,
+                      "recupero_corretti":  22,
+                      "recupero_righe":  [
+                                             "Valid objects 133    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/acadsharp/da-dxf/dwg-stile-tabella-bordi-esterni-2018.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/acadsharp/da-dxf/dwg-stile-tabella-bordi-esterni-2018.txt",
+                      "secondi":  16.5,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  14 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  14 s: finestre nascoste:  x23"
+                                                    ],
+                                       "cpu":  [
+                                                   "  14 s: CPU 127.4% di un core (15.9% della macchina, 8 core), memoria 381 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 16.5 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-bordi-interni-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-stile-tabella-bordi-interni",
+                      "versione":  "2018",
+                      "sha256":  "d628724666d68c44b5a99b1c8a39daf11549df0170f571de325655f48eb6ec48",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  22,
+                      "recupero_corretti":  22,
+                      "recupero_righe":  [
+                                             "Valid objects 133    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/acadsharp/da-dxf/dwg-stile-tabella-bordi-interni-2018.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/acadsharp/da-dxf/dwg-stile-tabella-bordi-interni-2018.txt",
+                      "secondi":  15.7,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x2, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  14 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  14 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  14 s: CPU 123.9% di un core (15.5% della macchina, 8 core), memoria 379 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 15.7 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-cella-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-stile-tabella-cella",
+                      "versione":  "2018",
+                      "sha256":  "5270f31b1a6093d5786754f1f3fe98fe063a3030875097723ffaf6e1b04ba7c2",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  22,
+                      "recupero_corretti":  22,
+                      "recupero_righe":  [
+                                             "Valid objects 133    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/acadsharp/da-dxf/dwg-stile-tabella-cella-2018.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/acadsharp/da-dxf/dwg-stile-tabella-cella-2018.txt",
+                      "secondi":  15.3,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "         (UIA) [Text] Type a command",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  13 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  13 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  13 s: CPU 124.9% di un core (15.6% della macchina, 8 core), memoria 383 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 15.3 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-direzione-su-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-stile-tabella-direzione-su",
+                      "versione":  "2018",
+                      "sha256":  "1a7cc3b6211664315681690c3b789e3fe60fef47c3b1d2d4064441a2b320da54",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  22,
+                      "recupero_corretti":  22,
+                      "recupero_righe":  [
+                                             "Valid objects 133    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/acadsharp/da-dxf/dwg-stile-tabella-direzione-su-2018.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/acadsharp/da-dxf/dwg-stile-tabella-direzione-su-2018.txt",
+                      "secondi":  15,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  13 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  13 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  13 s: CPU 126.2% di un core (15.8% della macchina, 8 core), memoria 380 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 15 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-formato-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-stile-tabella-formato",
+                      "versione":  "2018",
+                      "sha256":  "822fda8af6f968a4ee0f8569426ab470d3425df18290ce8a61a4ed137d9ce3cf",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  22,
+                      "recupero_corretti":  22,
+                      "recupero_righe":  [
+                                             "Valid objects 133    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/acadsharp/da-dxf/dwg-stile-tabella-formato-2018.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/acadsharp/da-dxf/dwg-stile-tabella-formato-2018.txt",
+                      "secondi":  15.4,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "         (UIA) [Text] Type a command",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  13 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  13 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  13 s: CPU 123.9% di un core (15.5% della macchina, 8 core), memoria 382 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 15.4 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-margini-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-stile-tabella-margini",
+                      "versione":  "2018",
+                      "sha256":  "bb04679b028a5ae70b59d8a7128c9c171b43387b266fc77d747c694d3b208fc3",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  22,
+                      "recupero_corretti":  22,
+                      "recupero_righe":  [
+                                             "Valid objects 133    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/acadsharp/da-dxf/dwg-stile-tabella-margini-2018.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/acadsharp/da-dxf/dwg-stile-tabella-margini-2018.txt",
+                      "secondi":  14.5,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste: AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x4, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  13 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  13 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  13 s: CPU 122.7% di un core (15.3% della macchina, 8 core), memoria 385 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 14.5 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-riempimento-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-stile-tabella-riempimento",
+                      "versione":  "2018",
+                      "sha256":  "150a1bc08efc45489d59d4ce742bc62b4d4d02ee3ee453faaf231dbaa0223390",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  22,
+                      "recupero_corretti":  22,
+                      "recupero_righe":  [
+                                             "Valid objects 133    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/acadsharp/da-dxf/dwg-stile-tabella-riempimento-2018.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/acadsharp/da-dxf/dwg-stile-tabella-riempimento-2018.txt",
+                      "secondi":  14.9,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "         (UIA) [Text] Type a command",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste: AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x4, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  13 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  13 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  13 s: CPU 118.8% di un core (14.9% della macchina, 8 core), memoria 379 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 14.9 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-senza-intestazione-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-stile-tabella-senza-intestazione",
+                      "versione":  "2018",
+                      "sha256":  "725fdc8a10e435a6ee9fd0d5e1532f294d44a7d9561b8a5f9dd896c9b373c349",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  22,
+                      "recupero_corretti":  22,
+                      "recupero_righe":  [
+                                             "Valid objects 133    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/acadsharp/da-dxf/dwg-stile-tabella-senza-intestazione-2018.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/acadsharp/da-dxf/dwg-stile-tabella-senza-intestazione-2018.txt",
+                      "secondi":  13.8,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AdApplicationButton x3, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  12 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  12 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  12 s: CPU 119.0% di un core (14.9% della macchina, 8 core), memoria 373 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 13.8 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-senza-titolo-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-stile-tabella-senza-titolo",
+                      "versione":  "2018",
+                      "sha256":  "20afd8c4e152180168215b3b9c3bd73308581118df5a990ada900ee42597c064",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  22,
+                      "recupero_corretti":  22,
+                      "recupero_righe":  [
+                                             "Valid objects 133    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/acadsharp/da-dxf/dwg-stile-tabella-senza-titolo-2018.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/acadsharp/da-dxf/dwg-stile-tabella-senza-titolo-2018.txt",
+                      "secondi":  13.8,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  12 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  12 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  12 s: CPU 119.9% di un core (15.0% della macchina, 8 core), memoria 374 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 13.8 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  },
+                  {
+                      "file":  "aggiunte-2/scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-testo-dati-2018.dwg",
+                      "scrittore":  "acadsharp",
+                      "fonte":  "da-dxf",
+                      "disegno":  "dwg-stile-tabella-testo-dati",
+                      "versione":  "2018",
+                      "sha256":  "32f13de3de513aae750e7b4a1b00a70924bae3d7c0f679b2234cfecc2852ed0d",
+                      "prodotto":  "AutoCAD LT 2026 (acadlt.exe, interfaccia avviata con uno script)",
+                      "recupero_tentato":  true,
+                      "recuperato":  true,
+                      "recupero_salvato":  true,
+                      "recupero_errori":  22,
+                      "recupero_corretti":  22,
+                      "recupero_righe":  [
+                                             "Valid objects 133    Invalid objects 0",
+                                             "Reading handle E object type AcDbDictionaryWithDefault",
+                                             "Error 13 (eUnknownHandle)                       Object discarded",
+                                             "Creating new ACAD_PLOTSTYLENAME dictionary",
+                                             "Setting hdr ACAD_PLOTSETTINGS dict id.",
+                                             "Setting hdr ACAD_VISUALSTYLE dict id.",
+                                             "Salvaged database from drawing.",
+                                             "AcDbTableStyle(65)                was repaired.",
+                                             "AcDbDimStyleTableRecord: \"ISO-25\"",
+                                             "Not in Table          Added"
+                                         ],
+                      "audit_errori":  0,
+                      "audit_completo":  true,
+                      "audit_righe":  [
+
+                                      ],
+                      "dxf":  "autocad-aggiunte-2/recupero/dxf/riscritti/acadsharp/da-dxf/dwg-stile-tabella-testo-dati-2018.dxf",
+                      "log":  "autocad-aggiunte-2/recupero/log/riscritti/acadsharp/da-dxf/dwg-stile-tabella-testo-dati-2018.txt",
+                      "secondi":  13.6,
+                      "note":  [
+                                   "DXF: ACAD_LAST_SAVED_VERSION_INFO tolto",
+                                   "variabili dopo RECOVER: PROXYNOTICE=0 CMDDIA=0"
+                               ],
+                      "diagnosi":  {
+                                       "finestre":  [
+                                                        "   2 s: risponde",
+                                                        "   2 s: finestre nascoste: AdApplicationButton x3, AfxMDIFrame140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x2, OleDdeWndClass x1",
+                                                        "   4 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "       finestra \u0027Autodesk AutoCAD LT 2026 - [Drawing1.dwg]\u0027 (AfxMDIFrame140u)",
+                                                        "   4 s: finestre nascoste:  x1, AdApplicationButton x3, adpsdknotification x1, AfxFrameOrView140u x1, DDEMLEvent x1, DDEMLMom x1, GDI+ Hook Window Class x1, HwndWrapper[DefaultDomain;;\u003cguid\u003e] x3, IME x3, MSCTFIME UI x1, OleDdeWndClass x1",
+                                                        "  12 s: risponde",
+                                                        "       finestra \u0027\u0027 (HwndWrapper[DefaultDomain;;\u003cguid\u003e])",
+                                                        "  12 s: finestre nascoste:  x24"
+                                                    ],
+                                       "cpu":  [
+                                                   "  12 s: CPU 116.9% di un core (14.6% della macchina, 8 core), memoria 374 MB, risponde"
+                                               ],
+                                       "finestre_alla_fine":  [
+
+                                                              ],
+                                       "fine":  "AutoCAD uscito da solo dopo 13.6 s, codice d\u0027uscita 0"
+                                   },
+                      "variabili":  "PROXYNOTICE=0, CMDDIA=0",
+                      "cronologia_completa":  true
+                  }
+              ]
+}

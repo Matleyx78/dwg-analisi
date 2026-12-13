@@ -204,7 +204,23 @@ tecnigrafo#1082.
 
 ## 5. Seduta con AutoCAD: DWG riscritti del secondo lotto delle aggiunte
 
-**Stato:** da fare.
+**Stato:** fatto, pull request #PR, esiti in
+[`risultati/autocad-aggiunte-2/`](../risultati/autocad-aggiunte-2/esiti.md):
+
+- console sui 115 DWG il 13/12/2026, con AutoCAD LT 2026: 69 superati.
+  Originali 23 su 23, riscritti da DWG 46 su 46 (ACadSharp e LibreDWG);
+  ACadSharp da DXF 0 su 23 aperti; LibreDWG da DXF 14 su 23 aperti (i 2018
+  tranne `dwg-spline`), nessuno superato: 4 errori di `AUDIT`
+  nell'intestazione (`UX*`, `AUDIT` fermato dopo le tabelle) in
+  `dwg-ellissi`, `dwg-polilinee-reti` e `dwg-stile-tabella-base`, 8 errori
+  (in più `DIMTXT`/`DIMALTF` dello stile di quota `Annotative`) nelle 11
+  varianti;
+- recupero senza mani dei 32 file che la console non apre, con la
+  sorveglianza della voce 3 (`PROXYNOTICE` 0, `CMDDIA` 0, tempo massimo
+  900 s): 32 recuperati, nessun blocco, poi `AUDIT` 0. Il recupero scarta
+  però delle entità: le due `PFACE` di `dwg-polilinee-reti` (ACadSharp e
+  LibreDWG) e le tre reti `AcDbPolygonMesh` (LibreDWG, 2010 e 2013), e in `dwg-spline` di
+  LibreDWG 3 spline nel 2010 e 7 nel 2013 e nel 2018. Dettagli in «In breve».
 
 **Perché.** Il secondo lotto delle aggiunte (`bench/batches/2.env`,
 dxf-test-file a `7cd064d`) ha riscritto con le due librerie i gruppi arrivati
