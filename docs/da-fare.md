@@ -201,3 +201,37 @@ AutoCAD LT 2026.
 **Esiti** in `risultati/autocad-dxf-dwg-grezzi/`, nello stesso formato di
 `risultati/autocad-dxf-dwg-stili/`, e un commento con gli esiti nella
 tecnigrafo#1082.
+
+## 5. Seduta con AutoCAD: DWG riscritti del secondo lotto delle aggiunte
+
+**Stato:** da fare.
+
+**Perché.** Il secondo lotto delle aggiunte (`bench/batches/2.env`,
+dxf-test-file a `7cd064d`) ha riscritto con le due librerie i gruppi arrivati
+dopo `dwg-polilinee`. Sono `dwg-ellissi`, `dwg-spline`, `dwg-polilinee-reti`
+(`PFACE` e `3DMESH`) e i 12 `dwg-stile-tabella-*`, cioè la base in 2010, 2013
+e 2018 e le 11 varianti solo in 2018. Questi DWG riscritti non li ha ancora
+aperti nessuno. Come per le polilinee della voce 1, la seduta dice se AutoCAD
+li accetta, e per gli stili di tabella se un parametro alla volta fa la
+differenza.
+
+**File** (92 + 23):
+
+- i 92 DWG di `risultati/aggiunte-2/scrittura/dwg/`, elencati con SHA-256 in
+  [`risultati/aggiunte-2/scrittura/elenco.json`](../risultati/aggiunte-2/scrittura/elenco.json)
+  (campo `file`, relativo a `risultati/aggiunte-2/`): ACadSharp e LibreDWG, da
+  DWG e da DXF;
+- per controllo, i 23 originali dei gruppi del lotto, `dwg/<gruppo>-<versione>.dwg`
+  di dxf-test-file al commit `7cd064d`, con lo SHA-256 del loro `.txt`.
+
+**Come.** Come la voce 1: controllo dello SHA-256, apertura con la console,
+`AUDIT` senza correggere, DXF 2018 con 16 decimali. Per i file che la console
+non apre, il recupero senza mani con `AUDIT` dopo, con la sorveglianza della
+voce 3 (finestre ogni 2 s, CPU ogni 10 s, `PROXYNOTICE` 0, `CMDDIA` 0, tempo
+massimo 900 s). Vanno bene AutoCAD 2021 a casa o AutoCAD LT 2026 al lavoro.
+L'esito scrive il prodotto e la versione. Le reti `PFACE` e `3DMESH` LT non le
+crea, ma le apre.
+
+**Esiti** in `risultati/autocad-aggiunte-2/`, nello stesso formato di
+`risultati/autocad-dxf-dwg/`: `esiti.json`, `esiti.md`, `log/`, `dxf/`,
+`recupero/`, con le varianti `riscritti` e `originale`.
