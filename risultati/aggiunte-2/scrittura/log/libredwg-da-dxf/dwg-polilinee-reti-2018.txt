@@ -1,0 +1,301 @@
+--- stderr
+ed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+ERROR: Invalid DXF code 100 for VERTEX_2D
+Warning: Skipping failed entity "VERTEX_2D", continuing
+
+ERROR: Illegal subclass AcDbPolygonMeshVertex in object VERTEX_2D
+... 191 more lines

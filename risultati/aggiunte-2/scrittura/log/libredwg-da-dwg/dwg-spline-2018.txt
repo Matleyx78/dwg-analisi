@@ -1,0 +1,38 @@
+--- stderr
+Warning: Unknown flag (0x8)
+Warning: Unknown flag (0x8)
+Warning: Unknown flag (0x8)
+Warning: Unknown flag (0x8)
+Warning: Unknown flag (0x8)
+Warning: Unknown flag (0x8)
+Warning: Unknown flag (0x8)
+Warning: AcDs schdat segment yet unhandled
+Warning: AcDs _data_ segment yet unhandled
+Warning: AcDs prvsav segment yet unhandled
+
+==========================================
+Warning: Unknown flag (0x8)
+Warning: Unknown flag (0x8)
+Warning: Unknown flag (0x8)
+Warning: Unknown flag (0x8)
+Warning: Unknown flag (0x8)
+Warning: Unknown flag (0x8)
+Warning: Unknown flag (0x8)
+Warning: AcDs schdat segment yet unhandled
+
+==========================================
+Warning: Unknown flag (0x8)
+Warning: Unknown flag (0x8)
+Warning: Unknown flag (0x8)
+Warning: Unknown flag (0x8)
+Warning: Unknown flag (0x8)
+Warning: Unknown flag (0x8)
+Warning: Unknown flag (0x8)
+Warning: AcDs _data_ segment yet unhandled
+Warning: AcDs schdat segment yet unhandled
+Warning: AcDs schdat segment yet unhandled
+
+--- stdout
+Reading DWG file <dati>/dwg-spline-2018.dwg
+Writing DWG file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-spline-2018.dwg
+Re-reading created file <risultati>/scrittura/dwg/libredwg/da-dwg/dwg-spline-2018.dwg

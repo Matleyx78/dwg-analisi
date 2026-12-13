@@ -1,0 +1,830 @@
+[
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-ellissi-2010.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-ellissi",
+  "version": "2010",
+  "bytes": 24110,
+  "sha256": "d8174ea840b4ce8f4310e422fb94e239546ba2abb356832cf68baeb4a87fbe25"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-ellissi-2010.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-ellissi",
+  "version": "2010",
+  "bytes": 19144,
+  "sha256": "1317b8e1bf231e87bebf940107acdf6c4d95f7d5d71f4c7545171ac084a8e5db"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-ellissi-2010.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-ellissi",
+  "version": "2010",
+  "bytes": 63241,
+  "sha256": "b7145332c28b44716859fdf044e30fa6914607b725ad8ed8ba0c821e26431596"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-ellissi-2010.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-ellissi",
+  "version": "2010",
+  "bytes": 17953,
+  "sha256": "110494ad60fc06c9a4aa32b8b7d8f019eadc6b991cc044ea7770c3571b30496b"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-ellissi-2013.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-ellissi",
+  "version": "2013",
+  "bytes": 14992,
+  "sha256": "d9092438bf1ecbd941ae1f89b980e55795b1c21fffc781afeb5c9b88d403c36c"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-ellissi-2013.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-ellissi",
+  "version": "2013",
+  "bytes": 14253,
+  "sha256": "7412d9d1819494433ff80516f956a9cd00165f759d997fa9359689e31f046ce6"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-ellissi-2013.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-ellissi",
+  "version": "2013",
+  "bytes": 20945,
+  "sha256": "70911b5c5052189d696ede377dee8737aebb172532a6e234caf4223e8397c10e"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-ellissi-2013.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-ellissi",
+  "version": "2013",
+  "bytes": 16273,
+  "sha256": "e56b305b3dcd03dbef13ec6fbd04e784e39c94ff926ee74b316f5e2b33347c17"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-ellissi-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-ellissi",
+  "version": "2018",
+  "bytes": 14192,
+  "sha256": "009099f3cc57fc43b5b96a10ed4045f6280fa3b4cc9e41fa8706ef8d58a48c96"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-ellissi-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-ellissi",
+  "version": "2018",
+  "bytes": 13453,
+  "sha256": "b8796eea4d399ca67c70152a3c54c1b46acbb001f76cc17ba6886e4be091ec91"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-ellissi-2018.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-ellissi",
+  "version": "2018",
+  "bytes": 20017,
+  "sha256": "d72ecb39683a2a9ccd48f38efe8f937b3260a7ac54c59193d017c5c3743793df"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-ellissi-2018.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-ellissi",
+  "version": "2018",
+  "bytes": 15313,
+  "sha256": "cc8842820d12031a8a3ece6de2e3d049b08b9af8bd026cfc72395d44730d5eaa"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-polilinee-reti-2010.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-polilinee-reti",
+  "version": "2010",
+  "bytes": 32176,
+  "sha256": "4bf1edbcfd0c9fcf81d5bb62d43f5162c9b4899c09cb4315766e07fa8b0a0504"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-polilinee-reti-2010.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-polilinee-reti",
+  "version": "2010",
+  "bytes": 26729,
+  "sha256": "8335794b86c513f57e12dfc8506c8cba046a10c3a35cb70d863cb62bc9994116"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-polilinee-reti-2010.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-polilinee-reti",
+  "version": "2010",
+  "bytes": 71977,
+  "sha256": "89e914b1b5671cb4d481e717ba757e2ea089714537e7e0a287485c4f493526a1"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-polilinee-reti-2010.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-polilinee-reti",
+  "version": "2010",
+  "bytes": 16961,
+  "sha256": "91e0a2c014353ea2c8e5f685d588d0b692a0ff9146a7c8a811341cbd3a7dec9e"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-polilinee-reti-2013.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-polilinee-reti",
+  "version": "2013",
+  "bytes": 23256,
+  "sha256": "01765e0b64f3d71de08294d09512c0e860eb146f85f7e6ce90b15acf6bfc285d"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-polilinee-reti-2013.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-polilinee-reti",
+  "version": "2013",
+  "bytes": 22255,
+  "sha256": "272a790ec6adf0ddf4b8dcfa062dcb0f20b439266251832e93a289ffbd322cba"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-polilinee-reti-2013.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-polilinee-reti",
+  "version": "2013",
+  "bytes": 29945,
+  "sha256": "d5700a1e46ed86581a82115282dcb6d3d6b7e06406b8bba252261d2d854a39d6"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-polilinee-reti-2013.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-polilinee-reti",
+  "version": "2013",
+  "bytes": 15249,
+  "sha256": "0d4949e1c3f7381cfc8bcfe3dcd64aacc31ad149562f24cf252cd5d2aa3cbd90"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-polilinee-reti-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-polilinee-reti",
+  "version": "2018",
+  "bytes": 22160,
+  "sha256": "815a7791e2c84219c815db88aa6cb242878ba161242fbb2c109107c42a2fa37b"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-polilinee-reti-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-polilinee-reti",
+  "version": "2018",
+  "bytes": 21421,
+  "sha256": "51e016e727c23fbefc271497080356b1c87c39858cf82ec0d7cdcb5b2f9daeb7"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-polilinee-reti-2018.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-polilinee-reti",
+  "version": "2018",
+  "bytes": 28753,
+  "sha256": "2304de6a4a6c6435527dda578fb30c18df312da23a09a72f7b43349e953f4e3b"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-polilinee-reti-2018.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-polilinee-reti",
+  "version": "2018",
+  "bytes": 14321,
+  "sha256": "1b1bf53b39e303876eae389508cb12a380886840c0e00a2010ff32a5c9f7192b"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-spline-2010.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-spline",
+  "version": "2010",
+  "bytes": 26635,
+  "sha256": "2ba861f5b0605938039125a25202cb85931d71a191c98ad28515af904d589f69"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-spline-2010.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-spline",
+  "version": "2010",
+  "bytes": 22085,
+  "sha256": "c70fa2b616b28d6adda38f8534e2d6f2aa00c1bad65d572d81327c3c4e79265a"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-spline-2010.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-spline",
+  "version": "2010",
+  "bytes": 66313,
+  "sha256": "5f6edb0217c9929f943de3ef16fad75550dda23d3da1bc8e42c209112a024ba4"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-spline-2010.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-spline",
+  "version": "2010",
+  "bytes": 20641,
+  "sha256": "c546cdfb87a744d69db2d27ff0de51044145514abd9941ccd81a5862995a64a5"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-spline-2013.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-spline",
+  "version": "2013",
+  "bytes": 17617,
+  "sha256": "fe6e77527eeb26a29964908a38571792bb2392a779a8ed38a3476bd64b938c73"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-spline-2013.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-spline",
+  "version": "2013",
+  "bytes": 17136,
+  "sha256": "a1916c837a687e96307a64047b17acef707dff1f66420ecfc7c6f98ea44e43c4"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-spline-2013.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-spline",
+  "version": "2013",
+  "bytes": 23793,
+  "sha256": "b94d8954cf65a98c298f3adc4a9b0aa2e7d56cce391e70674ecd67ebc29683f0"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-spline-2013.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-spline",
+  "version": "2013",
+  "bytes": 19025,
+  "sha256": "6dc1197e060155a2fa5da108cbb6ce6b37a7e077abbf3cf36526af8fc8c28d9b"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-spline-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-spline",
+  "version": "2018",
+  "bytes": 16817,
+  "sha256": "f712a7f873b11494cc2309e9fa4045c4b2882597937bdf4d4c1a0c8d0a64ce20"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-spline-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-spline",
+  "version": "2018",
+  "bytes": 16304,
+  "sha256": "70217c7232de881684fd64b90ff1a80db3df67e2c179a7d8c97b9fc0ad65f5d0"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-spline-2018.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-spline",
+  "version": "2018",
+  "bytes": 22897,
+  "sha256": "48cc4ad5fb9412a847f831becffb07bbd600c438ea112dfc5094b71a12dbb724"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-spline-2018.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-spline",
+  "version": "2018",
+  "bytes": 18097,
+  "sha256": "5f8a971c3188e7f55afc5546d7c7c54661c1c8ebfb5b7b2ac350d5e5327c6980"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-stile-tabella-allineamento-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-allineamento",
+  "version": "2018",
+  "bytes": 12365,
+  "sha256": "e0a2f119b83d7dba0cc52f95c18c1148b83e33cd9b70f496759347e520a11ef7"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-allineamento-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-allineamento",
+  "version": "2018",
+  "bytes": 11661,
+  "sha256": "9b60ea56cb194489109ea727fc927d6f8659d63affe24cdd39173d1acb4fa09f"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-stile-tabella-allineamento-2018.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-allineamento",
+  "version": "2018",
+  "bytes": 16177,
+  "sha256": "dad0a608e81ce5cab16fb0175bbae7df7b009acb808e6d6365ed374ec791612f"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-stile-tabella-allineamento-2018.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-allineamento",
+  "version": "2018",
+  "bytes": 12561,
+  "sha256": "2e96c0eae42866b5a369a7d32b2a9e90a396e1417618e1ff73b5243e88e01be1"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-stile-tabella-base-2010.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-base",
+  "version": "2010",
+  "bytes": 18993,
+  "sha256": "f138c1f60a211a210bdcba005b0ba309cf85db91316ead99a9ecde913ddf93d9"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-base-2010.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-base",
+  "version": "2010",
+  "bytes": 16806,
+  "sha256": "1be1b09f285ce0fded6f2dacd80cbb275cb9a510e48c0f1adf85cf9e8c39ce3a"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-stile-tabella-base-2010.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-base",
+  "version": "2010",
+  "bytes": 57769,
+  "sha256": "0c701879ecec85f564c6a8fee5a4ab7e85b6b4b83a677bdd4cbc3ab562f21127"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-stile-tabella-base-2010.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-base",
+  "version": "2010",
+  "bytes": 15969,
+  "sha256": "2fdcceca30b88cdb057273c4199921b417fdf02e19a04dc63a333e50b860d419"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-stile-tabella-base-2013.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-base",
+  "version": "2013",
+  "bytes": 13200,
+  "sha256": "81c8e69ca0458fcdb3451cc1277fe52d5db0d704496aa3f89961b90d526263f7"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-base-2013.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-base",
+  "version": "2013",
+  "bytes": 12429,
+  "sha256": "f61859561fa784b951a8c420b1c5eb85b78d5f64c59a429a52e18e23333fc3b7"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-stile-tabella-base-2013.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-base",
+  "version": "2013",
+  "bytes": 17105,
+  "sha256": "0c6ebb55871b52eb9e81d8c36769cce451e6ea596eaa7375310a36b4e736b824"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-stile-tabella-base-2013.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-base",
+  "version": "2013",
+  "bytes": 13489,
+  "sha256": "0be13cebb79e1175a7974ed8a64bbabd883e07416377d5e862e7432bf6bc309c"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-stile-tabella-base-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-base",
+  "version": "2018",
+  "bytes": 12365,
+  "sha256": "035f0d4bcacd16fcf6b83e6f4b7f11f86289da274ff7d61850595fb92023d393"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-base-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-base",
+  "version": "2018",
+  "bytes": 11693,
+  "sha256": "25ad910eea1268060dc41fe6786169f481f76bcde672969d572aa3245a5829b7"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-stile-tabella-base-2018.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-base",
+  "version": "2018",
+  "bytes": 16241,
+  "sha256": "3e5bc632753ee4b7e1ffd09e67ac69471f3fdb724b54907c7e9e721167d442cc"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-stile-tabella-base-2018.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-base",
+  "version": "2018",
+  "bytes": 12561,
+  "sha256": "5172c862fd8807b03ac909663befa68ab4e58425091079397f7792ead06b9eca"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-stile-tabella-bordi-esterni-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-bordi-esterni",
+  "version": "2018",
+  "bytes": 12397,
+  "sha256": "17f19e4a35f9c38701023b0e74eb0c624b83ec2f86e98008dbec367b4757fb35"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-bordi-esterni-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-bordi-esterni",
+  "version": "2018",
+  "bytes": 11661,
+  "sha256": "3112c23b83918a6d96c6e0e68afe048b3b8704909183de55cff89f71fb330f28"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-stile-tabella-bordi-esterni-2018.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-bordi-esterni",
+  "version": "2018",
+  "bytes": 16209,
+  "sha256": "d5936f3a4b72b8697f749b4ab31316eba84a2029206c3f80a176372b19486ca6"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-stile-tabella-bordi-esterni-2018.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-bordi-esterni",
+  "version": "2018",
+  "bytes": 12561,
+  "sha256": "004d602faf67f61721e5e8bd02547d0a91a6583e8cf2333e9e8caaf18a39050a"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-stile-tabella-bordi-interni-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-bordi-interni",
+  "version": "2018",
+  "bytes": 12365,
+  "sha256": "bc8f55646edd60c6878823d737821b48d47842df5028426e411b03af61dddf2e"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-bordi-interni-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-bordi-interni",
+  "version": "2018",
+  "bytes": 11661,
+  "sha256": "d628724666d68c44b5a99b1c8a39daf11549df0170f571de325655f48eb6ec48"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-stile-tabella-bordi-interni-2018.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-bordi-interni",
+  "version": "2018",
+  "bytes": 16177,
+  "sha256": "492bf1fd33e46d3d918bffe8fff530cd272e0b0e7ecb2f8297bf3fc528c3b9c5"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-stile-tabella-bordi-interni-2018.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-bordi-interni",
+  "version": "2018",
+  "bytes": 12529,
+  "sha256": "7ad31f586726bb9bc06866187e19a7d3315ebe14ee03e0c200a29b7515800e49"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-stile-tabella-cella-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-cella",
+  "version": "2018",
+  "bytes": 12493,
+  "sha256": "4a670aad88f76cd6d4e173f49b24bda361fbfc5c1cd11b6113e764c46f03794f"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-cella-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-cella",
+  "version": "2018",
+  "bytes": 11626,
+  "sha256": "5270f31b1a6093d5786754f1f3fe98fe063a3030875097723ffaf6e1b04ba7c2"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-stile-tabella-cella-2018.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-cella",
+  "version": "2018",
+  "bytes": 16401,
+  "sha256": "b2aa73de04201bda7152287e893d2e2789f9a2150b75c07c6afd14b1ee523c8a"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-stile-tabella-cella-2018.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-cella",
+  "version": "2018",
+  "bytes": 12721,
+  "sha256": "db7d69a5f5b9855841869e4e4089631bda0aee81f44c1e744d1e46ca4a91c0a6"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-stile-tabella-direzione-su-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-direzione-su",
+  "version": "2018",
+  "bytes": 12365,
+  "sha256": "e793a91b8c5bc0ceff68a45e7fffe831e104266864c15471e7562b091f3ed336"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-direzione-su-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-direzione-su",
+  "version": "2018",
+  "bytes": 11661,
+  "sha256": "1a7cc3b6211664315681690c3b789e3fe60fef47c3b1d2d4064441a2b320da54"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-stile-tabella-direzione-su-2018.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-direzione-su",
+  "version": "2018",
+  "bytes": 16177,
+  "sha256": "3d3c11729bcb0d16dd03b64995cede00a89e48e31ce7c312b3e949a060f51f4d"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-stile-tabella-direzione-su-2018.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-direzione-su",
+  "version": "2018",
+  "bytes": 12529,
+  "sha256": "b8e0de3964854234e5cbc05ae285abc074da9f1cd7a81f965c86f9a80a0c32d7"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-stile-tabella-formato-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-formato",
+  "version": "2018",
+  "bytes": 12397,
+  "sha256": "deafa9d7fe68be7356375b08c91289ec05efc7b43e331e168b100025d1eea989"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-formato-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-formato",
+  "version": "2018",
+  "bytes": 11661,
+  "sha256": "822fda8af6f968a4ee0f8569426ab470d3425df18290ce8a61a4ed137d9ce3cf"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-stile-tabella-formato-2018.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-formato",
+  "version": "2018",
+  "bytes": 16209,
+  "sha256": "c2eb1f43558f8de4ec895d8cf2375727b15df0a9032fc872551cd0b1599743dc"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-stile-tabella-formato-2018.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-formato",
+  "version": "2018",
+  "bytes": 12561,
+  "sha256": "3b2153de9827037c6932982184c1b58b88d7b35d197b876cdb06cb510a53cc0b"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-stile-tabella-margini-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-margini",
+  "version": "2018",
+  "bytes": 12365,
+  "sha256": "816937e6c09afc09c4b753aeed468ca25bb28ea5bb6baf4cef9599f13f486e03"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-margini-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-margini",
+  "version": "2018",
+  "bytes": 11661,
+  "sha256": "bb04679b028a5ae70b59d8a7128c9c171b43387b266fc77d747c694d3b208fc3"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-stile-tabella-margini-2018.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-margini",
+  "version": "2018",
+  "bytes": 16209,
+  "sha256": "bba3e3acd2d97f3b7aabcfe7bd5ee819286c4d96ae8d17d845dc4540a1f26311"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-stile-tabella-margini-2018.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-margini",
+  "version": "2018",
+  "bytes": 12593,
+  "sha256": "b3d2e98e7c323dfb1b13be00b34b85d4da30bbf3ceea1fdf0c40b862ea2c48ae"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-stile-tabella-riempimento-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-riempimento",
+  "version": "2018",
+  "bytes": 12365,
+  "sha256": "c235ae85619d6be15baebcb5500438553e8713e209286106df851f4378bca2b9"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-riempimento-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-riempimento",
+  "version": "2018",
+  "bytes": 11661,
+  "sha256": "150a1bc08efc45489d59d4ce742bc62b4d4d02ee3ee453faaf231dbaa0223390"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-stile-tabella-riempimento-2018.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-riempimento",
+  "version": "2018",
+  "bytes": 16177,
+  "sha256": "d250b25f8f5cef30ce5ce5456c5d4b88119ac75f024c00a5a12bb6ac7ed97fc3"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-stile-tabella-riempimento-2018.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-riempimento",
+  "version": "2018",
+  "bytes": 12529,
+  "sha256": "01ea9da511cd3648f379572fdc480e398e95775a4c95b65e377c4e92eb67a74d"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-stile-tabella-senza-intestazione-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-senza-intestazione",
+  "version": "2018",
+  "bytes": 12365,
+  "sha256": "d853e67f6d3c3fbc3cb58511b49008526f1cee06173d23fc348bf4b6960a0e38"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-senza-intestazione-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-senza-intestazione",
+  "version": "2018",
+  "bytes": 11661,
+  "sha256": "725fdc8a10e435a6ee9fd0d5e1532f294d44a7d9561b8a5f9dd896c9b373c349"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-stile-tabella-senza-intestazione-2018.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-senza-intestazione",
+  "version": "2018",
+  "bytes": 16177,
+  "sha256": "94bc8b50f2778ba95c212f79f9a2f8b3bb44cbd98d977995fa176f0d50b37377"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-stile-tabella-senza-intestazione-2018.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-senza-intestazione",
+  "version": "2018",
+  "bytes": 12529,
+  "sha256": "17899ee3aabe11b459ea5fa318e84f3ca57dd06f8d83a0dc0b7f3518dc1f0d7f"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-stile-tabella-senza-titolo-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-senza-titolo",
+  "version": "2018",
+  "bytes": 12365,
+  "sha256": "854964c85d509360e230807e3d30add5165651b77e5da00576e0d08c1b1d0bbd"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-senza-titolo-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-senza-titolo",
+  "version": "2018",
+  "bytes": 11661,
+  "sha256": "20afd8c4e152180168215b3b9c3bd73308581118df5a990ada900ee42597c064"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-stile-tabella-senza-titolo-2018.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-senza-titolo",
+  "version": "2018",
+  "bytes": 16177,
+  "sha256": "76d3b14ae0861fb4444072e28788cfc93d65eccf87e5e7e3901b3b05465da2b0"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-stile-tabella-senza-titolo-2018.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-senza-titolo",
+  "version": "2018",
+  "bytes": 12529,
+  "sha256": "0ef58b32f529356e9774c8ec3f53a3f7fe4048f7b06ae1e061642e1169678379"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dwg/dwg-stile-tabella-testo-dati-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-testo-dati",
+  "version": "2018",
+  "bytes": 12365,
+  "sha256": "60ad00d7d17fd38dcfab0e23ffed819321995edbbb5f5969ddd86e246c6c3a04"
+ },
+ {
+  "file": "scrittura/dwg/acadsharp/da-dxf/dwg-stile-tabella-testo-dati-2018.dwg",
+  "writer": "acadsharp",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-testo-dati",
+  "version": "2018",
+  "bytes": 11661,
+  "sha256": "32f13de3de513aae750e7b4a1b00a70924bae3d7c0f679b2234cfecc2852ed0d"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dwg/dwg-stile-tabella-testo-dati-2018.dwg",
+  "writer": "libredwg",
+  "source": "dwg",
+  "case": "dwg-stile-tabella-testo-dati",
+  "version": "2018",
+  "bytes": 16177,
+  "sha256": "6fb7ea70bef4c4fe46622a32d1ab78cd3299af54562a2d84454e0fc4ff02e4dc"
+ },
+ {
+  "file": "scrittura/dwg/libredwg/da-dxf/dwg-stile-tabella-testo-dati-2018.dwg",
+  "writer": "libredwg",
+  "source": "dxf",
+  "case": "dwg-stile-tabella-testo-dati",
+  "version": "2018",
+  "bytes": 12561,
+  "sha256": "e8302fee62887d5e08eb78212a4cce89353e954c2eac5849d255d89dcb3d4b2f"
+ }
+]

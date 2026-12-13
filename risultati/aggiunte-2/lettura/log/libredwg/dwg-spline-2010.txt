@@ -1,0 +1,5 @@
+--- dwg2dxf stderr
+
+--- dwgread stderr
+
+SUCCESS
