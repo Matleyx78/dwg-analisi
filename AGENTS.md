@@ -51,7 +51,15 @@ contraddice, fermati e segnalalo.
   loro commit di dxf-test-file in `bench/additions/versions.env`: passi 2 e 3
   con `bench/run.py` così com'è) in `risultati/aggiunte/firma.txt`, con i
   risultati in `risultati/aggiunte/`. Un gruppo nuovo di file di prova entra
-  dalle aggiunte, mai dal nucleo. La CI rifà solo la parte la cui firma è
+  dalle aggiunte, mai dal nucleo, e dopo il primo lotto (`dwg-polilinee`, i
+  cui DWG riscritti AutoCAD ha aperto) entra con un **lotto** nuovo:
+  `bench/batches/<n>.env` con il suo commit di dxf-test-file e i suoi casi,
+  eseguito da `bench/batches/ci.sh`, firma in
+  `risultati/aggiunte-<n>/firma.txt` e risultati in `risultati/aggiunte-<n>/`.
+  Un lotto nuovo non rifà quelli di prima. Per lo stesso motivo non si
+  cambiano `bench/additions/` (rifà il primo lotto), il `.env` di un lotto che
+  ha già i risultati (rifà quel lotto) né `bench/batches/ci.sh` (rifà tutti i
+  lotti dal secondo in poi). La CI rifà solo la parte la cui firma è
   cambiata (il nucleo rifà anche l'analisi). Con le firme uguali controlla
   soltanto che i risultati ci siano, ed è verde. Su `main` non scrive mai.
 - **Toccare il nucleo rifà i DWG riscritti**, e ACadSharp scrive byte diversi

@@ -14,6 +14,9 @@
 #                                   placeholders (risultati/firma-dxf-dwg.txt)
 #     bench/signature.sh additions  steps 2 and 3 on the test files added
 #                                   later (risultati/aggiunte/firma.txt)
+#     bench/signature.sh batch <n>  steps 2 and 3 on batch <n> of the test
+#                                   files added after those
+#                                   (risultati/aggiunte-<n>/firma.txt)
 #
 # The CI writes each signature with the results of its part; when it is
 # unchanged those results are up to date. The two parts are separate because
@@ -35,8 +38,13 @@ case ${1:-core} in
     additions)
         files=(bench/additions bench/run.py bench/dxfcmp.py bench/report.py
                bench/build.sh bench/versions.env bench/acadsharp) ;;
+    batch)
+        n=${2:?usage: $0 batch <n>}
+        files=(bench/batches/ci.sh "bench/batches/$n.env" bench/run.py
+               bench/dxfcmp.py bench/report.py bench/build.sh bench/versions.env
+               bench/acadsharp) ;;
     *)
-        echo "usage: $0 core|analysis|experiments|dxfdwg|additions" >&2
+        echo "usage: $0 core|analysis|experiments|dxfdwg|additions|batch <n>" >&2
         exit 2 ;;
 esac
 git ls-files -z "${files[@]}" | sort -z | xargs -0 sha256sum | sha256sum | cut -d ' ' -f 1
