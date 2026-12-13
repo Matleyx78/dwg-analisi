@@ -792,7 +792,7 @@ aggiunte, § 9.5; prima 12.500 e 28).
 | 2 | `VISUALSTYLE` e `MATERIAL` | io | 500 | media |
 | 2 | Stili (`MLEADERSTYLE`, `MLINESTYLE`, i due stili di vista) | io | 400 | media |
 | 2 | `TABLESTYLE`: descrizione, codici vecchi e `CELLSTYLEMAP` del DXF, stile di cella `Table` (§ 9.3) | io | 400 | media |
-| 2 | `ELLIPSE` e `SPLINE`, con i gruppi che AutoCAD calcola per il DXF: punti di controllo dai dati di adattamento (solid-space `spline_fit`), chiuse nella forma del DXF, codice 70, normale (§ 9.2; la `SPLINE` con la proposta A per la D4, § 9.5) | io | 550 | forte |
+| 2 | `ELLIPSE` e `SPLINE`, con i gruppi che AutoCAD calcola per il DXF: punti di controllo dai dati di adattamento (solid-space `spline_fit`), chiuse nella forma del DXF, codice 70, normale (§ 9.2; la `SPLINE` per l'aggiunta A alla D4, § 9.5) | io | 550 | forte |
 | 2 | `LEADER`, `MULTILEADER`, `MLINE` | io | 550 | media |
 | 2 | `VIEWPORT`, `FIELD`, `FIELDLIST`, `DIMASSOC`, testo annotativo | io | 450 | media |
 | 3 | `readDwg`: dai bit ai gruppi DXF nell'ordine di AutoCAD | io | 500 | forte |
@@ -823,7 +823,7 @@ dei DWG di prova (§ 6.2).
 | 2 | Campi che si calcolano solo in scrittura, per tipo | io | 500 | media |
 | 3 | Valori validi dei campi e delle variabili solo-DWG; versioni delle classi | io | 450 | media |
 | 3 | Oggetti solo-DXF e di round-trip (`CELLSTYLEMAP` in `TABLESTYLE`, regole del § 9.3) | io | 400 | media |
-| 3 | `SPLINE` in scrittura: la forma del DWG 2013 (dati di adattamento o punti di controllo), le chiuse, le spline modificate (§ 9.4, condizione 7; con la proposta A per la D4) | io | 350 | forte |
+| 3 | `SPLINE` in scrittura: la forma del DWG 2013 (dati di adattamento o punti di controllo), le chiuse, le spline modificate (§ 9.4, condizione 7; aggiunta A alla D4) | io | 350 | forte |
 | 3 | Tipi senza codificatore: avviso e omissione senza riferimenti pendenti | io | 350 | media |
 | 3 | Salvataggio in un'altra versione e avviso per i grezzi | io | 400 | media |
 | 3 | Disegno nuovo in DWG: oggetti e handle che AutoCAD pretende | io | 450 | forte |
@@ -1406,7 +1406,9 @@ gestiti, `POLYLINE` e `VERTEX` fra i comuni e `TABLESTYLE` fra gli oggetti
 del disegno vuoto, ma **non nomina `SPLINE`**: i 22 gestiti sono quelli di
 Tecnigrafo al momento dell'analisi (`bench/analysis/run.py`), e la `SPLINE`
 Tecnigrafo l'ha avuta con la 0.8.2, chiusa dopo. Letta alla lettera, la D4
-lascerebbe la `SPLINE` grezza. Non la cambio io: è una proposta da decidere.
+lascerebbe la `SPLINE` grezza. La proposta qui sotto il responsabile l'ha
+decisa con l'opzione A il 2026-12-13
+([commento nella #1075](https://github.com/Matleyx78/tecnigrafo/issues/1075#issuecomment-7680118775)).
 
 > **Proposta per la D4: `SPLINE` fra i tipi gestiti.**
 >
