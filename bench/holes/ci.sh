@@ -5,7 +5,9 @@
 # The method of the holes (tecnigrafo#1075) on the DWG test files: bit by bit
 # comparison of the base and of the variants with one parameter each, and of
 # the decoded fields with the DXF twin of AutoCAD. Pure Python, no library:
-# it needs neither ACadSharp nor LibreDWG.
+# it needs neither ACadSharp nor LibreDWG. It also reads the TABLESTYLE of
+# the DWG files rewritten in batch 2 and compares the DXF files that AutoCAD
+# saved from them with those of the originals (voce 5 of docs/da-fare.md).
 #
 #     bench/holes/ci.sh <data dir>
 #
@@ -37,6 +39,8 @@ if [[ $(git -C "$data" rev-parse HEAD) != "$commit" ]]; then
 fi
 
 python3 -I "$here/run.py" --data "$data/dwg" --out "$out" --commit "${commit:0:7}" \
+    --rewritten "$root/risultati/aggiunte-2/scrittura/dwg" \
+    --autocad "$root/risultati/autocad-aggiunte-2/dxf" \
     2>&1 | sed -e "s#$root#<repo>#g" -e "s#$HOME#<home>#g" | tee "$out/log.txt"
 status=${PIPESTATUS[0]}
 if (( status != 0 )); then

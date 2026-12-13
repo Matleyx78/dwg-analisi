@@ -13,7 +13,16 @@ tablestyle.py, and writes:
 - whether the translation of the fields to the DXF (legacy codes of
   TABLESTYLE and the CELLSTYLEMAP object) gives the DXF twin of AutoCAD.
 
-    bench/holes/run.py --data <dxf-test-file>/dwg --out risultati/buchi
+It also reads the TABLESTYLE of the DWG files that the two libraries
+rewrote (risultati/aggiunte-<n>/scrittura/dwg/) and compares the DXF files
+that AutoCAD saved from the rewritten DWG files with those it saved from the
+originals (risultati/autocad-aggiunte-<n>/dxf/), object by object: AutoCAD
+accepts a wrong value when it is encoded well, and only this comparison
+finds it.
+
+    bench/holes/run.py --data <dxf-test-file>/dwg --out risultati/buchi \
+        [--rewritten risultati/aggiunte-2/scrittura/dwg] \
+        [--autocad risultati/autocad-aggiunte-2/dxf]
 """
 
 import argparse
@@ -155,6 +164,104 @@ def field_diff(a, b):
     return out
 
 
+def rewritten_tablestyles(rewritten_dir, originals):
+    """Fields of TABLESTYLE that each library changes when it rewrites."""
+    out = {}
+    for path in sorted(glob.glob(os.path.join(rewritten_dir, '*', '*', f'{GROUP}-*.dwg'))):
+        writer = os.path.relpath(os.path.dirname(path), rewritten_dir)
+        name = os.path.basename(path)[:-4]
+        if name not in originals:
+            continue
+        dwg = DwgFile(open(path, 'rb').read())
+        entry = {}
+        for handle, orig in originals[name]['stili'].items():
+            try:
+                raw, bits = dwg.raw_object(int(handle, 16))
+            except KeyError:
+                entry[handle] = {'errore': 'oggetto assente'}
+                continue
+            dec = ts.TableStyle(raw, bits, dwg.version, int(handle, 16)).decode()
+            entry[handle] = {'errore': dec.error, 'avanzati': dec.leftover(),
+                             'diversi': field_diff(orig, {'campi': dec.log})}
+        out.setdefault(writer, {})[name] = entry
+    return out
+
+
+def _norm(pairs):
+    out = []
+    for code, value in pairs:
+        value = value.strip()
+        try:
+            value = float(value)
+        except ValueError:
+            pass
+        out.append((code, value))
+    return out
+
+
+def _equal_pairs(a, b):
+    if len(a) != len(b):
+        return False
+    for (ca, va), (cb, vb) in zip(a, b):
+        if ca != cb:
+            return False
+        if isinstance(va, float) and isinstance(vb, float):
+            if abs(va - vb) > TOLERANCE:
+                return False
+        elif va != vb:
+            return False
+    return True
+
+
+def _codes_diff(a, b):
+    """Group codes whose values differ between two objects (multiset view)."""
+    ca = [(c, v) for c, v in a]
+    cb = [(c, v) for c, v in b]
+    codes = set()
+    for code in {c for c, _ in ca} | {c for c, _ in cb}:
+        va = [v for c, v in ca if c == code]
+        vb = [v for c, v in cb if c == code]
+        if len(va) != len(vb) or not _equal_pairs([(code, x) for x in va],
+                                                  [(code, x) for x in vb]):
+            codes.add(code)
+    return sorted(codes)
+
+
+def autocad_compare(autocad_dir):
+    """DXF of AutoCAD from each rewritten DWG against that from the original."""
+    out = {}
+    for path in sorted(glob.glob(os.path.join(autocad_dir, 'riscritti', '*', '*', '*.dxf'))):
+        writer = os.path.relpath(os.path.dirname(path),
+                                 os.path.join(autocad_dir, 'riscritti'))
+        name = os.path.basename(path)
+        original = os.path.join(autocad_dir, 'originali', name)
+        if not os.path.exists(original):
+            continue
+        a, b = read_dxf(original), read_dxf(path)
+        by_type = {}
+        for handle, obj in a.items():
+            t = by_type.setdefault(obj['type'], {'uguali': 0, 'diversi': 0,
+                                                 'persi': 0, 'in_piu': 0,
+                                                 'esempi': {}})
+            if handle not in b:
+                t['persi'] += 1
+                continue
+            pa, pb = _norm(obj['pairs']), _norm(b[handle]['pairs'])
+            if _equal_pairs(pa, pb):
+                t['uguali'] += 1
+            else:
+                t['diversi'] += 1
+                if len(t['esempi']) < 6:
+                    t['esempi'][handle] = _codes_diff(pa, pb)
+        for handle, obj in b.items():
+            if handle not in a:
+                by_type.setdefault(obj['type'], {'uguali': 0, 'diversi': 0,
+                                                 'persi': 0, 'in_piu': 0,
+                                                 'esempi': {}})['in_piu'] += 1
+        out.setdefault(writer, {})[name[:-4]] = by_type
+    return out
+
+
 # report --------------------------------------------------------------------
 
 def fmt(value):
@@ -289,7 +396,90 @@ def write_report(out_dir, results, data_dir):
     if not any_issue:
         lines.append('Nessuno.')
     lines.append('')
+    if 'riscritti' in results:
+        lines += ['## Riscritti dalle librerie', '',
+                  'Le `TABLESTYLE` dei DWG riscritti (`risultati/aggiunte-2/scrittura/dwg/`), '
+                  'decodificate con la stessa disposizione e confrontate campo per campo con '
+                  'quelle dell\'originale di AutoCAD. Per ogni scrittore: in quanti oggetti '
+                  'cambia ogni campo (indici tolti), con un esempio. Gli handle che cambiano '
+                  'solo perché lo scrittore rinumera gli oggetti (`owner`, `reactor`, `xdic`) '
+                  'sono contati a parte.', '']
+        for writer, by_file in results['riscritti'].items():
+            counts, examples, objects, changed, errors = {}, {}, 0, 0, []
+            leftover = set()
+            for name, entry in by_file.items():
+                for handle, e in entry.items():
+                    objects += 1
+                    if e.get('errore'):
+                        errors.append(f'{name} {handle}: {e["errore"]}')
+                        continue
+                    left = e['avanzati']
+                    leftover.add(f'{left.get("dati", 0)}/{left.get("testi", 0)}')
+                    diffs = [d for d in e['diversi']
+                             if not re.match(r'(owner|reactor|xdic)', d['campo'])]
+                    if diffs:
+                        changed += 1
+                    for d in diffs:
+                        key = re.sub(r'\[\d+\]', '[]', d['campo'])
+                        counts[key] = counts.get(key, 0) + 1
+                        examples.setdefault(key, f'{fmt(d["base"])} → {fmt(d["variante"])}')
+            lines += [f'### `{writer}`', '',
+                      f'{objects} oggetti, {changed} con campi diversi dall\'originale; '
+                      'bit avanzati nei dati e nei testi: '
+                      + ', '.join(sorted(leftover)) + '.', '']
+            if errors:
+                lines += ['Non decodificati: ' + '; '.join(errors) + '.', '']
+            if counts:
+                lines += ['| Campo | Oggetti | Esempio (originale → riscritto) |',
+                          '|---|---:|---|']
+                for key, n in sorted(counts.items(), key=lambda x: (-x[1], x[0])):
+                    lines.append(f'| `{key}` | {n} | {examples[key]} |')
+                lines.append('')
     with open(os.path.join(out_dir, 'tablestyle.md'), 'w', encoding='utf-8') as f:
+        f.write('\n'.join(lines))
+
+
+def write_autocad_report(out_dir, comparison, autocad_dir):
+    with open(os.path.join(out_dir, 'autocad-lotto-2.json'), 'w', encoding='utf-8') as f:
+        json.dump(comparison, f, indent=1, ensure_ascii=False)
+    lines = [
+        '# DXF di AutoCAD: riscritti contro originali, lotto 2',
+        '',
+        'Scritto dalla CI (`bench/holes/run.py`). Per ogni DWG riscritto del secondo '
+        'lotto delle aggiunte che AutoCAD LT 2026 ha aperto nella voce 5 di '
+        '`docs/da-fare.md`, il DXF 2018 che AutoCAD ne ha salvato '
+        '(`risultati/autocad-aggiunte-2/dxf/riscritti/`) contro quello che ha salvato '
+        'dall\'originale nella stessa seduta (`dxf/originali/`), oggetto per oggetto '
+        'per handle: numeri con tolleranza 1e-9, stringhe senza gli spazi ai lati. '
+        'Un file superato può avere valori diversi dall\'originale: AutoCAD non '
+        'segnala un valore sbagliato se è codificato bene. Gli oggetti che AutoCAD '
+        'rifà a ogni salvataggio con handle nuovi (`CELLSTYLEMAP`, dizionari e '
+        '`XRECORD` di round-trip) compaiono fra i persi e quelli in più.',
+        '',
+    ]
+    for writer, by_file in comparison.items():
+        totals = {}
+        for name, by_type in by_file.items():
+            for typ, t in by_type.items():
+                tt = totals.setdefault(typ, {'uguali': 0, 'diversi': 0, 'persi': 0,
+                                             'in_piu': 0, 'esempi': []})
+                for k in ('uguali', 'diversi', 'persi', 'in_piu'):
+                    tt[k] += t[k]
+                for h, codes in t['esempi'].items():
+                    if len(tt['esempi']) < 4:
+                        tt['esempi'].append(f'{name} {h}: {", ".join(map(str, codes))}')
+        lines += [f'## `{writer}` ({len(by_file)} file)', '',
+                  '| Tipo | Uguali | Diversi | Persi | In più | Esempi (file, handle: codici diversi) |',
+                  '|---|---:|---:|---:|---:|---|']
+        for typ, t in sorted(totals.items()):
+            if not (t['diversi'] or t['persi'] or t['in_piu']):
+                continue
+            lines.append(f'| `{typ}` | {t["uguali"]} | {t["diversi"]} | {t["persi"]} | '
+                         f'{t["in_piu"]} | {"; ".join(t["esempi"])} |')
+        same = sorted(t for t, v in totals.items()
+                      if not (v['diversi'] or v['persi'] or v['in_piu']))
+        lines += ['', 'Tutti uguali: ' + ', '.join(f'`{t}`' for t in same) + '.', '']
+    with open(os.path.join(out_dir, 'autocad-lotto-2.md'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(lines))
 
 
@@ -298,6 +488,8 @@ def main():
     parser.add_argument('--data', required=True, help='dxf-test-file/dwg')
     parser.add_argument('--out', required=True)
     parser.add_argument('--commit', default='?')
+    parser.add_argument('--rewritten', help='risultati/aggiunte-<n>/scrittura/dwg')
+    parser.add_argument('--autocad', help='risultati/autocad-aggiunte-<n>/dxf')
     args = parser.parse_args()
     paths = sorted(glob.glob(os.path.join(args.data, f'{GROUP}-*-20??.dwg')))
     if not paths:
@@ -319,7 +511,12 @@ def main():
         results[target][name] = field_diff(base, prova)
     results['prova_standard'] = field_diff(
         base, results['file'][f'{GROUP}-base-2018']['stili']['65'])
+    if args.rewritten:
+        originals = {n: r for n, r in results['file'].items()}
+        results['riscritti'] = rewritten_tablestyles(args.rewritten, originals)
     write_report(args.out, results, args.data)
+    if args.autocad:
+        write_autocad_report(args.out, autocad_compare(args.autocad), args.autocad)
     errors = [n for n, r in results['file'].items()
               if any(e['errore'] for e in r['stili'].values())]
     if errors:
