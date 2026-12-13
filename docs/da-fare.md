@@ -204,7 +204,7 @@ tecnigrafo#1082.
 
 ## 5. Seduta con AutoCAD: DWG riscritti del secondo lotto delle aggiunte
 
-**Stato:** fatto, pull request #PR, esiti in
+**Stato:** fatto, pull request #16, esiti in
 [`risultati/autocad-aggiunte-2/`](../risultati/autocad-aggiunte-2/esiti.md):
 
 - console sui 115 DWG il 13/12/2026, con AutoCAD LT 2026: 69 superati.
