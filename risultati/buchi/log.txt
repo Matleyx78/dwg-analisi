@@ -1,0 +1,14 @@
+dwg-stile-tabella-allineamento-2018: 65 Standard avanzati {'dati': 0, 'testi': 0, 'handle': 1}, 8D PROVA avanzati {'dati': 0, 'testi': 0, 'handle': 1}
+dwg-stile-tabella-base-2010: 65 Standard avanzati {'dati': 0, 'testi': 0, 'handle': 2}, 8D PROVA avanzati {'dati': 0, 'testi': 0, 'handle': 2}
+dwg-stile-tabella-base-2013: 65 Standard avanzati {'dati': 0, 'testi': 0, 'handle': 1}, 8D PROVA avanzati {'dati': 0, 'testi': 0, 'handle': 1}
+dwg-stile-tabella-base-2018: 65 Standard avanzati {'dati': 0, 'testi': 0, 'handle': 1}, 8D PROVA avanzati {'dati': 0, 'testi': 0, 'handle': 1}
+dwg-stile-tabella-bordi-esterni-2018: 65 Standard avanzati {'dati': 0, 'testi': 0, 'handle': 1}, 8D PROVA avanzati {'dati': 0, 'testi': 0, 'handle': 1}
+dwg-stile-tabella-bordi-interni-2018: 65 Standard avanzati {'dati': 0, 'testi': 0, 'handle': 1}, 8D PROVA avanzati {'dati': 0, 'testi': 0, 'handle': 1}
+dwg-stile-tabella-cella-2018: 65 Standard avanzati {'dati': 0, 'testi': 0, 'handle': 1}, 8D PROVA avanzati {'dati': 0, 'testi': 0, 'handle': 5}
+dwg-stile-tabella-direzione-su-2018: 65 Standard avanzati {'dati': 0, 'testi': 0, 'handle': 1}, 8D PROVA avanzati {'dati': 0, 'testi': 0, 'handle': 1}
+dwg-stile-tabella-formato-2018: 65 Standard avanzati {'dati': 0, 'testi': 0, 'handle': 1}, 8D PROVA avanzati {'dati': 0, 'testi': 0, 'handle': 1}
+dwg-stile-tabella-margini-2018: 65 Standard avanzati {'dati': 0, 'testi': 0, 'handle': 1}, 8D PROVA avanzati {'dati': 0, 'testi': 0, 'handle': 1}
+dwg-stile-tabella-riempimento-2018: 65 Standard avanzati {'dati': 0, 'testi': 0, 'handle': 1}, 8D PROVA avanzati {'dati': 0, 'testi': 0, 'handle': 1}
+dwg-stile-tabella-senza-intestazione-2018: 65 Standard avanzati {'dati': 0, 'testi': 0, 'handle': 1}, 8D PROVA avanzati {'dati': 0, 'testi': 0, 'handle': 1}
+dwg-stile-tabella-senza-titolo-2018: 65 Standard avanzati {'dati': 0, 'testi': 0, 'handle': 1}, 8D PROVA avanzati {'dati': 0, 'testi': 0, 'handle': 1}
+dwg-stile-tabella-testo-dati-2018: 65 Standard avanzati {'dati': 0, 'testi': 0, 'handle': 1}, 8D PROVA avanzati {'dati': 0, 'testi': 0, 'handle': 1}
