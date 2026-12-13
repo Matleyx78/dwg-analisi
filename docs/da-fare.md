@@ -62,14 +62,24 @@ AutoCAD LT 2026; l'esito scrive il prodotto e la versione.
 
 ## 2. Il primo buco: `TABLESTYLE`
 
-**Stato:** fatto il 03/12/2026 con AutoCAD LT 2026, tranne lo stile di
-cella: file in dxf-test-file, pull request
-[Matleyx78/dxf-test-file#35](https://github.com/Matleyx78/dxf-test-file/pull/35)
-(base e 10 varianti, tutte `RESULT: PASS`):
+**Stato:** fatto. File in dxf-test-file, tutti `RESULT: PASS`:
 
-- **saltato** `CELLA-PROVA`: la console non ha la finestra di `TABLESTYLE`
-  né ActiveX, e i codici DXF vecchi non hanno stili di cella; si può fare
-  solo a mano con l'interfaccia (scritto nel `.txt` della base);
+- base e 10 varianti il 03/12/2026 con AutoCAD LT 2026, pull request
+  [Matleyx78/dxf-test-file#35](https://github.com/Matleyx78/dxf-test-file/pull/35);
+- lo stile di cella `CELLA-PROVA` il 13/12/2026, a mano con la finestra di
+  `TABLESTYLE` di AutoCAD 2021 (la console non ha la finestra né ActiveX, e i
+  codici DXF vecchi non hanno stili di cella), pull request
+  [Matleyx78/dxf-test-file#39](https://github.com/Matleyx78/dxf-test-file/pull/39):
+  variante `dwg-stile-tabella-cella`, solo 2018. Il disegno di partenza è
+  fatto dalla ricetta della base, quindi `PROVA` è la stessa copia; nel
+  `CELLSTYLEMAP` di `PROVA` (8D) `CELLA-PROVA` è il quarto stile, id 101;
+- nel confronto di `dwg-stile-tabella-cella` con la base (LT 2026 contro
+  AutoCAD 2021), fuori dalla tabella cambiano anche `$ACADMAINTVER`, il
+  contatore della tabella `VIEW`, l'XDATA `DbSaveVer` della tabella `VPORT`
+  (la scrive solo LT) e la vista attiva `*Active`, oltre agli oggetti che
+  AutoCAD rifà a ogni salvataggio con handle nuovi. L'interfaccia aveva
+  aggiunto un `FBXASSET` al materiale `Global`, che la ricetta toglie. Tutto
+  scritto nel `.txt` e nella pull request;
 - `PROVA` è copiato da `Standard` con `entmakex` + `dictadd` e le varianti
   cambiano i codici DXF con `entmod`. La copia ha la stessa `TABLESTYLE` di
   `Standard`, ma nel suo `CELLSTYLEMAP` 18 valori sono 0,045 invece di 1,125;
