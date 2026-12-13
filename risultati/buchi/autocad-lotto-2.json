@@ -1,13 +1,6 @@
 {
  "acadsharp/da-dwg": {
   "dwg-ellissi-2010": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -298,13 +291,6 @@
    }
   },
   "dwg-ellissi-2013": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -603,13 +589,6 @@
    }
   },
   "dwg-ellissi-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -904,13 +883,6 @@
    }
   },
   "dwg-polilinee-reti-2010": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -1212,13 +1184,6 @@
    }
   },
   "dwg-polilinee-reti-2013": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -1528,13 +1493,6 @@
    }
   },
   "dwg-polilinee-reti-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -1840,13 +1798,6 @@
    }
   },
   "dwg-spline-2010": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -2144,13 +2095,6 @@
    }
   },
   "dwg-spline-2013": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -2456,13 +2400,6 @@
    }
   },
   "dwg-spline-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -2764,13 +2701,6 @@
    }
   },
   "dwg-stile-tabella-allineamento-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -3056,13 +2986,6 @@
    }
   },
   "dwg-stile-tabella-base-2010": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -3344,13 +3267,6 @@
    }
   },
   "dwg-stile-tabella-base-2013": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -3640,13 +3556,6 @@
    }
   },
   "dwg-stile-tabella-base-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -3932,13 +3841,6 @@
    }
   },
   "dwg-stile-tabella-bordi-esterni-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -4224,13 +4126,6 @@
    }
   },
   "dwg-stile-tabella-bordi-interni-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -4516,13 +4411,6 @@
    }
   },
   "dwg-stile-tabella-cella-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -4808,13 +4696,6 @@
    }
   },
   "dwg-stile-tabella-direzione-su-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -5100,13 +4981,6 @@
    }
   },
   "dwg-stile-tabella-formato-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -5392,13 +5266,6 @@
    }
   },
   "dwg-stile-tabella-margini-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -5684,13 +5551,6 @@
    }
   },
   "dwg-stile-tabella-riempimento-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -5976,13 +5836,6 @@
    }
   },
   "dwg-stile-tabella-senza-intestazione-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -6268,13 +6121,6 @@
    }
   },
   "dwg-stile-tabella-senza-titolo-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -6560,13 +6406,6 @@
    }
   },
   "dwg-stile-tabella-testo-dati-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -6854,18 +6693,6 @@
  },
  "libredwg/da-dwg": {
   "dwg-ellissi-2010": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 1,
-    "persi": 0,
-    "in_piu": 0,
-    "esempi": {
-     "15E": [
-      2,
-      40
-     ]
-    }
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -7057,18 +6884,6 @@
    }
   },
   "dwg-ellissi-2013": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 1,
-    "persi": 0,
-    "in_piu": 0,
-    "esempi": {
-     "186": [
-      2,
-      40
-     ]
-    }
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -7260,18 +7075,6 @@
    }
   },
   "dwg-ellissi-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 1,
-    "persi": 0,
-    "in_piu": 0,
-    "esempi": {
-     "196": [
-      2,
-      40
-     ]
-    }
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -7463,18 +7266,6 @@
    }
   },
   "dwg-polilinee-reti-2010": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 1,
-    "persi": 0,
-    "in_piu": 0,
-    "esempi": {
-     "286": [
-      2,
-      40
-     ]
-    }
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -7673,18 +7464,6 @@
    }
   },
   "dwg-polilinee-reti-2013": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 1,
-    "persi": 0,
-    "in_piu": 0,
-    "esempi": {
-     "2AE": [
-      2,
-      40
-     ]
-    }
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -7883,18 +7662,6 @@
    }
   },
   "dwg-polilinee-reti-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 1,
-    "persi": 0,
-    "in_piu": 0,
-    "esempi": {
-     "2BE": [
-      2,
-      40
-     ]
-    }
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -8093,18 +7860,6 @@
    }
   },
   "dwg-spline-2010": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 1,
-    "persi": 0,
-    "in_piu": 0,
-    "esempi": {
-     "25A": [
-      2,
-      40
-     ]
-    }
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -8303,18 +8058,6 @@
    }
   },
   "dwg-spline-2013": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 1,
-    "persi": 0,
-    "in_piu": 0,
-    "esempi": {
-     "282": [
-      2,
-      40
-     ]
-    }
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -8513,18 +8256,6 @@
    }
   },
   "dwg-spline-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 1,
-    "persi": 0,
-    "in_piu": 0,
-    "esempi": {
-     "292": [
-      2,
-      40
-     ]
-    }
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -8723,18 +8454,6 @@
    }
   },
   "dwg-stile-tabella-allineamento-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 1,
-    "persi": 0,
-    "in_piu": 0,
-    "esempi": {
-     "C1": [
-      2,
-      40
-     ]
-    }
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -8912,18 +8631,6 @@
    }
   },
   "dwg-stile-tabella-base-2010": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 1,
-    "persi": 0,
-    "in_piu": 0,
-    "esempi": {
-     "13F": [
-      2,
-      40
-     ]
-    }
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -9101,18 +8808,6 @@
    }
   },
   "dwg-stile-tabella-base-2013": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 1,
-    "persi": 0,
-    "in_piu": 0,
-    "esempi": {
-     "168": [
-      2,
-      40
-     ]
-    }
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -9290,18 +8985,6 @@
    }
   },
   "dwg-stile-tabella-base-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 1,
-    "persi": 0,
-    "in_piu": 0,
-    "esempi": {
-     "179": [
-      2,
-      40
-     ]
-    }
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -9479,18 +9162,6 @@
    }
   },
   "dwg-stile-tabella-bordi-esterni-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 1,
-    "persi": 0,
-    "in_piu": 0,
-    "esempi": {
-     "C1": [
-      2,
-      40
-     ]
-    }
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -9668,18 +9339,6 @@
    }
   },
   "dwg-stile-tabella-bordi-interni-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 1,
-    "persi": 0,
-    "in_piu": 0,
-    "esempi": {
-     "C1": [
-      2,
-      40
-     ]
-    }
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -9857,18 +9516,6 @@
    }
   },
   "dwg-stile-tabella-cella-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 1,
-    "persi": 0,
-    "in_piu": 0,
-    "esempi": {
-     "D4": [
-      2,
-      40
-     ]
-    }
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -10046,18 +9693,6 @@
    }
   },
   "dwg-stile-tabella-direzione-su-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 1,
-    "persi": 0,
-    "in_piu": 0,
-    "esempi": {
-     "C1": [
-      2,
-      40
-     ]
-    }
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -10235,18 +9870,6 @@
    }
   },
   "dwg-stile-tabella-formato-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 1,
-    "persi": 0,
-    "in_piu": 0,
-    "esempi": {
-     "C1": [
-      2,
-      40
-     ]
-    }
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -10424,18 +10047,6 @@
    }
   },
   "dwg-stile-tabella-margini-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 1,
-    "persi": 0,
-    "in_piu": 0,
-    "esempi": {
-     "C1": [
-      2,
-      40
-     ]
-    }
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -10613,18 +10224,6 @@
    }
   },
   "dwg-stile-tabella-riempimento-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 1,
-    "persi": 0,
-    "in_piu": 0,
-    "esempi": {
-     "C1": [
-      2,
-      40
-     ]
-    }
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -10802,18 +10401,6 @@
    }
   },
   "dwg-stile-tabella-senza-intestazione-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 1,
-    "persi": 0,
-    "in_piu": 0,
-    "esempi": {
-     "C1": [
-      2,
-      40
-     ]
-    }
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -10991,18 +10578,6 @@
    }
   },
   "dwg-stile-tabella-senza-titolo-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 1,
-    "persi": 0,
-    "in_piu": 0,
-    "esempi": {
-     "C1": [
-      2,
-      40
-     ]
-    }
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -11180,18 +10755,6 @@
    }
   },
   "dwg-stile-tabella-testo-dati-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 1,
-    "persi": 0,
-    "in_piu": 0,
-    "esempi": {
-     "C1": [
-      2,
-      40
-     ]
-    }
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -11371,13 +10934,6 @@
  },
  "libredwg/da-dxf": {
   "dwg-ellissi-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 8,
     "diversi": 1,
@@ -11733,13 +11289,6 @@
    }
   },
   "dwg-polilinee-reti-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 7,
     "diversi": 2,
@@ -12104,13 +11653,6 @@
    }
   },
   "dwg-stile-tabella-allineamento-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -12470,13 +12012,6 @@
    }
   },
   "dwg-stile-tabella-base-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 8,
     "diversi": 1,
@@ -12842,13 +12377,6 @@
    }
   },
   "dwg-stile-tabella-bordi-esterni-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -13208,13 +12736,6 @@
    }
   },
   "dwg-stile-tabella-bordi-interni-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -13574,13 +13095,6 @@
    }
   },
   "dwg-stile-tabella-cella-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -13940,13 +13454,6 @@
    }
   },
   "dwg-stile-tabella-direzione-su-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -14307,13 +13814,6 @@
    }
   },
   "dwg-stile-tabella-formato-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -14673,13 +14173,6 @@
    }
   },
   "dwg-stile-tabella-margini-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -15039,13 +14532,6 @@
    }
   },
   "dwg-stile-tabella-riempimento-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -15405,13 +14891,6 @@
    }
   },
   "dwg-stile-tabella-senza-intestazione-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -15771,13 +15250,6 @@
    }
   },
   "dwg-stile-tabella-senza-titolo-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
@@ -16137,13 +15609,6 @@
    }
   },
   "dwg-stile-tabella-testo-dati-2018": {
-   "SECTION": {
-    "uguali": 0,
-    "diversi": 0,
-    "persi": 1,
-    "in_piu": 1,
-    "esempi": {}
-   },
    "TABLE": {
     "uguali": 9,
     "diversi": 0,
