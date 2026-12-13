@@ -55,7 +55,10 @@ def read_dxf(path):
             continue
         if current is None:
             continue
-        if current['handle'] is None and code in ('5', '105'):
+        # the HEADER section has handles too ($HANDSEED and others): only
+        # the objects of the other sections count
+        if (current['handle'] is None and code in ('5', '105')
+                and current['type'] != 'SECTION'):
             current['handle'] = value.strip().upper()
             objects[current['handle']] = current
             continue
@@ -450,7 +453,8 @@ def write_autocad_report(out_dir, comparison, autocad_dir):
         '`docs/da-fare.md`, il DXF 2018 che AutoCAD ne ha salvato '
         '(`risultati/autocad-aggiunte-2/dxf/riscritti/`) contro quello che ha salvato '
         'dall\'originale nella stessa seduta (`dxf/originali/`), oggetto per oggetto '
-        'per handle: numeri con tolleranza 1e-9, stringhe senza gli spazi ai lati. '
+        'per handle (le variabili dell\'intestazione non contano): numeri con '
+        'tolleranza 1e-9, stringhe senza gli spazi ai lati. '
         'Un file superato può avere valori diversi dall\'originale: AutoCAD non '
         'segnala un valore sbagliato se è codificato bene. Gli oggetti che AutoCAD '
         'rifà a ogni salvataggio con handle nuovi (`CELLSTYLEMAP`, dizionari e '
@@ -468,14 +472,17 @@ def write_autocad_report(out_dir, comparison, autocad_dir):
                 for h, codes in t['esempi'].items():
                     if len(tt['esempi']) < 4:
                         tt['esempi'].append(f'{name} {h}: {", ".join(map(str, codes))}')
-        lines += [f'## `{writer}` ({len(by_file)} file)', '',
-                  '| Tipo | Uguali | Diversi | Persi | In più | Esempi (file, handle: codici diversi) |',
-                  '|---|---:|---:|---:|---:|---|']
-        for typ, t in sorted(totals.items()):
-            if not (t['diversi'] or t['persi'] or t['in_piu']):
-                continue
-            lines.append(f'| `{typ}` | {t["uguali"]} | {t["diversi"]} | {t["persi"]} | '
-                         f'{t["in_piu"]} | {"; ".join(t["esempi"])} |')
+        rows = [f'| `{typ}` | {t["uguali"]} | {t["diversi"]} | {t["persi"]} | '
+                f'{t["in_piu"]} | {"; ".join(t["esempi"])} |'
+                for typ, t in sorted(totals.items())
+                if t['diversi'] or t['persi'] or t['in_piu']]
+        lines += [f'## `{writer}` ({len(by_file)} file)', '']
+        if rows:
+            lines += ['| Tipo | Uguali | Diversi | Persi | In più | '
+                      'Esempi (file, handle: codici diversi) |',
+                      '|---|---:|---:|---:|---:|---|'] + rows
+        else:
+            lines.append('Nessun oggetto diverso, perso o in più.')
         same = sorted(t for t, v in totals.items()
                       if not (v['diversi'] or v['persi'] or v['in_piu']))
         lines += ['', 'Tutti uguali: ' + ', '.join(f'`{t}`' for t in same) + '.', '']
