@@ -19,7 +19,9 @@ specifica di Autodesk. Ci sono due librerie libere: ACadSharp (C#, MIT), di
 cui la #634 aveva deciso il port, e LibreDWG (C, GPL-3.0-or-later).
 
 L'analisi in `Matleyx78/dwg-analisi` (#1082) le ha provate sui 18 gruppi di
-DWG di prova di dxf-test-file, in lettura, in scrittura e con AutoCAD LT 2026.
+DWG di prova di dxf-test-file, e poi sui gruppi aggiunti (polilinee, ellissi,
+spline, reti, varianti di `TABLESTYLE`), in lettura, in scrittura e con
+AutoCAD LT 2026.
 I fatti che decidono questo ADR:
 
 1. **Lettura.** ACadSharp, dove decodifica, è preciso (20 dei 22 tipi gestiti
@@ -42,7 +44,11 @@ I fatti che decidono questo ADR:
 5. **Il DXF non è il DWG.** `CELLSTYLEMAP`, `TABLECONTENT` e `TABLEGEOMETRY`
    esistono solo nel DXF: AutoCAD li ricava dai dati del DWG. Nei DXF 2010 e
    2013 ci sono oggetti di round-trip che il DWG non ha. Il DWG ha campi e
-   variabili d'intestazione che il DXF non porta.
+   variabili d'intestazione che il DXF non porta. E il DXF porta valori che
+   AutoCAD calcola: dal 2013 il DWG di una spline per punti di passaggio ha
+   solo i dati di adattamento e il DXF i punti di controllo; la spline chiusa
+   per vertici il DWG la tiene compatta e il DXF in un'altra forma; i codici
+   vecchi di `TABLESTYLE` vengono dai suoi stili di cella (analisi, § 9).
 
 ## Decisione
 
@@ -68,7 +74,13 @@ I fatti che decidono questo ADR:
    assemblatore di `readDxf`. Accanto ai gruppi il lettore conserva i **bit
    originali di ogni oggetto**, decodificato o no, legati alla versione letta.
    L'ordine dei gruppi segue la descrizione; dove AutoCAD scrive il DXF in un
-   ordine diverso, la descrizione lo dichiara.
+   ordine diverso, la descrizione lo dichiara. Dove il DXF di AutoCAD porta
+   valori che il DWG non ha, la descrizione dichiara anche il calcolo: i punti
+   di controllo delle spline per punti di passaggio (con `spline_fit` di
+   solid-space, ADR 0023 di solid-space), la forma delle spline chiuse, i
+   bit del codice 70 e la normale delle spline piane, i codici vecchi di
+   `TABLESTYLE` e l'oggetto `CELLSTYLEMAP`. I valori calcolati si confrontano
+   con il gemello entro la fascia delle spline, non entro 1e-9.
 5. **Flusso di bit nei due versi** dalla 0.8.3, con i tre flussi di un oggetto
    (dati, stringhe, handle), provato con `read(write(x)) == x`.
 6. **Handle stabili** (`EntityId` = handle). I bit copiati non si correggono,
@@ -77,7 +89,11 @@ I fatti che decidono questo ADR:
    - un oggetto **non modificato** si riscrive con i suoi bit originali, che
      sia decodificato o grezzo (D2);
    - un oggetto **modificato** si ricodifica: i campi che hanno un gruppo DXF
-     vengono dal documento, quelli solo-DWG dai suoi bit originali;
+     vengono dal documento, quelli solo-DWG dai suoi bit originali, salvo
+     quelli che dipendono dalla geometria (i dati di adattamento di una spline
+     il cui DXF porta solo i punti di controllo), che non sarebbero più veri:
+     quell'oggetto si scrive nella forma che i gruppi permettono, e la forma
+     va provata con AutoCAD nella 0.8.4;
    - un oggetto **nuovo** si codifica con i valori predefiniti della
      descrizione per i campi solo-DWG;
    - le classi nuove vanno solo in coda (D2).
@@ -86,7 +102,9 @@ I fatti che decidono questo ADR:
    - le variabili d'intestazione e i campi solo-DWG hanno valori validi, mai
      0 per difetto (AutoCAD segnala `UXAREA` e le altre a 0);
    - gli oggetti solo-DXF si traducono nella forma del DWG (`CELLSTYLEMAP` negli
-     stili di cella di `TABLESTYLE`) o si tolgono, se AutoCAD li ricava da sé;
+     stili di cella di `TABLESTYLE`, con lo stile di cella `Table` ricostruito
+     dai codici 40, 41 e 70; i codici 280 e 281, titolo e intestazione
+     soppressi, nel DWG non esistono) o si tolgono, se AutoCAD li ricava da sé;
    - gli oggetti di round-trip dei DXF 2010 e 2013 non si scrivono;
    - le classi hanno le versioni di AutoCAD per la versione scritta.
 9. **Riferimenti.** Negli oggetti decodificati il file scritto non ha mai un
@@ -131,8 +149,10 @@ I fatti che decidono questo ADR:
       bit dell'originale; le eccezioni sono elencate e motivate;
     - **scrittura, con AutoCAD:** lo script gemello di `New-TestFile.ps1` (D7):
       la console apre il file, `AUDIT` trova zero errori e il DXF salvato è
-      uguale al nostro. Se la console non apre il file, il recupero dice quale
-      oggetto è rotto. I file accettati entrano nel sigillo;
+      uguale al nostro. Il confronto dei DXF è necessario: AutoCAD accetta un
+      valore sbagliato se è codificato bene (analisi, §§ 8.2 e 9.4). Se la
+      console non apre il file, il recupero dice quale oggetto è rotto. I file
+      accettati entrano nel sigillo;
     - **ODA File Converter:** no (D8, A).
 17. **Licenza e provenienza** (D5, A): un file portato da ACadSharp porta
     l'intestazione GPL, la riga di provenienza (file e commit) e l'avviso MIT.
@@ -188,4 +208,7 @@ I fatti che decidono questo ADR:
   saputo scrivere: con le condizioni del § 8.6 dell'analisi ACadSharp li
   scrive tutti, ma va provato il nostro scrittore; il disegno nato da zero; l'ordine dei gruppi DXF per tipo;
   il tempo del passaggio attraverso i gruppi, da misurare contro l'obiettivo
-  della 1.0; AutoCAD 2021 non provato (solo LT 2026).
+  della 1.0; le spline per punti di passaggio con una tolleranza, i cui punti
+  di controllo calcolati da noi non tornano con quelli di AutoCAD; le spline
+  scritte da DXF, che AutoCAD ricostruisce e scarta se i dati non tornano;
+  AutoCAD 2021 non provato (solo LT 2026).

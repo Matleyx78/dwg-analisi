@@ -81,3 +81,12 @@ contraddice, fermati e segnalalo.
 - La **prova DXF → DWG** (`bench/dxfdwg/`, firma in
   `risultati/firma-dxf-dwg.txt`, risultati in `risultati/dxf-dwg/`) si
   comporta come gli esperimenti: non si rifà dopo che AutoCAD l'ha aperta.
+- Il **metodo dei buchi** (`bench/holes/`, firma in
+  `risultati/buchi/firma.txt`, risultati in `risultati/buchi/`) legge i bit
+  degli oggetti dei DWG di prova con un lettore suo, in Python e senza le
+  librerie, e li confronta fra la base e le varianti a un parametro e con il
+  DXF gemello; con lo stesso lettore guarda che cosa i due scrittori cambiano
+  nei DWG riscritti del secondo lotto, e confronta i DXF che AutoCAD ne ha
+  salvato (voce 5 di `docs/da-fare.md`) con quelli degli originali. Non
+  scrive DWG, quindi si può rifare quando serve; il commit di dxf-test-file è
+  in `bench/holes/versions.env`.

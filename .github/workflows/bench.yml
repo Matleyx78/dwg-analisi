@@ -9,7 +9,8 @@
 # or the analysis (step 5, risultati/firma-analisi.txt); the experiments and
 # the additions (test files added later, risultati/aggiunte/) and each batch
 # of test files added after them (bench/batches/<n>.env,
-# risultati/aggiunte-<n>/) have their own signatures too. After a commit of
+# risultati/aggiunte-<n>/) have their own signatures too, and so has the
+# method of the holes (bench/holes/, risultati/buchi/). After a commit of
 # results it starts itself again on the new commit, which then only checks
 # that the results are there.
 name: bench
@@ -71,18 +72,24 @@ jobs:
               batches="${batches:+$batches }$n"
             fi
           done
-          if [[ -z $stages && $run_additions == false && -z $batches ]]; then
-            echo "Results are up to date (core $core, analysis $analysis, experiments $experiments, dxfdwg $dxfdwg, additions $additions; batches up to date)."
+          holes=$(bench/signature.sh holes)
+          run_holes=false
+          if [[ ! -f risultati/buchi/firma.txt || $(cat risultati/buchi/firma.txt) != "$holes" ]]; then
+            run_holes=true
+          fi
+          if [[ -z $stages && $run_additions == false && -z $batches && $run_holes == false ]]; then
+            echo "Results are up to date (core $core, analysis $analysis, experiments $experiments, dxfdwg $dxfdwg, additions $additions, holes $holes; batches up to date)."
             echo "run=false" >> "$GITHUB_OUTPUT"
           elif [[ $GITHUB_REF == refs/heads/main ]]; then
-            echo "::error::risultati/ does not match the bench (stages: $stages, additions: $run_additions, batches: $batches): run it on a branch."
+            echo "::error::risultati/ does not match the bench (stages: $stages, additions: $run_additions, batches: $batches, holes: $run_holes): run it on a branch."
             exit 1
           else
-            echo "Running the stages: ${stages:-none}; additions: $run_additions; batches: ${batches:-none}."
+            echo "Running the stages: ${stages:-none}; additions: $run_additions; batches: ${batches:-none}; holes: $run_holes."
             echo "run=true" >> "$GITHUB_OUTPUT"
             echo "stages=$stages" >> "$GITHUB_OUTPUT"
             echo "additions=$run_additions" >> "$GITHUB_OUTPUT"
             echo "batches=$batches" >> "$GITHUB_OUTPUT"
+            echo "holes=$run_holes" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Committed results
@@ -95,7 +102,8 @@ jobs:
                    risultati/esperimenti/elenco.json \
                    risultati/dxf-dwg/elenco.json \
                    risultati/aggiunte/lettura/riepilogo.md \
-                   risultati/aggiunte/scrittura/riepilogo.md; do
+                   risultati/aggiunte/scrittura/riepilogo.md \
+                   risultati/buchi/tablestyle.md; do
             test -s "$f" || { echo "::error::$f is missing"; exit 1; }
           done
           for env in bench/batches/*.env; do
@@ -181,6 +189,12 @@ jobs:
           done
           exit $status
 
+      - name: Holes
+        id: holes
+        if: steps.sig.outputs.holes == 'true'
+        continue-on-error: true
+        run: bench/holes/ci.sh data/dxf-test-file-holes
+
       - name: Commit the results
         if: steps.sig.outputs.run == 'true'
         env:
@@ -188,9 +202,10 @@ jobs:
           BENCH: ${{ steps.bench.outcome }}
           ADDITIONS: ${{ steps.additions.outcome }}
           BATCHES: ${{ steps.batches.outcome }}
+          HOLES: ${{ steps.holes.outcome }}
         run: |
           OUTCOME=success
-          for o in "$BENCH" "$ADDITIONS" "$BATCHES"; do
+          for o in "$BENCH" "$ADDITIONS" "$BATCHES" "$HOLES"; do
             [[ $o == failure || $o == cancelled ]] && OUTCOME=failure
           done
           git config user.name "github-actions[bot]"
@@ -212,7 +227,7 @@ jobs:
               msg="chore(results): logs of an incomplete bench run"
             fi
             git commit -q -m "$msg" \
-              -m "Signatures: core $(bench/signature.sh core), analysis $(bench/signature.sh analysis), experiments $(bench/signature.sh experiments), dxfdwg $(bench/signature.sh dxfdwg), additions $(bench/signature.sh additions)$batches"
+              -m "Signatures: core $(bench/signature.sh core), analysis $(bench/signature.sh analysis), experiments $(bench/signature.sh experiments), dxfdwg $(bench/signature.sh dxfdwg), additions $(bench/signature.sh additions), holes $(bench/signature.sh holes)$batches"
             git push origin "HEAD:refs/heads/${GITHUB_REF_NAME}"
             if [[ $OUTCOME == success ]]; then
               gh workflow run bench.yml --ref "$GITHUB_REF_NAME"

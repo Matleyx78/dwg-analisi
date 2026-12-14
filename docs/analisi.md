@@ -20,8 +20,9 @@ un passo alla volta; i numeri vengono dalle tabelle che la CI scrive in
   [dxf-test-file](https://github.com/Matleyx78/dxf-test-file) al commit
   `6946ece`, ognuno in 2010, 2013 e 2018 con il DXF gemello che AutoCAD ha
   salvato nella stessa sessione (`dwg-versioni-rifiutate` anche in 2000, 2004
-  e 2007). Mancano ancora `dwg-ellissi` e `dwg-spline`, che arrivano dopo la
-  0.8.2.
+  e 2007). I gruppi arrivati dopo (`dwg-polilinee`, poi `dwg-ellissi`,
+  `dwg-spline`, `dwg-polilinee-reti` e `dwg-stile-tabella-*`) entrano con le
+  aggiunte, a lotti, senza rifare il nucleo (§§ 7 e 9).
 - **Lettura:** ACadSharp legge il DWG con `DwgReader` (oggetti sconosciuti
   tenuti) e lo scrive in DXF con `DxfWriter` (tutte le variabili
   d'intestazione); LibreDWG lo converte con `dwg2dxf` e ne elenca gli oggetti
@@ -133,7 +134,8 @@ lo scrittore DWG, non lo scrittore DXF.
 ### 2.3 LibreDWG
 
 **Sconosciuto** solo `ACDBASSOCPERSSUBENTMANAGER`; 97 oggetti decodificati con
-bit avanzati (`unknown_bits`): tutti i `TABLESTYLE`, gli
+bit avanzati (`unknown_bits`): tutti i `TABLESTYLE` (per i quali non sono bit
+sconosciuti, § 9.3), gli
 `ACAD_EVALUATION_GRAPH` e pochi altri (`ACAD_TABLE`, `MULTILEADER`,
 `WIPEOUT`, `ARC_DIMENSION`, testo annotativo). Decodifica `ACDBDETAILVIEWSTYLE`, `ACDBSECTIONVIEWSTYLE`,
 `LARGE_RADIAL_DIMENSION`, il testo annotativo, la cronologia dei solidi e
@@ -493,8 +495,9 @@ chi lo scrive bene da DWG e da DXF (passo 3), che cosa ne vede AutoCAD (passo
 4: confronto dei DXF, errori di `AUDIT`, file non aperti), e che cosa ne fa
 Tecnigrafo: 22 tipi gestiti, 4 di struttura che lo scheletro del DXF di
 Tecnigrafo scrive da sé, 46 da conservare grezzi (D2). Le versioni sono
-separate solo dove l'esito cambia. `ELLIPSE` non c'è ancora: arriva con
-`dwg-ellissi`.
+separate solo dove l'esito cambia. `ELLIPSE` non c'è: è arrivata dopo, con
+`dwg-ellissi`, e la tabella vale per i soli file del nucleo (le aggiunte sono
+nei §§ 7 e 9).
 
 Sui 22 tipi gestiti, nel 2018:
 
@@ -682,7 +685,8 @@ I **buchi** veri, secondo i dati, non sono quelli che la #1075 si aspettava:
 decodifica (le differenze del 2010 e 2013 sono il round-trip). Restano:
 
 - `TABLESTYLE`: tutte e due lo leggono male in ogni file, e il DXF ne ricava
-  `CELLSTYLEMAP`. È il primo buco, da studiare con le ricette;
+  `CELLSTYLEMAP`. È il primo buco, da studiare con le ricette (colmato: i
+  bit le librerie li leggono giusti, sbagliano la traduzione nel DXF, § 9.3);
 - `ACAD_TABLE`: tutte e due sbagliano; resta grezzo;
 - `MLEADERSTYLE`: tutte e due lo riscrivono con 91, 93 e 94 diversi;
 - `ACDBASSOCPERSSUBENTMANAGER`: nessuna delle due lo conosce; resta grezzo.
@@ -751,7 +755,8 @@ modificati (bozza dell'ADR, punti 4 e 7). Due regole dai dati:
   l'omissione deve togliere anche le voci che lo puntano, per lo stesso
   motivo.
 - **File di prova:** mancavano `POLYLINE` e `VERTEX` (2D e 3D), che sono nella
-  lista D4 B: ora c'è `dwg-polilinee`, senza le reti (§ 7).
+  lista D4 B: ora c'è `dwg-polilinee`, senza le reti (§ 7); le reti sono
+  arrivate con il lotto 2 (§ 9).
 
 ### 6.8 Pacchetti dimensionati
 
@@ -763,7 +768,8 @@ Sono ordini di grandezza; le schede le fa il piano. Non contano i pacchetti
 fissi di ogni tappa (revisione delle interfacce, icone e voci, manuale, misura
 dei pacchetti) né quelli di riferimenti.
 
-**0.8.3 — circa 12.500 righe, 28 pacchetti.**
+**0.8.3 — circa 13.250 righe, 30 pacchetti** (dopo il lotto 2 delle
+aggiunte, § 9.5; prima 12.500 e 28).
 
 | Onda | Pacchetto | Modulo | Righe | Fascia |
 |---|---|---|---|---|
@@ -784,7 +790,9 @@ dei pacchetti) né quelli di riferimenti.
 | 2 | `HATCH`, `WIPEOUT`, `WIPEOUTVARIABLES` | io | 450 | media |
 | 2 | Oggetti di struttura (`DICTIONARY`, `ACDBDICTIONARYWDFLT`, `ACDBPLACEHOLDER`, `XRECORD`, `DICTIONARYVAR`, `LAYOUT`, `SCALE`, `GROUP`, `SORTENTSTABLE`) | io | 550 | media |
 | 2 | `VISUALSTYLE` e `MATERIAL` | io | 500 | media |
-| 2 | Stili (`MLEADERSTYLE`, `MLINESTYLE`, `TABLESTYLE`, i due stili di vista) | io | 600 | forte (buco di `TABLESTYLE`) |
+| 2 | Stili (`MLEADERSTYLE`, `MLINESTYLE`, i due stili di vista) | io | 400 | media |
+| 2 | `TABLESTYLE`: descrizione, codici vecchi e `CELLSTYLEMAP` del DXF, stile di cella `Table` (§ 9.3) | io | 400 | media |
+| 2 | `ELLIPSE` e `SPLINE`, con i gruppi che AutoCAD calcola per il DXF: punti di controllo dai dati di adattamento (solid-space `spline_fit`), chiuse nella forma del DXF, codice 70, normale (§ 9.2; la `SPLINE` per l'aggiunta A alla D4, § 9.5) | io | 550 | forte |
 | 2 | `LEADER`, `MULTILEADER`, `MLINE` | io | 550 | media |
 | 2 | `VIEWPORT`, `FIELD`, `FIELDLIST`, `DIMASSOC`, testo annotativo | io | 450 | media |
 | 3 | `readDwg`: dai bit ai gruppi DXF nell'ordine di AutoCAD | io | 500 | forte |
@@ -798,8 +806,9 @@ dei pacchetti) né quelli di riferimenti.
 Ogni pacchetto di tipi ha nei test la ricodifica bit per bit degli oggetti
 dei DWG di prova (§ 6.2).
 
-**0.8.4 — circa 7.400 righe, 19 pacchetti**, in quattro onde con un controllo
-con AutoCAD alla fine di ognuna (D7):
+**0.8.4 — circa 7.700 righe, 20 pacchetti** (dopo il lotto 2, § 9.5; prima
+7.400 e 19), in quattro onde con un controllo con AutoCAD alla fine di ognuna
+(D7):
 
 | Onda | Pacchetto | Modulo | Righe | Fascia |
 |---|---|---|---|---|
@@ -813,7 +822,8 @@ con AutoCAD alla fine di ognuna (D7):
 | 2 | Oggetti cancellati: nessun riferimento pendente negli oggetti decodificati | io | 350 | forte |
 | 2 | Campi che si calcolano solo in scrittura, per tipo | io | 500 | media |
 | 3 | Valori validi dei campi e delle variabili solo-DWG; versioni delle classi | io | 450 | media |
-| 3 | Oggetti solo-DXF e di round-trip (`CELLSTYLEMAP` in `TABLESTYLE`) | io | 450 | forte |
+| 3 | Oggetti solo-DXF e di round-trip (`CELLSTYLEMAP` in `TABLESTYLE`, regole del § 9.3) | io | 400 | media |
+| 3 | `SPLINE` in scrittura: la forma del DWG 2013 (dati di adattamento o punti di controllo), le chiuse, le spline modificate (§ 9.4, condizione 7; aggiunta A alla D4) | io | 350 | forte |
 | 3 | Tipi senza codificatore: avviso e omissione senza riferimenti pendenti | io | 350 | media |
 | 3 | Salvataggio in un'altra versione e avviso per i grezzi | io | 400 | media |
 | 3 | Disegno nuovo in DWG: oggetti e handle che AutoCAD pretende | io | 450 | forte |
@@ -835,9 +845,9 @@ la descrizione unica li dà con il lettore.
 
 - Tutti gli esiti di AutoCAD sono di **AutoCAD LT 2026**; AutoCAD 2021 non è
   stato provato.
-- Mancano nei file di prova `ELLIPSE`, `SPLINE`, le reti polifaccia e
-  poligonali, immagini, OLE e proxy. `POLYLINE` e `VERTEX` sono arrivati dopo
-  (§ 7).
+- Mancano nei file di prova immagini, OLE e proxy. `POLYLINE` e `VERTEX`
+  sono arrivati dopo (§ 7), e poi `ELLIPSE`, `SPLINE`, le reti polifaccia e
+  poligonali e le varianti di `TABLESTYLE` (§ 9).
 - La ricodifica bit per bit e la copia dei bit degli oggetti non modificati
   sono proposte: il banco non le ha provate. La prova più vicina è LibreDWG da
   DWG, che AutoCAD accetta quasi alla lettera.
@@ -903,7 +913,7 @@ perde.
 - Le reti polifaccia e poligonali restano senza file di prova; il loro
   codice va comunque nella descrizione di `POLYLINE` e `VERTEX`, con la sola
   fonte delle due librerie, finché un file fatto con AutoCAD 2021 non le
-  controlla.
+  controlla (arrivato poi, `dwg-polilinee-reti`, § 9).
 - I DWG riscritti di questo gruppo non sono stati aperti con AutoCAD.
 
 ## 8. DXF → DWG con il segnaposto
@@ -1068,3 +1078,374 @@ dire che il rischio più grosso, il DXF → DWG, ha una lista chiusa di
 condizioni, verificata con AutoCAD LT 2026 sui file di prova. Restano da
 provare l'intestazione scritta da un DXF che non ha le variabili solo-DWG (la
 prova è partita dai valori che ACadSharp ricava) e il disegno nato da zero.
+
+## 9. Aggiunte, lotto 2: ellissi, spline, reti e `TABLESTYLE`
+
+Il secondo lotto delle aggiunte ([`bench/batches/2.env`](../bench/batches/2.env),
+dxf-test-file a `7cd064d`) porta i gruppi arrivati dopo `dwg-polilinee`:
+`dwg-ellissi`, `dwg-spline`, `dwg-polilinee-reti` e i 12 casi
+`dwg-stile-tabella-*` (la base in 2010, 2013 e 2018 e 11 varianti solo in
+2018, 14 file). Le fonti:
+
+- lettura e scrittura della CI in [`risultati/aggiunte-2/`](../risultati/aggiunte-2/)
+  (PR #15): [lettura per tipo](../risultati/aggiunte-2/lettura/per-tipo.md),
+  [scrittura per tipo](../risultati/aggiunte-2/scrittura/per-tipo.md);
+- la seduta con AutoCAD LT 2026 della voce 5 di [`da-fare.md`](da-fare.md) in
+  [`risultati/autocad-aggiunte-2/`](../risultati/autocad-aggiunte-2/esiti.md)
+  (PR #16): 115 DWG, con il recupero dei 32 che la console non apre;
+- il **metodo dei buchi**, una parte nuova del banco
+  ([`bench/holes/`](../bench/holes/), risultati in
+  [`risultati/buchi/`](../risultati/buchi/)): un lettore del contenitore e
+  dei flussi di bit in Python, senza le librerie, che legge i bit di ogni
+  `TABLESTYLE` e li confronta fra la base e le varianti e con il DXF gemello
+  ([`tablestyle.md`](../risultati/buchi/tablestyle.md)). Con lo stesso
+  lettore guarda che cosa i due scrittori cambiano nei DWG riscritti, e
+  confronta i DXF che AutoCAD ha salvato dai riscritti con quelli degli
+  originali ([`autocad-lotto-2.md`](../risultati/buchi/autocad-lotto-2.md)).
+  Non scrive DWG, quindi non tocca niente di ciò che AutoCAD ha aperto.
+
+### 9.1 I gruppi
+
+- **`dwg-ellissi`**: 17 `ELLIPSE` per versione, piene e archi, fra cui due
+  specchiate (estrusione 0,0,−1), una disegnata in un UCS girato (normale −Z),
+  un arco a quota 6,85, un'ellisse esplosa da un blocco scalato in modo non
+  uniforme e un arco dentro un blocco inserito con scala 1,35 e rotazione.
+- **`dwg-spline`**: 17 `SPLINE` per versione. Cinque fatte a mano con
+  AutoCAD 2021 (nodi *Square root* e *Uniform*, vertici di controllo di grado
+  1, chiusa per vertici di controllo, chiusa per punti di passaggio con nodi
+  *Chord*), le altre dalla ricetta: per punti di passaggio con il comando
+  vecchio (nodi *Chord*, tangenti, tolleranza 0,65, chiusa), per vertici di
+  grado 2, 3, 5 e 10, periodica, razionali aperta e chiusa, l'offset di
+  un'ellisse.
+- **`dwg-polilinee-reti`**: 2 `PFACE` (con un lato invisibile e una faccia con
+  il suo colore) e 4 `3DMESH` (aperta, chiusa in M, chiusa in N, levigate
+  cubica, quadratica e Bézier), 316 `VERTEX` per versione, fatte con AutoCAD
+  2021 perché LT non le crea. Chiude il vuoto del § 7.1.
+- **`dwg-stile-tabella-*`**: lo stile `PROVA` (8D), copia di `Standard` (65),
+  e una variante per parametro (voce 2 di [`da-fare.md`](da-fare.md)).
+
+### 9.2 Lettura
+
+**Ellissi: tutte e due giuste.** Le 51 `ELLIPSE` di `dwg-ellissi` (17 per
+versione) e le 3 di `dwg-spline` le legge senza differenze ACadSharp, e
+LibreDWG con il solo materiale 347 in più nei 2010 (forma, § 2.3): le
+specchiate, quella in UCS con normale −Z, la quota Z, quella esplosa e quella
+dentro il blocco scalato, con il suo `INSERT`. `ELLIPSE` non ha buchi.
+
+**Spline: il DWG non è il DXF, e cambia forma fra il 2010 e il 2013.** I DXF
+gemelli sono uguali nelle tre versioni (stessi punti di controllo, stessi
+nodi, stessi codici 70), ma il DWG no. Le due librerie, che leggono il file in
+modo indipendente e senza bit avanzati, dicono le stesse cose:
+
+| Spline | Nel DWG 2010 | Nel DWG 2013 e 2018 | Nel DXF di AutoCAD (tutte le versioni) |
+|---|---|---|---|
+| per punti di passaggio, comando vecchio (4) | i soli punti di passaggio | i soli punti di passaggio | punti di controllo e di passaggio |
+| per punti di passaggio *Square root*, *Uniform*, chiusa *Chord* (3) | i punti di controllo, più un XDATA `ACAD_SPLINE_DATA` | i soli punti di passaggio | i soli punti di controllo |
+| chiusa per vertici di controllo (1) | 8 punti di controllo, 12 nodi | 5 punti di controllo, 6 nodi | 8 punti di controllo, 12 nodi |
+| per vertici, razionali, periodica, offset (9) | punti di controllo | punti di controllo | punti di controllo |
+
+Quindi i punti di controllo che il DXF scrive per le sette spline per punti di
+passaggio del 2013 e del 2018 (e per le quattro del comando vecchio anche nel
+2010) **AutoCAD li calcola**: nel DWG non ci sono. ACadSharp non li scrive
+affatto (scrive i punti di passaggio, codici 11–13, che il gemello non ha);
+LibreDWG li ricava da sé, e per le tre fatte a mano (*Square root*,
+*Uniform*, chiusa) li sbaglia. La spline chiusa per vertici, nel 2013 e nel
+2018, il DWG la tiene in forma compatta (i 5 vertici dati, periodica) e il DXF la
+scrive in un'altra forma, con 8 punti di controllo e 12 nodi, che è quella che
+il DWG 2010 tiene già: la coppia 2010/2013 è il caso di prova della
+conversione. In più:
+
+- il codice 70 porta bit che il DWG tiene altrove: 1024 per il metodo per
+  punti di passaggio, 32, 64 e 128 per i nodi *Chord*, *Square root* e
+  *Uniform*, 2048 per la chiusa del comando nuovo, 8 per la spline piana. Nel
+  2010 l'informazione sta nell'XDATA `ACAD_SPLINE_DATA` (con le sue applicazioni registrate, che il
+  DXF 2010 non ha: ACadSharp conta 5 `APPID` invece di 3), dal 2013 in campi
+  dell'oggetto. ACadSharp perde tutti questi bit, compreso l'8; LibreDWG ne
+  sbaglia alcuni;
+- la normale (210–230) delle spline piane, che il DXF scrive e il DWG non
+  porta, ACadSharp non la scrive.
+
+Per Tecnigrafo il calcolo c'è già: `spline_fit.hpp` di solid-space (ADR 0023
+di solid-space, richiesta #326) costruisce le spline per punti di passaggio
+«come AutoCAD» per i tre tipi di nodi, aperte e chiuse, e con tolleranza zero
+riproduce i punti di controllo dei DXF di AutoCAD entro 2^-44 della grandezza.
+Con una tolleranza il metodo è nostro (D3 del piano della 0.8.2), quindi la
+spline con tolleranza 0,65 non tornerà con il gemello.
+
+**Reti: ACadSharp giusto, LibreDWG no.** ACadSharp legge senza differenze le
+18 `POLYLINE`, i 948 `VERTEX` e i 18 `SEQEND` delle tre versioni, lato
+invisibile e colore della faccia compresi. LibreDWG legge le due `PFACE`
+giuste, ma nelle quattro `3DMESH` mette 66 (entità che seguono) a 0 e dà ai
+vertici la sottoclasse delle reti polifaccia (`AcDbPolyFaceMeshVertex` invece
+di `AcDbPolygonMeshVertex`, tutti i 299 vertici delle reti di ogni versione).
+
+**`TABLESTYLE`: tutte e due leggono bene i bit, sbagliano il DXF.** Le due
+librerie hanno la stessa disposizione dei campi (§ 9.3), che legge ogni bit di
+tutte le 28 `TABLESTYLE` dei 14 file. LibreDWG le segna lo stesso come
+decodificate con bit avanzati (§ 2.3), ma il banco, con la disposizione del suo
+`dwg2.spec`, non ne trova: qui quel conto non indica un buco. Le loro
+differenze dal gemello (in ogni file, § 2.2 e § 2.3) stanno nella traduzione
+verso il DXF:
+
+- ACadSharp non ricava dagli stili di cella i margini 40 e 41 (scrive 0,06, il
+  suo valore predefinito), né la direzione 70 (persa nella variante
+  `direzione-su`); mette il tipo di dato anche nel codice 91 (le unità, che
+  valgono 0), e scambia i bordi fra i codici (in `bordi-esterni` il bordo
+  destro compare anche in 275 e 65, in `bordi-interni` l'interno verticale
+  invisibile finisce in 289);
+- LibreDWG scrive dentro `TABLESTYLE` i codici nuovi che AutoCAD mette solo in
+  `CELLSTYLEMAP`, e ricava la direzione dal campo sbagliato (gli *override* 91
+  invece del 92, `dwg2.spec`, righe 1082–1085).
+
+**Coerenza fra le versioni.** Fuori dalle spline, ogni oggetto del lotto ha
+in ACadSharp lo stesso esito nelle tre versioni (salvo l'`MLEADERSTYLE` 67 del
+2010, § 2.4); le differenze di LibreDWG sono il materiale 347 dei 2010 e i
+dizionari di round-trip. Le `TABLESTYLE` hanno gli stessi campi nel 2010, nel
+2013 e nel 2018 (manca solo il bit dei dati del *data store*, che c'è dal
+2013).
+
+### 9.3 `TABLESTYLE` con il metodo dei buchi
+
+Il banco legge i bit di ogni `TABLESTYLE` con la disposizione su cui
+ACadSharp (`DwgObjectReader.cs`, righe 5579–5661, e
+`DwgObjectReader.Objects.cs`, righe 601–771) e LibreDWG (`dwg2.spec`, righe
+228–296 e 1048–1119) concordano, e confronta campo per campo la base con ogni
+variante ([`tablestyle.md`](../risultati/buchi/tablestyle.md)).
+
+**La disposizione spiega tutto l'oggetto.** In tutte le 28 `TABLESTYLE`
+(`PROVA` e `Standard` di 14 file, tre versioni) restano 0 bit non letti nel
+flusso dei dati e in quello dei testi; nel flusso degli handle restano solo i
+bit di riempimento. L'oggetto, dopo l'intestazione comune, è:
+
+1. un byte e la descrizione (3), due interi e un handle: il byte vale sempre
+   0, gli interi 0 e 101, l'handle è nullo;
+2. lo stile di cella `Table` (id 4), che il DXF non scrive;
+3. il numero degli stili, poi `_TITLE`, `_HEADER`, `_DATA` e quelli nuovi
+   (dal 101), ognuno con i campi dello stile di cella: tipo, *override*,
+   unione (92), riempimento (colore), disposizione, formato del contenuto
+   (tipo di dato, formato, rotazione, scala, allineamento, colore, stile e
+   altezza del testo), margini, sei bordi (lato, tipo, colore, spessore, tipo
+   di linea, visibilità, spaziatura della doppia linea), id, classe e nome.
+
+**Dove sta ogni parametro.** Ogni variante cambia solo i campi che deve, e
+nessun altro bit:
+
+| Variante | Campi cambiati nel DWG | Codici del DXF |
+|---|---|---|
+| `allineamento` | allineamento del contenuto di `_DATA` (2 → 9) | 170 della riga dei dati; 94 in `CELLSTYLEMAP` |
+| `bordi-esterni` | colore e spessore dei bordi 1, 4, 8, 32 di `_DATA` | 274, 276, 277, 279 e 64, 66, 67, 69 |
+| `bordi-interni` | visibilità dei bordi 2 e 16 di `_DATA` | 285, 288 (visibile = 1 − invisibile) |
+| `cella` | uno stile nuovo, id 101, con tutti i suoi valori | un quarto stile in `CELLSTYLEMAP` |
+| `direzione-su` | bit 0x10000 dell'unione (92) dello stile `Table` | 70 |
+| `formato` | tipo di dato (512 → 2) e formato di `_DATA` | 90 e 1 della riga dei dati |
+| `margini` | i quattro margini di tutti e quattro gli stili | 40 = orizzontale e destro, 41 = verticale e basso |
+| `riempimento` | colore di riempimento di `_DATA` (nessuno → ACI 141) | 63 e 283 = 1 |
+| `testo-dati` | colore, stile e altezza del testo di `_DATA` | 62, 7, 140 della riga dei dati |
+| `senza-titolo`, `senza-intestazione` | **niente** | 280, 281 |
+
+**La traduzione nel DXF torna con il gemello.** Dai campi decodificati il
+banco ricava i codici vecchi di `TABLESTYLE` (89 per stile) e l'intero oggetto
+`CELLSTYLEMAP` (316 codici, 421 con lo stile nuovo), e li confronta codice
+per codice con il DXF di AutoCAD: **tutti uguali in tutti i 28 oggetti**,
+salvo 280 e 281 delle due varianti di sopra. Le regole, ora scritte nel banco
+(`bench/holes/tablestyle.py`): le righe dei dati, del titolo e
+dell'intestazione vengono dagli stili con id 3, 1 e 2; i bordi vanno nei
+codici nell'ordine dei lati 1, 2, 4, 8, 16, 32; i colori si traducono dal
+metodo del colore (0xC0 = 256, 0xC1 = 0, 0xC3 = indice ACI, 0xC8 = nessun
+colore, che `CELLSTYLEMAP` scrive 257 e la riga 63 = 7 con 283 = 0);
+`CELLSTYLEMAP` è la copia degli stili, salvo `Table`.
+
+**Che cosa resta da capire.**
+
+- **Titolo e intestazione soppressi non esistono nel DWG.** Le due varianti
+  hanno bit identici alla base, e il DXF che AutoCAD ha salvato riaprendo i
+  loro DWG originali (voce 5) ha 280 = 0 e 281 = 0. Il valore che la ricetta
+  ha messo con i codici vecchi viveva solo nella sessione: AutoCAD stesso lo
+  perde. Nel DWG non c'è niente da leggere né da scrivere.
+- **I quattro campi senza nome** (0, 0, 101, handle nullo) sono costanti in
+  tutti gli oggetti, anche dopo lo stile nuovo con id 101, e non hanno codice
+  DXF: da DXF si scrivono così.
+- **Lo stile `Table`** il DXF non lo porta: dai dati è sempre lo stesso, salvo
+  i margini (40, 41) e la direzione (70). Da DXF si ricostruisce da quei tre
+  codici e dai valori costanti.
+- **Rami mai esercitati:** colori con nome o di un album (testi nel flusso dei
+  testi), colori veri (metodo 0xC2) e i loro codici DXF, doppia linea, tipi di
+  disposizione e di unità diversi, *override* diversi da 0 (anche
+  `CELLA-PROVA` ha tutti gli *override* a 0), rotazione e scala.
+
+**Altre varianti? No, non servono.** I bit sono spiegati tutti, e ciò che la
+lettura e la riscrittura bit per bit chiedono c'è. I rami mai esercitati usano
+la codifica del colore comune a tutti i tipi, e il rischio che resta è nella
+sola traduzione DXF di un colore vero o con nome: perderlo non fa rifiutare il
+file. Una variante a mano con AutoCAD 2021 (riempimento a colore vero, testo a
+colore d'album, bordo doppio con tipo di linea) chiuderebbe anche quello; si
+può chiedere quando si scrive il pacchetto di `TABLESTYLE`, se chi lo scrive
+la vuole. Per questo non è in [`da-fare.md`](da-fare.md).
+
+### 9.4 Scrittura e AutoCAD
+
+| Scrittore, fonte | Aperti | Superati | Che cosa resta nel DXF di AutoCAD |
+|---|---|---|---|
+| Originali | 23/23 | 23/23 | — |
+| ACadSharp, da DWG | 23/23 | 23/23 | `TABLESTYLE` cambiate (37 su 37), un colore di faccia perso |
+| LibreDWG, da DWG | 23/23 | 23/23 | uguale all'originale |
+| ACadSharp, da DXF | 0/23 | 0/23 | recuperati tutti, con oggetti scartati |
+| LibreDWG, da DXF | 14/23 (2018 tranne `dwg-spline`) | 0/23 | recuperati gli altri 9, con entità perse |
+
+**Da DWG, tutto superato.** Le due librerie riscrivono ellissi, spline, reti e
+stili di tabella in file che AutoCAD apre con `AUDIT` a zero, in tutte e tre
+le versioni. Ma il confronto dei DXF di AutoCAD
+([`autocad-lotto-2.md`](../risultati/buchi/autocad-lotto-2.md)) dice che
+superato non vuol dire uguale:
+
+- **LibreDWG** dà a AutoCAD esattamente gli oggetti dell'originale, in tutti
+  i 23 file;
+- **ACadSharp** cambia, oltre a ciò che il § 4.2 conosce (`VISUALSTYLE`,
+  `DIMSTYLE`, `LAYOUT`, `MLEADERSTYLE`), **tutte le `TABLESTYLE`**: AutoCAD ci
+  legge il riempimento acceso e nero (63, 283 = 1, 421 = 0). Il banco ne vede
+  la causa nei bit ([`tablestyle.md`](../risultati/buchi/tablestyle.md),
+  «Riscritti»): lo scrittore scrive «nessun colore» (0xC8) come colore vero
+  nero (0xC2000000), «per blocco» (0xC1) come ACI 0 (che AutoCAD legge ancora
+  come per blocco), e il 101 dei campi senza nome come 0. E perde il colore 47
+  della faccia di una `PFACE` (`VERTEX` 9D, nelle tre versioni), che il suo
+  lettore legge giusto: un altro caso di lettore e scrittore che divergono,
+  come la Z del § 7.3. Ellissi, spline e vertici delle reti escono uguali.
+
+**Da DXF, no.** ACadSharp non apre nessun file, per le cause già note del § 8
+(il segnaposto dello stile di stampa, lo `VISUALSTYLE` del 2010, la
+`TABLESTYLE` riparata in tutti i file). I bit dicono che cosa scrive in
+`TABLESTYLE`: sei stili di cella vuoti, con tipo, margini e bordi a zero.
+LibreDWG scrive una `TABLESTYLE` senza nessuno stile di cella: AutoCAD la
+accetta, ma ci mette i suoi valori (il DXF di AutoCAD cambia in tutti i codici
+della riga); i suoi file non passano per le variabili `UX*` e `DIMTXT`/`DIMALTF`
+del § 4.4.
+
+**Entità perse nel recupero** (tutti i 32 file recuperati, `AUDIT` 0 dopo):
+
+- **le due `PFACE`**, scartate in tutti i file da DXF di ACadSharp e nei 2010
+  e 2013 di LibreDWG («`eWrongObjectType`»: la lista delle entità dello spazio
+  punta a oggetti del tipo sbagliato); LibreDWG perde anche le tre `3DMESH`
+  levigate («could not be repaired. It will be Erased.»);
+- **spline di LibreDWG**: la chiusa per punti di passaggio («`eWrongObjectType`»),
+  le due razionali e, nel 2013 e nel 2018, le quattro per punti di passaggio
+  del comando vecchio («`eGeneralModelingFailure`»): AutoCAD ricostruisce la
+  spline quando legge il file, e la scarta se i dati non tornano;
+- come nel § 4.3, il dizionario degli stili di stampa (ACadSharp) e lo
+  `VISUALSTYLE` 34 dei 2010.
+
+**Che cosa aggiunge al § 8.** Le cinque condizioni del § 8.6 restano, e il
+lotto ne aggiunge tre:
+
+6. le `PFACE` con i loro vertici e le facce scritte con i tipi giusti (da DXF
+   ACadSharp le sbaglia, da DWG no);
+7. le spline coerenti: nodi, pesi e dati di adattamento che AutoCAD riesce a
+   ricostruire, altrimenti il recupero le scarta. Il nostro DXF di una spline
+   per punti di passaggio porta i punti di controllo; quale forma vuole il DWG
+   2013 quando mancano i punti di passaggio (le tre fatte a mano) va provato
+   con AutoCAD nella 0.8.4;
+8. `AUDIT` a zero non basta: il controllo della D7 deve confrontare il DXF di
+   AutoCAD con il nostro, come dice già la bozza dell'ADR (punto 16). Senza,
+   le `TABLESTYLE` nere di ACadSharp sarebbero passate.
+
+### 9.5 Che cosa cambia per la 0.8.3 e la 0.8.4
+
+- **`ELLIPSE`**: nessun buco, la fonte è il lettore di ACadSharp.
+- **`SPLINE`**: il lettore deve fare ciò che fa AutoCAD quando scrive il DXF.
+  Dai dati di adattamento del 2013 e del 2018 ricava i punti di controllo con
+  `spline_fit` di solid-space, converte le chiuse per vertici nella forma del
+  DXF (da ricavare sulla coppia 2010/2013 dello stesso file), ricostruisce i
+  bit del codice 70 (dai campi del 2013, dall'XDATA `ACAD_SPLINE_DATA` del 2010)
+  e la normale delle spline piane. Il confronto con il gemello, per i punti
+  calcolati, va fatto con la fascia delle spline di solid-space, non con 1e-9;
+  quella con tolleranza resta un'eccezione dichiarata. Da LibreDWG non va
+  preso il calcolo dei punti di controllo. È un pacchetto nuovo, che nel § 6.8
+  mancava perché non c'erano i file di prova.
+- **`POLYLINE` e `VERTEX`**: anche le reti hanno una fonte giusta, il lettore
+  di ACadSharp; da LibreDWG non vanno presi 66 e la sottoclasse dei vertici
+  delle `3DMESH`. Il colore della faccia va nei test della ricodifica bit per
+  bit, insieme alla Z del § 7.3.
+- **`TABLESTYLE`**: il buco è colmato. La lettura e la ricodifica bit per bit
+  hanno la disposizione intera; il DXF richiede la traduzione verificata nel
+  § 9.3 (codici vecchi e `CELLSTYLEMAP`), e la scrittura da DXF il suo inverso,
+  con lo stile `Table` ricostruito. Non è più un pacchetto «forte»: diventa un
+  pacchetto a sé, con le regole del banco come riferimento.
+- **Scrittura (0.8.4)**: le condizioni 6, 7 e 8 del § 9.4. La 7 è il rischio
+  nuovo: una spline modificata il cui DXF non ha i punti di passaggio non può
+  prendere i dati di adattamento dai bit originali, che non sarebbero più veri.
+
+**Pacchetti** (§ 6.8, corretti dove i dati lo chiedono):
+
+- 0.8.3: lo «Stili» da 600 righe, forte, si divide in «Stili (`MLEADERSTYLE`,
+  `MLINESTYLE`, i due stili di vista)», 400, media, e «`TABLESTYLE`», 400,
+  media; si aggiunge «`ELLIPSE` e `SPLINE`», 550, forte. **Da 12.500 a circa
+  13.250 righe, da 28 a 30 pacchetti.**
+- 0.8.4: «Oggetti solo-DXF e di round-trip» scende da 450 a 400 righe e da
+  forte a media, perché le regole di `CELLSTYLEMAP` sono note; si aggiunge
+  «`SPLINE` in scrittura», 350, forte. **Da 7.400 a circa 7.700 righe, da 19
+  a 20 pacchetti.**
+
+**Bozza dell'ADR** ([`bozza-adr-dwg.md`](bozza-adr-dwg.md)), corretta dove i
+dati lo chiedono:
+
+- contesto: il fatto 5 dice anche che il DXF porta valori che AutoCAD calcola
+  (spline) e ne omette altri che il DWG ha;
+- punto 4: i valori che AutoCAD calcola per il DXF si calcolano nella
+  descrizione, e i punti di controllo con solid-space;
+- punto 7: un campo solo-DWG che dipende dalla geometria non si prende dai bit
+  originali di un oggetto modificato;
+- punto 8: lo stile `Table` e i codici 280 e 281 di `TABLESTYLE`;
+- punto 16 e rischi: `AUDIT` a zero non basta; la spline con tolleranza.
+
+**Decisioni D4, D5, D6 e D8.** D5, D6 e D8 restano come sono. La D5 dice già
+di non copiare le letture sbagliate di LibreDWG, e le spline, le reti e la
+traduzione di `TABLESTYLE` ne sono altri esempi. La D6 regge: il DXF resta il
+formato dei gruppi, e i bit originali servono proprio per i campi che il DXF
+non porta; che alcuni gruppi si debbano calcolare è una regola della
+descrizione, nell'ADR. La D8 non è toccata. La D4 ha `ELLIPSE` fra i 22
+gestiti, `POLYLINE` e `VERTEX` fra i comuni e `TABLESTYLE` fra gli oggetti
+del disegno vuoto, ma **non nomina `SPLINE`**: i 22 gestiti sono quelli di
+Tecnigrafo al momento dell'analisi (`bench/analysis/run.py`), e la `SPLINE`
+Tecnigrafo l'ha avuta con la 0.8.2, chiusa dopo. Letta alla lettera, la D4
+lascerebbe la `SPLINE` grezza. La proposta qui sotto il responsabile l'ha
+decisa con l'opzione A il 2026-12-13
+([commento nella #1075](https://github.com/Matleyx78/tecnigrafo/issues/1075#issuecomment-7680118775)).
+
+> **Proposta per la D4: `SPLINE` fra i tipi gestiti.**
+>
+> - **A (proposta):** `SPLINE` entra fra i gestiti decodificati nella 0.8.3,
+>   con i gruppi che AutoCAD calcola per il DXF (§ 9.5). *Effetto pratico:* un
+>   DWG aperto in Tecnigrafo mostra le spline come entità modificabili; il
+>   pacchetto «`ELLIPSE` e `SPLINE`» (550 righe, forte) e «`SPLINE` in
+>   scrittura» (350, forte) sono già contati nel § 6.8.
+> - **B:** `SPLINE` resta grezza nella 0.8.3 e si decodifica dopo, come
+>   completamento. *Effetto pratico:* 900 righe in meno fra 0.8.3 e 0.8.4, ma
+>   le spline di un DWG non compaiono nel disegno (D3: avviso e omissione
+>   salvando in DXF o `.cadx`), contro lo scopo delle 0.8.x di lasciare
+>   AutoCAD.
+> - **C:** si decodificano solo le spline per vertici di controllo (che il DWG
+>   tiene come il DXF); quelle per punti di passaggio del 2013 e del 2018
+>   restano grezze. *Effetto pratico:* niente calcolo dei punti di controllo
+>   nella 0.8.3, ma un disegno a metà, e in AutoCAD le spline del comando
+>   `SPLINE` sono quasi tutte per punti di passaggio.
+>
+> Riga pronta (A): «**Decisione del responsabile — D4, aggiunta: A.** La
+> `SPLINE`, gestita da Tecnigrafo dalla 0.8.2, entra fra i tipi gestiti
+> decodificati nella 0.8.3, con i gruppi che AutoCAD calcola per il DXF: punti
+> di controllo dai dati di adattamento con `spline_fit` di solid-space, spline
+> chiuse nella forma del DXF, codice 70 e normale (analisi della #1082, § 9.5).»
+
+Resta anche una scelta per il piano della 0.8.3, non una decisione nuova: se
+nel documento una spline fatta a mano per punti di passaggio porti anche i
+punti di passaggio (più fedele al DWG, ma diversa dal DXF di AutoCAD) o solo
+i punti di controllo (come il gemello).
+
+### 9.6 Limiti
+
+- Tutti gli esiti di AutoCAD sono di AutoCAD LT 2026; AutoCAD 2021 non è stato
+  provato.
+- Che nel DWG delle spline per punti di passaggio non ci siano i punti di
+  controllo lo dicono le due librerie, d'accordo fra loro e senza bit
+  avanzati; il banco non ha un lettore suo delle spline.
+- Il confronto dei DXF di AutoCAD dei riscritti c'è solo per questo lotto; per
+  il nucleo c'è quello del passo 5 (§ 4.2).
+- I file del lotto non hanno immagini, OLE né proxy.
