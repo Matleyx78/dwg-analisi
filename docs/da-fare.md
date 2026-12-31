@@ -251,3 +251,33 @@ crea, ma le apre.
 **Esiti** in `risultati/autocad-aggiunte-2/`, nello stesso formato di
 `risultati/autocad-dxf-dwg/`: `esiti.json`, `esiti.md`, `log/`, `dxf/`,
 `recupero/`, con le varianti `riscritti` e `originale`.
+
+## 6. Sonde in AutoCAD per la 0.8.4 (DWG in scrittura)
+
+**Stato:** fatto in parte, pull request #18, esiti in
+[`risultati/autocad-sonde-0.8.4/`](../risultati/autocad-sonde-0.8.4/esiti.md),
+il 31/12/2026 con AutoCAD 2021:
+
+- sonda 1 (lo script di controllo sul 2021): fatta, stessi esiti di LT 2026
+  sui sei file di taratura. Lo script adattato non è ancora stato provato con
+  LT 2026;
+- sonda 2 (un oggetto grezzo che punta a un oggetto che non c'è): **fermata**.
+  Il controllo `ricompresso` non si apre in nessuna versione: serve un attrezzo
+  corretto, poi si rifà;
+- sonda 3a (spline scritte da Tecnigrafo) e sonda 4 (file nato da zero): **non
+  fatte**. AutoCAD scarta i tre DXF all'apertura («Did not receive
+  PlotStyleName», tabella `LAYER`): servono DXF nuovi, poi si rifanno;
+- sonda 3b (spline modificate in AutoCAD): fatta, 3 DWG su 3 superati;
+- sonda 5 (oggetti che puntano a entità che si possono cancellare): fatta. File
+  di prova nuovo `dwg-vincoli`, pull request
+  [Matleyx78/dxf-test-file#54](https://github.com/Matleyx78/dxf-test-file/pull/54).
+  Con il riferimento a una `LINE` che esiste il DWG è superato; con quello a un
+  handle che non esiste si apre, con 1 errore di `AUDIT`.
+
+**Perché.** Preparano il piano della tappa 0.8.4 di Tecnigrafo
+([tecnigrafo#1075](https://github.com/Matleyx78/tecnigrafo/issues/1075), D7).
+Le sedute passate erano con AutoCAD LT 2026: per questo serviva il 2021.
+
+**Esiti** in `risultati/autocad-sonde-0.8.4/`: `esiti.json`, `esiti.md` con una
+sezione per sonda, `log/`, `adt/`, `dxf/`, e in `dwg/` i DWG scritti da AutoCAD
+nella sonda 3b e quelli modificati della 5, con i loro SHA-256.

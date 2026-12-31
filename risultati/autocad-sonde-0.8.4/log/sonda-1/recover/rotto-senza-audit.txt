@@ -1,0 +1,29 @@
+Redirect stdout (file: <profilo>).
+AcCoreConsole: StdOutConsoleMode: processed-output: disabled,auto
+AutoCAD Core Engine Console - Copyright 2020 Autodesk, Inc.  All rights reserved. (R.47.0.0)
+
+Execution Path:
+<autocad>\accoreconsole.exe
+
+Version Number: R.47.0.0 (UNICODE)
+CoreHeartBeat
+Regenerating model.
+
+**** System Variable Changed ****
+1 of the monitored system variables has changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+Command:
+Command:
+
+Command:
+Command: _.RECOVER
+
+Enter name of drawing to open <<build>\file_cad\acadiso-Tecnigrafo.dwt>: <build>\file_cad\lavoro\sonda-084-1\recover2\rotto-senza-audit\f.dwg
+
+Command:
+Command: (princ (strcat "DOPO-RECOVER " (getvar "DWGNAME")))
+DOPO-RECOVER f.dwg"DOPO-RECOVER f.dwg"
+
+Command: _.SAVEAS
+
+*** console fermata dopo 45 secondi ***

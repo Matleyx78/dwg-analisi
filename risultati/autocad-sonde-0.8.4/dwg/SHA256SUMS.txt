@@ -1,0 +1,5 @@
+e699220061c4eb3eb9874c567d01c3c7703b48e471b6261e30edee9c6de31a7c  sonda-3/s3b-spline-modificata-2010.dwg
+52fcb76ec6fd66ae5f06507efb02d506b327611ec242f47ef1e377ac7e789e04  sonda-3/s3b-spline-modificata-2013.dwg
+37b4882f4eed566c6c1e80a491e98784d2764e4fcb7e32774b5e6b286f6fdf3d  sonda-3/s3b-spline-modificata-2018.dwg
+1395ed4ee4e7ce9734787a04f9267a19d5ebc862a11fd077e949275543b162b5  sonda-5/s5-vincoli-2018-linea-esiste.dwg
+49cfb763e59db88cce7fb264436a40c5c37bd92610ccf4ea64d838d1dcdb3a46  sonda-5/s5-vincoli-2018-linea-manca.dwg
