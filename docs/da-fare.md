@@ -254,7 +254,7 @@ crea, ma le apre.
 
 ## 6. Sonde in AutoCAD per la 0.8.4 (DWG in scrittura)
 
-**Stato:** fatto in parte, pull request #DA-SCRIVERE, esiti in
+**Stato:** fatto in parte, pull request #18, esiti in
 [`risultati/autocad-sonde-0.8.4/`](../risultati/autocad-sonde-0.8.4/esiti.md),
 il 31/12/2026 con AutoCAD 2021:
 
