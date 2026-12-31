@@ -1,0 +1,997 @@
+{
+  "issue": "Matleyx78/tecnigrafo#1075",
+  "data": "2026-12-31",
+  "postazione": "casa",
+  "prodotto": "AutoCAD 2021 (accoreconsole R.47.0.0)",
+  "lingua": "en-US",
+  "ricetta_dwg": [
+    "_.AUDIT",
+    "_N",
+    "_.SAVEAS",
+    "_DXF",
+    "_V",
+    "_2018",
+    "16",
+    "<dxf>",
+    "_.SAVEAS",
+    "_DXF",
+    "_V",
+    "_<versione>",
+    "16",
+    "<dxf nella versione del DWG, se non 2018>",
+    "_.SAVEAS",
+    "2018",
+    "<dwg di scarto>"
+  ],
+  "tempo_massimo_minuti": 10,
+  "criteri": {
+    "aperto": "codice d'uscita 0, nessuna riga 'ErrorStatus=', domanda di AUDIT ('Fix any errors detected?') raggiunta, console non fermata dal tempo massimo (10 minuti)",
+    "non_aperto": "riga 'ErrorStatus=(-?\\d+)' (con /i la console non apre il file e termina con quel codice), oppure console fermata dal tempo massimo",
+    "recupero": "una riga del log che corrisponde a '(?i)recover|not valid|damaged|corrupt|needs? recovery|requires? recovery'; null se il file non si apre: con /i la console non chiede e non fa il recupero, e _RECOVER in uno script perde lo script",
+    "audit": "riga 'Total errors found (\\d+) fixed (\\d+)' dopo '_.AUDIT _N'; audit_righe = le righe fra la domanda e il totale che non sono di avanzamento (^\\s*Auditing , ^\\s*Pass \\d+ +\\d+ +objects audited$, ^\\s*\\d+ +Blocks audited$, ^\\s*Erased \\d+ objects$); audit_completo = c'è 'Auditing Blocks' prima del totale (se no AUDIT si è fermato prima delle entità e il totale conta solo quello che ha visto)",
+    "dxf": "se il file si apre ma la console non arriva al salvataggio (script fermato dopo AUDIT), secondo giro con il solo '_.SAVEAS', senza AUDIT, scritto nelle note",
+    "note": "le altre righe del log che non sono quelle di ogni apertura (riferimenti esterni, font, domande inattese), il tempo massimo, l'ultima riga di una console fermata",
+    "superato": "aperto, nessun recupero, zero errori di AUDIT",
+    "adt": "rapporto di AUDIT (AUDITCTL 1 durante il giro, poi rimesso com'era); adt_solo = le sue righe che la cronologia non mostra. Non entra in 'superato'",
+    "dxf_versione": "DXF nella stessa versione del DWG, salvato dopo il DXF 2018; per un DWG 2018 è lo stesso file. Non entra in 'superato'"
+  },
+  "parti": [
+    {
+      "parte": "A",
+      "titolo": "Che cosa manca ai DXF di Tecnigrafo",
+      "esito": "fatta",
+      "minimo": [
+        {
+          "dove": "LAYER, ogni record",
+          "gruppi": [
+            [
+              390,
+              "0"
+            ]
+          ],
+          "posizione": "dopo il 370",
+          "quando": "sempre",
+          "messaggio": "Did not receive PlotStyleName"
+        },
+        {
+          "dove": "TABLE DIMSTYLE, intestazione",
+          "gruppi": [
+            [
+              100,
+              "AcDbDimStyleTable"
+            ]
+          ],
+          "al_posto_di": [
+            [
+              100,
+              "AcDbDimStyleTableRecord"
+            ]
+          ],
+          "quando": "sempre",
+          "messaggio": "Class separator for class AcDbDimStyleTable expected"
+        },
+        {
+          "dove": "HATCH",
+          "gruppi": [
+            [
+              210,
+              "0.0"
+            ],
+            [
+              220,
+              "0.0"
+            ],
+            [
+              230,
+              "1.0"
+            ]
+          ],
+          "posizione": "dopo 10/20",
+          "quando": "con un HATCH",
+          "messaggio": "expected group code 210"
+        },
+        {
+          "dove": "HATCH",
+          "gruppi": [
+            [
+              71,
+              "0"
+            ]
+          ],
+          "posizione": "dopo il 70",
+          "quando": "con un HATCH",
+          "messaggio": "expected group code 71"
+        },
+        {
+          "dove": "HATCH",
+          "gruppi": [
+            [
+              97,
+              "0"
+            ]
+          ],
+          "posizione": "in fondo al contorno, prima del 75",
+          "quando": "con un HATCH",
+          "messaggio": "expected group code 97"
+        }
+      ],
+      "correzioni": {
+        "dimstyletable": "DIMSTYLE: classe corretta",
+        "hatch210": "HATCH: 210/220/230",
+        "hatch71": "HATCH: 71",
+        "hatch97": "HATCH: 97",
+        "senza390": "tolto il 390 dal layer 0",
+        "zero390": "390 messo a 0, dizionario presente",
+        "senzadizionario": "tolti dizionario e segnaposto, 390 ancora 102",
+        "senzaplaceholder": "tolto solo il segnaposto",
+        "lwdefault": "rimesso $LWDEFAULT",
+        "senza71": "DIMSTYLE: tolto il 71 dell'intestazione",
+        "senzaclassetab": "DIMSTYLE: tolti classe e 71 dell'intestazione"
+      },
+      "prove": [
+        {
+          "prova": "t00-vuoto-complete",
+          "file": "s4-nuovo-vuoto-complete",
+          "sha256": "0c4a2b66ba878d9fa4d6dc97f1144eda686244db37052f6a2053adf07c5d2360",
+          "correzioni": [],
+          "aperto": false,
+          "error_status": 53,
+          "messaggi": [
+            "Class separator for class AcDbDimStyleTable expected on line 380."
+          ],
+          "audit_errori": null,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/t00-vuoto-complete.txt",
+          "punto": 1
+        },
+        {
+          "prova": "t01",
+          "file": "s4-nuovo-vuoto-complete",
+          "sha256": "36dbc5c1ee08ec603e346b124091391d396ed300c667ba731d53d1793a68edc6",
+          "correzioni": [
+            "dimstyletable"
+          ],
+          "aperto": true,
+          "error_status": null,
+          "messaggi": [],
+          "audit_errori": 0,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/t01.txt",
+          "punto": 1
+        },
+        {
+          "prova": "z00",
+          "file": "s4-nuovo-vuoto-zero",
+          "sha256": "33dad5f75a06957a7506e8081cc79fe89adfd650e6d51de180ab7fea1e75b9ab",
+          "correzioni": [],
+          "aperto": false,
+          "error_status": 53,
+          "messaggi": [
+            "Class separator for class AcDbDimStyleTable expected on line 380."
+          ],
+          "audit_errori": null,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/z00.txt",
+          "punto": 2
+        },
+        {
+          "prova": "z01",
+          "file": "s4-nuovo-vuoto-zero",
+          "sha256": "e0494f83875aa326c3dbc1e0243dcfeb1c664f72d9c1107234aea73d05459c52",
+          "correzioni": [
+            "dimstyletable"
+          ],
+          "aperto": true,
+          "error_status": null,
+          "messaggi": [],
+          "audit_errori": 0,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/z01.txt",
+          "punto": 2
+        },
+        {
+          "prova": "m-senza390",
+          "file": "s4-nuovo-vuoto-complete",
+          "sha256": "8b36bd071f4363444a7c2e1b8503c04d504614df457151d041ec57f80e3ffc08",
+          "correzioni": [
+            "dimstyletable",
+            "senza390"
+          ],
+          "aperto": false,
+          "error_status": 53,
+          "messaggi": [
+            "Error in LAYER Table",
+            "Did not receive PlotStyleName on line 266."
+          ],
+          "audit_errori": null,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/m-senza390.txt",
+          "punto": 3
+        },
+        {
+          "prova": "m-zero390",
+          "file": "s4-nuovo-vuoto-complete",
+          "sha256": "8c24b4699ae300fc744f2a480468dc1482d19e36d8b3a7621162baa5fa25c1d4",
+          "correzioni": [
+            "dimstyletable",
+            "zero390"
+          ],
+          "aperto": true,
+          "error_status": null,
+          "messaggi": [],
+          "audit_errori": 0,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/m-zero390.txt",
+          "punto": 3
+        },
+        {
+          "prova": "m-senzadizionario",
+          "file": "s4-nuovo-vuoto-complete",
+          "sha256": "0c084188fcbfdecce19a4cc3e84ef75c829f8437aebec841c07e2ad021cc967f",
+          "correzioni": [
+            "dimstyletable",
+            "senzadizionario"
+          ],
+          "aperto": true,
+          "error_status": null,
+          "messaggi": [
+            "AcDbLayerTableRecord: \"0\"",
+            "                 PlotstyleName Id Invalid               Null",
+            "AcDbLayerTableRecord: \"0\"         was not repaired.",
+            "AcDbLayerTableRecord: \"0\"",
+            "                 PlotstyleName Id Invalid               Null",
+            "AcDbLayerTableRecord: \"0\"         was not repaired."
+          ],
+          "audit_errori": 2,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/m-senzadizionario.txt",
+          "punto": 3
+        },
+        {
+          "prova": "m-senzaplaceholder",
+          "file": "s4-nuovo-vuoto-complete",
+          "sha256": "fd65e51dffbdfa49732c4dcbc17fbdc38470fbdb9af9609238e3885a24d4a660",
+          "correzioni": [
+            "dimstyletable",
+            "senzaplaceholder"
+          ],
+          "aperto": true,
+          "error_status": null,
+          "messaggi": [
+            "AcDbDictionaryWithDefault(101)",
+            "                     Default Name Is Missing            Add it",
+            "AcDbLayerTableRecord: \"0\"",
+            "                 PlotstyleName Id Invalid               Null",
+            "AcDbLayerTableRecord: \"0\"         was not repaired.",
+            "AcDbLayerTableRecord: \"0\"",
+            "                 PlotstyleName Id Invalid               Null",
+            "AcDbLayerTableRecord: \"0\"         was not repaired.",
+            "AcDbDictionaryWithDefault(101)",
+            "                           Normal ePermanentlyErased",
+            "AcDbDictionaryWithDefault(101)    was not repaired."
+          ],
+          "audit_errori": 4,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/m-senzaplaceholder.txt",
+          "punto": 3
+        },
+        {
+          "prova": "m-lwdefault",
+          "file": "s4-nuovo-vuoto-complete",
+          "sha256": "a1ddbba53b9b2350b4d027cf2717cdb22b0d18c941f00e8493eed2679561c424",
+          "correzioni": [
+            "dimstyletable",
+            "lwdefault"
+          ],
+          "aperto": true,
+          "error_status": null,
+          "messaggi": [
+            "Unknown header variable $LWDEFAULT ignored on line 54."
+          ],
+          "audit_errori": 0,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/m-lwdefault.txt",
+          "punto": 3
+        },
+        {
+          "prova": "m-senza71",
+          "file": "s4-nuovo-vuoto-zero",
+          "sha256": "e85e2b62b31011400d16569798a242304c0168a2f8c9272cd9dd16237c855ebb",
+          "correzioni": [
+            "dimstyletable",
+            "senza71"
+          ],
+          "aperto": true,
+          "error_status": null,
+          "messaggi": [],
+          "audit_errori": 0,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/m-senza71.txt",
+          "punto": 3
+        },
+        {
+          "prova": "m-senzaclasse",
+          "file": "s4-nuovo-vuoto-zero",
+          "sha256": "563ad3ca34117e3c1efb486f9c1b756751dfcec59a3b33b187de39fde9f7d170",
+          "correzioni": [
+            "senzaclassetab"
+          ],
+          "aperto": false,
+          "error_status": 53,
+          "messaggi": [
+            "Class separator for class AcDbDimStyleTable expected on line 380."
+          ],
+          "audit_errori": null,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/m-senzaclasse.txt",
+          "punto": 3
+        },
+        {
+          "prova": "misto-zero-1",
+          "file": "s4-nuovo-misto-zero",
+          "sha256": "56f3c9b9a74732cf437a4a79058b55e7d66fb620b2c452888fbc14c6628b5687",
+          "correzioni": [
+            "dimstyletable"
+          ],
+          "aperto": false,
+          "error_status": 53,
+          "messaggi": [
+            "The following error was encountered while reading",
+            "in HATCH starting at line 1060:",
+            "Error: expected group code 210"
+          ],
+          "audit_errori": null,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/misto-zero-1.txt",
+          "punto": 4
+        },
+        {
+          "prova": "misto-zero-2",
+          "file": "s4-nuovo-misto-zero",
+          "sha256": "2c757155713c4dd6f3f896537bd4abaa18ec39e217382455c45c977588c1938a",
+          "correzioni": [
+            "dimstyletable",
+            "hatch210"
+          ],
+          "aperto": false,
+          "error_status": 53,
+          "messaggi": [
+            "The following error was encountered while reading",
+            "in HATCH starting at line 1060:",
+            "Error: expected group code 71"
+          ],
+          "audit_errori": null,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/misto-zero-2.txt",
+          "punto": 4
+        },
+        {
+          "prova": "misto-zero-3",
+          "file": "s4-nuovo-misto-zero",
+          "sha256": "616c1ddf61e963c2e924e2e7a0b66fd804aca28e2115f5b55e0e9a64ae6253ae",
+          "correzioni": [
+            "dimstyletable",
+            "hatch210",
+            "hatch71"
+          ],
+          "aperto": false,
+          "error_status": 53,
+          "messaggi": [
+            "The following error was encountered while reading",
+            "in HATCH starting at line 1060:",
+            "Error: expected group code 97"
+          ],
+          "audit_errori": null,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/misto-zero-3.txt",
+          "punto": 4
+        },
+        {
+          "prova": "misto-zero-4",
+          "file": "s4-nuovo-misto-zero",
+          "sha256": "6242fc2cb46643ca95afc5f2eaa0defbc8a0eb128b05a173a08dfff162f190fa",
+          "correzioni": [
+            "dimstyletable",
+            "hatch210",
+            "hatch71",
+            "hatch97"
+          ],
+          "aperto": true,
+          "error_status": null,
+          "messaggi": [],
+          "audit_errori": 0,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/misto-zero-4.txt",
+          "punto": 4
+        },
+        {
+          "prova": "misto-complete-1",
+          "file": "s4-nuovo-misto-complete",
+          "sha256": "4574eb605edfa3f427cc95a9c14807cf232c8e917d683cbc25ceb9141c538302",
+          "correzioni": [
+            "dimstyletable"
+          ],
+          "aperto": false,
+          "error_status": 53,
+          "messaggi": [
+            "The following error was encountered while reading",
+            "in HATCH starting at line 1060:",
+            "Error: expected group code 210"
+          ],
+          "audit_errori": null,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/misto-complete-1.txt",
+          "punto": 4
+        },
+        {
+          "prova": "misto-complete-4",
+          "file": "s4-nuovo-misto-complete",
+          "sha256": "54add553baf5e8bc36698bfe12cf45140a170d8718c69f392b3f839ffb314dfe",
+          "correzioni": [
+            "dimstyletable",
+            "hatch210",
+            "hatch71",
+            "hatch97"
+          ],
+          "aperto": true,
+          "error_status": null,
+          "messaggi": [],
+          "audit_errori": 0,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/misto-complete-4.txt",
+          "punto": 4
+        },
+        {
+          "prova": "misto-m-senzadimstyle",
+          "file": "s4-nuovo-misto-zero",
+          "sha256": "26fbaaf4186492362ddc828f46b290ff7eb78c4c3fa09e2c15eacfa52a90d58a",
+          "correzioni": [
+            "hatch210",
+            "hatch71",
+            "hatch97"
+          ],
+          "aperto": false,
+          "error_status": 53,
+          "messaggi": [
+            "Class separator for class AcDbDimStyleTable expected on line 380."
+          ],
+          "audit_errori": null,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/misto-m-senzadimstyle.txt",
+          "punto": 4
+        },
+        {
+          "prova": "misto-m-senza210",
+          "file": "s4-nuovo-misto-zero",
+          "sha256": "73edc1307b54d060f2ab733f6aef83eccc14ef39bc6c2d72fc253603360eada5",
+          "correzioni": [
+            "dimstyletable",
+            "hatch71",
+            "hatch97"
+          ],
+          "aperto": false,
+          "error_status": 53,
+          "messaggi": [
+            "The following error was encountered while reading",
+            "in HATCH starting at line 1060:",
+            "Error: expected group code 210"
+          ],
+          "audit_errori": null,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/misto-m-senza210.txt",
+          "punto": 4
+        },
+        {
+          "prova": "misto-m-senza71",
+          "file": "s4-nuovo-misto-zero",
+          "sha256": "4efd7310ad93dddac2f29d9abc914eba9fd037b28f742f9f425258591c084bc2",
+          "correzioni": [
+            "dimstyletable",
+            "hatch210",
+            "hatch97"
+          ],
+          "aperto": false,
+          "error_status": 53,
+          "messaggi": [
+            "The following error was encountered while reading",
+            "in HATCH starting at line 1060:",
+            "Error: expected group code 71"
+          ],
+          "audit_errori": null,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/misto-m-senza71.txt",
+          "punto": 4
+        },
+        {
+          "prova": "misto-m-senza97",
+          "file": "s4-nuovo-misto-zero",
+          "sha256": "616c1ddf61e963c2e924e2e7a0b66fd804aca28e2115f5b55e0e9a64ae6253ae",
+          "correzioni": [
+            "dimstyletable",
+            "hatch210",
+            "hatch71"
+          ],
+          "aperto": false,
+          "error_status": 53,
+          "messaggi": [
+            "The following error was encountered while reading",
+            "in HATCH starting at line 1060:",
+            "Error: expected group code 97"
+          ],
+          "audit_errori": null,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/misto-m-senza97.txt",
+          "punto": 4
+        },
+        {
+          "prova": "misto-m-senza390",
+          "file": "s4-nuovo-misto-zero",
+          "sha256": "62fa88a826a8b8a0c53fbb7aa5ecbf8c7ad02cbc5c517b72b028d43754c80806",
+          "correzioni": [
+            "dimstyletable",
+            "hatch210",
+            "hatch71",
+            "hatch97",
+            "senza390"
+          ],
+          "aperto": false,
+          "error_status": 53,
+          "messaggi": [
+            "Error in LAYER Table",
+            "Did not receive PlotStyleName on line 266."
+          ],
+          "audit_errori": null,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/misto-m-senza390.txt",
+          "punto": 4
+        },
+        {
+          "prova": "s3-zero-0",
+          "file": "s3-spline-zero",
+          "sha256": "215dbfbdb3b1b2cf0e88f0a1e6915dd2284eb75492a7419094048474083e16b8",
+          "correzioni": [],
+          "aperto": false,
+          "error_status": 53,
+          "messaggi": [
+            "Class separator for class AcDbDimStyleTable expected on line 380."
+          ],
+          "audit_errori": null,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/s3-zero-0.txt",
+          "punto": 4
+        },
+        {
+          "prova": "s3-zero-1",
+          "file": "s3-spline-zero",
+          "sha256": "5141af912b2fd2d778b03c35cc4ced5f165da240f171149cbcf7b481d100d98a",
+          "correzioni": [
+            "dimstyletable"
+          ],
+          "aperto": true,
+          "error_status": null,
+          "messaggi": [],
+          "audit_errori": 0,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/s3-zero-1.txt",
+          "punto": 4
+        },
+        {
+          "prova": "s3-complete-1",
+          "file": "s3-spline-complete",
+          "sha256": "e03049d3b676d44b7bd75d8d60a64425427003b7a890a655cc834242b13d3f50",
+          "correzioni": [
+            "dimstyletable"
+          ],
+          "aperto": true,
+          "error_status": null,
+          "messaggi": [],
+          "audit_errori": 0,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/s3-complete-1.txt",
+          "punto": 4
+        },
+        {
+          "prova": "s3-m-senza390",
+          "file": "s3-spline-zero",
+          "sha256": "70451ba7220ead535c9b02079ff98972f916beb010d2d02a66b73b713d02ef69",
+          "correzioni": [
+            "dimstyletable",
+            "senza390"
+          ],
+          "aperto": false,
+          "error_status": 53,
+          "messaggi": [
+            "Error in LAYER Table",
+            "Did not receive PlotStyleName on line 266."
+          ],
+          "audit_errori": null,
+          "log": "autocad-sonde-0.8.4-2/log/parte-a/s3-m-senza390.txt",
+          "punto": 4
+        }
+      ]
+    },
+    {
+      "parte": "B",
+      "titolo": "I DWG che ne nascono",
+      "esito": "fatta",
+      "sessioni": [
+        {
+          "dxf": "autocad-sonde-0.8.4-2/dxf/parte-a/s4-nuovo-vuoto-minimo.dxf",
+          "sha256": "e0494f83875aa326c3dbc1e0243dcfeb1c664f72d9c1107234aea73d05459c52",
+          "prova": "z01",
+          "audit_errori": 0,
+          "log": "autocad-sonde-0.8.4-2/log/parte-b/s4-nuovo-vuoto-minimo-sessione.txt",
+          "scritti": [
+            {
+              "versione": "2010",
+              "dwg": "autocad-sonde-0.8.4-2/dwg/parte-b/s4-nuovo-vuoto-minimo-2010.dwg",
+              "sha256": "ae5ae3785eff5b21526de255301e612a45d0b293af74bb43225f54c1da4f0b7d",
+              "dxf_sessione": "autocad-sonde-0.8.4-2/dxf/parte-b/sessione/s4-nuovo-vuoto-minimo-2010.dxf"
+            },
+            {
+              "versione": "2013",
+              "dwg": "autocad-sonde-0.8.4-2/dwg/parte-b/s4-nuovo-vuoto-minimo-2013.dwg",
+              "sha256": "ae25836006354ab96cf344b2ff3e16aa12e76a76d5e4014f0aee52ed5cc8da34",
+              "dxf_sessione": "autocad-sonde-0.8.4-2/dxf/parte-b/sessione/s4-nuovo-vuoto-minimo-2013.dxf"
+            },
+            {
+              "versione": "2018",
+              "dwg": "autocad-sonde-0.8.4-2/dwg/parte-b/s4-nuovo-vuoto-minimo-2018.dwg",
+              "sha256": "0aedfaad0c2a0044ce591ec37adfe80b34ad0f654d77f3d3a05f0270116c0a2f",
+              "dxf_sessione": "autocad-sonde-0.8.4-2/dxf/parte-b/sessione/s4-nuovo-vuoto-minimo-2018.dxf"
+            }
+          ]
+        },
+        {
+          "dxf": "autocad-sonde-0.8.4-2/dxf/parte-a/s4-nuovo-misto-minimo.dxf",
+          "sha256": "6242fc2cb46643ca95afc5f2eaa0defbc8a0eb128b05a173a08dfff162f190fa",
+          "prova": "misto-zero-4",
+          "audit_errori": 0,
+          "log": "autocad-sonde-0.8.4-2/log/parte-b/s4-nuovo-misto-minimo-sessione.txt",
+          "scritti": [
+            {
+              "versione": "2010",
+              "dwg": "autocad-sonde-0.8.4-2/dwg/parte-b/s4-nuovo-misto-minimo-2010.dwg",
+              "sha256": "82bfe7dea9ca9aa3b843163acde0764582326bd25531b30480d5b6e410310794",
+              "dxf_sessione": "autocad-sonde-0.8.4-2/dxf/parte-b/sessione/s4-nuovo-misto-minimo-2010.dxf"
+            },
+            {
+              "versione": "2013",
+              "dwg": "autocad-sonde-0.8.4-2/dwg/parte-b/s4-nuovo-misto-minimo-2013.dwg",
+              "sha256": "d5a8a97e9ca0a3fd3baf672f7371a130332d1c4cb1a1d27ef622de3519df9df5",
+              "dxf_sessione": "autocad-sonde-0.8.4-2/dxf/parte-b/sessione/s4-nuovo-misto-minimo-2013.dxf"
+            },
+            {
+              "versione": "2018",
+              "dwg": "autocad-sonde-0.8.4-2/dwg/parte-b/s4-nuovo-misto-minimo-2018.dwg",
+              "sha256": "7ea71ea0de8191a2fc3893e589b962c491cb3d36350fd33c8be5b343dace1777",
+              "dxf_sessione": "autocad-sonde-0.8.4-2/dxf/parte-b/sessione/s4-nuovo-misto-minimo-2018.dxf"
+            }
+          ]
+        },
+        {
+          "dxf": "autocad-sonde-0.8.4-2/dxf/parte-a/s3-spline-minimo.dxf",
+          "sha256": "5141af912b2fd2d778b03c35cc4ced5f165da240f171149cbcf7b481d100d98a",
+          "prova": "s3-zero-1",
+          "audit_errori": 0,
+          "log": "autocad-sonde-0.8.4-2/log/parte-b/s3-spline-minimo-sessione.txt",
+          "scritti": [
+            {
+              "versione": "2010",
+              "dwg": "autocad-sonde-0.8.4-2/dwg/parte-b/s3-spline-minimo-2010.dwg",
+              "sha256": "c3a2d61b7978593a6d39decc4db9b07349d6db9be3c84a15da3cfd70b6a06ec6",
+              "dxf_sessione": "autocad-sonde-0.8.4-2/dxf/parte-b/sessione/s3-spline-minimo-2010.dxf"
+            },
+            {
+              "versione": "2013",
+              "dwg": "autocad-sonde-0.8.4-2/dwg/parte-b/s3-spline-minimo-2013.dwg",
+              "sha256": "cf73efc22f9f1d18bf26e77ba4db948834ac514a59bf016ad2e3da63bd174f2e",
+              "dxf_sessione": "autocad-sonde-0.8.4-2/dxf/parte-b/sessione/s3-spline-minimo-2013.dxf"
+            },
+            {
+              "versione": "2018",
+              "dwg": "autocad-sonde-0.8.4-2/dwg/parte-b/s3-spline-minimo-2018.dwg",
+              "sha256": "dad93d8bb64158174b44247238ca724ab214c8455cc9fd025dc254f98c09986e",
+              "dxf_sessione": "autocad-sonde-0.8.4-2/dxf/parte-b/sessione/s3-spline-minimo-2018.dxf"
+            }
+          ]
+        }
+      ],
+      "spline_cambiate": [
+        {
+          "handle": "107",
+          "gruppo_70": [
+            2059,
+            9
+          ]
+        }
+      ],
+      "esiti": [
+        {
+          "file": "s3-spline-minimo-2010.dwg",
+          "scrittore": "",
+          "fonte": "",
+          "disegno": "s3-spline-minimo-2010",
+          "versione": "2010",
+          "sha256": "c3a2d61b7978593a6d39decc4db9b07349d6db9be3c84a15da3cfd70b6a06ec6",
+          "prodotto": "AutoCAD 2021 (R.47.0.0)",
+          "aperto": true,
+          "recupero": false,
+          "audit_errori": 0,
+          "audit_completo": true,
+          "audit_righe": [],
+          "adt": "autocad-sonde-0.8.4-2/adt/parte-b/s3-spline-minimo-2010.adt",
+          "adt_solo": [],
+          "dxf": "autocad-sonde-0.8.4-2/dxf/parte-b/s3-spline-minimo-2010.dxf",
+          "dxf_versione": "autocad-sonde-0.8.4-2/dxf/parte-b/s3-spline-minimo-2010-dxf2010.dxf",
+          "log": "autocad-sonde-0.8.4-2/log/parte-b/s3-spline-minimo-2010.txt",
+          "secondi": 1.3,
+          "note": [],
+          "superato": true
+        },
+        {
+          "file": "s3-spline-minimo-2013.dwg",
+          "scrittore": "",
+          "fonte": "",
+          "disegno": "s3-spline-minimo-2013",
+          "versione": "2013",
+          "sha256": "cf73efc22f9f1d18bf26e77ba4db948834ac514a59bf016ad2e3da63bd174f2e",
+          "prodotto": "AutoCAD 2021 (R.47.0.0)",
+          "aperto": true,
+          "recupero": false,
+          "audit_errori": 0,
+          "audit_completo": true,
+          "audit_righe": [],
+          "adt": "autocad-sonde-0.8.4-2/adt/parte-b/s3-spline-minimo-2013.adt",
+          "adt_solo": [],
+          "dxf": "autocad-sonde-0.8.4-2/dxf/parte-b/s3-spline-minimo-2013.dxf",
+          "dxf_versione": "autocad-sonde-0.8.4-2/dxf/parte-b/s3-spline-minimo-2013-dxf2013.dxf",
+          "log": "autocad-sonde-0.8.4-2/log/parte-b/s3-spline-minimo-2013.txt",
+          "secondi": 1.2,
+          "note": [],
+          "superato": true
+        },
+        {
+          "file": "s3-spline-minimo-2018.dwg",
+          "scrittore": "",
+          "fonte": "",
+          "disegno": "s3-spline-minimo-2018",
+          "versione": "2018",
+          "sha256": "dad93d8bb64158174b44247238ca724ab214c8455cc9fd025dc254f98c09986e",
+          "prodotto": "AutoCAD 2021 (R.47.0.0)",
+          "aperto": true,
+          "recupero": false,
+          "audit_errori": 0,
+          "audit_completo": true,
+          "audit_righe": [],
+          "adt": "autocad-sonde-0.8.4-2/adt/parte-b/s3-spline-minimo-2018.adt",
+          "adt_solo": [],
+          "dxf": "autocad-sonde-0.8.4-2/dxf/parte-b/s3-spline-minimo-2018.dxf",
+          "dxf_versione": "autocad-sonde-0.8.4-2/dxf/parte-b/s3-spline-minimo-2018.dxf",
+          "log": "autocad-sonde-0.8.4-2/log/parte-b/s3-spline-minimo-2018.txt",
+          "secondi": 1.2,
+          "note": [],
+          "superato": true
+        },
+        {
+          "file": "s4-nuovo-misto-minimo-2010.dwg",
+          "scrittore": "",
+          "fonte": "",
+          "disegno": "s4-nuovo-misto-minimo-2010",
+          "versione": "2010",
+          "sha256": "82bfe7dea9ca9aa3b843163acde0764582326bd25531b30480d5b6e410310794",
+          "prodotto": "AutoCAD 2021 (R.47.0.0)",
+          "aperto": true,
+          "recupero": false,
+          "audit_errori": 0,
+          "audit_completo": true,
+          "audit_righe": [],
+          "adt": "autocad-sonde-0.8.4-2/adt/parte-b/s4-nuovo-misto-minimo-2010.adt",
+          "adt_solo": [],
+          "dxf": "autocad-sonde-0.8.4-2/dxf/parte-b/s4-nuovo-misto-minimo-2010.dxf",
+          "dxf_versione": "autocad-sonde-0.8.4-2/dxf/parte-b/s4-nuovo-misto-minimo-2010-dxf2010.dxf",
+          "log": "autocad-sonde-0.8.4-2/log/parte-b/s4-nuovo-misto-minimo-2010.txt",
+          "secondi": 1.3,
+          "note": [],
+          "superato": true
+        },
+        {
+          "file": "s4-nuovo-misto-minimo-2013.dwg",
+          "scrittore": "",
+          "fonte": "",
+          "disegno": "s4-nuovo-misto-minimo-2013",
+          "versione": "2013",
+          "sha256": "d5a8a97e9ca0a3fd3baf672f7371a130332d1c4cb1a1d27ef622de3519df9df5",
+          "prodotto": "AutoCAD 2021 (R.47.0.0)",
+          "aperto": true,
+          "recupero": false,
+          "audit_errori": 0,
+          "audit_completo": true,
+          "audit_righe": [],
+          "adt": "autocad-sonde-0.8.4-2/adt/parte-b/s4-nuovo-misto-minimo-2013.adt",
+          "adt_solo": [],
+          "dxf": "autocad-sonde-0.8.4-2/dxf/parte-b/s4-nuovo-misto-minimo-2013.dxf",
+          "dxf_versione": "autocad-sonde-0.8.4-2/dxf/parte-b/s4-nuovo-misto-minimo-2013-dxf2013.dxf",
+          "log": "autocad-sonde-0.8.4-2/log/parte-b/s4-nuovo-misto-minimo-2013.txt",
+          "secondi": 1.3,
+          "note": [],
+          "superato": true
+        },
+        {
+          "file": "s4-nuovo-misto-minimo-2018.dwg",
+          "scrittore": "",
+          "fonte": "",
+          "disegno": "s4-nuovo-misto-minimo-2018",
+          "versione": "2018",
+          "sha256": "7ea71ea0de8191a2fc3893e589b962c491cb3d36350fd33c8be5b343dace1777",
+          "prodotto": "AutoCAD 2021 (R.47.0.0)",
+          "aperto": true,
+          "recupero": false,
+          "audit_errori": 0,
+          "audit_completo": true,
+          "audit_righe": [],
+          "adt": "autocad-sonde-0.8.4-2/adt/parte-b/s4-nuovo-misto-minimo-2018.adt",
+          "adt_solo": [],
+          "dxf": "autocad-sonde-0.8.4-2/dxf/parte-b/s4-nuovo-misto-minimo-2018.dxf",
+          "dxf_versione": "autocad-sonde-0.8.4-2/dxf/parte-b/s4-nuovo-misto-minimo-2018.dxf",
+          "log": "autocad-sonde-0.8.4-2/log/parte-b/s4-nuovo-misto-minimo-2018.txt",
+          "secondi": 1.2,
+          "note": [],
+          "superato": true
+        },
+        {
+          "file": "s4-nuovo-vuoto-minimo-2010.dwg",
+          "scrittore": "",
+          "fonte": "",
+          "disegno": "s4-nuovo-vuoto-minimo-2010",
+          "versione": "2010",
+          "sha256": "ae5ae3785eff5b21526de255301e612a45d0b293af74bb43225f54c1da4f0b7d",
+          "prodotto": "AutoCAD 2021 (R.47.0.0)",
+          "aperto": true,
+          "recupero": false,
+          "audit_errori": 0,
+          "audit_completo": true,
+          "audit_righe": [],
+          "adt": "autocad-sonde-0.8.4-2/adt/parte-b/s4-nuovo-vuoto-minimo-2010.adt",
+          "adt_solo": [],
+          "dxf": "autocad-sonde-0.8.4-2/dxf/parte-b/s4-nuovo-vuoto-minimo-2010.dxf",
+          "dxf_versione": "autocad-sonde-0.8.4-2/dxf/parte-b/s4-nuovo-vuoto-minimo-2010-dxf2010.dxf",
+          "log": "autocad-sonde-0.8.4-2/log/parte-b/s4-nuovo-vuoto-minimo-2010.txt",
+          "secondi": 1.4,
+          "note": [],
+          "superato": true
+        },
+        {
+          "file": "s4-nuovo-vuoto-minimo-2013.dwg",
+          "scrittore": "",
+          "fonte": "",
+          "disegno": "s4-nuovo-vuoto-minimo-2013",
+          "versione": "2013",
+          "sha256": "ae25836006354ab96cf344b2ff3e16aa12e76a76d5e4014f0aee52ed5cc8da34",
+          "prodotto": "AutoCAD 2021 (R.47.0.0)",
+          "aperto": true,
+          "recupero": false,
+          "audit_errori": 0,
+          "audit_completo": true,
+          "audit_righe": [],
+          "adt": "autocad-sonde-0.8.4-2/adt/parte-b/s4-nuovo-vuoto-minimo-2013.adt",
+          "adt_solo": [],
+          "dxf": "autocad-sonde-0.8.4-2/dxf/parte-b/s4-nuovo-vuoto-minimo-2013.dxf",
+          "dxf_versione": "autocad-sonde-0.8.4-2/dxf/parte-b/s4-nuovo-vuoto-minimo-2013-dxf2013.dxf",
+          "log": "autocad-sonde-0.8.4-2/log/parte-b/s4-nuovo-vuoto-minimo-2013.txt",
+          "secondi": 1.2,
+          "note": [],
+          "superato": true
+        },
+        {
+          "file": "s4-nuovo-vuoto-minimo-2018.dwg",
+          "scrittore": "",
+          "fonte": "",
+          "disegno": "s4-nuovo-vuoto-minimo-2018",
+          "versione": "2018",
+          "sha256": "0aedfaad0c2a0044ce591ec37adfe80b34ad0f654d77f3d3a05f0270116c0a2f",
+          "prodotto": "AutoCAD 2021 (R.47.0.0)",
+          "aperto": true,
+          "recupero": false,
+          "audit_errori": 0,
+          "audit_completo": true,
+          "audit_righe": [],
+          "adt": "autocad-sonde-0.8.4-2/adt/parte-b/s4-nuovo-vuoto-minimo-2018.adt",
+          "adt_solo": [],
+          "dxf": "autocad-sonde-0.8.4-2/dxf/parte-b/s4-nuovo-vuoto-minimo-2018.dxf",
+          "dxf_versione": "autocad-sonde-0.8.4-2/dxf/parte-b/s4-nuovo-vuoto-minimo-2018.dxf",
+          "log": "autocad-sonde-0.8.4-2/log/parte-b/s4-nuovo-vuoto-minimo-2018.txt",
+          "secondi": 1.2,
+          "note": [],
+          "superato": true
+        }
+      ]
+    },
+    {
+      "parte": "C",
+      "titolo": "Un layer creato da Tecnigrafo in un disegno di AutoCAD",
+      "esito": "fatta",
+      "prove": [
+        {
+          "prova": "s6-senza",
+          "file": "s6-layer-nuovo-senza-390",
+          "sha256": "c6b96f0f355df7ceff2939fe4bf2c250d80af7b1fc68dbb82b2dff6cbc7cda19",
+          "correzioni": [],
+          "aperto": false,
+          "error_status": 53,
+          "messaggi": [
+            "Error in LAYER Table",
+            "Did not receive PlotStyleName on line 1800."
+          ],
+          "audit_errori": null,
+          "log": "autocad-sonde-0.8.4-2/log/parte-c/s6-senza.txt"
+        },
+        {
+          "prova": "s6-con",
+          "file": "s6-layer-nuovo-con-390",
+          "sha256": "0ab8266a547719aa0b0be22456bfb6dc1aac6d535aa53f4eebbcfc42c2aa8a59",
+          "correzioni": [],
+          "aperto": true,
+          "error_status": null,
+          "messaggi": [],
+          "audit_errori": 0,
+          "log": "autocad-sonde-0.8.4-2/log/parte-c/s6-con.txt"
+        }
+      ]
+    },
+    {
+      "parte": "D",
+      "titolo": "Un oggetto grezzo con il riferimento a una linea azzerato",
+      "esito": "fatta",
+      "esiti": [
+        {
+          "file": "s5-vincoli-2010-linea-nulla.dwg",
+          "scrittore": "",
+          "fonte": "",
+          "disegno": "s5-vincoli-2010-linea-nulla",
+          "versione": "2010",
+          "sha256": "7d53570ba02641e9db46f60970f57b87ebe70a7c5cfa1fb08bd6f003016d3132",
+          "prodotto": "AutoCAD 2021 (R.47.0.0)",
+          "aperto": true,
+          "recupero": false,
+          "audit_errori": 1,
+          "audit_completo": true,
+          "audit_righe": [],
+          "adt": "autocad-sonde-0.8.4-2/adt/parte-d/s5-vincoli-2010-linea-nulla.adt",
+          "adt_solo": [],
+          "dxf": "autocad-sonde-0.8.4-2/dxf/parte-d/s5-vincoli-2010-linea-nulla.dxf",
+          "dxf_versione": "autocad-sonde-0.8.4-2/dxf/parte-d/s5-vincoli-2010-linea-nulla-dxf2010.dxf",
+          "log": "autocad-sonde-0.8.4-2/log/parte-d/s5-vincoli-2010-linea-nulla.txt",
+          "secondi": 1.2,
+          "note": [],
+          "superato": false
+        },
+        {
+          "file": "s5-vincoli-2013-linea-nulla.dwg",
+          "scrittore": "",
+          "fonte": "",
+          "disegno": "s5-vincoli-2013-linea-nulla",
+          "versione": "2013",
+          "sha256": "9d9ec8a9e6468a3aaf00e65e044099da424991f1e30f03d6e91f87a52d784f6f",
+          "prodotto": "AutoCAD 2021 (R.47.0.0)",
+          "aperto": true,
+          "recupero": false,
+          "audit_errori": 1,
+          "audit_completo": true,
+          "audit_righe": [],
+          "adt": "autocad-sonde-0.8.4-2/adt/parte-d/s5-vincoli-2013-linea-nulla.adt",
+          "adt_solo": [],
+          "dxf": "autocad-sonde-0.8.4-2/dxf/parte-d/s5-vincoli-2013-linea-nulla.dxf",
+          "dxf_versione": "autocad-sonde-0.8.4-2/dxf/parte-d/s5-vincoli-2013-linea-nulla-dxf2013.dxf",
+          "log": "autocad-sonde-0.8.4-2/log/parte-d/s5-vincoli-2013-linea-nulla.txt",
+          "secondi": 1.2,
+          "note": [],
+          "superato": false
+        },
+        {
+          "file": "s5-vincoli-2018-linea-nulla.dwg",
+          "scrittore": "",
+          "fonte": "",
+          "disegno": "s5-vincoli-2018-linea-nulla",
+          "versione": "2018",
+          "sha256": "02f1b278e3cf1db3207250b0193b6addeee3115336b50f60d6c63c6cb44fe6a1",
+          "prodotto": "AutoCAD 2021 (R.47.0.0)",
+          "aperto": true,
+          "recupero": false,
+          "audit_errori": 1,
+          "audit_completo": true,
+          "audit_righe": [],
+          "adt": "autocad-sonde-0.8.4-2/adt/parte-d/s5-vincoli-2018-linea-nulla.adt",
+          "adt_solo": [],
+          "dxf": "autocad-sonde-0.8.4-2/dxf/parte-d/s5-vincoli-2018-linea-nulla.dxf",
+          "dxf_versione": "autocad-sonde-0.8.4-2/dxf/parte-d/s5-vincoli-2018-linea-nulla.dxf",
+          "log": "autocad-sonde-0.8.4-2/log/parte-d/s5-vincoli-2018-linea-nulla.txt",
+          "secondi": 1.2,
+          "note": [],
+          "superato": false
+        }
+      ]
+    },
+    {
+      "parte": "E",
+      "titolo": "Un file di prova nuovo: le spline modificate",
+      "esito": "fatta",
+      "file_di_prova": "Matleyx78/dxf-test-file#55"
+    }
+  ]
+}

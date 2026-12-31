@@ -281,3 +281,31 @@ Le sedute passate erano con AutoCAD LT 2026: per questo serviva il 2021.
 **Esiti** in `risultati/autocad-sonde-0.8.4/`: `esiti.json`, `esiti.md` con una
 sezione per sonda, `log/`, `adt/`, `dxf/`, e in `dwg/` i DWG scritti da AutoCAD
 nella sonda 3b e quelli modificati della 5, con i loro SHA-256.
+
+## 7. Sonde in AutoCAD per la 0.8.4, secondo giro
+
+**Stato:** fatto, pull request #19, esiti in
+[`risultati/autocad-sonde-0.8.4-2/`](../risultati/autocad-sonde-0.8.4-2/esiti.md),
+il 31/12/2026 con AutoCAD 2021. Niente è stato provato con LT 2026:
+
+- A (il minimo per un DXF di Tecnigrafo): il 390 in ogni `LAYER` (basta `0`,
+  senza dizionario) e la classe `AcDbDimStyleTable` nell'intestazione della
+  tabella `DIMSTYLE`; con un `HATCH` anche 210/220/230, 71 e 97;
+- B (i DWG che ne nascono): `AUDIT` a zero sui tre DXF, 9 DWG su 9 superati.
+  Nessuna spline scartata; in `107` AutoCAD cambia il gruppo 70 da 2059 a 9.
+  Con questa sono fatte anche la 3a e la 4 della voce 6;
+- C (un layer nuovo in un disegno di AutoCAD): senza 390 il DXF è scartato, con
+  il 390 si apre con zero errori;
+- D (il riferimento a una `LINE` azzerato): i tre DWG si aprono, con 1 errore di
+  `AUDIT` ciascuno;
+- E: file di prova nuovo `dwg-spline-modificate`, pull request
+  [Matleyx78/dxf-test-file#55](https://github.com/Matleyx78/dxf-test-file/pull/55).
+
+**Perché.** Nel primo giro AutoCAD scartava i DXF di Tecnigrafo: serviva sapere
+che cosa pretende, prima del piano della tappa 0.8.4
+([tecnigrafo#1075](https://github.com/Matleyx78/tecnigrafo/issues/1075), D7).
+La sonda 2 della voce 6 non si rifà.
+
+**Esiti** in `risultati/autocad-sonde-0.8.4-2/`: `esiti.json`, `esiti.md` con una
+sezione per parte, `log/`, `adt/`, `dxf/` (compresi i DXF di partenza accettati)
+e in `dwg/` i DWG della parte B, con i loro SHA-256.

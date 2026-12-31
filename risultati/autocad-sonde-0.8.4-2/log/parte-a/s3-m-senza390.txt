@@ -1,0 +1,11 @@
+Redirect stdout (file: <profilo>).
+AcCoreConsole: StdOutConsoleMode: processed-output: disabled,auto
+AutoCAD Core Engine Console - Copyright 2020 Autodesk, Inc.  All rights reserved. (R.47.0.0)
+Execution Path:
+<autocad>\accoreconsole.exe
+Version Number: R.47.0.0 (UNICODE)
+CoreHeartBeat
+Error in LAYER Table
+Did not receive PlotStyleName on line 266.
+Invalid or incomplete DXF input -- drawing discarded.
+ERROR: Something went wrong. ErrorStatus=53.

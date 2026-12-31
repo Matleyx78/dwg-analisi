@@ -1,0 +1,9 @@
+c3a2d61b7978593a6d39decc4db9b07349d6db9be3c84a15da3cfd70b6a06ec6  parte-b/s3-spline-minimo-2010.dwg
+cf73efc22f9f1d18bf26e77ba4db948834ac514a59bf016ad2e3da63bd174f2e  parte-b/s3-spline-minimo-2013.dwg
+dad93d8bb64158174b44247238ca724ab214c8455cc9fd025dc254f98c09986e  parte-b/s3-spline-minimo-2018.dwg
+82bfe7dea9ca9aa3b843163acde0764582326bd25531b30480d5b6e410310794  parte-b/s4-nuovo-misto-minimo-2010.dwg
+d5a8a97e9ca0a3fd3baf672f7371a130332d1c4cb1a1d27ef622de3519df9df5  parte-b/s4-nuovo-misto-minimo-2013.dwg
+7ea71ea0de8191a2fc3893e589b962c491cb3d36350fd33c8be5b343dace1777  parte-b/s4-nuovo-misto-minimo-2018.dwg
+ae5ae3785eff5b21526de255301e612a45d0b293af74bb43225f54c1da4f0b7d  parte-b/s4-nuovo-vuoto-minimo-2010.dwg
+ae25836006354ab96cf344b2ff3e16aa12e76a76d5e4014f0aee52ed5cc8da34  parte-b/s4-nuovo-vuoto-minimo-2013.dwg
+0aedfaad0c2a0044ce591ec37adfe80b34ad0f654d77f3d3a05f0270116c0a2f  parte-b/s4-nuovo-vuoto-minimo-2018.dwg
